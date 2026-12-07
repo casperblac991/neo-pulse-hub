@@ -311,6 +311,18 @@
       "created_at": "2026-12-06T16:52:40.424407",
       "affiliate_link": "https://www.amazon.com/s?k=Steam+Deck+OLED&tag=neopulsehub09-20&ref=nosim",
       "rating": 4.8
+    },
+    {
+      "title": "جهاز air doctor - مراجعة الخبراء والاختبارات",
+      "file": "جهاز-air-doctor-review.html",
+      "path": "blog/ar/جهاز-air-doctor-review.html",
+      "product_id": "NPH-EXP-0048",
+      "product_name": "جهاز air doctor",
+      "category": "health",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T21:30:53.054402",
+      "affiliate_link": "https://www.amazon.com/s?k=Air+Doctor+Pro+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
+      "rating": 4.6
     }
   ],
   "en": [
@@ -625,6 +637,18 @@
       "created_at": "2026-12-06T16:52:40.424495",
       "affiliate_link": "https://www.amazon.com/s?k=Steam+Deck+OLED&tag=neopulsehub09-20&ref=nosim",
       "rating": 4.8
+    },
+    {
+      "title": "Air Doctor Pro Air Purifier - Detailed review and user opinions",
+      "file": "Air-Doctor-Pro-Air-Purifier-review.html",
+      "path": "blog/en/Air-Doctor-Pro-Air-Purifier-review.html",
+      "product_id": "NPH-EXP-0048",
+      "product_name": "Air Doctor Pro Air Purifier",
+      "category": "health",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T21:30:53.054510",
+      "affiliate_link": "https://www.amazon.com/s?k=Air+Doctor+Pro+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
+      "rating": 4.6
     }
   ]
 }
