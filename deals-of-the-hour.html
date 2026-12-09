@@ -7,6 +7,7 @@
     <title>عروض الساعة - NEO PULSE HUB</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="style.css"> <!-- Link to main stylesheet -->
+    <link rel="stylesheet" href="scripts/cpagrip-offers.css">
     <style>
         :root {
             --primary: #00d4ff;
@@ -287,6 +288,17 @@
                 </div>
             </div>
         </section>
+        <section class="cpagrip-section" id="cpagrip-offers" aria-labelledby="cpagrip-offers-title">
+            <div class="cpagrip-section-inner">
+                <h2 id="cpagrip-offers-title">عروض إضافية متاحة حسب موقعك</h2>
+                <p class="cpagrip-section-intro">تُحمَّل العروض بحسب موقعك بعد الضغط على الزر. قد يحصل الموقع على عمولة عند إكمال إجراء مؤهل عبر أحد الروابط.</p>
+                <p class="cpagrip-disclosure">العروض مقدمة من جهات خارجية وقد تتطلب تسجيلًا أو إكمال خطوات. راجع الشروط قبل المتابعة.</p>
+                <div class="cpagrip-offers" data-cpagrip-offers aria-live="polite">
+                    <button class="cpagrip-load-button" type="button" data-cpagrip-load>اعرض العروض المناسبة لبلدك</button>
+                    <p class="cpagrip-privacy-note" data-cpagrip-privacy>بالضغط، يرسل متصفحك طلبًا إلى CPAGrip مع بيانات تقنية مثل عنوان IP ونوع المتصفح لتحديد العروض المناسبة لموقعك.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -354,6 +366,7 @@
     </script>
     <script src="scripts/product-visuals.js"></script>
     <script src="scripts/deals-page.js"></script>
+    <script src="scripts/cpagrip-offers.js" defer></script>
 <script src="scripts/affiliate-tracker.js" defer></script>
 <div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 </body>
