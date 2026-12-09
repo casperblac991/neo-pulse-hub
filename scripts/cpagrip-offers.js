@@ -14,7 +14,7 @@
   };
   const text = copy[lang] || copy.ar;
   const callbackName = 'cpagripOffersFeedCallback';
-  const apiOrigin = 'https://www.neo-pulse-hub.it.com';
+  const apiOrigin = 'https://neo-pulse-hub.it.com';
   let requested = false;
   let resolved = false;
   let timer;
