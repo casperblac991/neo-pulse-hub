@@ -16,6 +16,8 @@ services:
         value: 10000
       - key: SITE_URL
         value: https://neo-pulse-hub.it.com
+      - key: CPAGRIP_POSTBACK_PASSWORD
+        sync: false
       # Database
       - key: DATABASE_URL
         sync: false
