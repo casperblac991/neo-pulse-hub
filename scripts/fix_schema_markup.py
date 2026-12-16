@@ -17,7 +17,7 @@ What this script does:
   3. For each Product node, merges catalog data by matching product name:
        - image, url (product page)
        - offers.url (affiliate link), availability, price, priceCurrency
-       - aggregateRating (ratingValue, reviewCount)
+       - aggregateRating is REMOVED (catalog ratings are unverified)
   4. Rewrites the JSON blocks with ensure_ascii=False (Arabic-safe).
   5. Also unifies the host across all text files to the NON-WWW live host
      (Google's selected canonical, and the host used in sitemap.xml):
@@ -116,15 +116,11 @@ def enrich_product(node: dict, product: dict | None, changed: list) -> dict:
         if not node.get("url"):
             node["url"] = product_page_url(product)
             changed.append("url")
-        rating = product.get("rating")
-        reviews = product.get("reviews")
-        if rating and reviews and not node.get("aggregateRating"):
-            node["aggregateRating"] = {
-                "@type": "AggregateRating",
-                "ratingValue": str(rating),
-                "reviewCount": str(reviews),
-            }
-            changed.append("aggregateRating")
+        # Catalog rating/review counts have no verified source, so never
+        # publish them as aggregateRating structured data (Google manual
+        # action risk); strip any existing block instead.
+        if node.pop("aggregateRating", None) is not None:
+            changed.append("aggregateRating-removed")
         offers = node.get("offers")
         if isinstance(offers, dict):
             amazon = str(product.get("affiliate_amazon", "")).strip()
