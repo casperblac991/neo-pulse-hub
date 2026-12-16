@@ -1068,16 +1068,13 @@ function displayProducts() {
     <div class="product-card">
       <div class="product-img">
         <img src="${visual.src}" alt="${visual.alt}">
-        <div class="product-badge">⭐ ${product.rating || 4.5}/5</div>
+        ${product.reviews ? `<div class="product-badge">⭐ ${product.rating}/5</div>` : '' }
         ${product.discount ? `<div class="product-discount">-${product.discount}%</div>` : ''}
       </div>
       <div class="product-body">
-        <div class="product-cat">${product.category_ar || product.category}</div>
-        <h3 class="product-name">${product.name?.ar || product.name}</h3>
-        <div class="product-rating">
-          <span class="stars">★★★★☆</span>
-          <span class="rating-num">(${product.reviews || 0})</span>
-        </div>
+        <div class="product-cat">${lang==='en' ? product.category : (product.category_ar || product.category)}</div>
+        <h3 class="product-name">${product.name?.[lang] || product.name?.en || product.name}</h3>
+        ${product.reviews ? `<div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-num">(${product.reviews})</span></div>` : ''}
 	        <div class="product-price-row">
 	          <span class="product-price">${getFormattedPrice(product)}</span>
 	          ${product.original_price ? `<span class="product-original">${getFormattedPrice(product, true)}</span>` : ''}
@@ -1085,11 +1082,11 @@ function displayProducts() {
         <div class="buy-btns">
           <a href="${product.affiliate_amazon || '#'}" target="_blank" class="buy-btn buy-amazon" onclick="trackAffiliateClick('${product.asin || 'unknown'}', 'amazon')">
             <span class="btn-icon">🛒</span>
-            <span>اشترِ من أمازون</span>
+            <span>${lang==='en'?'Buy on Amazon':'اشترِ من أمازون'}</span>
           </a>
-          ${product.affiliate_ali ? `<a href="${product.affiliate_ali}" target="_blank" class="buy-btn buy-ali" onclick="trackAffiliateClick('${product.asin || 'unknown'}', 'aliexpress')">🔥 مقارنة</a>` : ''}
+          ${product.affiliate_ali ? `<a href="${product.affiliate_ali}" target="_blank" class="buy-btn buy-ali" onclick="trackAffiliateClick('${product.asin || 'unknown'}', 'aliexpress')">🔥 ${lang==='en'?'Compare':'مقارنة'}</a>` : ''}
         </div>
-        <div class="amazon-rating">⭐ ${product.rating || 4.5} | ${product.reviews ? product.reviews.toLocaleString() + ' تقييم' : ''}</div>
+        ${product.reviews ? `<div class="amazon-rating">⭐ ${product.rating} | ${product.reviews.toLocaleString()} ${lang==='en'?'reviews':'تقييم'}</div>` : ''}
       </div>
     </div>
   `;
@@ -1116,7 +1113,7 @@ const observer = new IntersectionObserver(entries => {
         let val = isOriginal ? product.original_price : product.price;
         if (!val) return '';
 
-        if (product.global_prices && product.global_prices[currency]) {
+        if (!isOriginal && product.global_prices && product.global_prices[currency]) {
             val = product.global_prices[currency];
         } else {
             val = (val * (rates[currency] || 1)).toFixed(2);
@@ -1281,6 +1278,12 @@ const observer = new IntersectionObserver(entries => {
     
 <script src="scripts/affiliate-tracker.js" defer></script>
 <div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<section class="faq-best-practice" style="text-align:center;padding:2.5rem 1rem">
+<h2 style="margin-bottom:1rem">أسئلة شائعة · Frequently Asked Questions</h2><details style="text-align:start;margin:.6rem auto;max-width:720px;border:1px solid rgba(140,140,255,.35);border-radius:12px;padding:.9rem 1.1rem"><summary style="cursor:pointer;font-weight:700">إزاي أشتري؟ · How do I buy?</summary><p style="margin-top:.6rem;opacity:.85">اختار المنتج واضغط شراء، هيتحوّل لأمازون الرسمي لإتمام الطلب بضمانه وشحنه. · Pick a product and check out on official Amazon with its warranty and shipping.</p></details><details style="text-align:start;margin:.6rem auto;max-width:720px;border:1px solid rgba(140,140,255,.35);border-radius:12px;padding:.9rem 1.1rem"><summary style="cursor:pointer;font-weight:700">الأسعار نهائية؟ · Are prices final?</summary><p style="margin-top:.6rem;opacity:.85">السعر النهائي والشحن بيظهروا على أمازون قبل الدفع. · Final price and shipping are shown on Amazon before payment.</p></details><details style="text-align:start;margin:.6rem auto;max-width:720px;border:1px solid rgba(140,140,255,.35);border-radius:12px;padding:.9rem 1.1rem"><summary style="cursor:pointer;font-weight:700">فيه روابط أفلييت؟ · Affiliate links?</summary><p style="margin-top:.6rem;opacity:.85">أيوه، بعض الروابط أفلييت ونحصل على عمولة صغيرة بدون تكلفة إضافية عليك. · Yes, some links earn us a small commission at no extra cost to you.</p></details>
+<p style="margin-top:1.2rem;opacity:.85">🔒 دفع آمن · Secure payment &nbsp;·&nbsp; ⚡ تسليم فوري · Instant delivery &nbsp;·&nbsp; ↩️ ضمان استرداد · Money-back guarantee</p>
+</section>
+<a href="https://neo-pulse-hub.it.com/products.html" class="sticky-mobile-cta" style="display:none;position:fixed;bottom:14px;inset-inline:14px;z-index:9999;text-align:center;padding:1rem;border-radius:999px;background:#6d28d9;color:#fff;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35)">🛍️ تسوق الآن · Shop Now</a>
+<style>@media (max-width:768px){.sticky-mobile-cta{display:block !important} body{padding-bottom:84px}}</style>
 <section class="cross-promo" style="text-align:center;padding:2.5rem 1rem;font-family:inherit">
 <h2 style="margin-bottom:1rem">اكتشف منصاتنا الأخرى · Explore our other platforms</h2>
 <p><a href="https://www.aidreamweaver.store" target="_blank" rel="noopener" style="display:inline-block;margin:.4rem;padding:.8rem 1.4rem;border:1px solid rgba(140,140,255,.5);border-radius:999px;text-decoration:none">🌙 Weaver — تفسير الأحلام بالذكاء الاصطناعي · AI Dream Interpretation</a>
