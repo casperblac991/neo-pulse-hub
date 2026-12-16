@@ -36,7 +36,7 @@
       verified,
       src: verified ? product.image : categoryVisual(product, lang),
       alt: verified ? localizedName(product, lang) : `${localizedName(product, lang)} — ${lang === 'en' ? 'category visual' : 'صورة توضيحية للفئة'}`,
-      label: verified ? '' : (lang === 'en' ? 'Category visual — product photo pending verification' : 'صورة الفئة — صورة المنتج قيد التحقق'),
+      label: verified ? '' : (lang === 'en' ? 'Illustrative image' : 'صورة توضيحية'),
     };
   }
 

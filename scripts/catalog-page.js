@@ -12,7 +12,7 @@
   const copy = () => currentLang === 'en' ? {
     loadingTitle: 'Loading the catalog', loadingBody: 'We are bringing the latest products into the marketplace.',
     errorTitle: 'The catalog could not be loaded', errorBody: 'Please check your connection and try again. Your filters are ready once the catalog returns.', retry: 'Try again',
-    empty: 'No matching products yet. Try another term or category.', visible: 'products', sourceNotice: 'Showing verified catalog data with local image fallbacks.'
+    empty: 'No matching products yet. Try another term or category.', visible: 'products', sourceNotice: 'Prices and availability are confirmed on Amazon at checkout.'
   } : {
     loadingTitle: 'جارٍ تحميل الكتالوج', loadingBody: 'نحضّر أحدث المنتجات لعرضها في السوق.',
     errorTitle: 'تعذر تحميل الكتالوج', errorBody: 'تحقق من اتصالك ثم حاول مجدداً. ستصبح الفلاتر جاهزة فور عودة الكتالوج.', retry: 'إعادة المحاولة',
