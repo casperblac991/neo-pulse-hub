@@ -220,7 +220,7 @@
             if (sortMode === 'rating') filtered.sort((a,b) => (b.rating || 0) - (a.rating || 0));
             if (sortMode === 'price-low') filtered.sort((a,b) => (a.price || 0) - (b.price || 0));
             if (sortMode === 'price-high') filtered.sort((a,b) => (b.price || 0) - (a.price || 0));
-            document.getElementById('visibleCount').textContent = `${filtered.length} منتج`;
+            document.getElementById('visibleCount').textContent = lang==='en' ? `${filtered.length} products` : `${filtered.length} منتج`;
             document.getElementById('toolbarCount').textContent = `${filtered.length} من ${allProducts.length}`;
 
             if (!filtered.length) {
@@ -230,7 +230,7 @@
 
             grid.innerHTML = filtered.map(p => {
                 const name = p.name[lang] || p.name['en'] || p.name;
-                const cat = p.category_ar || p.category;
+                const cat = lang==='en' ? p.category : (p.category_ar || p.category);
                 const price = getFormattedPrice(p);
                 const origPrice = p.original_price ? getFormattedPrice(p, true) : '';
                 const localizedSpecs = p.specifications?.[lang] || p.specs?.[lang] || p.specifications || p.specs || {};
@@ -248,17 +248,13 @@
                         <div class="product-info">
                             <div class="product-category">${cat}</div>
                             <h3 class="product-name">${name}</h3>
-                            <div class="product-rating">
-                                <span class="stars">★★★★★</span>
-                                <span>${p.rating || 4.5}/5</span>
-                                <span>(${p.reviews || 0})</span>
-                            </div>
+                            ${p.reviews ? `<div class="product-rating"><span class="stars">★★★★★</span><span>${p.rating}/5</span><span>(${p.reviews})</span></div>` : ''}
                             <div class="price-row">
                                 <span class="price">${price}</span>
                                 ${origPrice ? `<span class="original-price">${origPrice}</span>` : ''}
                             </div>
                             ${specs ? `<div class="spec-preview">${specs}</div>` : ''}
-                            <div class="card-actions"><a href="product-detail.html?id=${p.id}" class="details-btn" onclick="event.stopPropagation()">التفاصيل</a><a href="${p.affiliate_amazon || '#'}" target="_blank" class="buy-btn" onclick="event.stopPropagation()">اشترِ من أمازون</a></div>
+                            <div class="card-actions"><a href="product-detail.html?id=${p.id}" class="details-btn" onclick="event.stopPropagation()">${lang==='en'?'Details':'التفاصيل'}</a><a href="${p.affiliate_amazon || '#'}" target="_blank" class="buy-btn" onclick="event.stopPropagation()">${lang==='en'?'Buy on Amazon':'اشترِ من أمازون'}</a></div>
                         </div>
                     </div>
                 `;
@@ -273,7 +269,7 @@
             let val = isOriginal ? product.original_price : product.price;
             if (!val) return '';
 
-            if (product.global_prices && product.global_prices[currency]) {
+            if (!isOriginal && product.global_prices && product.global_prices[currency]) {
                 val = product.global_prices[currency];
             } else {
                 val = (val * (rates[currency] || 1)).toFixed(2);
