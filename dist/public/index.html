@@ -626,7 +626,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
     <h2 class="newsletter-title" data-i18n="newsletter_title">انضم لمجتمع NEO PULSE</h2>
     <p class="newsletter-sub" data-i18n="newsletter_sub">اشترك وكن أول من يعلم بالمنتجات الجديدة والعروض الحصرية</p>
 	    <div class="newsletter-form">
-	      <input class="newsletter-input" type="email" id="emailInput" placeholder="بريدك الإلكتروني...">
+	      <input class="newsletter-input" type="email" id="emailInput" placeholder="بريدك الإلكتروني..." data-i18n-ph="email_ph">
 	      <button class="btn btn-primary" onclick="subscribeEmail()"><span data-i18n="newsletter_btn">اشترك ⚡</span></button>
 	    </div>
         <div style="margin-top:10px; font-size:0.75rem; color:var(--muted)">
@@ -792,6 +792,13 @@ const T = {
     f5t:"محتوى تعليمي حصري", f5d:"مدونة متخصصة بمقالات عربية وإنجليزية عن أحدث منتجات التقنية.",
     f6t:"تحديث يومي للمنتجات", f6d:"قائمة المنتجات تُحدَّث يومياً لتشمل أحدث الإصدارات والعروض.",
     newsletter_title:"انضم لمجتمع NEO PULSE", newsletter_sub:"اشترك وكن أول من يعلم بالمنتجات الجديدة والعروض الحصرية", newsletter_btn:"اشترك ⚡",
+    email_ph:"بريدك الإلكتروني...",
+    modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك",
+    modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح تسوق ذكية من الخبراء", modal_b4:"أول من يعرف بالمنتجات الجديدة",
+    modal_success_t:"شكراً لاشتراكك!", modal_success_s:"سيصلك أول عرض خاص في أقرب وقت",
+    modal_name:"الاسم الكامل", modal_name_ph:"أدخل اسمك", modal_email:"البريد الإلكتروني",
+    modal_interests:"اهتماماتك (اختياري)", modal_interests_ph:"مثال: ساعات ذكية، سماعات",
+    modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن",
     footer_desc:"دليلك الموثوق لأفضل منتجات التقنية الذكية. نختار لك الأفضل من أمازون.",
     footer_store:"الفئات", footer_about:"من نحن", footer_contact:"اتصل بنا", footer_support:"قانوني", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة",
     chat_greeting:"👋 مرحباً! هل تحتاج مساعدة في اختيار منتج؟", chat_btn:"🤖 تحدث مع مساعد AI",
@@ -819,6 +826,13 @@ const T = {
     f5t:"Exclusive Educational Content", f5d:"Specialized blog with Arabic and English articles about the latest tech products.",
     f6t:"Daily Product Updates", f6d:"Product list updated daily to include the latest releases and available deals.",
     newsletter_title:"Join NEO PULSE Community", newsletter_sub:"Subscribe and be first to know about new products and exclusive offers", newsletter_btn:"Subscribe ⚡",
+    email_ph:"Your email address...",
+    modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best deals and new products straight to your inbox",
+    modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Smart shopping tips from experts", modal_b4:"Be first to know about new products",
+    modal_success_t:"Thanks for subscribing!", modal_success_s:"Your first special offer will arrive soon",
+    modal_name:"Full name", modal_name_ph:"Enter your name", modal_email:"Email address",
+    modal_interests:"Your interests (optional)", modal_interests_ph:"e.g. smart watches, earbuds",
+    modal_agree:"I agree to receive email updates", modal_submit:"Subscribe now",
     footer_desc:"Your trusted guide for the best smart tech products. We pick the best from Amazon.",
     footer_store:"Categories", footer_about:"About Us", footer_contact:"Contact Us", footer_support:"Legal", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved",
     chat_greeting:"👋 Hello! Need help choosing a product?", chat_btn:"🤖 Chat with AI Assistant",
@@ -928,6 +942,10 @@ function updateTranslations() {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (T[lang][key]) el.textContent = T[lang][key];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+    const key = el.getAttribute('data-i18n-ph');
+    if (T[lang][key]) el.placeholder = T[lang][key];
   });
 }
 
@@ -1137,41 +1155,41 @@ const observer = new IntersectionObserver(entries => {
         <div class="email-modal">
             <button class="close-btn" onclick="closeEmailModal()">&times;</button>
             <div class="email-header">
-                <h2>🎁 اشترك في نشرتنا</h2>
-                <p>احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك</p>
+                <h2 data-i18n="modal_title">🎁 اشترك في نشرتنا</h2>
+                <p data-i18n="modal_sub">احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك</p>
             </div>
             <div class="benefits-list">
                 <ul>
-                    <li>عروض حصرية وخصومات خاصة</li>
-                    <li>تقارير منتجات يومية احترافية</li>
-                    <li>نصائح تسوق ذكية من الخبراء</li>
-                    <li>أول من يعرف بالمنتجات الجديدة</li>
+                    <li data-i18n="modal_b1">عروض حصرية وخصومات خاصة</li>
+                    <li data-i18n="modal_b2">تقارير منتجات يومية احترافية</li>
+                    <li data-i18n="modal_b3">نصائح تسوق ذكية من الخبراء</li>
+                    <li data-i18n="modal_b4">أول من يعرف بالمنتجات الجديدة</li>
                 </ul>
             </div>
             <div class="error-message" id="errorMessage"></div>
             <div class="success-message" id="successMessage">
                 <i class="fas fa-check-circle"></i>
-                <p>شكراً لاشتراكك!</p>
-                <small>سيصلك أول عرض خاص في أقرب وقت</small>
+                <p data-i18n="modal_success_t">شكراً لاشتراكك!</p>
+                <small data-i18n="modal_success_s">سيصلك أول عرض خاص في أقرب وقت</small>
             </div>
             <form class="email-form" id="emailForm" onsubmit="submitEmail(event)">
                 <div class="form-group">
-                    <label for="subscriberName">الاسم الكامل</label>
-                    <input type="text" id="subscriberName" name="name" placeholder="أدخل اسمك" required>
+                    <label for="subscriberName" data-i18n="modal_name">الاسم الكامل</label>
+                    <input type="text" id="subscriberName" name="name" placeholder="أدخل اسمك" data-i18n-ph="modal_name_ph" required>
                 </div>
                 <div class="form-group">
-                    <label for="subscriberEmail">البريد الإلكتروني</label>
+                    <label for="subscriberEmail" data-i18n="modal_email">البريد الإلكتروني</label>
                     <input type="email" id="subscriberEmail" name="email" placeholder="your@email.com" required>
                 </div>
                 <div class="form-group">
-                    <label for="subscriberInterests">اهتماماتك (اختياري)</label>
-                    <input type="text" id="subscriberInterests" name="interests" placeholder="مثال: ساعات ذكية، سماعات">
+                    <label for="subscriberInterests" data-i18n="modal_interests">اهتماماتك (اختياري)</label>
+                    <input type="text" id="subscriberInterests" name="interests" placeholder="مثال: ساعات ذكية، سماعات" data-i18n-ph="modal_interests_ph">
                 </div>
                 <div class="checkbox-group">
                     <input type="checkbox" id="agreeTerms" name="agree" required>
-                    <label for="agreeTerms" style="margin: 0;">أوافق على استقبال رسائل بريدية</label>
+                    <label for="agreeTerms" style="margin: 0;" data-i18n="modal_agree">أوافق على استقبال رسائل بريدية</label>
                 </div>
-                <button type="submit" class="submit-btn" id="submitBtn">اشترك الآن</button>
+                <button type="submit" class="submit-btn" id="submitBtn" data-i18n="modal_submit">اشترك الآن</button>
             </form>
         </div>
     </div>
@@ -1242,11 +1260,11 @@ const observer = new IntersectionObserver(entries => {
                         if (emailForm) emailForm.style.display = 'block';
                     }, 3000);
                 } else {
-                    throw new Error('فشل الاشتراك. حاول مرة أخرى.');
+                    throw new Error((typeof lang !== 'undefined' && lang === 'en') ? 'Subscription failed. Please try again.' : 'فشل الاشتراك. حاول مرة أخرى.');
                 }
             } catch (error) {
                 if (errorMessage) {
-                    errorMessage.textContent = error.message || 'حدث خطأ. يرجى المحاولة لاحقاً.';
+                    errorMessage.textContent = error.message || ((typeof lang !== 'undefined' && lang === 'en') ? 'Something went wrong. Please try again later.' : 'حدث خطأ. يرجى المحاولة لاحقاً.');
                     errorMessage.classList.add('active');
                 }
             } finally {

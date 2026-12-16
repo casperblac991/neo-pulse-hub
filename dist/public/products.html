@@ -142,7 +142,7 @@
             </div>
             <div class="marketplace-metrics">
                 <div class="metric-chip"><strong id="totalMetric">—</strong><span>منتجات · Products</span></div>
-                <div class="metric-chip"><strong>4.8★</strong><span>تقييم متوسط · Avg Rating</span></div>
+                <div class="metric-chip"><strong id="categoryMetric">—</strong><span>فئات · Categories</span></div>
                 <div class="metric-chip"><strong>24/7</strong><span>مساعد AI</span></div>
             </div>
         </section>
@@ -201,6 +201,7 @@
                 const response = await fetch(`./products.json?v=${APP_VERSION}`, { cache: 'no-store' });
                 allProducts = await response.json();
                 document.getElementById('totalMetric').textContent = allProducts.length.toLocaleString();
+                document.getElementById('categoryMetric').textContent = new Set(allProducts.map(p => p.category).filter(Boolean)).size.toLocaleString();
                 renderProducts();
             } catch (error) {
                 console.error('Error fetching products:', error);
