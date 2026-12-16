@@ -128,7 +128,7 @@
                 <option value="AED">د.إ AED</option>
                 <option value="EUR">€ EUR</option>
             </select>
-            <a class="nav-cart" href="site-index.html">☰ الفهرس</a>
+            <a class="nav-cart" href="site-index.html">☰ الفهرس · Index</a>
             <div id="auth-nav-item"></div>
         </div>
     </nav>
@@ -136,31 +136,31 @@
     <div class="container">
         <section class="marketplace-hero">
             <div class="header-section">
-                <div class="hero-kicker" id="heroKicker">متجر عالمي يعمل الآن</div>
-                <h1 id="pageTitle">سوق التقنية العالمي</h1>
-                <p id="pageSub">قارن واكتشف أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد.</p>
+                <div class="hero-kicker" id="heroKicker">متجر عالمي يعمل الآن · Global Store Live</div>
+                <h1 id="pageTitle">سوق التقنية العالمي · Global Tech Marketplace</h1>
+                <p id="pageSub">قارن واكتشف أفضل المنتجات الذكية من أمازون في مكان واحد. · Compare the best smart products from Amazon in one place.</p>
             </div>
             <div class="marketplace-metrics">
-                <div class="metric-chip"><strong id="totalMetric">—</strong><span>منتجات حية</span></div>
-                <div class="metric-chip"><strong>4.8★</strong><span>تقييم متوسط</span></div>
+                <div class="metric-chip"><strong id="totalMetric">—</strong><span>منتجات · Products</span></div>
+                <div class="metric-chip"><strong>4.8★</strong><span>تقييم متوسط · Avg Rating</span></div>
                 <div class="metric-chip"><strong>24/7</strong><span>مساعد AI</span></div>
             </div>
         </section>
 
         <div class="marketplace-toolbar">
-            <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" placeholder="ابحث عن ساعة، سماعة، كاميرا..." oninput="updateSearch(this.value)"></label>
+            <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" placeholder="ابحث عن ساعة، سماعة، كاميرا... · Search watches, earbuds, cameras..." oninput="updateSearch(this.value)"></label>
             <select class="sort-select" id="sortProducts" onchange="sortCatalog(this.value)">
-                <option value="featured">الأكثر صلة</option>
-                <option value="rating">الأعلى تقييماً</option>
-                <option value="price-low">السعر: الأقل أولاً</option>
-                <option value="price-high">السعر: الأعلى أولاً</option>
+                <option value="featured">الأكثر صلة · Featured</option>
+                <option value="rating">الأعلى تقييماً · Top Rated</option>
+                <option value="price-low">السعر: الأقل أولاً · Price: Low to High</option>
+                <option value="price-high">السعر: الأعلى أولاً · Price: High to Low</option>
             </select>
             <span class="toolbar-count" id="toolbarCount">جاري التحميل...</span>
         </div>
 
         <div class="shop-layout">
             <aside class="sidebar">
-                <div class="sidebar-title">تسوق حسب الفئة</div>
+                <div class="sidebar-title">تسوق حسب الفئة · Shop by Category</div>
                 <div class="categories" id="categoryList">
                     <button class="category-btn active" onclick="filterCategory('all', this)">جميع المنتجات</button>
                     <button class="category-btn" onclick="filterCategory('smartwatch', this)">ساعات ذكية</button>
@@ -181,7 +181,7 @@
                 <div class="trust-card">🛡️ أسعار بعملتك المحلية، روابط شراء موثوقة، ومعلومات محدثة قبل كل دورة نمو.</div>
             </aside>
             <main class="catalog-main">
-                <div class="catalog-heading"><h2>اختيارات ذكية لهذا الأسبوع</h2><span id="visibleCount">—</span></div>
+                <div class="catalog-heading"><h2>اختيارات ذكية · Smart Picks</h2><span id="visibleCount">—</span></div>
                 <div class="products-grid" id="productsGrid" aria-live="polite" aria-busy="true">
                     <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
                 </div>
@@ -304,12 +304,12 @@
             document.getElementById('langEn').classList.toggle('active', lang === 'en');
             
             const titles = {
-                ar: { title: "سوق التقنية العالمي", sub: "أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد" },
+                ar: { title: "سوق التقنية العالمي · Global Tech Marketplace", sub: "أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد" },
                 en: { title: "Global Tech Marketplace", sub: "Best smart products from Amazon and Alibaba in one place" }
             };
             document.getElementById('pageTitle').textContent = titles[lang].title;
             document.getElementById('pageSub').textContent = titles[lang].sub;
-            document.getElementById('heroKicker').textContent = lang === 'en' ? 'Global marketplace is live' : 'متجر عالمي يعمل الآن';
+            document.getElementById('heroKicker').textContent = lang === 'en' ? 'Global marketplace is live' : 'متجر عالمي يعمل الآن · Global Store Live';
             
             renderProducts();
         }
