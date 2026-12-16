@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنتجات العالمية | NEO PULSE HUB</title>
+    <meta name="description" content="Global smart technology marketplace: discover smartwatches, earbuds, smart-home devices, and AI products in Arabic or English.">
+    <meta property="og:title" content="Global Smart Technology Marketplace | NEO PULSE HUB">
+    <meta property="og:description" content="Compare verified catalog products with multilingual browsing and multiple currencies.">
+    <link rel="canonical" href="https://neo-pulse-hub.it.com/products.html">
+    <link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/products.html">
+    <link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/products.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/products.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #020510;
+            --surface: #0a0d1a;
+            --surface2: #0f1423;
+            --border: rgba(99,179,237,.12);
+            --border2: rgba(99,179,237,.25);
+            --blue: #3b82f6;
+            --blue2: #60a5fa;
+            --cyan2: #22d3ee;
+            --text: #e2e8f0;
+            --muted: rgba(226,232,240,.55);
+            --r: 12px;
+            --rp: 50px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+        
+        nav { position: sticky; top: 0; z-index: 200; display: flex; align-items: center; justify-content: space-between; padding: .9rem 2.5rem; background: rgba(2,5,16,.92); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+        .nav-logo { font-family: 'Orbitron', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--blue2); text-decoration: none; }
+        .nav-right { display: flex; align-items: center; gap: 1rem; }
+        .lang-switch { display: flex; background: var(--surface2); border: 1px solid var(--border); border-radius: var(--rp); overflow: hidden; }
+        .lang-btn { padding: .3rem .8rem; font-size: .8rem; color: var(--muted); cursor: pointer; border: none; background: none; }
+        .lang-btn.active { background: var(--blue); color: #fff; }
+        .currency-select { background: var(--surface2); color: var(--text); border: 1px solid var(--border); border-radius: var(--rp); padding: 0.3rem 0.5rem; font-size: 0.8rem; cursor: pointer; outline: none; }
+        .nav-cart { padding: 0.4rem 1rem; background: rgba(59, 130, 246, 0.1); border: 1px solid var(--border2); color: var(--blue2); border-radius: var(--rp); text-decoration: none; font-size: 0.85rem; display: flex; align-items: center; gap: 5px; }
+
+        .header-section { margin-bottom: 1.5rem; text-align: right; }
+        .header-section h1 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: .5rem; background: linear-gradient(135deg, #fff, var(--blue2) 48%, var(--cyan2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .header-section p { color: var(--muted); max-width: 700px; }
+        .marketplace-hero { display:flex; justify-content:space-between; gap:2rem; align-items:end; padding:2.2rem; margin-bottom:1.5rem; border:1px solid var(--border2); border-radius:22px; background: radial-gradient(circle at 10% 10%, rgba(59,130,246,.2), transparent 38%), linear-gradient(135deg, rgba(15,20,35,.96), rgba(6,38,55,.72)); box-shadow: 0 20px 60px rgba(0,0,0,.22); }
+        .hero-kicker { display:inline-flex; align-items:center; gap:.45rem; color:var(--cyan2); font-size:.76rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.8rem; }
+        .hero-kicker::before { content:''; width:8px; height:8px; border-radius:50%; background:#10b981; box-shadow:0 0 12px rgba(16,185,129,.9); }
+        .marketplace-metrics { display:grid; grid-template-columns:repeat(3, minmax(95px,1fr)); gap:.7rem; min-width:320px; }
+        .metric-chip { padding:.85rem .7rem; text-align:center; background:rgba(2,5,16,.45); border:1px solid var(--border); border-radius:14px; }
+        .metric-chip strong { display:block; color:#fff; font-family:'Orbitron',sans-serif; font-size:1.05rem; }
+        .metric-chip span { display:block; color:var(--muted); font-size:.7rem; margin-top:.2rem; }
+        .marketplace-toolbar { display:flex; gap:1rem; align-items:center; justify-content:space-between; padding:1rem; margin-bottom:1.3rem; background:var(--surface); border:1px solid var(--border); border-radius:16px; }
+        .search-box { flex:1; display:flex; align-items:center; gap:.6rem; min-width:220px; padding:.7rem 1rem; background:var(--surface2); border:1px solid var(--border2); border-radius:12px; }
+        .search-box input { width:100%; background:transparent; border:0; outline:0; color:var(--text); font:inherit; }
+        .search-box input::placeholder { color:var(--muted); }
+        .sort-select { padding:.7rem .9rem; background:var(--surface2); color:var(--text); border:1px solid var(--border2); border-radius:12px; font:inherit; }
+        .toolbar-count { color:var(--muted); font-size:.8rem; white-space:nowrap; }
+        .shop-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:1.5rem; align-items:start; }
+        .sidebar { position:sticky; top:88px; margin:0; padding:1rem; background:var(--surface); border:1px solid var(--border); border-radius:16px; }
+        .sidebar-title { font-weight:800; margin-bottom:.8rem; }
+        .categories { display:flex; flex-direction:column; gap:.45rem; }
+        .category-btn { width:100%; padding:.65rem .8rem; background:transparent; border:1px solid transparent; color:var(--muted); border-radius:10px; cursor:pointer; transition:all 0.3s; font-size:.85rem; text-align:right; }
+        .category-btn:hover, .category-btn.active { background:rgba(59,130,246,.16); border-color:var(--border2); color:white; }
+        .trust-card { margin-top:1.2rem; padding:.9rem; background:rgba(6,182,212,.06); border:1px solid rgba(6,182,212,.18); border-radius:12px; color:var(--muted); font-size:.75rem; }
+        .catalog-main { min-width:0; }
+        .catalog-heading { display:flex; justify-content:space-between; gap:1rem; align-items:center; margin-bottom:.9rem; }
+        .catalog-heading h2 { font-size:1.15rem; }
+        .catalog-heading span { color:var(--muted); font-size:.8rem; }
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.2rem; }
+        .product-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; transition: all 0.3s; cursor: pointer; position: relative; }
+        .product-card:hover { transform: translateY(-8px); border-color: var(--blue2); box-shadow: 0 15px 40px rgba(59, 130, 246, 0.2); }
+        .product-image { height: 220px; background: rgba(59, 130, 246, 0.05); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+        .product-image img { max-width: 90%; max-height: 90%; object-fit: contain; }
+        .visual-status { position:absolute; inset-inline:10px; bottom:10px; padding:.28rem .45rem; border-radius:7px; background:rgba(2,5,16,.72); border:1px solid rgba(96,165,250,.25); color:#c7f4fb; font-size:.62rem; line-height:1.35; text-align:center; }
+        .product-image img.image-fallback { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; }
+        .badge { position: absolute; top: 10px; right: 10px; background: #ef4444; color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.7rem; font-weight: bold; }
+        .catalog-status { min-height: 300px; display: grid; place-items: center; grid-column: 1 / -1; text-align: center; padding: 2rem; border: 1px dashed var(--border2); border-radius: 16px; background: linear-gradient(135deg, rgba(15,20,35,.82), rgba(5,17,30,.7)); }
+        .catalog-status-inner { max-width: 450px; }
+        .catalog-status-icon { width: 46px; height: 46px; margin: 0 auto .9rem; border-radius: 50%; display: grid; place-items: center; background: rgba(59,130,246,.14); color: var(--blue2); font-size: 1.2rem; }
+        .catalog-status h3 { margin-bottom: .4rem; font-size: 1.1rem; }
+        .catalog-status p { color: var(--muted); font-size: .88rem; margin: 0; }
+        .status-retry { margin-top: 1.1rem; border: 1px solid var(--border2); background: rgba(59,130,246,.18); color: #fff; padding: .7rem 1rem; border-radius: 9px; cursor: pointer; font: inherit; }
+        .status-retry:hover { background: rgba(59,130,246,.32); }
+        .product-skeleton { height: 382px; border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; background: var(--surface); }
+        .product-skeleton::before { content: ''; display: block; height: 220px; background: linear-gradient(90deg, var(--surface2), #17253d, var(--surface2)); background-size: 220% 100%; animation: catalog-shimmer 1.25s infinite linear; }
+        .product-skeleton::after { content: ''; display: block; height: 86px; margin: 22px; border-radius: 6px; background: linear-gradient(90deg, rgba(99,179,237,.08), rgba(99,179,237,.2), rgba(99,179,237,.08)); background-size: 220% 100%; animation: catalog-shimmer 1.25s infinite linear; }
+        .catalog-notice { grid-column: 1 / -1; display: flex; align-items: center; gap: .7rem; padding: .75rem 1rem; background: rgba(34,211,238,.08); border: 1px solid rgba(34,211,238,.25); color: #c7f4fb; font-size: .82rem; border-radius: 10px; }
+        @keyframes catalog-shimmer { to { background-position: -220% 0; } }
+        
+        .product-info { padding: 1.1rem; }
+        .spec-preview { display:flex; flex-wrap:wrap; gap:.35rem; margin:-.1rem 0 .9rem; }
+        .spec-preview span { padding:.22rem .45rem; border-radius:6px; background:rgba(59,130,246,.08); color:var(--muted); font-size:.68rem; }
+        .card-actions { display:flex; gap:.5rem; }
+        .details-btn { flex:0 0 auto; padding:.8rem .7rem; border:1px solid var(--border2); border-radius:8px; color:var(--cyan2); font-size:.75rem; text-decoration:none; }
+        .details-btn:hover { background:rgba(6,182,212,.1); }
+        .product-category { font-size: 0.7rem; color: var(--cyan2); text-transform: uppercase; margin-bottom: 0.5rem; }
+        .product-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.8rem; height: 2.6rem; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+        .product-rating { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; font-size: 0.85rem; color: var(--muted); }
+        .stars { color: #fbbf24; }
+        .price-row { display: flex; align-items: baseline; gap: 0.8rem; margin-bottom: 1.2rem; }
+        .price { font-size: 1.4rem; font-weight: 800; color: var(--blue2); font-family: 'Orbitron', sans-serif; }
+        .original-price { font-size: 0.9rem; color: var(--muted); text-decoration: line-through; }
+        .buy-btn { width: 100%; padding: 0.8rem; background: linear-gradient(135deg, var(--blue), var(--purple)); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s; text-align: center; text-decoration: none; display: block; }
+        
+        .user-dropdown { position: relative; display: inline-block; }
+        .dropdown-content { display: none; position: absolute; right: 0; background: var(--surface); min-width: 160px; box-shadow: 0 8px 16px rgba(0,0,0,0.5); z-index: 300; border-radius: 8px; border: 1px solid var(--border); overflow: hidden; }
+        .dropdown-content a { color: var(--text); padding: 12px 16px; text-decoration: none; display: block; font-size: 0.85rem; }
+        .dropdown-content a:hover { background: rgba(59, 130, 246, 0.1); color: var(--blue2); }
+        .user-dropdown:hover .dropdown-content { display: block; }
+
+        @media (max-width: 900px) { .marketplace-hero { flex-direction:column; align-items:stretch; } .marketplace-metrics { min-width:0; } .shop-layout { grid-template-columns:1fr; } .sidebar { position:static; } .categories { flex-direction:row; overflow:auto; } .category-btn { width:auto; white-space:nowrap; } }
+        @media (max-width: 640px) { .container { padding: 1rem; } .marketplace-toolbar { flex-direction:column; align-items:stretch; } .sort-select { width:100%; } .header-section { text-align:center; } .marketplace-metrics { grid-template-columns:repeat(3,1fr); } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-logo">NEO PULSE HUB</a>
+        <div class="nav-right">
+            <div class="lang-switch">
+                <button class="lang-btn active" id="langAr" onclick="switchLanguage('ar')">عربي</button>
+                <button class="lang-btn" id="langEn" onclick="switchLanguage('en')">EN</button>
+            </div>
+            <select class="currency-select" onchange="changeCurrency(this.value)">
+                <option value="USD">$ USD</option>
+                <option value="SAR">ر.س SAR</option>
+                <option value="AED">د.إ AED</option>
+                <option value="EUR">€ EUR</option>
+            </select>
+            <a class="nav-cart" href="site-index.html">☰ الفهرس</a>
+            <div id="auth-nav-item"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="marketplace-hero">
+            <div class="header-section">
+                <div class="hero-kicker" id="heroKicker">متجر عالمي يعمل الآن</div>
+                <h1 id="pageTitle">سوق التقنية العالمي</h1>
+                <p id="pageSub">قارن واكتشف أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد.</p>
+            </div>
+            <div class="marketplace-metrics">
+                <div class="metric-chip"><strong id="totalMetric">—</strong><span>منتجات حية</span></div>
+                <div class="metric-chip"><strong>4.8★</strong><span>تقييم متوسط</span></div>
+                <div class="metric-chip"><strong>24/7</strong><span>مساعد AI</span></div>
+            </div>
+        </section>
+
+        <div class="marketplace-toolbar">
+            <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" placeholder="ابحث عن ساعة، سماعة، كاميرا..." oninput="updateSearch(this.value)"></label>
+            <select class="sort-select" id="sortProducts" onchange="sortCatalog(this.value)">
+                <option value="featured">الأكثر صلة</option>
+                <option value="rating">الأعلى تقييماً</option>
+                <option value="price-low">السعر: الأقل أولاً</option>
+                <option value="price-high">السعر: الأعلى أولاً</option>
+            </select>
+            <span class="toolbar-count" id="toolbarCount">جاري التحميل...</span>
+        </div>
+
+        <div class="shop-layout">
+            <aside class="sidebar">
+                <div class="sidebar-title">تسوق حسب الفئة</div>
+                <div class="categories" id="categoryList">
+                    <button class="category-btn active" onclick="filterCategory('all', this)">جميع المنتجات</button>
+                    <button class="category-btn" onclick="filterCategory('smartwatch', this)">ساعات ذكية</button>
+                    <button class="category-btn" onclick="filterCategory('earbuds', this)">سماعات</button>
+                    <button class="category-btn" onclick="filterCategory('smart-home', this)">منزل ذكي</button>
+                    <button class="category-btn" onclick="filterCategory('productivity', this)">إنتاجية</button>
+                    <button class="category-btn" onclick="filterCategory('gaming', this)">ألعاب</button>
+                    <button class="category-btn" onclick="filterCategory('cameras', this)">كاميرات</button>
+                    <button class="category-btn" onclick="filterCategory('headphones', this)">سماعات رأس</button>
+                    <button class="category-btn" onclick="filterCategory('health', this)">صحة ذكية</button>
+                    <button class="category-btn" onclick="filterCategory('smart-glasses', this)">نظارات ذكية</button>
+                    <button class="category-btn" onclick="filterCategory('accessories', this)">ملحقات</button>
+                    <button class="category-btn" onclick="filterCategory('kitchen', this)">مطبخ ذكي</button>
+                    <button class="category-btn" onclick="filterCategory('sports', this)">رياضة</button>
+                    <button class="category-btn" onclick="filterCategory('car', this)">سيارة ذكية</button>
+                    <button class="category-btn" onclick="filterCategory('kids', this)">تقنية للأطفال</button>
+                </div>
+                <div class="trust-card">🛡️ أسعار بعملتك المحلية، روابط شراء موثوقة، ومعلومات محدثة قبل كل دورة نمو.</div>
+            </aside>
+            <main class="catalog-main">
+                <div class="catalog-heading"><h2>اختيارات ذكية لهذا الأسبوع</h2><span id="visibleCount">—</span></div>
+                <div class="products-grid" id="productsGrid" aria-live="polite" aria-busy="true">
+                    <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
+                </div>
+    </div>
+
+    <script src="scripts/auth-client.js"></script>
+    <script>
+        const APP_VERSION = '2026.08.14.marketplace-v1';
+        let currentLang = localStorage.getItem('nph_lang') || 'ar';
+        let allProducts = [];
+        let currentCategory = 'all';
+        let searchTerm = '';
+        let sortMode = 'featured';
+
+        async function fetchProducts() {
+            try {
+                const response = await fetch(`./products.json?v=${APP_VERSION}`, { cache: 'no-store' });
+                allProducts = await response.json();
+                document.getElementById('totalMetric').textContent = allProducts.length.toLocaleString();
+                renderProducts();
+            } catch (error) {
+                console.error('Error fetching products:', error);
+                document.getElementById('productsGrid').innerHTML = '<p>تعذر تحميل المنتجات حالياً.</p>';
+            }
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            const lang = currentLang;
+            
+            let filtered = allProducts.filter(p => {
+                const name = p.name?.[lang] || p.name?.en || p.name || '';
+                const haystack = `${name} ${p.name?.ar || ''} ${p.name?.en || ''} ${p.category || ''} ${p.category_ar || ''}`.toLowerCase();
+                return (currentCategory === 'all' || p.category === currentCategory) && (!searchTerm || haystack.includes(searchTerm.toLowerCase()));
+            });
+            if (sortMode === 'rating') filtered.sort((a,b) => (b.rating || 0) - (a.rating || 0));
+            if (sortMode === 'price-low') filtered.sort((a,b) => (a.price || 0) - (b.price || 0));
+            if (sortMode === 'price-high') filtered.sort((a,b) => (b.price || 0) - (a.price || 0));
+            document.getElementById('visibleCount').textContent = `${filtered.length} منتج`;
+            document.getElementById('toolbarCount').textContent = `${filtered.length} من ${allProducts.length}`;
+
+            if (!filtered.length) {
+                grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:4rem;color:#94a3b8;">لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.</div>';
+                return;
+            }
+
+            grid.innerHTML = filtered.map(p => {
+                const name = p.name[lang] || p.name['en'] || p.name;
+                const cat = p.category_ar || p.category;
+                const price = getFormattedPrice(p);
+                const origPrice = p.original_price ? getFormattedPrice(p, true) : '';
+                const localizedSpecs = p.specifications?.[lang] || p.specs?.[lang] || p.specifications || p.specs || {};
+                const specs = Object.entries(localizedSpecs).slice(0, 3).map(([k, v]) => {
+                    const value = v && typeof v === 'object' ? (v[lang] || v.ar || v.en || '') : v;
+                    return `<span>${k}: ${value}</span>`;
+                }).join('');
+                
+                return `
+                    <div class="product-card" onclick="window.location.href='product-detail.html?id=${p.id}'">
+                        <div class="product-image">
+                            <img src="${p.image}" alt="${name}" onerror="this.src='https://placehold.co/400x400/0a0d1a/60a5fa?text=IMG'">
+                            ${p.badge ? `<span class="badge">${p.badge[lang] || p.badge}</span>` : ''}
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">${cat}</div>
+                            <h3 class="product-name">${name}</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span>${p.rating || 4.5}/5</span>
+                                <span>(${p.reviews || 0})</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price">${price}</span>
+                                ${origPrice ? `<span class="original-price">${origPrice}</span>` : ''}
+                            </div>
+                            ${specs ? `<div class="spec-preview">${specs}</div>` : ''}
+                            <div class="card-actions"><a href="product-detail.html?id=${p.id}" class="details-btn" onclick="event.stopPropagation()">التفاصيل</a><a href="${p.affiliate_amazon || '#'}" target="_blank" class="buy-btn" onclick="event.stopPropagation()">اشترِ من أمازون</a></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function getFormattedPrice(product, isOriginal = false) {
+            const currency = localStorage.getItem('nph_currency') || 'USD';
+            const symbols = { 'USD': '$', 'SAR': 'ر.س', 'AED': 'د.إ', 'EUR': '€' };
+            const rates = { 'SAR': 3.75, 'AED': 3.67, 'EUR': 0.92, 'USD': 1 };
+            
+            let val = isOriginal ? product.original_price : product.price;
+            if (!val) return '';
+
+            if (product.global_prices && product.global_prices[currency]) {
+                val = product.global_prices[currency];
+            } else {
+                val = (val * (rates[currency] || 1)).toFixed(2);
+            }
+            
+            return `${symbols[currency]} ${val}`;
+        }
+
+        function updateSearch(value) {
+            searchTerm = value.trim();
+            renderProducts();
+        }
+
+        function sortCatalog(mode) {
+            sortMode = mode;
+            renderProducts();
+        }
+
+        function filterCategory(category, btn) {
+            currentCategory = category;
+            document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            renderProducts();
+        }
+
+        function switchLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('nph_lang', lang);
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.getElementById('langAr').classList.toggle('active', lang === 'ar');
+            document.getElementById('langEn').classList.toggle('active', lang === 'en');
+            
+            const titles = {
+                ar: { title: "سوق التقنية العالمي", sub: "أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد" },
+                en: { title: "Global Tech Marketplace", sub: "Best smart products from Amazon and Alibaba in one place" }
+            };
+            document.getElementById('pageTitle').textContent = titles[lang].title;
+            document.getElementById('pageSub').textContent = titles[lang].sub;
+            document.getElementById('heroKicker').textContent = lang === 'en' ? 'Global marketplace is live' : 'متجر عالمي يعمل الآن';
+            
+            renderProducts();
+        }
+
+        function changeCurrency(newCurrency) {
+            localStorage.setItem('nph_currency', newCurrency);
+            renderProducts();
+        }
+
+        window.onload = () => {
+            const savedCurrency = localStorage.getItem('nph_currency') || 'USD';
+            const select = document.querySelector('.currency-select');
+            if (select) select.value = savedCurrency;
+            
+            const savedLang = localStorage.getItem('nph_lang') || 'ar';
+            switchLanguage(savedLang);
+            
+            fetchProducts();
+        };
+    </script>
+    <script src="scripts/product-visuals.js"></script>
+    <script src="scripts/catalog-page.js"></script>
+<script src="scripts/affiliate-tracker.js" defer></script>
+<div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+</body>
+</html>

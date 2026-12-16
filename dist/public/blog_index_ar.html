@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة NEO PULSE HUB — مراجعات شاملة وأدلة شراء لأفضل المنتجات التقنية">
+    <meta name="keywords" content="مراجعات منتجات، أدلة شراء، أمازون، منتجات ذكية">
+    <title>المدونة | NEO PULSE HUB</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #3b82f6;
+            --secondary: #7c3aed;
+            --accent: #60a5fa;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --dark-bg: #020510;
+            --card-bg: rgba(10, 13, 26, 0.8);
+            --border-color: #3b82f6;
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+        }
+
+        body {
+            font-family: 'Cairo', 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #0f172a 100%);
+            color: var(--text-primary);
+            line-height: 1.8;
+        }
+
+        /* Header */
+        header {
+            background: rgba(3, 7, 18, 0.95);
+            border-bottom: 2px solid var(--primary);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Page Title */
+        .page-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-title h1 {
+            font-size: 2.5em;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .page-title p {
+            color: var(--text-secondary);
+            font-size: 1.1em;
+        }
+
+        /* Filter Section */
+        .filter-section {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--card-bg);
+            border: 2px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        /* Articles Grid */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .article-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+        }
+
+        .article-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            color: white;
+        }
+
+        .article-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-category {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.2);
+            color: var(--success);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+            width: fit-content;
+        }
+
+        .article-title {
+            font-size: 1.3em;
+            color: var(--accent);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .article-description {
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+
+        .article-rating {
+            color: var(--warning);
+            font-weight: bold;
+        }
+
+        .article-link {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .article-link:hover {
+            transform: scale(1.05);
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 50px;
+        }
+
+        .pagination a,
+        .pagination span {
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .pagination a:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .pagination .active {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(3, 7, 18, 0.95);
+            border-top: 2px solid var(--primary);
+            padding: 40px 20px;
+            margin-top: 60px;
+            text-align: center;
+            color: var(--text-secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .page-title h1 {
+                font-size: 1.8em;
+            }
+
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🚀 NEO PULSE HUB</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="blog_index_ar.html">المدونة</a></li>
+                    <li><a href="blog_index_en.html">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Page Title -->
+        <div class="page-title">
+            <h1>📰 مدونة NEO PULSE HUB</h1>
+            <p>مراجعات شاملة وأدلة شراء لأفضل المنتجات التقنية</p>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <button class="filter-btn active" onclick="filterArticles('all')">جميع المقالات</button>
+            <button class="filter-btn" onclick="filterArticles('smartwatch')">ساعات ذكية</button>
+            <button class="filter-btn" onclick="filterArticles('earbuds')">سماعات</button>
+            <button class="filter-btn" onclick="filterArticles('smart-home')">منزل ذكي</button>
+        </div>
+
+        <!-- Articles Grid -->
+        <div class="articles-grid" id="articlesContainer">
+            <!-- سيتم ملء هذا القسم بـ JavaScript -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 NEO PULSE HUB. جميع الحقوق محفوظة.</p>
+        <p>تحديث آخر: 16 December 2026</p>
+    </footer>
+
+    <script>
+        // بيانات المقالات
+        const articles = [
+            {
+                        "id": 34,
+                        "title": "تقرير كامل عن سماعات HyperX Cloud III: الميزات والعيوب",
+                        "description": "مراجعة شاملة لـ سماعات HyperX Cloud III",
+                        "category": "headphones",
+                        "categoryName": "headphones",
+                        "rating": 4.6,
+                        "link": "blog/ar/سماعات-HyperX-Cloud-III-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-16"
+            },
+            {
+                        "id": 33,
+                        "title": "تقرير كامل عن سماعة جاك Lightning: الميزات والعيوب",
+                        "description": "مراجعة شاملة لـ سماعة جاك Lightning",
+                        "category": "accessories",
+                        "categoryName": "accessories",
+                        "rating": 4.4,
+                        "link": "blog/ar/سماعة-جاك-Lightning-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-15"
+            },
+            {
+                        "id": 32,
+                        "title": " اكتشف ساعة Fossil Gen 6 - مراجعة صادقة ومفصلة",
+                        "description": "مراجعة شاملة لـ ساعة Fossil Gen 6",
+                        "category": "smartwatch",
+                        "categoryName": "ساعات ذكية",
+                        "rating": 4.4,
+                        "link": "blog/ar/ساعة-Fossil-Gen-6-review.html",
+                        "icon": "⌚",
+                        "date": "2026-12-13"
+            },
+            {
+                        "id": 31,
+                        "title": "دليل الشراء: راديو اندرويد Joying - كل ما تحتاج معرفته",
+                        "description": "مراجعة شاملة لـ راديو اندرويد Joying",
+                        "category": "car",
+                        "categoryName": "car",
+                        "rating": 4.4,
+                        "link": "blog/ar/راديو-اندرويد-Joying-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-12"
+            },
+            {
+                        "id": 30,
+                        "title": "جراب AirPods برو: مراجعة شاملة مع verdict النهائي",
+                        "description": "مراجعة شاملة لـ جراب AirPods برو",
+                        "category": "accessories",
+                        "categoryName": "accessories",
+                        "rating": 4.5,
+                        "link": "blog/ar/جراب-AirPods-برو-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-11"
+            },
+            {
+                        "id": 29,
+                        "title": "شاشة تلفزيون سامسونج ذكي 55 - مراجعة الخبراء والاختبارات",
+                        "description": "مراجعة شاملة لـ شاشة تلفزيون سامسونج ذكي 55",
+                        "category": "smart-home",
+                        "categoryName": "منزل ذكي",
+                        "rating": 4.6,
+                        "link": "blog/ar/شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
+                        "icon": "🏠",
+                        "date": "2026-12-09"
+            },
+            {
+                        "id": 28,
+                        "title": "مراجعة شاملة: دراجة كهربائية للأطفال - هل يستحق الشراء؟",
+                        "description": "مراجعة شاملة لـ دراجة كهربائية للأطفال",
+                        "category": "kids",
+                        "categoryName": "kids",
+                        "rating": 4.5,
+                        "link": "blog/ar/دراجة-كهربائية-للأطفال-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-08"
+            },
+            {
+                        "id": 27,
+                        "title": "جهاز air doctor - مراجعة الخبراء والاختبارات",
+                        "description": "مراجعة شاملة لـ جهاز air doctor",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.6,
+                        "link": "blog/ar/جهاز-air-doctor-review.html",
+                        "icon": "❤️",
+                        "date": "2026-12-07"
+            },
+            {
+                        "id": 26,
+                        "title": "كل ما تريد معرفته عن طاولة لعب Steam Deck",
+                        "description": "مراجعة شاملة لـ طاولة لعب Steam Deck",
+                        "category": "gaming",
+                        "categoryName": "ألعاب",
+                        "rating": 4.8,
+                        "link": "blog/ar/طاولة-لعب-Steam-Deck-review.html",
+                        "icon": "🎮",
+                        "date": "2026-12-06"
+            },
+            {
+                        "id": 25,
+                        "title": "أفضل ميزان ذكي Withings في 2026 - مراجعة شاملة",
+                        "description": "مراجعة شاملة لـ ميزان ذكي Withings",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.7,
+                        "link": "blog/ar/ميزان-ذكي-Withings-review.html",
+                        "icon": "❤️",
+                        "date": "2026-12-05"
+            },
+            {
+                        "id": 24,
+                        "title": "سماعات Bose QuietComfort Ultra: مراجعة شاملة مع verdict النهائي",
+                        "description": "مراجعة شاملة لـ سماعات Bose QuietComfort Ultra",
+                        "category": "earbuds",
+                        "categoryName": "سماعات",
+                        "rating": 4.7,
+                        "link": "blog/ar/سماعات-Bose-QuietComfort-Ultra-review.html",
+                        "icon": "🎧",
+                        "date": "2026-12-04"
+            },
+            {
+                        "id": 23,
+                        "title": "إضاءة LED سيارة - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ إضاءة LED سيارة",
+                        "category": "car",
+                        "categoryName": "car",
+                        "rating": 4.4,
+                        "link": "blog/ar/إضاءة-LED-سيارة-review.html",
+                        "icon": "📝",
+                        "date": "2026-12-03"
+            },
+            {
+                        "id": 22,
+                        "title": "مرتبة CPAP ResMed - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ مرتبة CPAP ResMed",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.6,
+                        "link": "blog/ar/مرتبة-CPAP-ResMed-review.html",
+                        "icon": "❤️",
+                        "date": "2026-12-02"
+            },
+            {
+                        "id": 21,
+                        "title": "مراجعة شاملة: كاميرا insta360 X4 - هل يستحق الشراء؟",
+                        "description": "مراجعة شاملة لـ كاميرا insta360 X4",
+                        "category": "cameras",
+                        "categoryName": "كاميرات",
+                        "rating": 4.7,
+                        "link": "blog/ar/كاميرا-insta360-X4-review.html",
+                        "icon": "📷",
+                        "date": "2026-11-30"
+            },
+            {
+                        "id": 20,
+                        "title": "حامل هاتف كويل - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ حامل هاتف كويل",
+                        "category": "accessories",
+                        "categoryName": "accessories",
+                        "rating": 4.5,
+                        "link": "blog/ar/حامل-هاتف-كويل-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-29"
+            },
+            {
+                        "id": 19,
+                        "title": "دليل الشراء: ساعة Garmin Fenix 7X برو - كل ما تحتاج معرفته",
+                        "description": "مراجعة شاملة لـ ساعة Garmin Fenix 7X برو",
+                        "category": "smartwatch",
+                        "categoryName": "ساعات ذكية",
+                        "rating": 4.8,
+                        "link": "blog/ar/ساعة-Garmin-Fenix-7X-برو-review.html",
+                        "icon": "⌚",
+                        "date": "2026-11-28"
+            },
+            {
+                        "id": 18,
+                        "title": "قهوة Barista Express - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ قهوة Barista Express",
+                        "category": "kitchen",
+                        "categoryName": "kitchen",
+                        "rating": 4.8,
+                        "link": "blog/ar/قهوة-Barista-Express-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-27"
+            },
+            {
+                        "id": 17,
+                        "title": "قفل August Smart Lock Pro - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ قفل August Smart Lock Pro",
+                        "category": "smart-home",
+                        "categoryName": "منزل ذكي",
+                        "rating": 4.5,
+                        "link": "blog/ar/قفل-August-Smart-Lock-Pro-review.html",
+                        "icon": "🏠",
+                        "date": "2026-11-26"
+            },
+            {
+                        "id": 16,
+                        "title": "مسجل بيانات OBD2 - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ مسجل بيانات OBD2",
+                        "category": "car",
+                        "categoryName": "car",
+                        "rating": 4.5,
+                        "link": "blog/ar/مسجل-بيانات-OBD2-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-25"
+            },
+            {
+                        "id": 15,
+                        "title": "سماعات أبل إيربودز برو - مراجعة الخبراء والاختبارات",
+                        "description": "مراجعة شاملة لـ سماعات أبل إيربودز برو",
+                        "category": "earbuds",
+                        "categoryName": "سماعات",
+                        "rating": 4.8,
+                        "link": "blog/ar/سماعات-أبل-إيربودز-برو-review.html",
+                        "icon": "🎧",
+                        "date": "2026-11-24"
+            },
+            {
+                        "id": 14,
+                        "title": "جهاز بلاي ستيشن 5 - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ جهاز بلاي ستيشن 5",
+                        "category": "gaming",
+                        "categoryName": "ألعاب",
+                        "rating": 4.9,
+                        "link": "blog/ar/جهاز-بلاي-ستيشن-5-review.html",
+                        "icon": "🎮",
+                        "date": "2026-11-23"
+            },
+            {
+                        "id": 13,
+                        "title": "سماعات SteelSeries Arctis Nova Pro - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ سماعات SteelSeries Arctis Nova Pro",
+                        "category": "headphones",
+                        "categoryName": "headphones",
+                        "rating": 4.7,
+                        "link": "blog/ar/سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-22"
+            },
+            {
+                        "id": 12,
+                        "title": "سماعات Beats Studio 3: مراجعة شاملة مع verdict النهائي",
+                        "description": "مراجعة شاملة لـ سماعات Beats Studio 3",
+                        "category": "headphones",
+                        "categoryName": "headphones",
+                        "rating": 4.5,
+                        "link": "blog/ar/سماعات-Beats-Studio-3-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-21"
+            },
+            {
+                        "id": 11,
+                        "title": "فرشاة أسنان ألكسا - مراجعة الخبراء والاختبارات",
+                        "description": "مراجعة شاملة لـ فرشاة أسنان ألكسا",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.7,
+                        "link": "blog/ar/فرشاة-أسنان-ألكسا-review.html",
+                        "icon": "❤️",
+                        "date": "2026-11-20"
+            },
+            {
+                        "id": 10,
+                        "title": "جهاز ماساج Theragun - مراجعة الخبراء والاختبارات",
+                        "description": "مراجعة شاملة لـ جهاز ماساج Theragun",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.8,
+                        "link": "blog/ar/جهاز-ماساج-Theragun-review.html",
+                        "icon": "❤️",
+                        "date": "2026-11-19"
+            },
+            {
+                        "id": 9,
+                        "title": "مرتبة يوغا Gaiam - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ مرتبة يوغا Gaiam",
+                        "category": "sports",
+                        "categoryName": "sports",
+                        "rating": 4.7,
+                        "link": "blog/ar/مرتبة-يوغا-Gaiam-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-18"
+            },
+            {
+                        "id": 8,
+                        "title": "ماوس جيمينج لوجيتك G Pro - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ ماوس جيمينج لوجيتك G Pro",
+                        "category": "gaming",
+                        "categoryName": "ألعاب",
+                        "rating": 4.9,
+                        "link": "blog/ar/ماوس-جيمينج-لوجيتك-G-Pro-review.html",
+                        "icon": "🎮",
+                        "date": "2026-11-17"
+            },
+            {
+                        "id": 7,
+                        "title": "مراجعة شاملة: آيباد أبل اير 10.9 - هل يستحق الشراء؟",
+                        "description": "مراجعة شاملة لـ آيباد أبل اير 10.9",
+                        "category": "productivity",
+                        "categoryName": "إنتاجية",
+                        "rating": 4.7,
+                        "link": "blog/ar/آيباد-أبل-اير-10.9-review.html",
+                        "icon": "💼",
+                        "date": "2026-11-16"
+            },
+            {
+                        "id": 6,
+                        "title": " اكتشف كاميرا ويب لوجيتك Brio 4K - مراجعة صادقة ومفصلة",
+                        "description": "مراجعة شاملة لـ كاميرا ويب لوجيتك Brio 4K",
+                        "category": "cameras",
+                        "categoryName": "كاميرات",
+                        "rating": 4.7,
+                        "link": "blog/ar/كاميرا-ويب-لوجيتك-Brio-4K-review.html",
+                        "icon": "📷",
+                        "date": "2026-11-15"
+            },
+            {
+                        "id": 5,
+                        "title": "لعبة ليغو Spike - مراجعة تفصيلية وأراء المستخدمين",
+                        "description": "مراجعة شاملة لـ لعبة ليغو Spike",
+                        "category": "kids",
+                        "categoryName": "kids",
+                        "rating": 4.8,
+                        "link": "blog/ar/لعبة-ليغو-Spike-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-14"
+            },
+            {
+                        "id": 4,
+                        "title": "دليل الشراء: جهاز تدليك الرقبة - كل ما تحتاج معرفته",
+                        "description": "مراجعة شاملة لـ جهاز تدليك الرقبة",
+                        "category": "health",
+                        "categoryName": "صحة ذكية",
+                        "rating": 4.4,
+                        "link": "blog/ar/جهاز-تدليك-الرقبة-review.html",
+                        "icon": "❤️",
+                        "date": "2026-11-13"
+            },
+            {
+                        "id": 3,
+                        "title": "قلم أبل بنسل برو - هل هو أفضل خيار في فئته؟",
+                        "description": "مراجعة شاملة لـ قلم أبل بنسل برو",
+                        "category": "productivity",
+                        "categoryName": "إنتاجية",
+                        "rating": 4.8,
+                        "link": "blog/ar/قلم-أبل-بنسل-برو-review.html",
+                        "icon": "💼",
+                        "date": "2026-11-12"
+            },
+            {
+                        "id": 2,
+                        "title": "مراجعة شاملة: مقلاة هوائية Cosori - هل يستحق الشراء؟",
+                        "description": "مراجعة شاملة لـ مقلاة هوائية Cosori",
+                        "category": "kitchen",
+                        "categoryName": "kitchen",
+                        "rating": 4.7,
+                        "link": "blog/ar/مقلاة-هوائية-Cosori-review.html",
+                        "icon": "📝",
+                        "date": "2026-11-11"
+            },
+            {
+                        "id": 1,
+                        "title": "مراجعة شاملة: ثلاجة ذكية Samsung - هل يستحق الشراء؟",
+                        "description": "مراجعة شاملة لـ ثلاجة ذكية Samsung",
+                        "category": "kitchen",
+                        "categoryName": "kitchen",
+                        "rating": 4.6,
+                        "link": "blog/ar/ثلاجة-ذكية-Samsung-review.html",
+                        "icon": "📝",
+                        "date": "2026-08-12"
+            }
+];
+
+        // دالة عرض المقالات
+        function displayArticles(articlesToShow) {
+            const container = document.getElementById('articlesContainer');
+            container.innerHTML = '';
+
+            articlesToShow.forEach(article => {
+                const card = document.createElement('div');
+                card.className = 'article-card';
+                card.innerHTML = `
+                    <div class="article-image">${article.icon}</div>
+                    <div class="article-content">
+                        <span class="article-category">${article.categoryName}</span>
+                        <h3 class="article-title">${article.title}</h3>
+                        <p class="article-description">${article.description}</p>
+                        <div class="article-meta">
+                            <span>📅 ${article.date}</span>
+                            <span class="article-rating">⭐ ${article.rating}/5</span>
+                        </div>
+                        <a href="${article.link}" class="article-link">اقرأ المقالة الكاملة →</a>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // دالة التصفية
+        function filterArticles(category) {
+            // تحديث الأزرار النشطة
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // تصفية المقالات
+            if (category === 'all') {
+                displayArticles(articles);
+            } else {
+                const filtered = articles.filter(a => a.category === category);
+                displayArticles(filtered);
+            }
+        }
+
+        // عرض جميع المقالات عند التحميل
+        window.addEventListener('load', () => {
+            displayArticles(articles);
+        });
+    </script>
+<script src="scripts/affiliate-tracker.js" defer></script>
+<div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+</body>
+</html>

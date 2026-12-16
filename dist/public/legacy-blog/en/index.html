@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEO PULSE HUB Blog | Tech Product Reviews</title>
+  <meta name="description" content="NEO PULSE HUB Blog - Comprehensive reviews and buying guides for the best tech products">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #020510;
+      --surface: #0a0d1a;
+      --border: rgba(99, 179, 237, 0.12);
+      --blue: #3b82f6;
+      --purple: #7c3aed;
+      --cyan: #22d3ee;
+      --gold: #f59e0b;
+      --text: #e2e8f0;
+      --muted: rgba(226, 232, 240, 0.55);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, var(--blue), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    > p {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      color: var(--cyan);
+      margin: 3rem 0 1.5rem 0;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .posts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .post-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .post-card:hover {
+      border-color: var(--blue);
+      background: rgba(59, 130, 246, 0.05);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(59, 130, 246, 0.1);
+    }
+
+    .post-category {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid var(--blue);
+      color: var(--cyan);
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      margin-bottom: 0.8rem;
+      width: fit-content;
+    }
+
+    .post-card h3 {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 1rem;
+      line-height: 1.4;
+      flex-grow: 1;
+    }
+
+    .read-more {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    .read-more:hover {
+      color: var(--blue);
+    }
+
+    .footer-links {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .footer-links a {
+      color: var(--cyan);
+      text-decoration: none;
+      margin: 0 1rem;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--blue);
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .posts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📰 NEO PULSE HUB Blog</h1>
+    <p>Comprehensive reviews and buying guides for the best tech products</p>
+  </header>
+
+  <h2 class="section-title">⌚ Smartwatches</h2>
+  <div class="posts-grid">
+    <div class="post-card"><div class="post-category">⌚ Smartwatch</div><h3>Amazfit GTR 4 Smartwatch GPS</h3><a href="amazfit-gtr-4-smartwatch-gps-review.html" class="read-more">Read Review →</a></div>
+  </div>
+
+  <h2 class="section-title">👓 Smart Glasses</h2>
+  <div class="posts-grid">
+    <div class="post-card"><div class="post-category">👓 Smart Glasses</div><h3>Ray-Ban Meta Smart Glasses Gen 2</h3><a href="ray-ban-meta-smart-glasses-gen-2-review.html" class="read-more">Read Review →</a></div>
+  </div>
+
+  <h2 class="section-title">❤️ Smart Health</h2>
+  <div class="posts-grid">
+    <div class="post-card"><div class="post-category">❤️ Smart Health</div><h3>Tile Mate Bluetooth Tracker 4-Pack</h3><a href="tile-mate-bluetooth-tracker-4-pack-review.html" class="read-more">Read Review →</a></div>
+  </div>
+
+  <h2 class="section-title">📚 Guides & Articles</h2>
+  <div class="posts-grid">
+    <div class="post-card"><div class="post-category">📚 Guide</div><h3>TP-Link Kasa Smart Plug 4-Pack</h3><a href="tp-link-kasa-smart-plug-4-pack-review.html" class="read-more">Read Review →</a></div>
+    <div class="post-card"><div class="post-category">📚 Guide</div><h3>Xiaomi Smart Band 8 Pro</h3><a href="xiaomi-smart-band-8-pro-review.html" class="read-more">Read Review →</a></div>
+  </div>
+
+  <div class="footer-links">
+    <a href="/">🏠 Home</a> | 
+    <a href="/products.html">🛍️ Products</a> | 
+    <a href="/blog/en">📝 Blog</a> |
+    <a href="/blog/ar">العربية</a>
+  </div>
+</div>
+<script src="../scripts/affiliate-tracker.js" defer></script>
+<div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">This site contains affiliate links — click for full disclosure</a></div>
+</body>
+</html>
