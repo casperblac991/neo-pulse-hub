@@ -44,9 +44,21 @@ def enrich_products():
         else:
             p['gallery'] = ["https://placehold.co/600x600/0a0d1a/60a5fa?text=Product+Image"]
 
-        # 2. Add Technical Specifications
-        template = specs_templates.get(cat, specs_templates['smartwatch'])
-        p['specifications'] = template
+        # 2. Add Technical Specifications — only for categories with a
+        # matching template, and never overwrite existing specs. Unknown
+        # categories keep their own specs (or empty) instead of inheriting
+        # the smartwatch template, which previously copied watch specs
+        # (Display/Battery/Waterproof/Sensors) onto ~100 non-watch products.
+        template = specs_templates.get(cat)
+        existing = p.get('specifications')
+        has_existing = isinstance(existing, dict) and any(
+            isinstance(existing.get(lang), dict) and existing[lang]
+            for lang in ('ar', 'en')
+        )
+        if template is not None and not has_existing:
+            p['specifications'] = json.loads(json.dumps(template))
+        elif not isinstance(existing, dict):
+            p['specifications'] = {"ar": {}, "en": {}}
 
         # 3. Add Global Prices (SAR, AED, EUR)
         base_price = float(p.get('price', 100))

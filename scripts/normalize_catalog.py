@@ -20,6 +20,16 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "products.json"
 PLACEHOLDER = "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
 
+# Spec-template fingerprints from backend/enrich_products_global.py. A product
+# whose English spec keys exactly match a template for a DIFFERENT category
+# carries copied template specs, not real product data, so they are cleared
+# on every sync instead of being republished.
+SPEC_TEMPLATE_KEYS = {
+    "smartwatch": {"Display", "Battery", "Waterproof", "Sensors"},
+    "earbuds": {"Noise Cancellation", "Playtime", "Connectivity", "Weight"},
+    "smart-home": {"Compatibility", "Voltage", "Connectivity", "Material"},
+}
+
 
 def number(value: Any, default: float = 0.0) -> float:
     try:
@@ -57,8 +67,11 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     product["id"] = product_id
     product["name"] = name
     product["price"] = round(max(number(product.get("price")), 0), 2)
-    product["rating"] = round(min(max(number(product.get("rating")), 0), 5), 1)
     product["reviews"] = max(integer(product.get("reviews")), 0)
+    product["rating"] = round(min(max(number(product.get("rating")), 0), 5), 1)
+    if product["reviews"] == 0:
+        # A rating with zero reviews is not a verified rating; never emit it.
+        product["rating"] = 0
     product["category"] = text(product.get("category")) or "other"
 
     gallery = product.get("gallery") if isinstance(product.get("gallery"), list) else []
@@ -72,7 +85,17 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     product["gallery"] = gallery[:8]
 
     if isinstance(product.get("specifications"), dict):
-        product["specifications"] = product["specifications"]
+        specs = product["specifications"]
+        en_specs = specs.get("en") if isinstance(specs.get("en"), dict) else {}
+        for template_category, template_keys in SPEC_TEMPLATE_KEYS.items():
+            if (
+                product["category"] != template_category
+                and set(en_specs) == template_keys
+            ):
+                # Copied category-template specs on a non-matching product.
+                specs = {"ar": {}, "en": {}}
+                break
+        product["specifications"] = specs
     else:
         product["specifications"] = {"ar": {}, "en": {}}
     if not isinstance(product.get("global_prices"), dict):
