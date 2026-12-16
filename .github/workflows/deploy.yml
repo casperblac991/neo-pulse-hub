@@ -7,7 +7,9 @@ on:
 
 permissions:
   contents: write
-
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -62,5 +64,6 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "🚀 Build & Deploy - $(date +'%Y-%m-%d %H:%M') [skip ci]"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
