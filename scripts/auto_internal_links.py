@@ -146,14 +146,14 @@ def build_faq_block(product: dict[str, Any] | None, lang: str) -> str:
 
     if ar:
         qa = [
-            (f"كم سعر {display}؟", f"يتراوح سعر {display} حوالي {price_text.strip() or 'من 100$'} حسب المتجر والموسم — استخدم أزرار الشراء أعلى المقال لمقارنة السعر الحي بين أمازون وAliExpress."),
-            (f"هل {display} يستحق الشراء؟", f"حسب تقييمات المشترين الموثقة، {display} يحصل على {product.get('rating', 4.5) if product else 4.5}/5 من {(product.get('reviews', 500) if product else 500)} مراجعة — تقييم ممتاز في فئته."),
+            (f"كم سعر {display}؟", "السعر يتغير حسب المتجر والبلد والموسم — استخدم أزرار الشراء أعلى المقال لمقارنة السعر الحي بين أمازون وAliExpress قبل الشراء."),
+            (f"هل {display} يستحق الشراء؟", "قارن المزايا والعيوب المذكورة في المقال مع احتياجك وميزانيتك، وتحقق من السعر النهائي شامل الشحن قبل الطلب."),
             ("أين أشتريه بأفضل سعر؟", "نوصي بمقارنة السعر بين أمازون وAliExpress عبر الأزرار أعلى المقال — كلاهما آمن، واختر الأرخص لحظة الشراء."),
         ]
     else:
         qa = [
-            (f"How much does {display} cost?", f"The {display} typically runs around {price_text.strip() or '$100'} depending on store and season — use the buy buttons above to compare live Amazon and AliExpress prices."),
-            (f"Is the {display} worth buying?", f"Based on verified buyer ratings, the {display} scores {(product.get('rating', 4.5) if product else 4.5)}/5 from {(product.get('reviews', 500) if product else 500)} reviews — an excellent rating for its category."),
+            (f"How much does {display} cost?", "Prices vary by store, country and season — use the buy buttons above to compare live Amazon and AliExpress prices before ordering."),
+            (f"Is the {display} worth buying?", "Compare the pros and cons in this guide with your needs and budget, and check the final price including shipping before ordering."),
             ("Where is the best place to buy it?", "We recommend comparing Amazon and AliExpress prices via the buttons above — both are safe; pick the cheaper one at checkout."),
         ]
 
