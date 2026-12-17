@@ -22,6 +22,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_PATH = ROOT / "sitemap.xml"
@@ -69,7 +70,7 @@ def build_sitemap() -> str:
     urls: list[str] = []
     for path in iter_pages():
         rel = path.relative_to(ROOT).as_posix()
-        loc = f"{BASE_URL}/{rel}"
+        loc = f"{BASE_URL}/{quote(rel)}"
         lastmod = git_lastmod(path) or file_lastmod(path)
         name = path.name
         changefreq = CHANGEFREQ.get(name, "weekly")
