@@ -563,9 +563,9 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
       <div class="growth-status-metric"><span class="growth-status-value" id="liveDataSource">JSON + AI</span><span class="growth-status-label" data-i18n="growth_source">مصدر البيانات</span></div>
     </div>
     <div class="hero-stats">
-      <div><div class="hero-stat-num" id="stat0">682+</div><div class="hero-stat-label" data-i18n="stat_products">منتج ذكي</div></div>
-      <div><div class="hero-stat-num" id="stat1">1000+</div><div class="hero-stat-label" data-i18n="stat_customers">عميل سعيد</div></div>
-      <div><div class="hero-stat-num" id="stat2">98%</div><div class="hero-stat-label" data-i18n="stat_satisfaction">رضا العملاء</div></div>
+      <div><div class="hero-stat-num" id="stat0">134</div><div class="hero-stat-label" data-i18n="stat_products">منتج ذكي</div></div>
+      <div><div class="hero-stat-num" id="stat1">14</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
+      <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
       <div><div class="hero-stat-num">3-10%</div><div class="hero-stat-label" data-i18n="stat_commission">عمولة مضمونة</div></div>
     </div>
   </div>
@@ -781,7 +781,7 @@ const T = {
     hero_badge:"⚡ تحديث عالمي كل 6 ساعات — متاح الآن", hero_subtitle:"مستقبل التقنية بين يديك",
     hero_desc:"متجرك المتخصص لأحدث منتجات الذكاء الاصطناعي والتقنية الذكية. اشترِ من أمازون بأفضل الأسعار.",
     shop_now:"تسوق الآن", see_featured:"المنتجات المميزة", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتج محمّل الآن", growth_source:"مصدر البيانات",
-    stat_products:"منتج ذكي", stat_customers:"عميل سعيد", stat_satisfaction:"رضا العملاء", stat_commission:"عمولة مضمونة",
+    stat_products:"منتج ذكي", stat_customers:"فئة منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_commission:"عمولة مضمونة",
     categories_tag:"الفئات", categories_title:"تسوق حسب الفئة", categories_sub:"اختر من أحدث فئات التقنية الذكية",
     cat_smartwatch:"ساعات ذكية", cat_glasses:"نظارات وكاميرات", cat_health:"الصحة الذكية", cat_smarthome:"المنزل الذكي", cat_earbuds:"سماعات ذكية", cat_productivity:"الإنتاجية",
     products_tag:"المنتجات", products_title:"المنتجات المميزة", products_sub:"اشترِ من أمازون بضمان وشحن سريع",
@@ -808,7 +808,7 @@ const T = {
     hero_badge:"⚡ Global refresh every 6 hours — Live", hero_subtitle:"The Future of Tech in Your Hands",
     hero_desc:"Your specialized store for the latest AI products and smart technology. Buy from Amazon at the best prices.",
     shop_now:"Shop Now", see_featured:"Featured Products", growth_title:"Global growth engine is live", growth_products:"products loaded now", growth_source:"data source",
-    stat_products:"Smart Products", stat_customers:"Happy Customers", stat_satisfaction:"Satisfaction Rate", stat_commission:"Guaranteed Commission",
+    stat_products:"Smart Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_commission:"Guaranteed Commission",
     categories_tag:"Categories", categories_title:"Shop by Category", categories_sub:"Choose from the latest smart tech categories",
     cat_smartwatch:"Smart Watches", cat_glasses:"Glasses & Cameras", cat_health:"Smart Health", cat_smarthome:"Smart Home", cat_earbuds:"Smart Earbuds", cat_productivity:"Productivity",
     products_tag:"Products", products_title:"Featured Products", products_sub:"Buy from Amazon with warranty and fast shipping",
@@ -1030,6 +1030,8 @@ async function loadProducts() {
     
     // Update PRODUCTS and display
     PRODUCTS = products;
+    const stat0 = document.getElementById('stat0'); if (stat0 && products.length) stat0.textContent = products.length.toLocaleString();
+    const stat1 = document.getElementById('stat1'); if (stat1 && products.length) stat1.textContent = new Set(products.map(p => p.category).filter(Boolean)).size.toLocaleString();
     const productCount = document.getElementById('liveProductCount');
     if (productCount) productCount.textContent = products.length.toLocaleString();
     const cycleAt = document.getElementById('growthCycleAt');
