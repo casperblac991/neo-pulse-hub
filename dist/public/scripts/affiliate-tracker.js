@@ -44,6 +44,7 @@
     var today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
     var page = location.pathname.split('/').pop() || 'index';
 
+    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, page_path: location.pathname, link_url: href.split('?')[0] }); }
     log.clicks.push({
       network: network,
       page: page,
