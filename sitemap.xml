@@ -547,6 +547,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/ساعة-سامسونج-جالكسي-واتش-5-review.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/ar/سماعات-Beats-Studio-3-review.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -859,6 +865,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -896,6 +908,24 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-gan-chargers-2026-global-guide.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-power-bank-for-travel-2026-global-guide.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-smartwatches-2026-global-guide.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -960,17 +990,4 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-smartwatches-2026-global-guide.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-gan-chargers-2026-global-guide.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url><loc>https://neo-pulse-hub.it.com/blog/en/best-power-bank-for-travel-2026-global-guide.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
