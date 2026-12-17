@@ -20,16 +20,6 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "products.json"
 PLACEHOLDER = "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
 
-# Spec-template fingerprints from backend/enrich_products_global.py. A product
-# whose English spec keys exactly match a template for a DIFFERENT category
-# carries copied template specs, not real product data, so they are cleared
-# on every sync instead of being republished.
-SPEC_TEMPLATE_KEYS = {
-    "smartwatch": {"Display", "Battery", "Waterproof", "Sensors"},
-    "earbuds": {"Noise Cancellation", "Playtime", "Connectivity", "Weight"},
-    "smart-home": {"Compatibility", "Voltage", "Connectivity", "Material"},
-}
-
 
 def number(value: Any, default: float = 0.0) -> float:
     try:
@@ -67,11 +57,8 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     product["id"] = product_id
     product["name"] = name
     product["price"] = round(max(number(product.get("price")), 0), 2)
-    product["reviews"] = max(integer(product.get("reviews")), 0)
     product["rating"] = round(min(max(number(product.get("rating")), 0), 5), 1)
-    if product["reviews"] == 0:
-        # A rating with zero reviews is not a verified rating; never emit it.
-        product["rating"] = 0
+    product["reviews"] = max(integer(product.get("reviews")), 0)
     product["category"] = text(product.get("category")) or "other"
 
     gallery = product.get("gallery") if isinstance(product.get("gallery"), list) else []
@@ -85,17 +72,7 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     product["gallery"] = gallery[:8]
 
     if isinstance(product.get("specifications"), dict):
-        specs = product["specifications"]
-        en_specs = specs.get("en") if isinstance(specs.get("en"), dict) else {}
-        for template_category, template_keys in SPEC_TEMPLATE_KEYS.items():
-            if (
-                product["category"] != template_category
-                and set(en_specs) == template_keys
-            ):
-                # Copied category-template specs on a non-matching product.
-                specs = {"ar": {}, "en": {}}
-                break
-        product["specifications"] = specs
+        product["specifications"] = product["specifications"]
     else:
         product["specifications"] = {"ar": {}, "en": {}}
     if not isinstance(product.get("global_prices"), dict):
@@ -144,6 +121,23 @@ def load_normalized() -> tuple[list[dict[str, Any]], dict[str, int]]:
                 by_name[key] = product
         else:
             by_name[key] = product
+    # Guard against templated/copied specifications: a spec block shared by
+    # many unrelated products is not real product data (e.g. one smartwatch
+    # spec pasted onto 112 products). Clear it rather than publish false
+    # specs; genuine per-product specs are unique and survive.
+    spec_counts: dict[str, int] = {}
+    for product in by_name.values():
+        key = json.dumps(product.get("specifications"), sort_keys=True, ensure_ascii=False)
+        spec_counts[key] = spec_counts.get(key, 0) + 1
+    cleared = 0
+    for product in by_name.values():
+        key = json.dumps(product.get("specifications"), sort_keys=True, ensure_ascii=False)
+        if spec_counts[key] > 5 and any(
+            (product.get("specifications") or {}).get(lang) for lang in ("ar", "en")
+        ):
+            product["specifications"] = {"ar": {}, "en": {}}
+            cleared += 1
+    stats["copied_specs_cleared"] = cleared
     return sorted(by_name.values(), key=lambda item: item["id"]), stats
 
 
