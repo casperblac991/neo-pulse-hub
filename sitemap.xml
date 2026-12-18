@@ -49,24 +49,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog_template.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/checkout.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/clicks-analytics.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://neo-pulse-hub.it.com/compare-stores.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -85,12 +67,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/email-collector.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://neo-pulse-hub.it.com/explore.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -104,12 +80,6 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/gift-finder.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/google49527e6737e4aab2.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -481,6 +451,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -842,6 +818,12 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
