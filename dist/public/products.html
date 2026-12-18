@@ -128,7 +128,8 @@
                 <option value="AED">د.إ AED</option>
                 <option value="EUR">€ EUR</option>
             </select>
-            <a class="nav-cart" href="site-index.html">☰ الفهرس · Index</a>
+            <a class="nav-cart" href="site-index.html" data-ar="☰ الفهرس" data-en="☰ Index">☰ الفهرس</a>
+            <a class="nav-cart" href="checkout.html" data-cart-label>🛒 السلة</a>
             <div id="auth-nav-item"></div>
         </div>
     </nav>
@@ -141,196 +142,56 @@
                 <p id="pageSub">قارن واكتشف أفضل المنتجات الذكية من أمازون في مكان واحد. · Compare the best smart products from Amazon in one place.</p>
             </div>
             <div class="marketplace-metrics">
-                <div class="metric-chip"><strong id="totalMetric">—</strong><span>منتجات · Products</span></div>
-                <div class="metric-chip"><strong id="categoryMetric">—</strong><span>فئات · Categories</span></div>
-                <div class="metric-chip"><strong>24/7</strong><span>مساعد AI</span></div>
+                <div class="metric-chip"><strong id="totalMetric">—</strong><span data-ar="منتجات" data-en="Products">منتجات</span></div>
+                <div class="metric-chip"><strong id="categoryMetric">—</strong><span data-ar="فئات" data-en="Categories">فئات</span></div>
+                <div class="metric-chip"><strong id="featuredMetric">—</strong><span data-ar="منتج مميز" data-en="Featured">منتج مميز</span></div>
             </div>
         </section>
 
         <div class="marketplace-toolbar">
-            <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" placeholder="ابحث عن ساعة، سماعة، كاميرا... · Search watches, earbuds, cameras..." oninput="updateSearch(this.value)"></label>
+            <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" data-ar-ph="ابحث عن ساعة، سماعة، كاميرا..." data-en-ph="Search watches, earbuds, cameras..." placeholder="ابحث عن ساعة، سماعة، كاميرا..." oninput="updateSearch(this.value)"></label>
             <select class="sort-select" id="sortProducts" onchange="sortCatalog(this.value)">
-                <option value="featured">الأكثر صلة · Featured</option>
-                <option value="rating">الأعلى تقييماً · Top Rated</option>
-                <option value="price-low">السعر: الأقل أولاً · Price: Low to High</option>
-                <option value="price-high">السعر: الأعلى أولاً · Price: High to Low</option>
+                <option value="featured" data-ar="المميزة أولاً" data-en="Featured first">المميزة أولاً</option>
+                <option value="rating" data-ar="الأعلى تقييماً" data-en="Highest rated">الأعلى تقييماً</option>
+                <option value="price-low" data-ar="السعر: الأقل أولاً" data-en="Price: low to high">السعر: الأقل أولاً</option>
+                <option value="price-high" data-ar="السعر: الأعلى أولاً" data-en="Price: high to low">السعر: الأعلى أولاً</option>
             </select>
             <span class="toolbar-count" id="toolbarCount">جاري التحميل...</span>
         </div>
 
         <div class="shop-layout">
             <aside class="sidebar">
-                <div class="sidebar-title">تسوق حسب الفئة · Shop by Category</div>
+                <div class="sidebar-title" data-ar="تسوق حسب الفئة" data-en="Shop by category">تسوق حسب الفئة</div>
                 <div class="categories" id="categoryList">
-                    <button class="category-btn active" onclick="filterCategory('all', this)">جميع المنتجات</button>
-                    <button class="category-btn" onclick="filterCategory('smartwatch', this)">ساعات ذكية</button>
-                    <button class="category-btn" onclick="filterCategory('earbuds', this)">سماعات</button>
-                    <button class="category-btn" onclick="filterCategory('smart-home', this)">منزل ذكي</button>
-                    <button class="category-btn" onclick="filterCategory('productivity', this)">إنتاجية</button>
-                    <button class="category-btn" onclick="filterCategory('gaming', this)">ألعاب</button>
-                    <button class="category-btn" onclick="filterCategory('cameras', this)">كاميرات</button>
-                    <button class="category-btn" onclick="filterCategory('headphones', this)">سماعات رأس</button>
-                    <button class="category-btn" onclick="filterCategory('health', this)">صحة ذكية</button>
-                    <button class="category-btn" onclick="filterCategory('smart-glasses', this)">نظارات ذكية</button>
-                    <button class="category-btn" onclick="filterCategory('accessories', this)">ملحقات</button>
-                    <button class="category-btn" onclick="filterCategory('kitchen', this)">مطبخ ذكي</button>
-                    <button class="category-btn" onclick="filterCategory('sports', this)">رياضة</button>
-                    <button class="category-btn" onclick="filterCategory('car', this)">سيارة ذكية</button>
-                    <button class="category-btn" onclick="filterCategory('kids', this)">تقنية للأطفال</button>
+                    <button class="category-btn active" onclick="filterCategory('all', this)"><span data-ar="جميع المنتجات" data-en="All products">جميع المنتجات</span> (<span data-cat-count="all">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('smartwatch', this)"><span data-ar="ساعات ذكية" data-en="Smart watches">ساعات ذكية</span> (<span data-cat-count="smartwatch">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('earbuds', this)"><span data-ar="سماعات" data-en="Earbuds">سماعات</span> (<span data-cat-count="earbuds">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('smart-home', this)"><span data-ar="منزل ذكي" data-en="Smart home">منزل ذكي</span> (<span data-cat-count="smart-home">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('productivity', this)"><span data-ar="إنتاجية" data-en="Productivity">إنتاجية</span> (<span data-cat-count="productivity">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('gaming', this)"><span data-ar="ألعاب" data-en="Gaming">ألعاب</span> (<span data-cat-count="gaming">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('cameras', this)"><span data-ar="كاميرات" data-en="Cameras">كاميرات</span> (<span data-cat-count="cameras">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('headphones', this)"><span data-ar="سماعات رأس" data-en="Headphones">سماعات رأس</span> (<span data-cat-count="headphones">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('health', this)"><span data-ar="صحة ذكية" data-en="Smart health">صحة ذكية</span> (<span data-cat-count="health">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('smart-glasses', this)"><span data-ar="نظارات ذكية" data-en="Smart glasses">نظارات ذكية</span> (<span data-cat-count="smart-glasses">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('accessories', this)"><span data-ar="ملحقات" data-en="Accessories">ملحقات</span> (<span data-cat-count="accessories">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('kitchen', this)"><span data-ar="مطبخ ذكي" data-en="Smart kitchen">مطبخ ذكي</span> (<span data-cat-count="kitchen">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('sports', this)"><span data-ar="رياضة" data-en="Sports">رياضة</span> (<span data-cat-count="sports">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('car', this)"><span data-ar="سيارة ذكية" data-en="Smart car">سيارة ذكية</span> (<span data-cat-count="car">—</span>)</button>
+                    <button class="category-btn" onclick="filterCategory('kids', this)"><span data-ar="تقنية للأطفال" data-en="Kids tech">تقنية للأطفال</span> (<span data-cat-count="kids">—</span>)</button>
                 </div>
-                <div class="trust-card">🛡️ أسعار بعملتك المحلية، روابط شراء موثوقة، ومعلومات محدثة قبل كل دورة نمو.</div>
+                <div class="trust-card" data-ar="🛡️ تُؤكَّد الأسعار والتوفر على أمازون عند الشراء." data-en="🛡️ Prices and availability are confirmed on Amazon at checkout.">🛡️ تُؤكَّد الأسعار والتوفر على أمازون عند الشراء.</div>
             </aside>
             <main class="catalog-main">
-                <div class="catalog-heading"><h2>اختيارات ذكية · Smart Picks</h2><span id="visibleCount">—</span></div>
+                <div class="catalog-heading"><h2 data-ar="اختيارات ذكية" data-en="Smart picks">اختيارات ذكية</h2><span id="visibleCount">—</span></div>
                 <div class="products-grid" id="productsGrid" aria-live="polite" aria-busy="true">
                     <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
                 </div>
     </div>
 
+    <script src="scripts/config.js"></script>
+    <script src="scripts/storefront.js"></script>
     <script src="scripts/auth-client.js"></script>
-    <script>
-        const APP_VERSION = '2026.08.14.marketplace-v1';
-        let currentLang = localStorage.getItem('nph_lang') || 'ar';
-        let allProducts = [];
-        let currentCategory = 'all';
-        let searchTerm = '';
-        let sortMode = 'featured';
-
-        async function fetchProducts() {
-            try {
-                const response = await fetch(`./products.json?v=${APP_VERSION}`, { cache: 'no-store' });
-                allProducts = await response.json();
-                document.getElementById('totalMetric').textContent = allProducts.length.toLocaleString();
-                document.getElementById('categoryMetric').textContent = new Set(allProducts.map(p => p.category).filter(Boolean)).size.toLocaleString();
-                renderProducts();
-            } catch (error) {
-                console.error('Error fetching products:', error);
-                document.getElementById('productsGrid').innerHTML = '<p>تعذر تحميل المنتجات حالياً.</p>';
-            }
-        }
-
-        function renderProducts() {
-            const grid = document.getElementById('productsGrid');
-            const lang = currentLang;
-            
-            let filtered = allProducts.filter(p => {
-                const name = p.name?.[lang] || p.name?.en || p.name || '';
-                const haystack = `${name} ${p.name?.ar || ''} ${p.name?.en || ''} ${p.category || ''} ${p.category_ar || ''}`.toLowerCase();
-                return (currentCategory === 'all' || p.category === currentCategory) && (!searchTerm || haystack.includes(searchTerm.toLowerCase()));
-            });
-            if (sortMode === 'rating') filtered.sort((a,b) => (b.rating || 0) - (a.rating || 0));
-            if (sortMode === 'price-low') filtered.sort((a,b) => (a.price || 0) - (b.price || 0));
-            if (sortMode === 'price-high') filtered.sort((a,b) => (b.price || 0) - (a.price || 0));
-            document.getElementById('visibleCount').textContent = lang==='en' ? `${filtered.length} products` : `${filtered.length} منتج`;
-            document.getElementById('toolbarCount').textContent = `${filtered.length} من ${allProducts.length}`;
-
-            if (!filtered.length) {
-                grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:4rem;color:#94a3b8;">لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.</div>';
-                return;
-            }
-
-            grid.innerHTML = filtered.map(p => {
-                const name = p.name[lang] || p.name['en'] || p.name;
-                const cat = lang==='en' ? p.category : (p.category_ar || p.category);
-                const price = getFormattedPrice(p);
-                const origPrice = p.original_price ? getFormattedPrice(p, true) : '';
-                const localizedSpecs = p.specifications?.[lang] || p.specs?.[lang] || p.specifications || p.specs || {};
-                const specs = Object.entries(localizedSpecs).slice(0, 3).map(([k, v]) => {
-                    const value = v && typeof v === 'object' ? (v[lang] || v.ar || v.en || '') : v;
-                    return `<span>${k}: ${value}</span>`;
-                }).join('');
-                
-                return `
-                    <div class="product-card" onclick="window.location.href='product-detail.html?id=${p.id}'">
-                        <div class="product-image">
-                            <img src="${p.image}" alt="${name}" onerror="this.src='https://placehold.co/400x400/0a0d1a/60a5fa?text=IMG'">
-                            ${p.badge ? `<span class="badge">${p.badge[lang] || p.badge}</span>` : ''}
-                        </div>
-                        <div class="product-info">
-                            <div class="product-category">${cat}</div>
-                            <h3 class="product-name">${name}</h3>
-                            ${p.reviews ? `<div class="product-rating"><span class="stars">★★★★★</span><span>${p.rating}/5</span><span>(${p.reviews})</span></div>` : ''}
-                            <div class="price-row">
-                                <span class="price">${price}</span>
-                                ${origPrice ? `<span class="original-price">${origPrice}</span>` : ''}
-                            </div>
-                            ${specs ? `<div class="spec-preview">${specs}</div>` : ''}
-                            <div class="card-actions"><a href="product-detail.html?id=${p.id}" class="details-btn" onclick="event.stopPropagation()">${lang==='en'?'Details':'التفاصيل'}</a><a href="${p.affiliate_amazon || '#'}" target="_blank" class="buy-btn" onclick="event.stopPropagation()">${lang==='en'?'Buy on Amazon':'اشترِ من أمازون'}</a></div>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-        }
-
-        function getFormattedPrice(product, isOriginal = false) {
-            const currency = localStorage.getItem('nph_currency') || 'USD';
-            const symbols = { 'USD': '$', 'SAR': 'ر.س', 'AED': 'د.إ', 'EUR': '€' };
-            const rates = { 'SAR': 3.75, 'AED': 3.67, 'EUR': 0.92, 'USD': 1 };
-            
-            let val = isOriginal ? product.original_price : product.price;
-            if (!val) return '';
-
-            if (!isOriginal && product.global_prices && product.global_prices[currency]) {
-                val = product.global_prices[currency];
-            } else {
-                val = (val * (rates[currency] || 1)).toFixed(2);
-            }
-            
-            return `${symbols[currency]} ${val}`;
-        }
-
-        function updateSearch(value) {
-            searchTerm = value.trim();
-            renderProducts();
-        }
-
-        function sortCatalog(mode) {
-            sortMode = mode;
-            renderProducts();
-        }
-
-        function filterCategory(category, btn) {
-            currentCategory = category;
-            document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
-            if (btn) btn.classList.add('active');
-            renderProducts();
-        }
-
-        function switchLanguage(lang) {
-            currentLang = lang;
-            localStorage.setItem('nph_lang', lang);
-            document.documentElement.lang = lang;
-            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-            document.getElementById('langAr').classList.toggle('active', lang === 'ar');
-            document.getElementById('langEn').classList.toggle('active', lang === 'en');
-            
-            const titles = {
-                ar: { title: "سوق التقنية العالمي · Global Tech Marketplace", sub: "أفضل المنتجات الذكية من أمازون وعلي بابا في مكان واحد" },
-                en: { title: "Global Tech Marketplace", sub: "Best smart products from Amazon and Alibaba in one place" }
-            };
-            document.getElementById('pageTitle').textContent = titles[lang].title;
-            document.getElementById('pageSub').textContent = titles[lang].sub;
-            document.getElementById('heroKicker').textContent = lang === 'en' ? 'Global marketplace is live' : 'متجر عالمي يعمل الآن · Global Store Live';
-            
-            renderProducts();
-        }
-
-        function changeCurrency(newCurrency) {
-            localStorage.setItem('nph_currency', newCurrency);
-            renderProducts();
-        }
-
-        window.onload = () => {
-            const savedCurrency = localStorage.getItem('nph_currency') || 'USD';
-            const select = document.querySelector('.currency-select');
-            if (select) select.value = savedCurrency;
-            
-            const savedLang = localStorage.getItem('nph_lang') || 'ar';
-            switchLanguage(savedLang);
-            
-            fetchProducts();
-        };
-    </script>
+    <!-- Catalog logic: scripts/catalog-page.js (single source of truth) -->
     <script src="scripts/product-visuals.js"></script>
     <script src="scripts/catalog-page.js"></script>
 <script src="scripts/affiliate-tracker.js" defer></script>

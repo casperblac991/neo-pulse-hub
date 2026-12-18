@@ -187,18 +187,6 @@
             color: var(--primary);
         }
 
-        .deal-card .discount-badge {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: var(--gradient-accent);
-            color: white;
-            padding: 0.3rem 0.8rem;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            font-weight: bold;
-        }
-
         .btn-buy-deal {
             background: var(--gradient-primary);
             color: white;
@@ -307,39 +295,6 @@
     </footer>
 
     <script>
-        const deals = [
-            {
-                id: 'deal-1',
-                name: 'سماعات الأذن اللاسلكية X-Pro',
-                description: 'صوت نقي، إلغاء ضوضاء فعال، وعمر بطارية طويل.',
-                image: 'https://m.media-amazon.com/images/I/61b+2G3-GFL._AC_SY679_.jpg',
-                old_price: 120,
-                new_price: 79,
-                discount: '34%',
-                amazon_link: 'https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09JPK6L3K?tag=neopulsehub09-20'
-            },
-            {
-                id: 'deal-2',
-                name: 'ساعة ذكية UltraFit Pro',
-                description: 'تتبع اللياقة البدنية، معدل ضربات القلب، وإشعارات ذكية.',
-                image: 'https://m.media-amazon.com/images/I/71X8Vb3gSLL._AC_SY679_.jpg',
-                old_price: 180,
-                new_price: 119,
-                discount: '33%',
-                amazon_link: 'https://www.amazon.com/Apple-Watch-Ultra-GPS-Cellular/dp/B0CHX912Y2?tag=neopulsehub09-20'
-            },
-            {
-                id: 'deal-3',
-                name: 'مصباح ذكي متعدد الألوان HomeLux',
-                description: 'تحكم بالإضاءة عبر الهاتف، 16 مليون لون، وجدولة ذكية.',
-                image: 'https://m.media-amazon.com/images/I/71t+b-9eWCL._AC_SY679_.jpg',
-                old_price: 45,
-                new_price: 29,
-                discount: '35%',
-                amazon_link: 'https://www.amazon.com/Echo-Dot-5th-Gen-2022/dp/B09B8V1BM3?tag=neopulsehub09-20'
-            }
-        ];
-
         function updateCountdown() {
             const now = new Date();
             const endOfHour = new Date(now.getFullYear(), now.getMonth(), now.getDate(), now.getHours() + 1, 0, 0, 0);
