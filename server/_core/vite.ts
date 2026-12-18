@@ -58,6 +58,29 @@ export function serveStatic(app: Express) {
     );
   }
 
+  // Inject og:image/twitter:image into static HTML pages that lack them
+  // (111 of 127 guide/article pages had none, so social shares showed no
+  // image). Server-side so crawlers see it; future articles are covered too.
+  const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
+  app.use(async (req, res, next) => {
+    if (req.method !== "GET" || !req.path.endsWith(".html")) return next();
+    try {
+      const filePath = path.resolve(distPath, "." + decodeURIComponent(req.path));
+      if (!filePath.startsWith(path.resolve(distPath) + path.sep)) return next();
+      let html = await fs.promises.readFile(filePath, "utf-8");
+      if (!html.includes('property="og:image"') && html.includes("</head>")) {
+        const tags =
+          `<meta property="og:image" content="${OG_IMAGE}">` +
+          (html.includes('name="twitter:card"') ? "" : '<meta name="twitter:card" content="summary_large_image">') +
+          (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);
+        html = html.replace("</head>", tags + "</head>");
+      }
+      res.status(200).set({ "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0" }).send(html);
+    } catch {
+      next();
+    }
+  });
+
   app.use(express.static(distPath));
 
   // fall through to index.html if the file doesn't exist
