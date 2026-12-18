@@ -1244,6 +1244,11 @@ function serveStatic(app) {
       const filePath = path4.resolve(distPath, "." + decodeURIComponent(req.path));
       if (!filePath.startsWith(path4.resolve(distPath) + path4.sep)) return next();
       let html = await fs3.promises.readFile(filePath, "utf-8");
+      html = html.split("G-BVV5SDM5P").join("G-JSJYQX8V65");
+      if (!html.includes("G-JSJYQX8V65") && html.includes("</head>")) {
+        const ga = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-JSJYQX8V65"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JSJYQX8V65');</script>`;
+        html = html.replace("</head>", ga + "</head>");
+      }
       if (!html.includes('property="og:image"') && html.includes("</head>")) {
         const tags = `<meta property="og:image" content="${OG_IMAGE}">` + (html.includes('name="twitter:card"') ? "" : '<meta name="twitter:card" content="summary_large_image">') + (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);
         html = html.replace("</head>", tags + "</head>");
