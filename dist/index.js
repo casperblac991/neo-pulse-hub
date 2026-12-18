@@ -1237,6 +1237,22 @@ function serveStatic(app) {
       `Could not find the build directory: ${distPath}, make sure to build the client first`
     );
   }
+  const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
+  app.use(async (req, res, next) => {
+    if (req.method !== "GET" || !req.path.endsWith(".html")) return next();
+    try {
+      const filePath = path4.resolve(distPath, "." + decodeURIComponent(req.path));
+      if (!filePath.startsWith(path4.resolve(distPath) + path4.sep)) return next();
+      let html = await fs3.promises.readFile(filePath, "utf-8");
+      if (!html.includes('property="og:image"') && html.includes("</head>")) {
+        const tags = `<meta property="og:image" content="${OG_IMAGE}">` + (html.includes('name="twitter:card"') ? "" : '<meta name="twitter:card" content="summary_large_image">') + (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);
+        html = html.replace("</head>", tags + "</head>");
+      }
+      res.status(200).set({ "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0" }).send(html);
+    } catch {
+      next();
+    }
+  });
   app.use(express.static(distPath));
   app.use("*", (_req, res) => {
     res.sendFile(path4.resolve(distPath, "index.html"));

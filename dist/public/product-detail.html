@@ -18,6 +18,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="تفاصيل المنتج — NEO PULSE HUB متجر الأجهزة الذكية">
+<meta property="og:type" content="product">
+<meta property="og:title" content="تفاصيل المنتج | NEO PULSE HUB">
+<meta property="og:image" content="https://neo-pulse-hub.it.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://neo-pulse-hub.it.com/og-image.png">
 <title>تفاصيل المنتج | NEO PULSE HUB</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -77,6 +82,8 @@ nav{position:sticky;top:0;z-index:200;display:flex;align-items:center;justify-co
 .btn-outline:hover{background:rgba(59,130,246,.15)}
 .btn-amazon{background:linear-gradient(135deg,#ff9900,#ff8c00);color:#fff;flex:1;min-width:140px;border:none}
 .btn-amazon:hover{opacity:.9;transform:translateY(-1px);box-shadow:0 4px 15px rgba(255,153,0,.3)}
+.btn-aliexpress{background:linear-gradient(135deg,#e62e04,#ff4747);color:#fff;flex:1;min-width:140px;border:none}
+.btn-aliexpress:hover{opacity:.9;transform:translateY(-1px);box-shadow:0 4px 15px rgba(230,46,4,.3)}
 .features-list{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
 .features-list li{background:rgba(59,130,246,.08);border:1px solid var(--border);border-radius:var(--rp);font-size:.8rem;padding:.2rem .75rem;color:var(--muted)}
 .trust-row{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -291,7 +298,8 @@ var T = {
     toast_added: 'تمت الإضافة للسلة',
     toast_already: 'المنتج موجود في السلة',
     only_left: 'باقي فقط',
-    buy_amazon: 'اشترِ من أمازون'
+    buy_amazon: 'اشترِ من أمازون',
+    buy_aliexpress: 'اشترِ من AliExpress'
   },
   en: {
     title_suffix: 'Product Details',
@@ -338,7 +346,8 @@ var T = {
     toast_added: 'Added to cart',
     toast_already: 'Already in cart',
     only_left: 'Only',
-    buy_amazon: 'Buy from Amazon'
+    buy_amazon: 'Buy from Amazon',
+    buy_aliexpress: 'Buy from AliExpress'
   }
 };
 
@@ -579,7 +588,8 @@ function renderProduct() {
     + '<button class="btn btn-primary" id="cartBtn" onclick="addToCart()">'
     + (inCart ? t.in_cart : t.add_cart) + '</button>'
     + '<button class="btn btn-outline" onclick="buyNow()">\u26A1 ' + t.buy_now + '</button>'
-    + (product.affiliate_amazon ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} ' + t.buy_amazon + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} ' + t.buy_amazon + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress">\u{1F6D2} ' + t.buy_aliexpress + '</a>' : '')
     + '<button class="btn btn-outline" data-compare-id="' + product.id + '" aria-pressed="false" onclick="window.NeoStore && window.NeoStore.toggleCompare(\'' + product.id + '\')">' + (lang === 'en' ? '⚖️ Compare' : '⚖️ قارن') + '</button>'
     + '</div>'
     + featHtml
