@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_PATH = ROOT / "sitemap.xml"
 BASE_URL = "https://neo-pulse-hub.it.com"
 
-EXCLUDE = {"404.html", "thank-you.html", "test.html"}
+EXCLUDE = {"404.html", "thank-you.html", "test.html", "blog_template.html", "checkout.html", "clicks-analytics.html", "email-collector.html"}
 CHANGEFREQ = {"index.html": "daily", "deals-of-the-hour.html": "hourly", "black-friday.html": "daily"}
 PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog/ar/index.html": "0.8"}
 
@@ -57,8 +57,14 @@ def file_lastmod(path: Path) -> str:
 def iter_pages() -> list[Path]:
     pages = []
     for path in sorted(ROOT.glob("*.html")):
-        if path.name not in EXCLUDE:
-            pages.append(path)
+        if path.name in EXCLUDE or path.name.startswith("google"):
+            continue
+        try:
+            if "noindex" in path.read_text(encoding="utf-8", errors="ignore").lower():
+                continue
+        except OSError:
+            pass
+        pages.append(path)
     for blog_dir in (ROOT / "blog" / "ar", ROOT / "blog" / "en"):
         if blog_dir.is_dir():
             for path in sorted(blog_dir.glob("*.html")):
