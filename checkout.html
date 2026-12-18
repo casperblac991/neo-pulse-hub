@@ -2,12 +2,12 @@
 <html lang="ar" dir="rtl">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BVV5SDM5P"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JSJYQX8V65"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-BVV5SDM5P');
+  gtag('config', 'G-JSJYQX8V65');
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -103,16 +103,6 @@
     .footer-bottom{border-top:1px solid var(--border);padding-top:.8rem;text-align:center;font-size:.73rem;color:rgba(226,232,240,.25)}
     @media(max-width:768px){nav{padding:.9rem 1.2rem}.nav-links{display:none}.hamburger{display:flex}.checkout-grid{grid-template-columns:1fr}.summary-card{position:static}}
   
-.coupon-section{margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--border)}
-.coupon-row{display:flex;gap:.5rem}
-.coupon-input{flex:1;background:var(--surface2);border:1px solid var(--border2);border-radius:var(--r);padding:.5rem 1rem;color:var(--text);font-family:'Cairo',sans-serif;font-size:.88rem;outline:none;transition:border-color var(--ease)}
-.coupon-input:focus{border-color:var(--blue)}
-.coupon-btn{padding:.5rem 1.2rem;background:rgba(59,130,246,.1);border:1px solid var(--border2);border-radius:var(--r);color:var(--blue2);font-family:'Cairo',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;transition:all var(--ease);white-space:nowrap}
-.coupon-btn:hover{background:rgba(59,130,246,.2)}
-.coupon-msg{font-size:.82rem;margin-top:.4rem;font-weight:600}
-.coupon-success{color:var(--green)}
-.coupon-error{color:#f87171}
-.discount-row{display:flex;justify-content:space-between;font-size:.88rem;color:var(--green);margin-top:.3rem}
 </style>
 </head>
 <body>
@@ -196,17 +186,6 @@
         <div class="divider"></div>
         <div class="total-row"><span id="subtotal_label">المجموع الفرعي</span><span id="subtotalVal">$0.00</span></div>
         <div class="total-row"><span id="shipping_label">الشحن</span><span id="shippingVal" style="color:var(--green)">مجاني</span></div>
-        <div class="coupon-section">
-          <div class="coupon-row">
-            <input type="text" class="coupon-input" id="couponInput" placeholder="كود الخصم" dir="ltr" autocomplete="off">
-            <button class="coupon-btn" id="couponBtn" onclick="applyCoupon()">تطبيق</button>
-          </div>
-          <div class="coupon-msg" id="couponMsg"></div>
-          <div class="discount-row" id="discountRow" style="display:none">
-            <span id="discount_label">الخصم</span>
-            <span id="discountVal">-$0.00</span>
-          </div>
-        </div>
         <div class="total-row final"><span id="total_label">الإجمالي</span><span class="val" id="totalVal">$0.00</span></div>
       </div>
     </div>
@@ -224,6 +203,8 @@
   </div>
 </footer>
 
+<script src="scripts/config.js"></script>
+<script src="scripts/storefront.js"></script>
 <script>
 const PAYPAL_EMAIL = 'Saidchaik@gmail.com';
 
@@ -244,8 +225,6 @@ const T = {
     fc2_title:'السياسات',fc2_ship:'سياسة الشحن',fc2_return:'سياسة الإرجاع',fc2_privacy:'سياسة الخصوصية',fc2_terms:'الشروط والأحكام',
     fc3_title:'الدعم',fc3_faq:'الأسئلة الشائعة',
     footer_copy:'© 2026 NEO PULSE HUB — جميع الحقوق محفوظة',
-    coupon_placeholder:'كود الخصم',coupon_btn:'تطبيق',discount_label:'الخصم',
-    coupon_success:'✅ تم تطبيق الكوبون!',coupon_invalid:'❌ كود غير صحيح',coupon_used:'⚠️ تم استخدام هذا الكود مسبقاً',
   },
   en:{
     title:'Checkout | NEO PULSE HUB',
@@ -263,8 +242,6 @@ const T = {
     fc2_title:'Policies',fc2_ship:'Shipping Policy',fc2_return:'Return Policy',fc2_privacy:'Privacy Policy',fc2_terms:'Terms & Conditions',
     fc3_title:'Support',fc3_faq:'FAQ',
     footer_copy:'© 2026 NEO PULSE HUB — All Rights Reserved',
-    coupon_placeholder:'Discount code',coupon_btn:'Apply',discount_label:'Discount',
-    coupon_success:'✅ Coupon applied!',coupon_invalid:'❌ Invalid code',coupon_used:'⚠️ Code already used',
   }
 };
 
@@ -337,7 +314,12 @@ function renderCart() {
            onerror="this.src='https://placehold.co/56x56/0a0d1a/60a5fa?text=IMG'">
       <div class="item-info">
         <div class="item-name">${getItemName(item)}</div>
-        <div class="item-qty">${lang==='en'?'Qty':'الكمية'}: ${item.qty}</div>
+        <div class="item-qty">${lang==='en'?'Qty':'الكمية'}:
+          <button type="button" aria-label="-" onclick="changeCartQty('${item.id}', ${item.qty - 1})">−</button>
+          ${item.qty}
+          <button type="button" aria-label="+" onclick="changeCartQty('${item.id}', ${item.qty + 1})">+</button>
+          <button type="button" onclick="changeCartQty('${item.id}', 0)">${lang==='en'?'Remove':'حذف'}</button>
+        </div>
       </div>
       <div class="item-price">$${((item.price||0) * item.qty).toFixed(2)}</div>
     </div>
@@ -353,77 +335,10 @@ function renderCart() {
 }
 
 
-// ═══════════════════════════════
-// COUPON SYSTEM
-// ═══════════════════════════════
-var COUPONS = {
-  'SAVE10':  {type:'percent', value:10,  uses:0, max:100},
-  'SAVE20':  {type:'percent', value:20,  uses:0, max:50},
-  'FLAT50':  {type:'fixed',   value:50,  uses:0, max:30},
-  'WELCOME': {type:'percent', value:15,  uses:0, max:200},
-  'NPH2026': {type:'percent', value:25,  uses:0, max:20},
-};
-var appliedCoupon = null;
-
-function applyCoupon() {
-  var code = (document.getElementById('couponInput').value || '').trim().toUpperCase();
-  var msgEl = document.getElementById('couponMsg');
-  var t = T[lang];
-  if (!code) return;
-
-  var coupon = COUPONS[code];
-  if (!coupon) {
-    msgEl.textContent = t.coupon_invalid;
-    msgEl.className = 'coupon-msg coupon-error';
-    return;
-  }
-  if (coupon.uses >= coupon.max) {
-    msgEl.textContent = t.coupon_used;
-    msgEl.className = 'coupon-msg coupon-error';
-    return;
-  }
-
-  appliedCoupon = {code: code, type: coupon.type, value: coupon.value};
-  msgEl.textContent = t.coupon_success + ' ' + (coupon.type === 'percent' ? coupon.value + '%' : '$' + coupon.value);
-  msgEl.className = 'coupon-msg coupon-success';
-
-  var btn = document.getElementById('couponBtn');
-  if (btn) { btn.textContent = '✕'; btn.onclick = removeCoupon; }
-
-  updateTotalWithCoupon();
-}
-
-function removeCoupon() {
-  appliedCoupon = null;
-  var code = document.getElementById('couponInput');
-  var msg  = document.getElementById('couponMsg');
-  var btn  = document.getElementById('couponBtn');
-  if (code) code.value = '';
-  if (msg)  { msg.textContent = ''; msg.className = 'coupon-msg'; }
-  if (btn)  { btn.textContent = T[lang].coupon_btn; btn.onclick = applyCoupon; }
-  document.getElementById('discountRow').style.display = 'none';
-  updateTotalWithCoupon();
-}
-
-function updateTotalWithCoupon() {
-  var items = window._checkoutItems || [];
-  var subtotal = items.reduce(function(s,i){ return s + (i.price||0)*i.qty; }, 0);
-  var discount = 0;
-  if (appliedCoupon) {
-    discount = appliedCoupon.type === 'percent'
-      ? subtotal * appliedCoupon.value / 100
-      : Math.min(appliedCoupon.value, subtotal);
-    discount = Math.round(discount * 100) / 100;
-    var dr = document.getElementById('discountRow');
-    var dv = document.getElementById('discountVal');
-    if (dr) dr.style.display = 'flex';
-    if (dv) dv.textContent = '-$' + discount.toFixed(2);
-  }
-  var finalTotal = Math.max(0, subtotal - discount);
-  var tv = document.getElementById('totalVal');
-  if (tv) tv.textContent = '$' + finalTotal.toFixed(2);
-  window._checkoutTotal = finalTotal;
-  window._checkoutDiscount = discount;
+function changeCartQty(id, qty) {
+  if (window.NeoStore) cart = window.NeoStore.setCartQty(id, qty);
+  else { cart = qty <= 0 ? cart.filter(i => i.id !== id) : cart.map(i => i.id === id ? {...i, qty} : i); localStorage.setItem('nph_cart', JSON.stringify(cart)); }
+  renderCart(); updateCartBadge();
 }
 function payWithPayPal() {
   const items = window._checkoutItems || [];
@@ -452,6 +367,7 @@ function orderViaTelegram() {
 }
 
 function updateCartBadge() {
+  if (window.NeoStore) window.NeoStore.updateCartBadges();
   const cnt = cart.reduce((s,i)=>s+(i.qty||1),0);
   const cc = document.getElementById('cartCount');
   if(cc){cc.textContent=cnt;cc.style.display=cnt>0?'flex':'none';}
@@ -459,7 +375,7 @@ function updateCartBadge() {
 
 async function loadProducts() {
   try {
-    let r = await fetch('./products.json').catch(()=>null);
+    let r = await fetch((window.NEO_CONFIG || {}).productsUrl || './products.json').catch(()=>null);
     if (!r||!r.ok) r = await fetch('https://raw.githubusercontent.com/casperblac991/neo-pulse-hub/main/products.json');
     products = await r.json();
   } catch(e) { products = []; }

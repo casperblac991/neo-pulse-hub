@@ -110,7 +110,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .product-card:hover .product-img img{transform:scale(1.05)}
 .product-badge{position:absolute;top:.75rem;right:.75rem;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:var(--rp)}
-.product-discount{position:absolute;top:.75rem;left:.75rem;background:rgba(239,68,68,.9);color:#fff;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:var(--rp)}
 .product-body{padding:1.25rem}
 .product-cat{font-size:.72rem;color:var(--cyan2);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}
 .product-name{font-size:1rem;font-weight:700;margin-bottom:.6rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -503,11 +502,11 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
   <ul class="nav-links">
       <li><a href="index.html" class="active" data-i18n="nav_home">الرئيسية</a></li>
       <li><a href="products.html" data-i18n="nav_products">المنتجات</a></li>
-      <li><a href="gift-finder.html">🎁 هدايا AI</a></li>
-      <li><a href="deals-of-the-hour.html">⚡ عروض الساعة</a></li>
-      <li><a href="product-battle.html">⚔️ معركة المنتجات</a></li>
-      <li><a href="explore.html">🧭 استكشف</a></li>
-      <li><a href="site-index.html">☰ الفهرس</a></li>
+      <li><a href="gift-finder.html" data-i18n="nav_gift">🎁 هدايا AI</a></li>
+      <li><a href="deals-of-the-hour.html" data-i18n="nav_deals">⚡ عروض الساعة</a></li>
+      <li><a href="product-battle.html" data-i18n="nav_battle">⚔️ معركة المنتجات</a></li>
+      <li><a href="explore.html" data-i18n="nav_explore">🧭 استكشف</a></li>
+      <li><a href="site-index.html" data-i18n="nav_index">☰ الفهرس</a></li>
       <li><a href="blog/ar/" data-i18n="nav_blog_ar">📝 المدونة</a></li>
 </ul>
 	  <div style="display:flex;align-items:center;gap:.8rem">
@@ -521,6 +520,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
             <option value="AED">د.إ AED</option>
             <option value="EUR">€ EUR</option>
         </select>
+        <a href="checkout.html" class="nav-cart" data-cart-label>🛒 السلة</a>
         <div id="auth-nav-item"></div>
 	    <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
 	  </div>
@@ -558,7 +558,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
       <div><div class="hero-stat-num" id="stat0">134</div><div class="hero-stat-label" data-i18n="stat_products">منتج ذكي</div></div>
       <div><div class="hero-stat-num" id="stat1">14</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
       <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
-      <div><div class="hero-stat-num">3-10%</div><div class="hero-stat-label" data-i18n="stat_commission">عمولة مضمونة</div></div>
+      <div><div class="hero-stat-num" id="stat3">—</div><div class="hero-stat-label" data-i18n="stat_featured">منتج مميز</div></div>
     </div>
   </div>
 </section>
@@ -571,12 +571,12 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
       <p class="section-sub" data-i18n="categories_sub">اختر من أحدث فئات التقنية الذكية</p>
     </div>
     <div class="categories-grid reveal">
-      <div class="cat-card" onclick="filterProducts('smartwatch')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count">50+</div></div>
-      <div class="cat-card" onclick="filterProducts('smart-glasses')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count">15+</div></div>
-      <div class="cat-card" onclick="filterProducts('health')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count">30+</div></div>
-      <div class="cat-card" onclick="filterProducts('smart-home')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count">80+</div></div>
-      <div class="cat-card" onclick="filterProducts('earbuds')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count">40+</div></div>
-      <div class="cat-card" onclick="filterProducts('productivity')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count">25+</div></div>
+      <div class="cat-card" onclick="filterProducts('smartwatch')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch">—</div></div>
+      <div class="cat-card" onclick="filterProducts('smart-glasses')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count" data-cat-count="smart-glasses">—</div></div>
+      <div class="cat-card" onclick="filterProducts('health')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count" data-cat-count="health">—</div></div>
+      <div class="cat-card" onclick="filterProducts('smart-home')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count" data-cat-count="smart-home">—</div></div>
+      <div class="cat-card" onclick="filterProducts('earbuds')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count" data-cat-count="earbuds">—</div></div>
+      <div class="cat-card" onclick="filterProducts('productivity')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count" data-cat-count="productivity">—</div></div>
     </div>
   </div>
 </section>
@@ -680,11 +680,11 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
 <div class="chat-widget">
 	  <div class="chat-bubble" id="chatBubble" role="dialog" aria-label="مساعد NEO PULSE" aria-modal="false">
 	    <div class="chat-header">
-	      <span class="chat-header-title">🤖 مساعد NEO PULSE</span>
+	      <span class="chat-header-title" data-i18n="chat_title">🤖 مساعد NEO PULSE</span>
 	      <button class="chat-close" type="button" onclick="toggleChat(false)" aria-label="إغلاق المساعد">✕</button>
 	    </div>
 	    <div id="chatMessages">
-	      <div class="chat-message assistant">🤖 مرحباً! كيف يمكنني مساعدتك اليوم؟</div>
+	      <div class="chat-message assistant" id="chatHello">🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.</div>
 	    </div>
 	    <div class="chat-prompts" aria-label="اقتراحات سريعة">
 	      <button class="chat-prompt" type="button" onclick="useChatPrompt('أريد سماعات للموسيقى تحت 300 دولار، ماذا تقترح؟')">سماعات تحت 300$</button>
@@ -693,7 +693,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
 	    </div>
 	    <div class="chat-input-row">
       <input type="text" id="chatInput" maxlength="500" autocomplete="off" placeholder="اسأل عن منتج أو اطلب مقارنة…" aria-label="رسالة إلى مساعد NEO PULSE">
-      <button class="send-btn" id="chatSendBtn" type="button" onclick="sendChatMessage()">إرسال</button>
+      <button class="send-btn" id="chatSendBtn" type="button" onclick="sendChatMessage()" data-i18n="chat_send">إرسال</button>
     </div>
     <div class="chat-status" id="chatStatus" role="status" aria-live="polite"></div>
   </div>
@@ -739,6 +739,8 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
             outline: none;
         }
     </style>
+    <script src="scripts/config.js"></script>
+    <script src="scripts/storefront.js"></script>
     <script src="scripts/auth-client.js"></script>
     <script src="scripts/product-visuals.js"></script>
 	<script>
@@ -769,11 +771,11 @@ let currentFilter = 'featured';
 
 const T = {
   ar: {
-    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا",
+    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا", nav_gift:"🎁 هدايا AI", nav_deals:"⚡ عروض الساعة", nav_battle:"⚔️ معركة المنتجات", nav_explore:"🧭 استكشف", nav_index:"☰ الفهرس", buy_amazon_btn:"اشترِ من أمازون", add_cart:"أضف للسلة", compare_btn:"⚖️ قارن", added_cart:"تمت الإضافة للسلة", chat_title:"🤖 مساعد NEO PULSE", chat_placeholder:"اسأل عن منتج أو اطلب مقارنة…", chat_send:"إرسال", chat_hello:"🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.",
     hero_badge:"⚡ تحديث عالمي كل 6 ساعات — متاح الآن", hero_subtitle:"مستقبل التقنية بين يديك",
     hero_desc:"متجرك المتخصص لأحدث منتجات الذكاء الاصطناعي والتقنية الذكية. اشترِ من أمازون بأفضل الأسعار.",
     shop_now:"تسوق الآن", see_featured:"المنتجات المميزة", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتج محمّل الآن", growth_source:"مصدر البيانات",
-    stat_products:"منتج ذكي", stat_customers:"فئة منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_commission:"عمولة مضمونة",
+    stat_products:"منتج ذكي", stat_customers:"فئة منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_featured:"منتج مميز",
     categories_tag:"الفئات", categories_title:"تسوق حسب الفئة", categories_sub:"اختر من أحدث فئات التقنية الذكية",
     cat_smartwatch:"ساعات ذكية", cat_glasses:"نظارات وكاميرات", cat_health:"الصحة الذكية", cat_smarthome:"المنزل الذكي", cat_earbuds:"سماعات ذكية", cat_productivity:"الإنتاجية",
     products_tag:"المنتجات", products_title:"المنتجات المميزة", products_sub:"اشترِ من أمازون بضمان وشحن سريع",
@@ -796,11 +798,11 @@ const T = {
     cnt_suffix:" منتجات"
   },
   en: {
-    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact",
+    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact", nav_gift:"🎁 AI Gifts", nav_deals:"⚡ Hourly Deals", nav_battle:"⚔️ Product Battle", nav_explore:"🧭 Explore", nav_index:"☰ Index", buy_amazon_btn:"Buy on Amazon", add_cart:"Add to cart", compare_btn:"⚖️ Compare", added_cart:"Added to cart", chat_title:"🤖 NEO PULSE Assistant", chat_placeholder:"Ask about a product or request a comparison…", chat_send:"Send", chat_hello:"🤖 Hello! Ask me about a catalog product or request a comparison.",
     hero_badge:"⚡ Global refresh every 6 hours — Live", hero_subtitle:"The Future of Tech in Your Hands",
     hero_desc:"Your specialized store for the latest AI products and smart technology. Buy from Amazon at the best prices.",
     shop_now:"Shop Now", see_featured:"Featured Products", growth_title:"Global growth engine is live", growth_products:"products loaded now", growth_source:"data source",
-    stat_products:"Smart Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_commission:"Guaranteed Commission",
+    stat_products:"Smart Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_featured:"Featured Products",
     categories_tag:"Categories", categories_title:"Shop by Category", categories_sub:"Choose from the latest smart tech categories",
     cat_smartwatch:"Smart Watches", cat_glasses:"Glasses & Cameras", cat_health:"Smart Health", cat_smarthome:"Smart Home", cat_earbuds:"Smart Earbuds", cat_productivity:"Productivity",
     products_tag:"Products", products_title:"Featured Products", products_sub:"Buy from Amazon with warranty and fast shipping",
@@ -825,7 +827,8 @@ const T = {
 };
 
 // مساعد الصفحة الرئيسية: لا تُمرَّر مفاتيح API إلى المتصفح؛ يستدعي API المنشور على Render فقط.
-const CHAT_API_URL = window.NEO_PULSE_CHAT_API_URL || 'https://neo-pulse-hub.onrender.com/api/chat';
+const NEO_CFG = window.NEO_CONFIG || {};
+const CHAT_API_URL = NEO_CFG.chatApiUrl || ''; // فارغ = مساعد كتالوج محلي
 
 	function toggleChat(forceState) {
 	  const bubble = document.getElementById('chatBubble');
@@ -863,34 +866,38 @@ async function sendChatMessage() {
   const button = document.getElementById('chatSendBtn');
   const message = input.value.trim();
   if (!message) return;
-  if (message.length > 500) { setChatStatus('الرسالة طويلة جداً. استخدم 500 حرف أو أقل.', 'error'); return; }
-
+  if (message.length > 500) { setChatStatus(lang === 'en' ? 'Message too long (500 chars max).' : 'الرسالة طويلة جداً. استخدم 500 حرف أو أقل.', 'error'); return; }
   appendChatMessage('👤', message, true);
   input.value = '';
   input.disabled = true;
   button.disabled = true;
-	  setChatStatus('جارٍ الاتصال بالمساعد…');
-	  const progressTimer = window.setTimeout(() => setChatStatus('نراجع الكتالوج ونجهز اقتراحات مناسبة…'), 2000);
-
-  const controller = new AbortController();
-  const timeoutId = window.setTimeout(() => controller.abort(), 12000);
+  setChatStatus(lang === 'en' ? 'Checking the catalog…' : 'نراجع الكتالوج…');
   try {
-    const response = await fetch(CHAT_API_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ message }),
-      signal: controller.signal,
-    });
-    const payload = await response.json().catch(() => null);
-    if (!response.ok || !payload?.success || typeof payload.answer !== 'string') throw new Error('assistant unavailable');
-    appendChatMessage('🤖', payload.answer);
-    setChatStatus('ردّ المساعد الآن.', 'ok');
-  } catch (error) {
-    appendChatMessage('🤖', 'المساعد غير متاح مؤقتاً. يمكنك تصفح المنتجات أو إعادة المحاولة بعد قليل.');
-    setChatStatus('تعذر الاتصال بخدمة المساعد. لم تُرسل بياناتك إلى أي وجهة بديلة.', 'error');
+    // Optional remote assistant only when explicitly configured in config.js;
+    // any failure falls back to the client-side catalog assistant.
+    if (CHAT_API_URL) {
+      try {
+        const controller = new AbortController();
+        const timeoutId = window.setTimeout(() => controller.abort(), 8000);
+        const response = await fetch(CHAT_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ message }),
+          signal: controller.signal,
+        });
+        window.clearTimeout(timeoutId);
+        const payload = await response.json().catch(() => null);
+        if (response.ok && payload && typeof (payload.answer || payload.reply) === 'string') {
+          appendChatMessage('🤖', payload.answer || payload.reply);
+          setChatStatus(lang === 'en' ? 'Assistant replied.' : 'ردّ المساعد الآن.', 'ok');
+          return;
+        }
+      } catch (_) { /* fall through to local assistant */ }
+    }
+    const products = PRODUCTS.length ? PRODUCTS : await window.NeoStore.ensureCatalog();
+    appendChatMessage('🤖', window.NeoStore.answerCatalogQuery(message, products, lang));
+    setChatStatus(lang === 'en' ? 'Answered from the live catalog.' : 'تم الرد من الكتالوج الحالي.', 'ok');
   } finally {
-	    window.clearTimeout(timeoutId);
-	    window.clearTimeout(progressTimer);
     input.disabled = false;
     button.disabled = false;
     input.focus();
@@ -910,7 +917,14 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
 	  updateTranslations();
 	  document.getElementById('langAr').classList.toggle('active', lang === 'ar');
 	  document.getElementById('langEn').classList.toggle('active', lang === 'en');
-      loadProducts(); // Refresh prices
+      const chatInput = document.getElementById('chatInput');
+      if (chatInput) chatInput.placeholder = T[lang].chat_placeholder;
+      const chatHello = document.getElementById('chatHello');
+      if (chatHello) chatHello.textContent = T[lang].chat_hello;
+      window.NeoStore?.updateCartBadges();
+      window.NeoStore?.renderCompareBar();
+      window.AuthClient?.updateUI();
+      if (PRODUCTS.length) displayProducts(); else loadProducts();
 	}
 
     function changeCurrency(newCurrency) {
@@ -998,7 +1012,7 @@ async function loadProducts() {
     let products = [];
     
     try {
-      const response = await fetch(`./products.json?v=${APP_VERSION}`, { cache: 'no-store' });
+      const response = await fetch(`${NEO_CFG.productsUrl || './products.json'}?v=${APP_VERSION}`, { cache: 'no-store' });
       if (response.ok) {
         products = await response.json();
         console.log('✅ Loaded', products.length, 'products from products.json');
@@ -1022,6 +1036,13 @@ async function loadProducts() {
     
     // Update PRODUCTS and display
     PRODUCTS = products;
+    window.NeoStore?.setCatalog(products);
+    document.querySelectorAll('[data-cat-count]').forEach(el => {
+      const n = products.filter(p => p.category === el.getAttribute('data-cat-count')).length;
+      el.textContent = n + (lang === 'en' ? ' products' : ' منتج');
+    });
+    const stat3 = document.getElementById('stat3');
+    if (stat3) stat3.textContent = products.filter(p => p.featured).length.toLocaleString();
     const stat0 = document.getElementById('stat0'); if (stat0 && products.length) stat0.textContent = products.length.toLocaleString();
     const stat1 = document.getElementById('stat1'); if (stat1 && products.length) stat1.textContent = new Set(products.map(p => p.category).filter(Boolean)).size.toLocaleString();
     const productCount = document.getElementById('liveProductCount');
@@ -1049,46 +1070,55 @@ async function loadProducts() {
 
 function displayProducts() {
   const grid = document.getElementById('productsGrid');
-  let filtered = PRODUCTS;
-  
+  let filtered;
   if (currentFilter !== 'featured') {
     filtered = PRODUCTS.filter(p => p.category === currentFilter).slice(0, 12);
   } else {
-    filtered = PRODUCTS.slice(0, 12);
+    // Featured first (real `featured` flag), then rating — never just file order.
+    const featured = PRODUCTS.filter(p => p.featured);
+    const rest = PRODUCTS.filter(p => !p.featured)
+      .slice().sort((a, b) => (b.rating || 0) - (a.rating || 0));
+    filtered = featured.concat(rest).slice(0, NEO_CFG.featuredLimit || 12);
   }
-  
-      grid.innerHTML = filtered.map(product => {
-        const visual = window.NeoPulseVisuals?.get(product, lang) || { src: 'images/product-fallback.svg', alt: product.name?.ar || product.name || '' };
-        return `
+  const esc = window.NeoStore ? window.NeoStore.esc : (v => String(v ?? ''));
+  grid.innerHTML = filtered.map(product => {
+    const visual = window.NeoPulseVisuals?.get(product, lang) || { src: 'images/product-fallback.svg', alt: '' };
+    const pname = (lang === 'en' ? (product.name?.en || product.name?.ar) : (product.name?.ar || product.name?.en)) || product.name || '';
+    const pcat = lang === 'en' ? (product.category_en || product.category || '') : (product.category_ar || product.category || '');
+    const amazon = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : '';
+    return `
     <div class="product-card">
       <div class="product-img">
-        <img src="${visual.src}" alt="${visual.alt}">
-        <div class="product-badge">⭐ ${product.rating || 4.5}/5</div>
-        ${product.discount ? `<div class="product-discount">-${product.discount}%</div>` : ''}
+        <img src="${esc(visual.src)}" alt="${esc(visual.alt || pname)}" loading="lazy">
+        ${product.rating ? `<div class="product-badge">⭐ ${esc(product.rating)}/5</div>` : ''}
       </div>
       <div class="product-body">
-        <div class="product-cat">${product.category_ar || product.category}</div>
-        <h3 class="product-name">${product.name?.ar || product.name}</h3>
+        <div class="product-cat">${esc(pcat)}</div>
+        <h3 class="product-name">${esc(pname)}</h3>
         <div class="product-rating">
           <span class="stars">★★★★☆</span>
-          <span class="rating-num">(${product.reviews || 0})</span>
+          <span class="rating-num">${product.reviews ? '(' + Number(product.reviews).toLocaleString() + ')' : ''}</span>
         </div>
-	        <div class="product-price-row">
-	          <span class="product-price">${getFormattedPrice(product)}</span>
-	          ${product.original_price ? `<span class="product-original">${getFormattedPrice(product, true)}</span>` : ''}
-	        </div>
+        <div class="product-price-row">
+          <span class="product-price">${esc(getFormattedPrice(product))}</span>
+        </div>
         <div class="buy-btns">
-          <a href="${product.affiliate_amazon || '#'}" target="_blank" class="buy-btn buy-amazon" onclick="trackAffiliateClick('${product.asin || 'unknown'}', 'amazon')">
-            <span class="btn-icon">🛒</span>
-            <span>اشترِ من أمازون</span>
-          </a>
-          ${product.affiliate_ali ? `<a href="${product.affiliate_ali}" target="_blank" class="buy-btn buy-ali" onclick="trackAffiliateClick('${product.asin || 'unknown'}', 'aliexpress')">🔥 مقارنة</a>` : ''}
+          ${amazon ? `<a href="${esc(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" onclick="trackAffiliateClick('${esc(product.asin || product.id)}', 'amazon')"><span class="btn-icon">🛒</span><span>${esc(T[lang].buy_amazon_btn)}</span></a>` : ''}
+          <button type="button" class="buy-btn buy-ali" data-compare-id="${esc(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${esc(product.id)}')">${esc(T[lang].compare_btn)}</button>
+          <button type="button" class="buy-btn" style="background:linear-gradient(135deg,#0ea5e9,#2563eb)" onclick="addProductToCart('${esc(product.id)}')">${esc(T[lang].add_cart)}</button>
         </div>
-        <div class="amazon-rating">⭐ ${product.rating || 4.5} | ${product.reviews ? product.reviews.toLocaleString() + ' تقييم' : ''}</div>
+        <div class="amazon-rating"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" style="color:var(--cyan2)">${lang === 'en' ? 'Details' : 'التفاصيل'}</a></div>
       </div>
-    </div>
-  `;
-      }).join('');
+    </div>`;
+  }).join('');
+  window.NeoStore?.renderCompareBar();
+}
+
+function addProductToCart(id) {
+  const product = PRODUCTS.find(p => p.id === id);
+  if (!product || !window.NeoStore) return;
+  window.NeoStore.addToCart(product, 1);
+  showToast(T[lang].added_cart, '🛒');
 }
 
 // Intersection Observer for animations
@@ -1103,12 +1133,12 @@ const observer = new IntersectionObserver(entries => {
 
 	  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 	
-    function getFormattedPrice(product, isOriginal = false) {
+    function getFormattedPrice(product) {
         const currency = localStorage.getItem('nph_currency') || 'USD';
         const symbols = { 'USD': '$', 'SAR': 'ر.س', 'AED': 'د.إ', 'EUR': '€' };
         const rates = { 'SAR': 3.75, 'AED': 3.67, 'EUR': 0.92, 'USD': 1 };
         
-        let val = isOriginal ? product.original_price : product.price;
+        let val = product.price;
         if (!val) return '';
 
         if (product.global_prices && product.global_prices[currency]) {
@@ -1126,8 +1156,7 @@ const observer = new IntersectionObserver(entries => {
       const select = document.querySelector('.currency-select');
       if (select) select.value = savedCurrency;
       
-	  updateTranslations();
-	  loadProducts();
+	  changeLang(lang);
 	});
 </script>
 
