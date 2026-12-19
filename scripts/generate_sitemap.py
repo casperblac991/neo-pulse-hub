@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_PATH = ROOT / "sitemap.xml"
 BASE_URL = "https://neo-pulse-hub.it.com"
 
-EXCLUDE = {"404.html", "thank-you.html", "test.html", "blog_template.html", "checkout.html", "clicks-analytics.html", "email-collector.html"}
+EXCLUDE = {"404.html", "thank-you.html", "test.html", "blog_template.html", "checkout.html", "clicks-analytics.html", "email-collector.html", "affiliate-products.html", "products_rebuilt.html", "store.html", "thanks.html", "track.html"}
 CHANGEFREQ = {"index.html": "daily", "deals-of-the-hour.html": "hourly", "black-friday.html": "daily"}
 PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog/ar/index.html": "0.8"}
 
