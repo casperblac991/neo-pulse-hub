@@ -35,7 +35,9 @@
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_9_(cropped).jpg",
     "image_license": "Wikimedia Commons (see file page)",
-    "image_credit": "F ASTILY"
+    "image_credit": "F ASTILY",
+    "category_ar": "ساعات ذكية",
+    "category_en": "Smart Watches"
   },
   {
     "id": "AI-1777896006-328",
@@ -46,7 +48,7 @@
     "price": 279.99,
     "rating": 4.5,
     "category": "smartwatch",
-    "image": "images/products/5AjtpPKrp8e3.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SAMSUNG%20Galaxy%20Watch%205%20%28cropped%29.jpg?width=800",
     "affiliate_amazon": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
     "asin": "B0B5W8V2L3",
     "gallery": [
@@ -72,7 +74,13 @@
     "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25205",
-    "featured": false
+    "featured": true,
+    "category_ar": "ساعات ذكية",
+    "category_en": "Smart Watches",
+    "image_exact": true,
+    "image_source": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Watch_5",
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "Wikimedia Commons"
   },
   {
     "id": "AI-1777896009-367",
@@ -109,7 +117,9 @@
     "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro",
-    "featured": false
+    "featured": false,
+    "category_ar": "سماعات لاسلكية",
+    "category_en": "Wireless Earbuds"
   },
   {
     "id": "AI-1777896009-508",
@@ -146,7 +156,9 @@
     "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM4",
-    "featured": false
+    "featured": false,
+    "category_ar": "سماعات لاسلكية",
+    "category_en": "Wireless Earbuds"
   },
   {
     "id": "NPH-EXP-0005",
@@ -3509,7 +3521,7 @@
       "en": "MacBook Air M3"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 1099.0,
     "original_price": 1199,
@@ -3576,7 +3588,7 @@
       "en": "Dell XPS 13 Plus 9320"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 1299.0,
     "original_price": 1499,
@@ -3644,7 +3656,7 @@
       "en": "HP Spectre x360"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 1199.0,
     "original_price": 1399,
@@ -3711,7 +3723,7 @@
       "en": "Lenovo ThinkPad X1 Carbon"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 1499.0,
     "original_price": 1699,
@@ -3778,7 +3790,7 @@
       "en": "ASUS ZenBook 14"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 899.0,
     "original_price": 999,
@@ -3845,7 +3857,7 @@
       "en": "Apple iPad Pro 11 inch"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 799.0,
     "original_price": 899,
@@ -3912,7 +3924,7 @@
       "en": "Apple iPad Air 10.9 inch"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 599.0,
     "original_price": 699,
@@ -3979,7 +3991,7 @@
       "en": "Samsung Galaxy Tab S9"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 799.0,
     "original_price": 899,
@@ -4047,7 +4059,7 @@
       "en": "Apple Pencil Pro"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 129.0,
     "original_price": 149,
@@ -4114,7 +4126,7 @@
       "en": "Logitech MX Master 3S"
     },
     "category": "productivity",
-    "category_ar": "إنتاجية",
+    "category_ar": "الإنتاجية",
     "category_en": "Productivity",
     "price": 99.0,
     "original_price": 119,
@@ -4581,8 +4593,8 @@
   {
     "id": "NPH-EXP-0071",
     "name": {
-      "ar": "شاشة ألعاب Samsung Odyssey G7 G75F",
-      "en": "Samsung Odyssey G7 G75F Gaming Monitor"
+      "ar": "شاشة ألعاب Samsung Odyssey G7",
+      "en": "Samsung Odyssey G7 Gaming Monitor"
     },
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
@@ -4641,10 +4653,12 @@
       "bulk_price": 559.2
     },
     "updated_at": "",
-    "image_exact": true,
+    "image_exact": false,
     "image_source": "https://news.samsung.com/global/samsung-electronics-debuts-odyssey-g7-monitors-showcasing-top-games-on-its-displays-at-gamescom-2025",
     "image_license": "Manufacturer press image (Samsung Newsroom)",
-    "image_credit": "Samsung Electronics"
+    "image_credit": "Samsung Electronics",
+    "image_badge_ar": "صورة سلسلة Odyssey G7",
+    "image_badge_en": "Odyssey G7 series photo"
   },
   {
     "id": "NPH-EXP-0072",
@@ -5333,7 +5347,7 @@
     "rating": 4.7,
     "reviews": 23575,
     "stock": 74,
-    "image": "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1",
+    "image": "https://resource.logitech.com/w_1440,h_660,ar_24:11,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/2026/brio-webcam-highlight-1.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "New"
