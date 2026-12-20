@@ -16,7 +16,8 @@ What this script does:
   2. Scans every .html file for <script type="application/ld+json"> blocks.
   3. For each Product node, merges catalog data by matching product name:
        - image, url (product page)
-       - offers.url (affiliate link), availability, price, priceCurrency
+       - offers.url (affiliate link) only; static price/availability are
+         REMOVED (not live data — the seller page is the source of truth)
        - aggregateRating is REMOVED (catalog ratings are unverified)
   4. Rewrites the JSON blocks with ensure_ascii=False (Arabic-safe).
   5. Also unifies the host across all text files to the NON-WWW live host
@@ -127,15 +128,13 @@ def enrich_product(node: dict, product: dict | None, changed: list) -> dict:
             if amazon and not offers.get("url"):
                 offers["url"] = amazon
                 changed.append("offers.url")
-            price = product.get("price")
-            if price and not offers.get("price"):
-                offers["price"] = str(price)
-                changed.append("offers.price")
-    # fields independent of catalog
+    # Static price/stock in JSON-LD goes stale and misleads searchers;
+    # strip it wherever it appears. Price/availability live at the seller.
     offers = node.get("offers")
-    if isinstance(offers, dict) and not offers.get("availability"):
-        offers["availability"] = "https://schema.org/InStock"
-        changed.append("availability")
+    if isinstance(offers, dict):
+        for field in ("price", "priceCurrency", "priceValidUntil", "availability"):
+            if offers.pop(field, None) is not None:
+                changed.append(f"offers.{field}-removed")
     if not node.get("url"):
         node["url"] = f"https://{LIVE_HOST}/products.html"
         changed.append("url")
