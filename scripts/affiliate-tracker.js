@@ -44,7 +44,13 @@
     var today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
     var page = location.pathname.split('/').pop() || 'index';
 
-    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, page_path: location.pathname, link_url: href.split('?')[0] }); }
+    // Repair untagged Amazon links (e.g. dynamically rendered ones) so
+    // the click still carries the Associates tag.
+    if (network === 'amazon' && href.indexOf('tag=') === -1) {
+      a.href = href + (href.indexOf('?') === -1 ? '?' : '&') + 'tag=neopulsehub09-20';
+      href = a.href;
+    }
+    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
     log.clicks.push({
       network: network,
       page: page,
