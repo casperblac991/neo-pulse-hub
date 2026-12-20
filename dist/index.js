@@ -1237,7 +1237,7 @@ function serveStatic(app) {
       `Could not find the build directory: ${distPath}, make sure to build the client first`
     );
   }
-  const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
+  const OG_IMAGE = "https://neo-pulse-hub.it.com/images/NPH-001.jpg";
   app.use(async (req, res, next) => {
     if (req.method !== "GET" || !(req.path.endsWith(".html") || req.path === "/")) return next();
     try {
