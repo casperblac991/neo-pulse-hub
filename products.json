@@ -3211,10 +3211,7 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -6643,10 +6640,10 @@
     "added_at": "2026-07-03T09:18:55.239962",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee%20grinder%20BW%202025-08-17%2014-47-13.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -7787,10 +7784,10 @@
     "added_at": "2026-07-03T09:18:55.240183",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/OSMAnd%20map%20on%20the%20screen%20of%20the%20infotainment%20system%20of%20an%20Opel%20car-110954367.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -8884,73 +8881,5 @@
       "bulk_price": 119.2
     },
     "updated_at": ""
-  },
-  {
-    "id": "NPH-EXP-0132",
-    "name": {
-      "ar": "حاسوب Raspberry Pi 5 أحادي اللوحة",
-      "en": "Raspberry Pi 5"
-    },
-    "category": "productivity",
-    "category_ar": "إنتاجية",
-    "category_en": "Productivity",
-    "price": 299.0,
-    "original_price": 399,
-    "discount": 25,
-    "rating": 4.4,
-    "reviews": 34910,
-    "stock": 58,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800",
-    "badge": {
-      "ar": "جديد",
-      "en": "Sale"
-    },
-    "featured": true,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Raspberry+Pi+5&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJoying%2520Android%2520Car%2520Radio",
-    "description": {
-      "ar": "كمبيوتر Raspberry Pi 5 أحادي اللوحة للمشاريع والتعلم. تحقق من السعر والتوفر عند البائع.",
-      "en": "Raspberry Pi 5 single-board computer for projects and learning. Check price and availability at the retailer."
-    },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
-    "added_at": "2026-07-03T09:18:55.240183",
-    "added_by": "expansion_v1",
-    "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800"
-    ],
-    "specifications": {
-      "ar": {},
-      "en": {}
-    },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 239.2
-    },
-    "updated_at": "",
-    "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg",
-    "image_license": "CC BY 4.0",
-    "image_credit": "SimonWaldherr"
   }
 ]
