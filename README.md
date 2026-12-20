@@ -10,7 +10,7 @@ The repository has two delivery layers with clear responsibilities:
 
 - **Public storefront:** static HTML pages served by GitHub Pages at [neo-pulse-hub.it.com](https://neo-pulse-hub.it.com). It loads the canonical `products.json` catalog directly and remains available without login.
 - **Dynamic application:** React 19 + Express/tRPC under `client/` and `server/`. It provides the operations dashboard, protected Copilot, automation views, and typed server procedures.
-- **AI services:** `backend/ai_engine.py` supports Gemini, Groq, and OpenAI with local fallbacks. `backend/ai_orchestrator.py` is the Python facade, while `server/ai-orchestrator.ts` is the Node/React Copilot facade.
+- **AI services:** `backend/ai_engine.py` tries Groq (gpt-oss) first, then NVIDIA, Gemini, OpenRouter, and OpenAI, with local fallbacks. `backend/ai_orchestrator.py` is the Python facade, while `server/ai-orchestrator.ts` is the Node/React Copilot facade.
 - **Catalog:** `products.json` is the public canonical catalog. `scripts/normalize_catalog.py` validates and normalizes it without creating fictional prices, ratings, or product claims.
 
 ## Global experience
