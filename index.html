@@ -692,7 +692,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
 	      <button class="chat-prompt" type="button" onclick="useChatPrompt('أريد هدية تقنية لصديق')">هدية تقنية لصديق</button>
 	    </div>
 	    <div class="chat-input-row">
-      <input type="text" id="chatInput" maxlength="500" autocomplete="off" placeholder="اسأل عن منتج أو اطلب مقارنة…" aria-label="رسالة إلى مساعد NEO PULSE">
+      <input type="text" id="chatInput" maxlength="1400" autocomplete="off" placeholder="اسأل عن منتج أو اطلب مقارنة…" aria-label="رسالة إلى مساعد NEO PULSE">
       <button class="send-btn" id="chatSendBtn" type="button" onclick="sendChatMessage()" data-i18n="chat_send">إرسال</button>
     </div>
     <div class="chat-status" id="chatStatus" role="status" aria-live="polite"></div>
@@ -828,7 +828,8 @@ const T = {
 
 // مساعد الصفحة الرئيسية: لا تُمرَّر مفاتيح API إلى المتصفح؛ يستدعي API المنشور على Render فقط.
 const NEO_CFG = window.NEO_CONFIG || {};
-const CHAT_API_URL = NEO_CFG.chatApiUrl || ''; // فارغ = مساعد كتالوج محلي
+const CHAT_API_URL = NEO_CFG.chatApiUrl || '/api/chat'; // مساعد ذكي حقيقي، والكتالوج المحلي احتياط عند الفشل
+let chatHistory = [];
 
 	function toggleChat(forceState) {
 	  const bubble = document.getElementById('chatBubble');
@@ -866,7 +867,7 @@ async function sendChatMessage() {
   const button = document.getElementById('chatSendBtn');
   const message = input.value.trim();
   if (!message) return;
-  if (message.length > 500) { setChatStatus(lang === 'en' ? 'Message too long (500 chars max).' : 'الرسالة طويلة جداً. استخدم 500 حرف أو أقل.', 'error'); return; }
+  if (message.length > 1400) { setChatStatus(lang === 'en' ? 'Message too long (1400 chars max).' : 'الرسالة طويلة جداً. استخدم 1400 حرف أو أقل.', 'error'); return; }
   appendChatMessage('👤', message, true);
   input.value = '';
   input.disabled = true;
@@ -878,16 +879,17 @@ async function sendChatMessage() {
     if (CHAT_API_URL) {
       try {
         const controller = new AbortController();
-        const timeoutId = window.setTimeout(() => controller.abort(), 8000);
+        const timeoutId = window.setTimeout(() => controller.abort(), 35000);
         const response = await fetch(CHAT_API_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ message }),
+          body: JSON.stringify({ message, language: lang, history: chatHistory.slice(-6) }),
           signal: controller.signal,
         });
         window.clearTimeout(timeoutId);
         const payload = await response.json().catch(() => null);
         if (response.ok && payload && typeof (payload.answer || payload.reply) === 'string') {
+          chatHistory.push({ role: 'user', content: message }, { role: 'assistant', content: payload.answer || payload.reply });
           appendChatMessage('🤖', payload.answer || payload.reply);
           setChatStatus(lang === 'en' ? 'Assistant replied.' : 'ردّ المساعد الآن.', 'ok');
           return;

@@ -253,17 +253,33 @@ async function startServer() {
   });
   app.post("/api/chat", async (req, res) => {
     const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
-    if (!message || message.length > 500) {
-      res.status(400).json({ success: false, error: "message must be between 1 and 500 characters" });
+    if (!message || message.length > 1400) {
+      res.status(400).json({ success: false, error: "message must be between 1 and 1400 characters" });
       return;
     }
+    const language = ["ar", "en", "es", "fr"].includes(req.body?.language)
+      ? req.body.language
+      : (/[\u0600-\u06FF]/.test(message) ? "ar" : "en");
+    const history = Array.isArray(req.body?.history)
+      ? req.body.history.slice(-6)
+          .map((e: any) => ({ role: e?.role === "assistant" ? "assistant" : "user", content: String(e?.content || "").slice(0, 1000) }))
+          .filter((e: any) => e.content)
+      : [];
     try {
-      const [products, blogs] = await Promise.all([getAllProducts(), getAllBlogPosts()]);
-      const answer = await runCopilot([{ role: "user", content: message }], products, blogs);
-      res.status(200).json({ success: true, answer });
+      const upstream = await fetch("https://mindweave.store/api/assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Origin: "https://neo-pulse-hub.it.com" },
+        signal: AbortSignal.timeout(30000),
+        body: JSON.stringify({ site: "neo", language, message, history }),
+      });
+      const data: any = await upstream.json().catch(() => ({}));
+      if (!upstream.ok || !data.answer) throw new Error("assistant upstream failed");
+      res.status(200).json({ success: true, answer: data.answer });
     } catch (error) {
-      console.error("[legacy-chat]", error);
-      res.status(200).json({ success: true, answer: "المساعد غير متاح مؤقتًا. يمكنك تصفح المنتجات والأدلة المتاحة." });
+      console.error("[chat]", error);
+      res.status(200).json({ success: true, answer: language === "ar"
+        ? "أقدر أساعدك تختار منتجاً تقنياً: قل لي نوع المنتج وميزانيتك واستعمالك، وسأرشح لك الفئة المناسبة. الشراء والسعر النهائي والشحن والإرجاع عند أمازون أو AliExpress. الأدلة في /blog.html وحاسبة الخصم في /price-drop-checker.html. شنو المنتج اللي كتقلب عليه؟"
+        : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?" });
     }
   });
   app.post("/api/subscribe", (req, res) => {
