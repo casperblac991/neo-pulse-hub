@@ -1,20 +1,100 @@
-# Product image attribution
+# Exact featured product image sources — NEO 2026-12-21
 
-Featured product photos are real photographs sourced from Wikimedia Commons, cropped/resized to 800x450 for the cards. Exact = photo of the named product; Similar = real photo of the same product type/line, labelled as such on the card.
+All 16 featured cards use a photo of the exact named product/variant. No similar-model images.
+Manufacturer images are used for nominative product identification on an affiliate guide; credit and source are recorded below. Wikimedia images retain their stated licences.
 
-- NPH-EXP-0012.jpg — exact — File:Mobvoi Ticwatch Pro 5, Sandstone.png by SeriouslyBored, CC0, https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png
-- NPH-EXP-0050.jpg — exact — File:Theragun (51818229810).jpg by ajay_suresh, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Theragun_(51818229810).jpg
-- NPH-EXP-0052.jpg — similar — File:ResMed CPAP machine and mask.jpg by Infrogmation, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ResMed_CPAP_machine_and_mask.jpg
-- NPH-EXP-0056.jpg — similar — File:DELL XPS 13 and 15 (37080596413).jpg by Tinh tế Photo, CC0, https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg
-- NPH-EXP-0062.jpg — similar — File:Samsung Galaxy Tab S8 Ultra.jpg by Dylan240, CC0, https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg
-- NPH-EXP-0069.jpg — exact — File:Minetest on Steam Deck device - FOSDEM 2024.jpg by Zughy, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Minetest_on_Steam_Deck_device_-_FOSDEM_2024.jpg
-- NPH-EXP-0071.jpg — similar — File:Dual monitor setup in a gaming room with keyboard and mouse in focus.jpg by Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg
-- NPH-EXP-0076.jpg — exact — File:Canon EOS R6 Mark II - by Henry Söderlund (52546794891).jpg by Henry Söderlund from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_-_by_Henry_S%C3%B6derlund_(52546794891).jpg
-- NPH-EXP-0077.jpg — exact — File:Fujifilm-X-T5.jpg by Aps1729, CC0, https://commons.wikimedia.org/wiki/File:Fujifilm-X-T5.jpg
-- NPH-EXP-0082.jpg — similar — File:Logitech Brio 301 webcam HS3.jpg by Hayden Schiff, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Logitech_Brio_301_webcam_HS3.jpg
-- NPH-EXP-0085.jpg — exact — File:Ray-Ban Meta Gen 1 smart glasses with charging case.jpg by CCadio, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg
-- NPH-EXP-0086.jpg — similar — File:Laptop backpacks from Mr. DIY at Ayala Center Cebu (2025-02-24).jpg by Wide Awake!, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Laptop_backpacks_from_Mr._DIY_at_Ayala_Center_Cebu_(2025-02-24).jpg
-- NPH-EXP-0101.jpg — similar — File:Coffee grinder BW 2025-08-17 14-47-13.jpg by Berthold Werner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Coffee_grinder_BW_2025-08-17_14-47-13.jpg
-- NPH-EXP-0111.jpg — similar — File:Yoga mat.jpg by Gausanchennai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yoga_mat.jpg
-- NPH-EXP-0118.jpg — similar — File:OSMAnd map on the screen of the infotainment system of an Opel car-110954367.jpg by Raimond Spekking, Public domain, https://commons.wikimedia.org/wiki/File:OSMAnd_map_on_the_screen_of_the_infotainment_system_of_an_Opel_car-110954367.jpg
-- NPH-EXP-0131.jpg — exact — File:Vtech kidizoom duo digital camera 4x zoom (54554070068).jpg by Joost J. Bakker IJmuiden, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554070068).jpg
+## TicWatch Pro 5 (NPH-EXP-0012)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png
+- Licence/basis: Wikimedia Commons (see file page)
+- Credit: Wikimedia Commons
+
+## Apple AirPods Pro 2 (NPH-EXP-0015)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg
+- Licence/basis: Wikimedia Commons (see file page)
+- Credit: Hajoon0102
+
+## ResMed AirMini CPAP (NPH-EXP-0052)
+- Image: https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg
+- Source: https://www.resmed.com/en-us/health-professionals/products/cpap/machines/airmini/
+- Licence/basis: Manufacturer official product image (ResMed)
+- Credit: ResMed
+
+## Dell XPS 13 Plus 9320 (NPH-EXP-0056)
+- Image: https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816
+- Source: https://www.dell.com/csbapi/contentwebparts/nz/en/bsd/nzbsd1/xps-13-9320-laptop
+- Licence/basis: Manufacturer official product image (Dell)
+- Credit: Dell
+
+## Samsung Galaxy Tab S9 (NPH-EXP-0062)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg
+- Licence/basis: CC BY-SA 3.0
+- Credit: Striker9498
+
+## Nintendo Switch OLED (NPH-EXP-0067)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED.jpg
+- Licence/basis: Wikimedia Commons (see file page)
+- Credit: KK IN HK
+
+## Steam Deck OLED (NPH-EXP-0069)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg
+- Licence/basis: CC BY-SA 4.0
+- Credit: SparklesTrainNerd
+
+## Samsung Odyssey G7 G75F Gaming Monitor (NPH-EXP-0071)
+- Image: https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg
+- Source: https://news.samsung.com/global/samsung-electronics-debuts-odyssey-g7-monitors-showcasing-top-games-on-its-displays-at-gamescom-2025
+- Licence/basis: Manufacturer press image (Samsung Newsroom)
+- Credit: Samsung Electronics
+
+## Canon EOS R6 Mark II (NPH-EXP-0076)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023c.jpg
+- Licence/basis: CC BY-SA 4.0
+- Credit: Wikimedia Commons contributor
+
+## Fujifilm X-T5 (NPH-EXP-0077)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg
+- Licence/basis: CC BY-SA 4.0
+- Credit: Wikimedia Commons contributor
+
+## Logitech Brio 4K Webcam (NPH-EXP-0082)
+- Image: https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1
+- Source: https://www.logitech.com/en-ph/products/webcams/brio-4k-hdr-webcam.html
+- Licence/basis: Manufacturer official product image (Logitech)
+- Credit: Logitech
+
+## Ray-Ban Meta Gen 1 Smart Glasses (NPH-EXP-0085)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg
+- Licence/basis: CC BY 4.0
+- Credit: CCadio
+
+## Targus Newport Convertible 2-in-1 TSB965 (NPH-EXP-0086)
+- Image: https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710
+- Source: https://www.targus.com/ap/targus-newport-convertible-2-in-1-messenger-backpack-black
+- Licence/basis: Manufacturer official product image (Targus)
+- Credit: Targus
+
+## Gaiam Premium Celestial Blue Yoga Mat 6mm (NPH-EXP-0111)
+- Image: https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200
+- Source: https://www.gaiam.com/products/premium-celestial-blue-yoga-mat-6mm
+- Licence/basis: Manufacturer official product image (Gaiam)
+- Credit: Gaiam
+
+## VTech KidiZoom Duo Camera (NPH-EXP-0131)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554016079).jpg
+- Licence/basis: CC BY (see file page)
+- Credit: Wikimedia Commons contributor
+
+## Raspberry Pi 5 (NPH-EXP-0132)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg
+- Licence/basis: CC BY 4.0
+- Credit: SimonWaldherr
