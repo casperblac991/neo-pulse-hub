@@ -61,7 +61,7 @@ export function serveStatic(app: Express) {
   // Inject og:image/twitter:image into static HTML pages that lack them
   // (111 of 127 guide/article pages had none, so social shares showed no
   // image). Server-side so crawlers see it; future articles are covered too.
-  const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
+  const OG_IMAGE = "https://neo-pulse-hub.it.com/images/NPH-001.jpg";
   app.use(async (req, res, next) => {
     if (req.method !== "GET" || !(req.path.endsWith(".html") || req.path === "/")) return next();
     try {
