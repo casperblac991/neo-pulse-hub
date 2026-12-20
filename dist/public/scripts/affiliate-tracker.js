@@ -69,6 +69,20 @@
     writeLog(log);
   }, true); // capture phase so it fires before any navigation
 
+
+  // Conversion events beyond affiliate: Gumroad purchase + PayPal/checkout.
+  document.addEventListener('click', function (ev) {
+    if (typeof window.gtag !== 'function') return;
+    var el = ev.target && ev.target.closest ? ev.target.closest('a[href],button') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var evName = null;
+    if (/gumroad\.com\//i.test(href)) evName = 'purchase_click';
+    else if (/paypal\.com/i.test(href) || el.id === 'paypalBtn' || /checkout\.html/i.test(href)) evName = 'checkout_click';
+    else if (/free-sample/i.test(href)) evName = 'free_sample_click';
+    if (evName) window.gtag('event', evName, { page_path: location.pathname, link_url: href.split('?')[0].slice(0, 120), transport_type: 'beacon' });
+  }, true);
+
   // Expose a tiny admin helper: window.NPH_AFFILIATE_STATS()
   window.NPH_AFFILIATE_STATS = function () {
     var log = readLog();
