@@ -64,6 +64,15 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "🚀 Build & Deploy - $(date +'%Y-%m-%d %H:%M') [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git pull --rebase -X theirs origin main
+            for attempt in 1 2 3; do
+              git push origin HEAD:main && break
+              if [ "$attempt" -eq 3 ]; then
+                echo "Failed to push build artifacts after 3 attempts"
+                exit 1
+              fi
+              echo "Push failed (attempt $attempt of 3); fetching and rebasing before retry..."
+              git fetch origin main
+              git rebase -X theirs origin/main
+            done
           fi
