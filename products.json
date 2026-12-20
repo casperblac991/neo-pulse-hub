@@ -52,10 +52,7 @@
     "affiliate_amazon": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
     "asin": "B0B5W8V2L3",
     "gallery": [
-      "images/products/5AjtpPKrp8e3.jpg",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/SAMSUNG%20Galaxy%20Watch%205%20%28cropped%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4636,7 +4633,10 @@
     "added_at": "2026-07-03T09:18:55.239634",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg"
+      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -5378,7 +5378,7 @@
     "added_at": "2026-07-03T09:18:55.239760",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1"
+      "https://resource.logitech.com/w_1440,h_660,ar_24:11,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/2026/brio-webcam-highlight-1.jpg"
     ],
     "specifications": {
       "ar": {},
