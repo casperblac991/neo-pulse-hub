@@ -627,7 +627,7 @@
     "rating": 4.5,
     "reviews": 5962,
     "stock": 40,
-    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800",
     "badge": {
       "ar": "جديد",
       "en": "Sale"
@@ -658,10 +658,10 @@
     "added_at": "2026-07-03T09:18:55.238971",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800",
       "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
       "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -677,7 +677,11 @@
       "moq": 100,
       "bulk_price": 239.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png",
+    "image_license": "CC0",
+    "image_credit": "SeriouslyBored"
   },
   {
     "id": "NPH-EXP-0013",
@@ -3173,7 +3177,7 @@
     "rating": 4.8,
     "reviews": 25985,
     "stock": 75,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
     "badge": {
       "ar": "حصري",
       "en": "Sale"
@@ -3204,10 +3208,10 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -3223,7 +3227,11 @@
       "moq": 50,
       "bulk_price": 239.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Theragun_(51818229810).jpg",
+    "image_license": "CC BY 2.0",
+    "image_credit": "ajay_suresh"
   },
   {
     "id": "NPH-EXP-0051",
@@ -3307,7 +3315,7 @@
     "rating": 4.6,
     "reviews": 22804,
     "stock": 89,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ResMed%20CPAP%20machine%20and%20mask.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "New"
@@ -3338,10 +3346,10 @@
     "added_at": "2026-07-03T09:18:55.239428",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/ResMed%20CPAP%20machine%20and%20mask.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -3357,7 +3365,11 @@
       "moq": 100,
       "bulk_price": 399.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:ResMed_CPAP_machine_and_mask.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Infrogmation"
   },
   {
     "id": "NPH-EXP-0053",
@@ -3575,7 +3587,7 @@
     "rating": 4.7,
     "reviews": 44548,
     "stock": 51,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DELL%20XPS%2013%20and%2015%20%2837080596413%29.jpg?width=800",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Sale"
@@ -3606,10 +3618,10 @@
     "added_at": "2026-07-03T09:18:55.239482",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/DELL%20XPS%2013%20and%2015%20%2837080596413%29.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -3625,7 +3637,11 @@
       "moq": 50,
       "bulk_price": 1039.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg",
+    "image_license": "CC0",
+    "image_credit": "Tinh tế Photo"
   },
   {
     "id": "NPH-EXP-0057",
@@ -3977,7 +3993,7 @@
     "rating": 4.6,
     "reviews": 37682,
     "stock": 51,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20Tab%20S8%20Ultra.jpg?width=800",
     "badge": {
       "ar": "جديد",
       "en": "Featured"
@@ -4008,10 +4024,10 @@
     "added_at": "2026-07-03T09:18:55.239541",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20Tab%20S8%20Ultra.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -4027,7 +4043,11 @@
       "moq": 10,
       "bulk_price": 639.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg",
+    "image_license": "CC0",
+    "image_credit": "Dylan240"
   },
   {
     "id": "NPH-EXP-0063",
@@ -4446,7 +4466,7 @@
     "rating": 4.8,
     "reviews": 24049,
     "stock": 20,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minetest%20on%20Steam%20Deck%20device%20-%20FOSDEM%202024.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Sale"
@@ -4477,10 +4497,10 @@
     "added_at": "2026-07-03T09:18:55.239616",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Minetest%20on%20Steam%20Deck%20device%20-%20FOSDEM%202024.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -4496,7 +4516,11 @@
       "moq": 100,
       "bulk_price": 439.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Minetest_on_Steam_Deck_device_-_FOSDEM_2024.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Zughy"
   },
   {
     "id": "NPH-EXP-0070",
@@ -4580,7 +4604,7 @@
     "rating": 4.7,
     "reviews": 8052,
     "stock": 72,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dual%20monitor%20setup%20in%20a%20gaming%20room%20with%20keyboard%20and%20mouse%20in%20focus.jpg?width=800",
     "badge": {
       "ar": "عرض محدود",
       "en": "New"
@@ -4611,10 +4635,10 @@
     "added_at": "2026-07-03T09:18:55.239634",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dual%20monitor%20setup%20in%20a%20gaming%20room%20with%20keyboard%20and%20mouse%20in%20focus.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -4630,7 +4654,11 @@
       "moq": 10,
       "bulk_price": 559.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg",
+    "image_license": "CC BY 2.0",
+    "image_credit": "Shixart1985"
   },
   {
     "id": "NPH-EXP-0072",
@@ -4915,7 +4943,7 @@
     "rating": 4.8,
     "reviews": 26127,
     "stock": 60,
-    "image": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%20-%20by%20Henry%20S%C3%B6derlund%20%2852546794891%29.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Best Seller"
@@ -4946,10 +4974,10 @@
     "added_at": "2026-07-03T09:18:55.239695",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%20-%20by%20Henry%20S%C3%B6derlund%20%2852546794891%29.jpg?width=800",
       "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=800&q=80",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -4965,7 +4993,11 @@
       "moq": 50,
       "bulk_price": 1999.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_-_by_Henry_S%C3%B6derlund_(52546794891).jpg",
+    "image_license": "CC BY 2.0",
+    "image_credit": "Henry Söderlund from Helsinki, Finland"
   },
   {
     "id": "NPH-EXP-0077",
@@ -4982,7 +5014,7 @@
     "rating": 4.8,
     "reviews": 33846,
     "stock": 85,
-    "image": "https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm-X-T5.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Best Seller"
@@ -5013,10 +5045,10 @@
     "added_at": "2026-07-03T09:18:55.239704",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm-X-T5.jpg?width=800",
       "https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=800&q=80",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -5032,7 +5064,11 @@
       "moq": 50,
       "bulk_price": 1359.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Fujifilm-X-T5.jpg",
+    "image_license": "CC0",
+    "image_credit": "Aps1729"
   },
   {
     "id": "NPH-EXP-0078",
@@ -5317,7 +5353,7 @@
     "rating": 4.7,
     "reviews": 23575,
     "stock": 74,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Brio%20301%20webcam%20HS3.jpg?width=800",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "New"
@@ -5348,10 +5384,10 @@
     "added_at": "2026-07-03T09:18:55.239760",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Brio%20301%20webcam%20HS3.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -5367,7 +5403,11 @@
       "moq": 50,
       "bulk_price": 159.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Logitech_Brio_301_webcam_HS3.jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "Hayden Schiff"
   },
   {
     "id": "NPH-EXP-0083",
@@ -5518,7 +5558,7 @@
     "rating": 4.5,
     "reviews": 44026,
     "stock": 29,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Hot"
@@ -5549,10 +5589,10 @@
     "added_at": "2026-07-03T09:18:55.239795",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -5568,7 +5608,11 @@
       "moq": 100,
       "bulk_price": 239.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "CCadio"
   },
   {
     "id": "NPH-EXP-0086",
@@ -5585,7 +5629,7 @@
     "rating": 4.6,
     "reviews": 48976,
     "stock": 53,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20backpacks%20from%20Mr.%20DIY%20at%20Ayala%20Center%20Cebu%20%282025-02-24%29.jpg?width=800",
     "badge": {
       "ar": "عرض محدود",
       "en": "Limited"
@@ -5616,10 +5660,10 @@
     "added_at": "2026-07-03T09:18:55.239806",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20backpacks%20from%20Mr.%20DIY%20at%20Ayala%20Center%20Cebu%20%282025-02-24%29.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -5635,7 +5679,11 @@
       "moq": 50,
       "bulk_price": 71.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Laptop_backpacks_from_Mr._DIY_at_Ayala_Center_Cebu_(2025-02-24).jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "Wide Awake!"
   },
   {
     "id": "NPH-EXP-0087",
@@ -6590,7 +6638,7 @@
     "rating": 4.5,
     "reviews": 16693,
     "stock": 39,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee%20grinder%20BW%202025-08-17%2014-47-13.jpg?width=800",
     "badge": {
       "ar": "جديد",
       "en": "Best Seller"
@@ -6621,10 +6669,10 @@
     "added_at": "2026-07-03T09:18:55.239962",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee%20grinder%20BW%202025-08-17%2014-47-13.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -6640,7 +6688,11 @@
       "moq": 100,
       "bulk_price": 47.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Coffee_grinder_BW_2025-08-17_14-47-13.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Berthold Werner"
   },
   {
     "id": "NPH-EXP-0102",
@@ -7260,7 +7312,7 @@
     "rating": 4.7,
     "reviews": 21940,
     "stock": 62,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoga%20mat.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "New"
@@ -7291,10 +7343,10 @@
     "added_at": "2026-07-03T09:18:55.240108",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Yoga%20mat.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -7310,7 +7362,11 @@
       "moq": 5,
       "bulk_price": 39.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Yoga_mat.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Gausanchennai"
   },
   {
     "id": "NPH-EXP-0112",
@@ -7729,7 +7785,7 @@
     "rating": 4.4,
     "reviews": 34910,
     "stock": 58,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/OSMAnd%20map%20on%20the%20screen%20of%20the%20infotainment%20system%20of%20an%20Opel%20car-110954367.jpg?width=800",
     "badge": {
       "ar": "جديد",
       "en": "Sale"
@@ -7760,10 +7816,10 @@
     "added_at": "2026-07-03T09:18:55.240183",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/OSMAnd%20map%20on%20the%20screen%20of%20the%20infotainment%20system%20of%20an%20Opel%20car-110954367.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -7779,7 +7835,11 @@
       "moq": 100,
       "bulk_price": 239.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": false,
+    "image_source": "https://commons.wikimedia.org/wiki/File:OSMAnd_map_on_the_screen_of_the_infotainment_system_of_an_Opel_car-110954367.jpg",
+    "image_license": "Public domain",
+    "image_credit": "Raimond Spekking"
   },
   {
     "id": "NPH-EXP-0119",
@@ -8600,7 +8660,7 @@
     "rating": 4.4,
     "reviews": 1875,
     "stock": 63,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554070068%29.jpg?width=800",
     "badge": {
       "ar": "تسريع",
       "en": "Best Seller"
@@ -8631,10 +8691,10 @@
     "added_at": "2026-07-03T09:18:55.241234",
     "added_by": "expansion_v1",
     "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554070068%29.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -8650,7 +8710,11 @@
       "moq": 5,
       "bulk_price": 47.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554070068).jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "Joost J. Bakker IJmuiden"
   },
   {
     "id": "NPH-EXP-0132",
