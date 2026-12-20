@@ -47,8 +47,8 @@ SKIP_FILES = {
 # Directories to process, with their depth relative to repo root.
 PAGE_DIRS = [
     (ROOT, 0),
-    (ROOT / "blog" / "ar", 1),
-    (ROOT / "blog" / "en", 1),
+    (ROOT / "blog" / "ar", 2),
+    (ROOT / "blog" / "en", 2),
 ]
 
 
@@ -68,14 +68,18 @@ def process_html(path: Path, depth: int) -> bool:
     changed = False
     tracker = tracker_snippet_for(depth)
 
+    # Always normalise the tracker src: blog pages shipped with
+    # ../scripts/... (depth 1) instead of ../../scripts/... (depth 2),
+    # so the tracker 404'd and affiliate_click never fired there.
+    fixed = re.sub(
+        r'<script src="(?:\.\./|/)*scripts/affiliate-tracker\.js"[^>]*></script>',
+        tracker,
+        html,
+    )
+    if fixed != html:
+        html = fixed
+        changed = True
     if "affiliate-tracker.js" not in html:
-        # strip any broken-depth tracker reference first (e.g. plain
-        # scripts/... inside blog pages) to avoid duplicates
-        html = re.sub(
-            r'<script src="(?:\.\./)*scripts/affiliate-tracker\.js"[^>]*></script>\s*',
-            "",
-            html,
-        )
         html = html.replace("</body>", tracker + "\n</body>", 1)
         changed = True
 
