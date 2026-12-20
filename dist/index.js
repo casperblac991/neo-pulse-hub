@@ -1595,17 +1595,25 @@ async function startServer() {
   });
   app.post("/api/chat", async (req, res) => {
     const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
-    if (!message || message.length > 500) {
-      res.status(400).json({ success: false, error: "message must be between 1 and 500 characters" });
+    if (!message || message.length > 1400) {
+      res.status(400).json({ success: false, error: "message must be between 1 and 1400 characters" });
       return;
     }
+    const language = ["ar", "en", "es", "fr"].includes(req.body?.language) ? req.body.language : /[\u0600-\u06FF]/.test(message) ? "ar" : "en";
+    const history = Array.isArray(req.body?.history) ? req.body.history.slice(-6).map((e) => ({ role: e?.role === "assistant" ? "assistant" : "user", content: String(e?.content || "").slice(0, 1e3) })).filter((e) => e.content) : [];
     try {
-      const [products2, blogs] = await Promise.all([getAllProducts(), getAllBlogPosts()]);
-      const answer = await runCopilot([{ role: "user", content: message }], products2, blogs);
-      res.status(200).json({ success: true, answer });
+      const upstream = await fetch("https://mindweave.store/api/assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Origin: "https://neo-pulse-hub.it.com" },
+        signal: AbortSignal.timeout(3e4),
+        body: JSON.stringify({ site: "neo", language, message, history })
+      });
+      const data = await upstream.json().catch(() => ({}));
+      if (!upstream.ok || !data.answer) throw new Error("assistant upstream failed");
+      res.status(200).json({ success: true, answer: data.answer });
     } catch (error) {
-      console.error("[legacy-chat]", error);
-      res.status(200).json({ success: true, answer: "\u0627\u0644\u0645\u0633\u0627\u0639\u062F \u063A\u064A\u0631 \u0645\u062A\u0627\u062D \u0645\u0624\u0642\u062A\u064B\u0627. \u064A\u0645\u0643\u0646\u0643 \u062A\u0635\u0641\u062D \u0627\u0644\u0645\u0646\u062A\u062C\u0627\u062A \u0648\u0627\u0644\u0623\u062F\u0644\u0629 \u0627\u0644\u0645\u062A\u0627\u062D\u0629." });
+      console.error("[chat]", error);
+      res.status(200).json({ success: true, answer: language === "ar" ? "\u0623\u0642\u062F\u0631 \u0623\u0633\u0627\u0639\u062F\u0643 \u062A\u062E\u062A\u0627\u0631 \u0645\u0646\u062A\u062C\u0627\u064B \u062A\u0642\u0646\u064A\u0627\u064B: \u0642\u0644 \u0644\u064A \u0646\u0648\u0639 \u0627\u0644\u0645\u0646\u062A\u062C \u0648\u0645\u064A\u0632\u0627\u0646\u064A\u062A\u0643 \u0648\u0627\u0633\u062A\u0639\u0645\u0627\u0644\u0643\u060C \u0648\u0633\u0623\u0631\u0634\u062D \u0644\u0643 \u0627\u0644\u0641\u0626\u0629 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629. \u0627\u0644\u0634\u0631\u0627\u0621 \u0648\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064A \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u0631\u062C\u0627\u0639 \u0639\u0646\u062F \u0623\u0645\u0627\u0632\u0648\u0646 \u0623\u0648 AliExpress. \u0627\u0644\u0623\u062F\u0644\u0629 \u0641\u064A /blog.html \u0648\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u062E\u0635\u0645 \u0641\u064A /price-drop-checker.html. \u0634\u0646\u0648 \u0627\u0644\u0645\u0646\u062A\u062C \u0627\u0644\u0644\u064A \u0643\u062A\u0642\u0644\u0628 \u0639\u0644\u064A\u0647\u061F" : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?" });
     }
   });
   app.post("/api/subscribe", (req, res) => {
