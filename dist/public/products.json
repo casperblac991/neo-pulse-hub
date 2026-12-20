@@ -2,20 +2,17 @@
   {
     "id": "AI-1777896006-109",
     "name": {
-      "ar": "أبل ووتش سيريز 9",
+      "ar": "ساعة Apple Watch Series 9",
       "en": "Apple Watch Series 9"
     },
     "price": 399.0,
     "rating": 4.8,
     "category": "smartwatch",
-    "image": "images/products/Gq2JNMnegXco.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",
     "affiliate_amazon": "https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
     "asin": "B0CHKV4YVM",
     "gallery": [
-      "images/products/Gq2JNMnegXco.jpg",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -33,7 +30,12 @@
     },
     "reviews": 0,
     "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Series%25209"
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Series%25209",
+    "featured": true,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_9_(cropped).jpg",
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "F ASTILY"
   },
   {
     "id": "AI-1777896006-328",
@@ -69,7 +71,8 @@
     },
     "reviews": 0,
     "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25205"
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25205",
+    "featured": false
   },
   {
     "id": "AI-1777896009-367",
@@ -105,7 +108,8 @@
     },
     "reviews": 0,
     "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro"
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro",
+    "featured": false
   },
   {
     "id": "AI-1777896009-508",
@@ -141,7 +145,8 @@
     },
     "reviews": 0,
     "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM4"
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM4",
+    "featured": false
   },
   {
     "id": "NPH-EXP-0005",
@@ -658,10 +663,7 @@
     "added_at": "2026-07-03T09:18:55.238971",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -680,8 +682,8 @@
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png",
-    "image_license": "CC0",
-    "image_credit": "SeriouslyBored"
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "Wikimedia Commons"
   },
   {
     "id": "NPH-EXP-0013",
@@ -820,7 +822,7 @@
   {
     "id": "NPH-EXP-0015",
     "name": {
-      "ar": "سماعات أبل إيربودز برو 2",
+      "ar": "سماعات Apple AirPods Pro 2",
       "en": "Apple AirPods Pro 2"
     },
     "category": "earbuds",
@@ -832,12 +834,12 @@
     "rating": 4.9,
     "reviews": 40076,
     "stock": 47,
-    "image": "https://images.unsplash.com/photo-1558466941-8f9a3f5a4a0c?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800",
     "badge": {
       "ar": "تسريع",
       "en": "Exclusive"
     },
-    "featured": false,
+    "featured": true,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Apple+AirPods+Pro+2&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -863,10 +865,7 @@
     "added_at": "2026-07-03T09:18:55.238989",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1558466941-8f9a3f5a4a0c?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -882,7 +881,11 @@
       "moq": 50,
       "bulk_price": 199.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg",
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "Hajoon0102"
   },
   {
     "id": "NPH-EXP-0016",
@@ -3182,7 +3185,7 @@
       "ar": "حصري",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Theragun+Prime&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -3208,10 +3211,7 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -3303,7 +3303,7 @@
   {
     "id": "NPH-EXP-0052",
     "name": {
-      "ar": "مرتبة CPAP ResMed",
+      "ar": "جهاز ResMed AirMini لعلاج انقطاع النفس أثناء النوم (CPAP)",
       "en": "ResMed AirMini CPAP"
     },
     "category": "health",
@@ -3315,7 +3315,7 @@
     "rating": 4.6,
     "reviews": 22804,
     "stock": 89,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ResMed%20CPAP%20machine%20and%20mask.jpg?width=800",
+    "image": "https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg",
     "badge": {
       "ar": "مميز",
       "en": "New"
@@ -3346,10 +3346,7 @@
     "added_at": "2026-07-03T09:18:55.239428",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/ResMed%20CPAP%20machine%20and%20mask.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3366,10 +3363,10 @@
       "bulk_price": 399.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:ResMed_CPAP_machine_and_mask.jpg",
-    "image_license": "CC BY-SA 4.0",
-    "image_credit": "Infrogmation"
+    "image_exact": true,
+    "image_source": "https://www.resmed.com/en-us/health-professionals/products/cpap/machines/airmini/",
+    "image_license": "Manufacturer official product image (ResMed)",
+    "image_credit": "ResMed"
   },
   {
     "id": "NPH-EXP-0053",
@@ -3575,8 +3572,8 @@
   {
     "id": "NPH-EXP-0056",
     "name": {
-      "ar": "لابتوب Dell XPS 13 بلس",
-      "en": "Dell XPS 13 Plus"
+      "ar": "لابتوب Dell XPS 13 Plus 9320",
+      "en": "Dell XPS 13 Plus 9320"
     },
     "category": "productivity",
     "category_ar": "إنتاجية",
@@ -3587,14 +3584,14 @@
     "rating": 4.7,
     "reviews": 44548,
     "stock": 51,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DELL%20XPS%2013%20and%2015%20%2837080596413%29.jpg?width=800",
+    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Dell+XPS+13+Plus&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Dell+XPS+13+Plus+9320&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DDell%2520XPS%252013%2520Plus",
     "description": {
@@ -3618,10 +3615,7 @@
     "added_at": "2026-07-03T09:18:55.239482",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/DELL%20XPS%2013%20and%2015%20%2837080596413%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816"
     ],
     "specifications": {
       "ar": {},
@@ -3638,10 +3632,10 @@
       "bulk_price": 1039.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg",
-    "image_license": "CC0",
-    "image_credit": "Tinh tế Photo"
+    "image_exact": true,
+    "image_source": "https://www.dell.com/csbapi/contentwebparts/nz/en/bsd/nzbsd1/xps-13-9320-laptop",
+    "image_license": "Manufacturer official product image (Dell)",
+    "image_credit": "Dell"
   },
   {
     "id": "NPH-EXP-0057",
@@ -3981,7 +3975,7 @@
   {
     "id": "NPH-EXP-0062",
     "name": {
-      "ar": "آيباد سامسونج جالكسي Tab S9",
+      "ar": "الجهاز اللوحي Samsung Galaxy Tab S9",
       "en": "Samsung Galaxy Tab S9"
     },
     "category": "productivity",
@@ -3993,7 +3987,7 @@
     "rating": 4.6,
     "reviews": 37682,
     "stock": 51,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20Tab%20S8%20Ultra.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800",
     "badge": {
       "ar": "جديد",
       "en": "Featured"
@@ -4024,10 +4018,7 @@
     "added_at": "2026-07-03T09:18:55.239541",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20Tab%20S8%20Ultra.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4044,10 +4035,10 @@
       "bulk_price": 639.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg",
-    "image_license": "CC0",
-    "image_credit": "Dylan240"
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg",
+    "image_license": "CC BY-SA 3.0",
+    "image_credit": "Striker9498"
   },
   {
     "id": "NPH-EXP-0063",
@@ -4320,7 +4311,7 @@
   {
     "id": "NPH-EXP-0067",
     "name": {
-      "ar": "جهاز نينتندو سويتش اولد",
+      "ar": "جهاز الألعاب Nintendo Switch OLED",
       "en": "Nintendo Switch OLED"
     },
     "category": "gaming",
@@ -4332,12 +4323,12 @@
     "rating": 4.8,
     "reviews": 26368,
     "stock": 62,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800",
     "badge": {
       "ar": "خصم",
       "en": "Featured"
     },
-    "featured": false,
+    "featured": true,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Nintendo+Switch+OLED&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -4363,10 +4354,7 @@
     "added_at": "2026-07-03T09:18:55.239595",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4382,7 +4370,11 @@
       "moq": 50,
       "bulk_price": 279.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED.jpg",
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "KK IN HK"
   },
   {
     "id": "NPH-EXP-0068",
@@ -4454,7 +4446,7 @@
   {
     "id": "NPH-EXP-0069",
     "name": {
-      "ar": "طاولة لعب Steam Deck",
+      "ar": "جهاز الألعاب المحمول Steam Deck OLED",
       "en": "Steam Deck OLED"
     },
     "category": "gaming",
@@ -4466,7 +4458,7 @@
     "rating": 4.8,
     "reviews": 24049,
     "stock": 20,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minetest%20on%20Steam%20Deck%20device%20-%20FOSDEM%202024.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Sale"
@@ -4497,10 +4489,7 @@
     "added_at": "2026-07-03T09:18:55.239616",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Minetest%20on%20Steam%20Deck%20device%20-%20FOSDEM%202024.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4518,9 +4507,9 @@
     },
     "updated_at": "",
     "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Minetest_on_Steam_Deck_device_-_FOSDEM_2024.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Zughy"
+    "image_credit": "SparklesTrainNerd"
   },
   {
     "id": "NPH-EXP-0070",
@@ -4592,8 +4581,8 @@
   {
     "id": "NPH-EXP-0071",
     "name": {
-      "ar": "شاشة ألعاب سامسونج 27",
-      "en": "Samsung Odyssey G7 Gaming Monitor"
+      "ar": "شاشة ألعاب Samsung Odyssey G7 G75F",
+      "en": "Samsung Odyssey G7 G75F Gaming Monitor"
     },
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
@@ -4604,14 +4593,14 @@
     "rating": 4.7,
     "reviews": 8052,
     "stock": 72,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dual%20monitor%20setup%20in%20a%20gaming%20room%20with%20keyboard%20and%20mouse%20in%20focus.jpg?width=800",
+    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
     "badge": {
       "ar": "عرض محدود",
       "en": "New"
     },
     "featured": true,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Odyssey+G7+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Odyssey+G7+G75F+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Odyssey%2520G7%2520Gaming%2520Monitor",
     "description": {
@@ -4635,10 +4624,7 @@
     "added_at": "2026-07-03T09:18:55.239634",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dual%20monitor%20setup%20in%20a%20gaming%20room%20with%20keyboard%20and%20mouse%20in%20focus.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -4655,10 +4641,10 @@
       "bulk_price": 559.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg",
-    "image_license": "CC BY 2.0",
-    "image_credit": "Shixart1985"
+    "image_exact": true,
+    "image_source": "https://news.samsung.com/global/samsung-electronics-debuts-odyssey-g7-monitors-showcasing-top-games-on-its-displays-at-gamescom-2025",
+    "image_license": "Manufacturer press image (Samsung Newsroom)",
+    "image_credit": "Samsung Electronics"
   },
   {
     "id": "NPH-EXP-0072",
@@ -4943,7 +4929,7 @@
     "rating": 4.8,
     "reviews": 26127,
     "stock": 60,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%20-%20by%20Henry%20S%C3%B6derlund%20%2852546794891%29.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Best Seller"
@@ -4974,10 +4960,7 @@
     "added_at": "2026-07-03T09:18:55.239695",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%20-%20by%20Henry%20S%C3%B6derlund%20%2852546794891%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4995,9 +4978,9 @@
     },
     "updated_at": "",
     "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_-_by_Henry_S%C3%B6derlund_(52546794891).jpg",
-    "image_license": "CC BY 2.0",
-    "image_credit": "Henry Söderlund from Helsinki, Finland"
+    "image_source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023c.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Wikimedia Commons contributor"
   },
   {
     "id": "NPH-EXP-0077",
@@ -5014,7 +4997,7 @@
     "rating": 4.8,
     "reviews": 33846,
     "stock": 85,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm-X-T5.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800",
     "badge": {
       "ar": "مميز",
       "en": "Best Seller"
@@ -5045,10 +5028,7 @@
     "added_at": "2026-07-03T09:18:55.239704",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm-X-T5.jpg?width=800",
-      "https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5066,9 +5046,9 @@
     },
     "updated_at": "",
     "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Fujifilm-X-T5.jpg",
-    "image_license": "CC0",
-    "image_credit": "Aps1729"
+    "image_source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Wikimedia Commons contributor"
   },
   {
     "id": "NPH-EXP-0078",
@@ -5353,7 +5333,7 @@
     "rating": 4.7,
     "reviews": 23575,
     "stock": 74,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Brio%20301%20webcam%20HS3.jpg?width=800",
+    "image": "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "New"
@@ -5384,10 +5364,7 @@
     "added_at": "2026-07-03T09:18:55.239760",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Brio%20301%20webcam%20HS3.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1"
     ],
     "specifications": {
       "ar": {},
@@ -5404,10 +5381,10 @@
       "bulk_price": 159.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Logitech_Brio_301_webcam_HS3.jpg",
-    "image_license": "CC BY 4.0",
-    "image_credit": "Hayden Schiff"
+    "image_exact": true,
+    "image_source": "https://www.logitech.com/en-ph/products/webcams/brio-4k-hdr-webcam.html",
+    "image_license": "Manufacturer official product image (Logitech)",
+    "image_credit": "Logitech"
   },
   {
     "id": "NPH-EXP-0083",
@@ -5546,8 +5523,8 @@
   {
     "id": "NPH-EXP-0085",
     "name": {
-      "ar": "نظارات Ray-Ban Meta الذكية",
-      "en": "Ray-Ban Meta Smart Glasses"
+      "ar": "نظارات Ray-Ban Meta Gen 1 الذكية",
+      "en": "Ray-Ban Meta Gen 1 Smart Glasses"
     },
     "category": "smart-glasses",
     "category_ar": "نظارات ذكية",
@@ -5565,7 +5542,7 @@
     },
     "featured": true,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ray-Ban+Meta+Smart+Glasses&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Ray-Ban+Meta+Gen+1+Smart+Glasses&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRay-Ban%2520Meta%2520Smart%2520Glasses",
     "description": {
@@ -5589,10 +5566,7 @@
     "added_at": "2026-07-03T09:18:55.239795",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5617,8 +5591,8 @@
   {
     "id": "NPH-EXP-0086",
     "name": {
-      "ar": "حقيبة لابتوب Targus",
-      "en": "Targus Newport Convertible"
+      "ar": "حقيبة Targus Newport Convertible TSB965",
+      "en": "Targus Newport Convertible 2-in-1 TSB965"
     },
     "category": "accessories",
     "category_ar": "إكسسوارات",
@@ -5629,14 +5603,14 @@
     "rating": 4.6,
     "reviews": 48976,
     "stock": 53,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20backpacks%20from%20Mr.%20DIY%20at%20Ayala%20Center%20Cebu%20%282025-02-24%29.jpg?width=800",
+    "image": "https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710",
     "badge": {
       "ar": "عرض محدود",
       "en": "Limited"
     },
     "featured": true,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Targus+Newport+Convertible&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Targus+Newport+Convertible+2-in-1+TSB965&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTargus%2520Newport%2520Convertible",
     "description": {
@@ -5660,10 +5634,7 @@
     "added_at": "2026-07-03T09:18:55.239806",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20backpacks%20from%20Mr.%20DIY%20at%20Ayala%20Center%20Cebu%20%282025-02-24%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710"
     ],
     "specifications": {
       "ar": {},
@@ -5680,10 +5651,10 @@
       "bulk_price": 71.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Laptop_backpacks_from_Mr._DIY_at_Ayala_Center_Cebu_(2025-02-24).jpg",
-    "image_license": "CC BY 4.0",
-    "image_credit": "Wide Awake!"
+    "image_exact": true,
+    "image_source": "https://www.targus.com/ap/targus-newport-convertible-2-in-1-messenger-backpack-black",
+    "image_license": "Manufacturer official product image (Targus)",
+    "image_credit": "Targus"
   },
   {
     "id": "NPH-EXP-0087",
@@ -6643,7 +6614,7 @@
       "ar": "جديد",
       "en": "Best Seller"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Cuisinart+DBM-8+Supreme&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -7300,8 +7271,8 @@
   {
     "id": "NPH-EXP-0111",
     "name": {
-      "ar": "مرتبة يوغا Gaiam",
-      "en": "Gaiam Premium Yoga Mat"
+      "ar": "سجادة يوغا Gaiam Premium Celestial Blue بسماكة 6 مم",
+      "en": "Gaiam Premium Celestial Blue Yoga Mat 6mm"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
@@ -7312,14 +7283,14 @@
     "rating": 4.7,
     "reviews": 21940,
     "stock": 62,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoga%20mat.jpg?width=800",
+    "image": "https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200",
     "badge": {
       "ar": "مميز",
       "en": "New"
     },
     "featured": true,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Gaiam+Premium+Yoga+Mat&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Gaiam+Premium+Celestial+Blue+Yoga+Mat+6mm&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGaiam%2520Premium%2520Yoga%2520Mat",
     "description": {
@@ -7343,10 +7314,7 @@
     "added_at": "2026-07-03T09:18:55.240108",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Yoga%20mat.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200"
     ],
     "specifications": {
       "ar": {},
@@ -7363,10 +7331,10 @@
       "bulk_price": 39.2
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Yoga_mat.jpg",
-    "image_license": "CC BY-SA 4.0",
-    "image_credit": "Gausanchennai"
+    "image_exact": true,
+    "image_source": "https://www.gaiam.com/products/premium-celestial-blue-yoga-mat-6mm",
+    "image_license": "Manufacturer official product image (Gaiam)",
+    "image_credit": "Gaiam"
   },
   {
     "id": "NPH-EXP-0112",
@@ -7790,7 +7758,7 @@
       "ar": "جديد",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Joying+Android+Car+Radio&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -8648,8 +8616,8 @@
   {
     "id": "NPH-EXP-0131",
     "name": {
-      "ar": "كاميرا أكشن للأطفال",
-      "en": "VTech Kidizoom Camera"
+      "ar": "كاميرا VTech KidiZoom Duo للأطفال",
+      "en": "VTech KidiZoom Duo Camera"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
@@ -8660,14 +8628,14 @@
     "rating": 4.4,
     "reviews": 1875,
     "stock": 63,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554070068%29.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800",
     "badge": {
       "ar": "تسريع",
       "en": "Best Seller"
     },
     "featured": true,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=VTech+Kidizoom+Camera&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=VTech+KidiZoom+Duo+Camera&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DVTech%2520Kidizoom%2520Camera",
     "description": {
@@ -8691,10 +8659,7 @@
     "added_at": "2026-07-03T09:18:55.241234",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554070068%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -8712,9 +8677,9 @@
     },
     "updated_at": "",
     "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554070068).jpg",
-    "image_license": "CC BY 4.0",
-    "image_credit": "Joost J. Bakker IJmuiden"
+    "image_source": "https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554016079).jpg",
+    "image_license": "CC BY (see file page)",
+    "image_credit": "Wikimedia Commons contributor"
   },
   {
     "id": "NPH-EXP-0132",

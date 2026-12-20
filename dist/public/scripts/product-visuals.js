@@ -1,4 +1,4 @@
-/* NEO PULSE HUB — show a product photo only when the catalog ships a verified local asset. */
+/* NEO PULSE HUB — exact photos require image_exact=true plus source metadata; otherwise honest category visual. */
 (() => {
   const categories = {
     smartwatch: { icon: '⌚', ar: 'ساعات ذكية', en: 'Smart watches' },
@@ -20,6 +20,7 @@
   const escape = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
   const localizedName = (product, lang) => typeof product?.name === 'object' ? (product.name[lang] || product.name.ar || product.name.en || '') : (product?.name_ar || product?.name || '');
   const isVerifiedLocal = (product) => /^images\/products\/[\w.-]+\.(?:png|jpe?g|webp)$/i.test(String(product?.image || ''));
+  const isVerifiedExact = (product) => product?.image_exact === true && Boolean(product?.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
   const category = (product, lang = 'ar') => categories[product?.category] || { icon: '✦', ar: product?.category_ar || 'تقنية مختارة', en: product?.category_en || 'Curated tech' };
 
   function categoryVisual(product, lang = 'ar') {
@@ -31,14 +32,14 @@
   }
 
   function get(product, lang = document.documentElement.lang || 'ar') {
-    const verified = isVerifiedLocal(product);
+    const verified = isVerifiedExact(product) || isVerifiedLocal(product);
     return {
       verified,
       src: verified ? product.image : categoryVisual(product, lang),
       alt: verified ? localizedName(product, lang) : `${localizedName(product, lang)} — ${lang === 'en' ? 'category visual' : 'صورة توضيحية للفئة'}`,
-      label: verified ? '' : (lang === 'en' ? 'Illustrative image' : 'صورة توضيحية'),
+      label: verified ? '' : (lang === 'en' ? 'Category visual — product photo pending verification' : 'صورة الفئة — صورة المنتج قيد التحقق'),
     };
   }
 
-  window.NeoPulseVisuals = { get, isVerifiedLocal, localizedName };
+  window.NeoPulseVisuals = { get, isVerifiedLocal, isVerifiedExact, localizedName };
 })();

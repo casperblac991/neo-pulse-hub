@@ -24,6 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://neo-pulse-hub.it.com/og-image.png">
 <title>تفاصيل المنتج | NEO PULSE HUB</title>
+<link rel="canonical" href="https://neo-pulse-hub.it.com/product-detail.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -522,9 +523,7 @@ function renderProduct() {
   for (var s = 0; s < rf; s++) stars += '\u2605';
   for (var s = rf; s < 5; s++) stars += '\u2606';
 
-  var stockHtml = stock > 10
-    ? '<span style="color:var(--green);font-weight:600">' + t.in_stock + '</span>'
-    : '<span style="color:#f87171;font-weight:600">' + t.only_left + ' ' + stock + '</span>';
+  var stockHtml = '<span style="color:var(--muted);font-weight:600">' + (lang === 'en' ? 'Availability, shipping & returns at the seller' : 'التوفر والشحن والإرجاع عند البائع') + '</span>';
 
 
   var badgeHtml = pbadge
@@ -542,7 +541,7 @@ function renderProduct() {
   var warranty = product.rating > 4.5 ? 24 : 12;
 
   // Global Price Selection
-  var priceLabel = formatProductPrice(product, product.price, true);
+  var priceLabel = lang === 'en' ? 'Price at seller' : 'السعر عند البائع';
 
   // Gallery HTML
   var galleryHtml = '<div class="gallery-container">';
@@ -569,25 +568,13 @@ function renderProduct() {
     + '<div class="product-info">'
     + '<div class="product-cat">' + pcat + '</div>'
     + '<h1 class="product-name">' + pname + '</h1>'
-    + '<div class="stars-row"><span class="stars">' + stars + '</span>'
-    + '<span class="rev">' + product.rating + ' ' + t.out_of + ' 5 (' + (product.reviews || 0) + ' ' + t.reviews + ')</span></div>'
     + '<div class="price-box">'
     + '<span class="price-big">' + priceLabel + '</span>'
     + '</div>'
     + '<div class="stock-indicator">'
     + '<span class="stock-dot"></span>' + stockHtml
-    + '<span style="color:var(--muted);font-size:.8rem">&nbsp;&#x2022;&nbsp;' + t.ships_in + ' ' + (product.shipping_days || 3) + ' ' + t.days + '</span>'
     + '</div>'
-    + '<div class="qty-row"><span class="qty-label">' + t.qty_label + '</span>'
-    + '<div class="qty-control">'
-    + '<button class="qty-btn" onclick="changeQty(-1)">&#x2212;</button>'
-    + '<span class="qty-num" id="qtyNum">' + qty + '</span>'
-    + '<button class="qty-btn" onclick="changeQty(1)">&#x002B;</button>'
-    + '</div></div>'
     + '<div class="action-row">'
-    + '<button class="btn btn-primary" id="cartBtn" onclick="addToCart()">'
-    + (inCart ? t.in_cart : t.add_cart) + '</button>'
-    + '<button class="btn btn-outline" onclick="buyNow()">\u26A1 ' + t.buy_now + '</button>'
     + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} ' + t.buy_amazon + '</a>' : '')
     + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress">\u{1F6D2} ' + t.buy_aliexpress + '</a>' : '')
     + '<button class="btn btn-outline" data-compare-id="' + product.id + '" aria-pressed="false" onclick="window.NeoStore && window.NeoStore.toggleCompare(\'' + product.id + '\')">' + (lang === 'en' ? '⚖️ Compare' : '⚖️ قارن') + '</button>'
@@ -606,10 +593,9 @@ function renderProduct() {
   }
   html += '</table></div>'
     + '<div class="trust-row">'
-    + '<span class="trust-item">&#x1F6E1; ' + t.warranty + ' ' + warranty + ' ' + t.months + '</span>'
-    + '<span class="trust-item">&#x1F504; ' + t.t1 + '</span>'
-    + '<span class="trust-item">&#x1F512; ' + t.t2 + '</span>'
-    + '<span class="trust-item">&#x1F69A; ' + t.t3 + '</span>'
+    + '<span class="trust-item">&#x1F6E1; ' + (lang === 'en' ? 'Warranty from maker/seller' : 'الضمان من المصنّع أو البائع') + '</span>'
+    + '<span class="trust-item">&#x1F504; ' + (lang === 'en' ? 'Returns under seller terms' : 'الإرجاع بشروط البائع') + '</span>'
+    + '<span class="trust-item">&#x1F512; ' + (lang === 'en' ? 'Payment only at the seller' : 'الدفع عند البائع فقط') + '</span>'
     + '</div></div>';
 
   layout.innerHTML = html;
@@ -655,7 +641,7 @@ function renderRelated() {
       + '<img src="' + relatedVisual.src + '" alt="' + relatedVisual.alt + '" loading="lazy">'
       + '<div class="rc-info">'
       + '<div class="rc-name">' + n + '</div>'
-      + '<div class="rc-price">' + formatProductPrice(p, p.price, true) + '</div>'
+      + '<div class="rc-price">' + (lang === 'en' ? 'Price at seller' : 'السعر عند البائع') + '</div>'
       + '</div></div>';
   }
   grid.innerHTML = html;
@@ -740,6 +726,7 @@ function init() {
 window.onload = function() { init(); };
 </script>
 <script src="scripts/affiliate-tracker.js" defer></script>
-<div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<noscript><p style="padding:1rem;text-align:center">هذه الصفحة تحتاج JavaScript لعرض المنتج. NEO PULSE HUB دليل بروابط أفلييت؛ السعر والتوفر والشحن والإرجاع عند البائع. <a href="products.html">تصفح المنتجات</a> · <a href="affiliate-disclosure.html">إفصاح الأفلييت</a></p></noscript>
 </body>
 </html>
