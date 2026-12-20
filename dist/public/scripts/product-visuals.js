@@ -7,9 +7,9 @@
     'smart-home': { icon: '⌂', ar: 'منزل ذكي', en: 'Smart home' },
     health: { icon: '♥', ar: 'صحة ذكية', en: 'Smart health' },
     productivity: { icon: '▣', ar: 'إنتاجية', en: 'Productivity' },
-    gaming: { icon: '◉', ar: 'ألعاب', en: 'Gaming' },
-    cameras: { icon: '◉', ar: 'كاميرات', en: 'Cameras' },
-    'smart-glasses': { icon: '◒', ar: 'نظارات ذكية', en: 'Smart glasses' },
+    gaming: { icon: '🎮', ar: 'ألعاب', en: 'Gaming' },
+    cameras: { icon: '📷', ar: 'كاميرات', en: 'Cameras' },
+    'smart-glasses': { icon: '👓', ar: 'نظارات ذكية', en: 'Smart glasses' },
     accessories: { icon: '◇', ar: 'ملحقات', en: 'Accessories' },
     kitchen: { icon: '◍', ar: 'مطبخ ذكي', en: 'Smart kitchen' },
     sports: { icon: '◈', ar: 'رياضة', en: 'Sports' },
@@ -32,12 +32,12 @@
   }
 
   function get(product, lang = document.documentElement.lang || 'ar') {
-    const verified = isVerifiedExact(product) || isVerifiedLocal(product);
+    const verified = isVerifiedExact(product); const badge = lang === 'en' ? product?.image_badge_en : product?.image_badge_ar; const useImage = verified || Boolean(badge && /^https:\/\//.test(String(product?.image || '')));
     return {
       verified,
-      src: verified ? product.image : categoryVisual(product, lang),
-      alt: verified ? localizedName(product, lang) : `${localizedName(product, lang)} — ${lang === 'en' ? 'category visual' : 'صورة توضيحية للفئة'}`,
-      label: verified ? '' : (lang === 'en' ? 'Category visual — product photo pending verification' : 'صورة الفئة — صورة المنتج قيد التحقق'),
+      src: useImage ? product.image : categoryVisual(product, lang),
+      alt: useImage ? localizedName(product, lang) : `${localizedName(product, lang)} — ${lang === 'en' ? 'category visual' : 'صورة توضيحية للفئة'}`,
+      label: verified ? '' : (badge || (lang === 'en' ? 'Category visual — product photo pending verification' : 'صورة الفئة — صورة المنتج قيد التحقق')),
     };
   }
 
