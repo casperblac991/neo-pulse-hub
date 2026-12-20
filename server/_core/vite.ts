@@ -63,9 +63,10 @@ export function serveStatic(app: Express) {
   // image). Server-side so crawlers see it; future articles are covered too.
   const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
   app.use(async (req, res, next) => {
-    if (req.method !== "GET" || !req.path.endsWith(".html")) return next();
+    if (req.method !== "GET" || !(req.path.endsWith(".html") || req.path === "/")) return next();
     try {
-      const filePath = path.resolve(distPath, "." + decodeURIComponent(req.path));
+      const reqPath = req.path === "/" ? "/index.html" : req.path;
+      const filePath = path.resolve(distPath, "." + decodeURIComponent(reqPath));
       if (!filePath.startsWith(path.resolve(distPath) + path.sep)) return next();
       let html = await fs.promises.readFile(filePath, "utf-8");
       // GA4: one correct ID everywhere. Some blog pages carried a wrong ID
@@ -84,6 +85,28 @@ export function serveStatic(app: Express) {
           (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);
         html = html.replace("</head>", tags + "</head>");
       }
+      // Affiliate repair (2026-12-20): blog pages referenced the tracker
+      // as ../scripts/... from blog/ar|en (depth 2), so it 404'd and GA
+      // affiliate_click never fired on guide/article pages. Normalise to
+      // the absolute path, inject it where missing, and tag any untagged
+      // amazon.com href so no click loses the Associates tag.
+      html = html.replace(
+        /src="(?:\.\.\/|\/)*scripts\/affiliate-tracker\.js"/g,
+        'src="/scripts/affiliate-tracker.js"'
+      );
+      if (!html.includes("affiliate-tracker.js") && html.includes("</body>")) {
+        html = html.replace(
+          "</body>",
+          '<script src="/scripts/affiliate-tracker.js" defer></script></body>'
+        );
+      }
+      html = html.replace(
+        /href="(https:\/\/www\.amazon\.com\/[^"]*)"/g,
+        (m, url) =>
+          url.includes("tag=")
+            ? m
+            : `href="${url}${url.includes("?") ? (url.includes("&amp;") ? "&amp;" : "&") : "?"}tag=neopulsehub09-20"`
+      );
       res.status(200).set({ "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0" }).send(html);
     } catch {
       next();
