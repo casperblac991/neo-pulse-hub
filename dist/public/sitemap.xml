@@ -31,18 +31,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog_index_ar.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog_index_en.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://neo-pulse-hub.it.com/compare-stores.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -97,7 +85,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/index.html</loc>
+    <loc>https://neo-pulse-hub.it.com/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -133,12 +121,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/product-detail.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://neo-pulse-hub.it.com/products.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -151,19 +133,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/review.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://neo-pulse-hub.it.com/shipping.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/site-index.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -283,7 +253,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/index.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -919,7 +889,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/index.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
