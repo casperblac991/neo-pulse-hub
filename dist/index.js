@@ -1239,9 +1239,10 @@ function serveStatic(app) {
   }
   const OG_IMAGE = "https://neo-pulse-hub.it.com/og-image.png";
   app.use(async (req, res, next) => {
-    if (req.method !== "GET" || !req.path.endsWith(".html")) return next();
+    if (req.method !== "GET" || !(req.path.endsWith(".html") || req.path === "/")) return next();
     try {
-      const filePath = path4.resolve(distPath, "." + decodeURIComponent(req.path));
+      const reqPath = req.path === "/" ? "/index.html" : req.path;
+      const filePath = path4.resolve(distPath, "." + decodeURIComponent(reqPath));
       if (!filePath.startsWith(path4.resolve(distPath) + path4.sep)) return next();
       let html = await fs3.promises.readFile(filePath, "utf-8");
       html = html.split("G-BVV5SDM5P").join("G-JSJYQX8V65");
@@ -1253,6 +1254,20 @@ function serveStatic(app) {
         const tags = `<meta property="og:image" content="${OG_IMAGE}">` + (html.includes('name="twitter:card"') ? "" : '<meta name="twitter:card" content="summary_large_image">') + (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);
         html = html.replace("</head>", tags + "</head>");
       }
+      html = html.replace(
+        /src="(?:\.\.\/|\/)*scripts\/affiliate-tracker\.js"/g,
+        'src="/scripts/affiliate-tracker.js"'
+      );
+      if (!html.includes("affiliate-tracker.js") && html.includes("</body>")) {
+        html = html.replace(
+          "</body>",
+          '<script src="/scripts/affiliate-tracker.js" defer></script></body>'
+        );
+      }
+      html = html.replace(
+        /href="(https:\/\/www\.amazon\.com\/[^"]*)"/g,
+        (m, url) => url.includes("tag=") ? m : `href="${url}${url.includes("?") ? url.includes("&amp;") ? "&amp;" : "&" : "?"}tag=neopulsehub09-20"`
+      );
       res.status(200).set({ "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0" }).send(html);
     } catch {
       next();
