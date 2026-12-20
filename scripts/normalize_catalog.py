@@ -63,6 +63,10 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
 
     gallery = product.get("gallery") if isinstance(product.get("gallery"), list) else []
     image = text(product.get("image"))
+    if product.get("image_exact") is True and image:
+        gallery = [image]
+    if product.get("image_exact") is True and image:
+        gallery = [image]
     if image and image not in gallery:
         gallery.insert(0, image)
     gallery = list(dict.fromkeys(text(item) for item in gallery if text(item)))

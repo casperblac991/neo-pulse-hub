@@ -83,6 +83,9 @@ def normalize_category(product: dict[str, Any]) -> str:
 
 
 def fix_product_gallery(product: dict[str, Any], index: int) -> dict[str, Any]:
+    if product.get("image_exact") is True and product.get("image"):
+        product["gallery"] = [str(product["image"])]
+        return product
     raw_category = normalize_category(product)
     pool = CATEGORY_IMAGES.get(raw_category, CATEGORY_IMAGES["accessories"])
 

@@ -26,8 +26,8 @@ def tracker_snippet_for(depth: int) -> str:
 
 def disclosure_snippet(lang: str) -> str:
     base = (
-        '<div id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;'
-        'z-index:999;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);'
+        '<div id="nph-affiliate-disclosure" style="position:static;'
+        'z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);'
         'border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;'
         'font-size:.72rem;line-height:1.5;">'
         '<a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">'
@@ -47,8 +47,8 @@ SKIP_FILES = {
 # Directories to process, with their depth relative to repo root.
 PAGE_DIRS = [
     (ROOT, 0),
-    (ROOT / "blog" / "ar", 2),
-    (ROOT / "blog" / "en", 2),
+    (ROOT / "blog" / "ar", 1),
+    (ROOT / "blog" / "en", 1),
 ]
 
 
@@ -68,21 +68,33 @@ def process_html(path: Path, depth: int) -> bool:
     changed = False
     tracker = tracker_snippet_for(depth)
 
-    # Always normalise the tracker src: blog pages shipped with
-    # ../scripts/... (depth 1) instead of ../../scripts/... (depth 2),
-    # so the tracker 404'd and affiliate_click never fired there.
-    fixed = re.sub(
-        r'<script src="(?:\.\./|/)*scripts/affiliate-tracker\.js"[^>]*></script>',
-        tracker,
-        html,
-    )
-    if fixed != html:
-        html = fixed
-        changed = True
     if "affiliate-tracker.js" not in html:
+        # strip any broken-depth tracker reference first (e.g. plain
+        # scripts/... inside blog pages) to avoid duplicates
+        html = re.sub(
+            r'<script src="(?:\.\./)*scripts/affiliate-tracker\.js"[^>]*></script>\s*',
+            "",
+            html,
+        )
         html = html.replace("</body>", tracker + "\n</body>", 1)
         changed = True
 
+    if "nph-affiliate-disclosure" in html:
+        migrated = html.replace(
+            'id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
+            'id="nph-affiliate-disclosure" style="position:static;z-index:auto;',
+        )
+        if migrated != html:
+            html = migrated
+            changed = True
+    if "nph-affiliate-disclosure" in html:
+        migrated = html.replace(
+            'id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
+            'id="nph-affiliate-disclosure" style="position:static;z-index:auto;',
+        )
+        if migrated != html:
+            html = migrated
+            changed = True
     if "nph-affiliate-disclosure" not in html:
         snippet = disclosure_snippet(page_language(html))
         html = html.replace("</body>", snippet + "\n</body>", 1)

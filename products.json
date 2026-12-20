@@ -2,20 +2,17 @@
   {
     "id": "AI-1777896006-109",
     "name": {
-      "ar": "أبل ووتش سيريز 9",
+      "ar": "ساعة Apple Watch Series 9",
       "en": "Apple Watch Series 9"
     },
     "price": 399.0,
     "rating": 4.8,
     "category": "smartwatch",
-    "image": "images/products/Gq2JNMnegXco.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",
     "affiliate_amazon": "https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
     "asin": "B0CHKV4YVM",
     "gallery": [
-      "images/products/Gq2JNMnegXco.jpg",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -34,7 +31,11 @@
     "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Series%25209",
-    "featured": false
+    "featured": true,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_9_(cropped).jpg",
+    "image_license": "Wikimedia Commons (see file page)",
+    "image_credit": "F ASTILY"
   },
   {
     "id": "AI-1777896006-328",
@@ -662,10 +663,7 @@
     "added_at": "2026-07-03T09:18:55.238971",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800",
-      "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -824,7 +822,7 @@
   {
     "id": "NPH-EXP-0015",
     "name": {
-      "ar": "سماعات أبل إيربودز برو 2",
+      "ar": "سماعات Apple AirPods Pro 2",
       "en": "Apple AirPods Pro 2"
     },
     "category": "earbuds",
@@ -867,10 +865,7 @@
     "added_at": "2026-07-03T09:18:55.238989",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -3216,10 +3211,10 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -3311,7 +3306,7 @@
   {
     "id": "NPH-EXP-0052",
     "name": {
-      "ar": "مرتبة CPAP ResMed",
+      "ar": "جهاز ResMed AirMini لعلاج انقطاع النفس أثناء النوم (CPAP)",
       "en": "ResMed AirMini CPAP"
     },
     "category": "health",
@@ -3354,10 +3349,7 @@
     "added_at": "2026-07-03T09:18:55.239428",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3600,7 +3592,7 @@
       "ar": "الأكثر مبيعاً",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Dell+XPS+13+Plus+9320&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -3626,10 +3618,7 @@
     "added_at": "2026-07-03T09:18:55.239482",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816"
     ],
     "specifications": {
       "ar": {},
@@ -3989,7 +3978,7 @@
   {
     "id": "NPH-EXP-0062",
     "name": {
-      "ar": "آيباد سامسونج جالكسي Tab S9",
+      "ar": "الجهاز اللوحي Samsung Galaxy Tab S9",
       "en": "Samsung Galaxy Tab S9"
     },
     "category": "productivity",
@@ -4032,10 +4021,7 @@
     "added_at": "2026-07-03T09:18:55.239541",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4328,7 +4314,7 @@
   {
     "id": "NPH-EXP-0067",
     "name": {
-      "ar": "جهاز نينتندو سويتش اولد",
+      "ar": "جهاز الألعاب Nintendo Switch OLED",
       "en": "Nintendo Switch OLED"
     },
     "category": "gaming",
@@ -4371,10 +4357,7 @@
     "added_at": "2026-07-03T09:18:55.239595",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4466,7 +4449,7 @@
   {
     "id": "NPH-EXP-0069",
     "name": {
-      "ar": "جهاز Steam Deck OLED",
+      "ar": "جهاز الألعاب المحمول Steam Deck OLED",
       "en": "Steam Deck OLED"
     },
     "category": "gaming",
@@ -4509,10 +4492,7 @@
     "added_at": "2026-07-03T09:18:55.239616",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -4647,10 +4627,7 @@
     "added_at": "2026-07-03T09:18:55.239634",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80"
+      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -4986,10 +4963,7 @@
     "added_at": "2026-07-03T09:18:55.239695",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5057,10 +5031,7 @@
     "added_at": "2026-07-03T09:18:55.239704",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5396,10 +5367,7 @@
     "added_at": "2026-07-03T09:18:55.239760",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://resource.logitech.com/w_1001,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-intro.png?v=1"
     ],
     "specifications": {
       "ar": {},
@@ -5601,10 +5569,7 @@
     "added_at": "2026-07-03T09:18:55.239795",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5672,10 +5637,7 @@
     "added_at": "2026-07-03T09:18:55.239806",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710"
     ],
     "specifications": {
       "ar": {},
@@ -6681,10 +6643,10 @@
     "added_at": "2026-07-03T09:18:55.239962",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee%20grinder%20BW%202025-08-17%2014-47-13.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -7312,7 +7274,7 @@
   {
     "id": "NPH-EXP-0111",
     "name": {
-      "ar": "مرتبة يوغا Gaiam Premium Celestial Blue 6mm",
+      "ar": "سجادة يوغا Gaiam Premium Celestial Blue بسماكة 6 مم",
       "en": "Gaiam Premium Celestial Blue Yoga Mat 6mm"
     },
     "category": "sports",
@@ -7355,10 +7317,7 @@
     "added_at": "2026-07-03T09:18:55.240108",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200"
     ],
     "specifications": {
       "ar": {},
@@ -7828,10 +7787,10 @@
     "added_at": "2026-07-03T09:18:55.240183",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/OSMAnd%20map%20on%20the%20screen%20of%20the%20infotainment%20system%20of%20an%20Opel%20car-110954367.jpg?width=800",
       "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
       "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -8703,10 +8662,7 @@
     "added_at": "2026-07-03T09:18:55.241234",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -8731,31 +8687,31 @@
   {
     "id": "NPH-EXP-0132",
     "name": {
-      "ar": "كمبيوتر Raspberry Pi 5",
-      "en": "Raspberry Pi 5"
+      "ar": "سماعات للأطفال JBL",
+      "en": "JBL Jr. headphones"
     },
-    "category": "productivity",
-    "category_ar": "إنتاجية",
-    "category_en": "Productivity",
-    "price": 299.0,
-    "original_price": 399,
+    "category": "kids",
+    "category_ar": "أطفال وتقنية",
+    "category_en": "Kids Tech",
+    "price": 29.0,
+    "original_price": 39,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 34910,
-    "stock": 58,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800",
+    "rating": 4.5,
+    "reviews": 1272,
+    "stock": 66,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
-      "ar": "جديد",
-      "en": "Sale"
+      "ar": "عرض محدود",
+      "en": "Best Seller"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Raspberry+Pi+5&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Jr.+headphones&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJoying%2520Android%2520Car%2520Radio",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%2520Jr.%2520headphones",
     "description": {
-      "ar": "كمبيوتر Raspberry Pi 5 أحادي اللوحة للمشاريع والتعلم. تحقق من السعر والتوفر عند البائع.",
-      "en": "Raspberry Pi 5 single-board computer for projects and learning. Check price and availability at the retailer."
+      "ar": "سماعات للأطفال JBL - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
+      "en": "JBL Jr. headphones - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
     },
     "features": {
       "ar": [
@@ -8771,33 +8727,29 @@
         "High Quality"
       ]
     },
-    "added_at": "2026-07-03T09:18:55.240183",
+    "added_at": "2026-07-03T09:18:55.241245",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
       "en": {}
     },
     "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
+      "USD": 29.0,
+      "SAR": 108.75,
+      "AED": 106.43,
+      "EUR": 26.68
     },
     "wholesale": {
-      "moq": 100,
-      "bulk_price": 239.2
+      "moq": 10,
+      "bulk_price": 23.2
     },
-    "updated_at": "",
-    "image_exact": true,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg",
-    "image_license": "CC BY 4.0",
-    "image_credit": "SimonWaldherr"
+    "updated_at": ""
   },
   {
     "id": "NPH-EXP-0133",
@@ -8932,5 +8884,73 @@
       "bulk_price": 119.2
     },
     "updated_at": ""
+  },
+  {
+    "id": "NPH-EXP-0132",
+    "name": {
+      "ar": "حاسوب Raspberry Pi 5 أحادي اللوحة",
+      "en": "Raspberry Pi 5"
+    },
+    "category": "productivity",
+    "category_ar": "إنتاجية",
+    "category_en": "Productivity",
+    "price": 299.0,
+    "original_price": 399,
+    "discount": 25,
+    "rating": 4.4,
+    "reviews": 34910,
+    "stock": 58,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800",
+    "badge": {
+      "ar": "جديد",
+      "en": "Sale"
+    },
+    "featured": true,
+    "in_stock": true,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Raspberry+Pi+5&tag=neopulsehub09-20&ref=nosim",
+    "asin": "",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJoying%2520Android%2520Car%2520Radio",
+    "description": {
+      "ar": "كمبيوتر Raspberry Pi 5 أحادي اللوحة للمشاريع والتعلم. تحقق من السعر والتوفر عند البائع.",
+      "en": "Raspberry Pi 5 single-board computer for projects and learning. Check price and availability at the retailer."
+    },
+    "features": {
+      "ar": [
+        "ضمان سنتين",
+        "توصيل مجاني",
+        "دعم فني",
+        "جودة عالية"
+      ],
+      "en": [
+        "2 Year Warranty",
+        "Free Shipping",
+        "Technical Support",
+        "High Quality"
+      ]
+    },
+    "added_at": "2026-07-03T09:18:55.240183",
+    "added_by": "expansion_v1",
+    "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20Pi%205.jpg?width=800"
+    ],
+    "specifications": {
+      "ar": {},
+      "en": {}
+    },
+    "global_prices": {
+      "USD": 299.0,
+      "SAR": 1121.25,
+      "AED": 1097.33,
+      "EUR": 275.08
+    },
+    "wholesale": {
+      "moq": 100,
+      "bulk_price": 239.2
+    },
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "SimonWaldherr"
   }
 ]

@@ -13,7 +13,7 @@
     cartKey: 'nph_cart',
     compareKey: 'nph_compare',
     compareMax: 3,
-    featuredLimit: 12
+    featuredLimit: 16
   };
   var existing = (typeof window !== 'undefined' && window.NEO_CONFIG) || {};
   var merged = {};
