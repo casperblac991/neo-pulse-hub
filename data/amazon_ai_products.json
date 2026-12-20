@@ -9,7 +9,7 @@
     "rating": 4.8,
     "category": "smartwatch",
     "image": "https://source.unsplash.com/600x400/?smartwatch",
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+Watch+Series+8"
+    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+Watch+Series+8&tag=neopulsehub09-20"
   },
   {
     "id": "AI-1777499279-192",
@@ -21,7 +21,7 @@
     "rating": 4.6,
     "category": "smartwatch",
     "image": "https://source.unsplash.com/600x400/?smartwatch",
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Watch+5"
+    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Watch+5&tag=neopulsehub09-20"
   },
   {
     "id": "AI-1777499282-503",
@@ -33,7 +33,7 @@
     "rating": 4.8,
     "category": "earbuds",
     "image": "https://source.unsplash.com/600x400/?earbuds",
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+AirPods+Pro"
+    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+AirPods+Pro&tag=neopulsehub09-20"
   },
   {
     "id": "AI-1777499282-753",
@@ -45,7 +45,7 @@
     "rating": 4.7,
     "category": "earbuds",
     "image": "https://source.unsplash.com/600x400/?earbuds",
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WF-1000XM4"
+    "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WF-1000XM4&tag=neopulsehub09-20"
   },
   {
     "id": "AI-1777499286-873",
@@ -57,7 +57,7 @@
     "rating": 4.7,
     "category": "smart-home",
     "image": "https://source.unsplash.com/600x400/?smart-home",
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+(5th+Gen)"
+    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+(5th+Gen)&tag=neopulsehub09-20"
   },
   {
     "id": "AI-1777499286-493",
@@ -69,6 +69,6 @@
     "rating": 4.6,
     "category": "smart-home",
     "image": "https://source.unsplash.com/600x400/?smart-home",
-    "affiliate_amazon": "https://www.amazon.com/s?k=TP-Link+Kasa+Smart+Plug"
+    "affiliate_amazon": "https://www.amazon.com/s?k=TP-Link+Kasa+Smart+Plug&tag=neopulsehub09-20"
   }
 ]
