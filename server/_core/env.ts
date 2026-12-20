@@ -24,7 +24,7 @@ export const ENV = {
   // AI model selection
   aiModel: (
     process.env.GEMINI_API_KEY ? "gemini-2.0-flash"      :
-    process.env.GROQ_API_KEY   ? "llama-3.3-70b-versatile" :
+    process.env.GROQ_API_KEY   ? "openai/gpt-oss-120b" :
     process.env.OPENAI_API_KEY ? "gpt-4o-mini"             :
     "gpt-4o-mini"
   ),

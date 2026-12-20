@@ -31,16 +31,22 @@ log = logging.getLogger("ai_engine")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY", "")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+NVIDIA_API_KEY = os.getenv("NVIDIA_API_KEY", "")
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "") or os.getenv("OPENROUTER_KEY", "")
 
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
 GEMINI_URL = os.getenv(
     "GEMINI_URL",
     f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
 )
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 GROQ_URL = os.getenv("GROQ_URL", "https://api.groq.com/openai/v1/chat/completions")
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 OPENAI_URL = os.getenv("OPENAI_URL", "https://api.openai.com/v1/chat/completions")
+NVIDIA_MODEL = os.getenv("NVIDIA_MODEL", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning")
+NVIDIA_URL = os.getenv("NVIDIA_URL", "https://integrate.api.nvidia.com/v1/chat/completions")
+OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openai/gpt-oss-120b:free")
+OPENROUTER_URL = os.getenv("OPENROUTER_URL", "https://openrouter.ai/api/v1/chat/completions")
 
 REQUEST_TIMEOUT = (5, int(os.getenv("AI_REQUEST_TIMEOUT", "35")))
 MAX_INPUT_CHARS = int(os.getenv("AI_MAX_INPUT_CHARS", "12000"))
@@ -223,11 +229,17 @@ def _call_openai(
     )
 
 
+def _call_nvidia(prompt, temperature=0.6, max_tokens=1500, system=None):
+    return _call_openai_compatible(NVIDIA_URL, NVIDIA_API_KEY, NVIDIA_MODEL, prompt, temperature, max_tokens, system)
+
+def _call_openrouter(prompt, temperature=0.6, max_tokens=1500, system=None):
+    return _call_openai_compatible(OPENROUTER_URL, OPENROUTER_API_KEY, OPENROUTER_MODEL, prompt, temperature, max_tokens, system)
+
 def _call(
     prompt: str, temperature: float = 0.6, max_tokens: int = 1500, system: Optional[str] = None
 ) -> str:
-    """استدعاء المزودين بالتسلسل: Gemini ثم Groq ثم OpenAI."""
-    for provider in (_call_gemini, _call_groq, _call_openai):
+    """Fastest free first: Groq gpt-oss, then NVIDIA (proven live), Gemini, OpenRouter free, OpenAI last."""
+    for provider in (_call_groq, _call_nvidia, _call_gemini, _call_openrouter, _call_openai):
         result = provider(prompt, temperature, max_tokens, system)
         if result:
             return result
@@ -279,7 +291,7 @@ def answer_customer(question: str, products_context: str = "", faqs_context: str
     question = _text(question)
     if not question:
         return "يرجى كتابة سؤالك حتى أتمكن من مساعدتك."
-    if not (GEMINI_API_KEY or GROQ_API_KEY or OPENAI_API_KEY):
+    if not (GEMINI_API_KEY or GROQ_API_KEY or OPENAI_API_KEY or NVIDIA_API_KEY or OPENROUTER_API_KEY):
         return _local_fallback(question)
 
     parts = [
@@ -499,3 +511,5 @@ if __name__ == "__main__":
     print(f"Gemini: {'configured' if GEMINI_API_KEY else 'missing'}")
     print(f"Groq: {'configured' if GROQ_API_KEY else 'missing'}")
     print(f"OpenAI: {'configured' if OPENAI_API_KEY else 'missing'}")
+    print(f"NVIDIA: {'configured' if NVIDIA_API_KEY else 'missing'}")
+    print(f"OpenRouter: {'configured' if OPENROUTER_API_KEY else 'missing'}")

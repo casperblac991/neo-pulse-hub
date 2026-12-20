@@ -3,7 +3,7 @@
 """
 NEO PULSE HUB — Social Media Automation v2.2
 ينشر حملات تسويقية تلقائياً على وسائل التواصل
-يستخدم Groq (llama-3.1-8b-instant) - مجاني!
+يستخدم Groq (openai/gpt-oss-20b) - مجاني!
 """
 
 import os
@@ -37,7 +37,7 @@ log = logging.getLogger("social_media_automation")
 # ─────────────────────────────────────────────────────────────
 
 def call_ai(prompt: str, temperature: float = 0.8, max_tokens: int = 1500) -> str:
-    """استدعاء Groq API (llama-3.1-8b-instant) - مجاني"""
+    """استدعاء Groq API (openai/gpt-oss-20b) - مجاني"""
     try:
         groq_key = os.environ.get("GROQ_API_KEY", "")
         if not groq_key or "YOUR_" in groq_key:
@@ -47,7 +47,7 @@ def call_ai(prompt: str, temperature: float = 0.8, max_tokens: int = 1500) -> st
         from groq import Groq
         client = Groq(api_key=groq_key)
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}],
             temperature=temperature,
             max_tokens=max_tokens

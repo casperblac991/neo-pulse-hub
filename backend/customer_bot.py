@@ -70,7 +70,7 @@ def ask_ai(prompt):
         try:
             import groq
             c = groq.Groq(api_key=groq_key)
-            r = c.chat.completions.create(model="llama-3.1-8b-instant",
+            r = c.chat.completions.create(model="openai/gpt-oss-20b",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.7, max_tokens=1500)
             return r.choices[0].message.content

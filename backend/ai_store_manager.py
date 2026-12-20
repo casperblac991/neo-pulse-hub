@@ -130,7 +130,7 @@ class AIStoreManager:
                 from groq import Groq
                 client = Groq(api_key=groq_key)
                 resp = client.chat.completions.create(
-                    model="llama-3.1-8b-instant",
+                    model="openai/gpt-oss-20b",
                     messages=[{"role": "user", "content": prompt}],
                     temperature=0.7,
                     max_tokens=max_tokens
