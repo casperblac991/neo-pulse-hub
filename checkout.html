@@ -11,20 +11,20 @@
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="إتمام الشراء في NEO PULSE HUB — دفع آمن عبر PayPal.">
-  <meta name="description:en" content="Checkout at NEO PULSE HUB — secure payment via PayPal.">
+  <meta name="description" content="NEO PULSE HUB دليل أفلييت لا يبيع ولا يستلم الدفع؛ أكمل الشراء عند البائع.">
+  <meta name="description:en" content="NEO PULSE HUB is an affiliate guide that does not sell or take payment; complete your purchase at the seller.">
   <link rel="canonical" href="https://neo-pulse-hub.it.com/checkout.html">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="الدفع | NEO PULSE HUB">
-  <meta property="og:description" content="إتمام الشراء في NEO PULSE HUB — دفع آمن عبر PayPal.">
+  <meta property="og:description" content="NEO PULSE HUB دليل أفلييت لا يبيع ولا يستلم الدفع؛ أكمل الشراء عند البائع.">
   <meta property="og:url" content="https://neo-pulse-hub.it.com/checkout.html">
   <meta property="og:image" content="https://neo-pulse-hub.it.com/images/NPH-001.png">
   <meta property="og:site_name" content="NEO PULSE HUB">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="الدفع | NEO PULSE HUB">
-  <meta name="twitter:description" content="إتمام الشراء في NEO PULSE HUB — دفع آمن عبر PayPal.">
+  <meta name="twitter:description" content="NEO PULSE HUB دليل أفلييت لا يبيع ولا يستلم الدفع؛ أكمل الشراء عند البائع.">
   <meta name="twitter:image" content="https://neo-pulse-hub.it.com/images/NPH-001.png">
   <title id="pg_title_tag">الدفع | NEO PULSE HUB</title>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
@@ -135,36 +135,37 @@
 <div class="page">
   <div class="page-header">
     <a href="javascript:history.back()" class="back-btn" id="back_btn">← رجوع</a>
-    <h1 class="page-title" id="page_title">🔒 الدفع الآمن</h1>
-    <div class="secure-badge" id="secure_badge">🔒 مشفر ومحمي</div>
+    <h1 class="page-title" id="page_title">🛒 الشراء عند البائع</h1>
+    <div class="secure-badge" id="secure_badge">روابط أفلييت مع إفصاح</div>
   </div>
 
+  <div id="affiliate_notice" style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.45);border-radius:12px;padding:1rem;margin-bottom:1.5rem;line-height:1.8">NEO PULSE HUB دليل منتجات بروابط أفلييت: لا نبيع ولا نشحن ولا نستلم الدفع هنا. هذه القائمة للمقارنة فقط؛ أكمل الشراء والدفع والشحن والإرجاع عند البائع (Amazon أو AliExpress) من صفحة المنتج.</div>
   <div class="checkout-grid">
     <!-- LEFT: ACTIONS -->
     <div>
       <div class="actions-card">
-        <div class="card-title" id="pay_title">💳 اختر طريقة الدفع</div>
+        <div class="card-title" id="pay_title">الدفع يتم عند البائع فقط</div>
 
         <!-- Trust badges -->
         <div class="trust-grid">
-          <div class="trust-item">🛡️ <span id="t1">دفع آمن 100%</span></div>
-          <div class="trust-item">🔄 <span id="t2">إرجاع 30 يوم</span></div>
-          <div class="trust-item">🚚 <span id="t3">شحن سريع</span></div>
-          <div class="trust-item">✅ <span id="t4">منتجات أصلية</span></div>
+          <div class="trust-item">🛡️ <span id="t1">NEO لا يستلم الدفع</span></div>
+          <div class="trust-item">🔄 <span id="t2">الإرجاع بشروط البائع</span></div>
+          <div class="trust-item">🚚 <span id="t3">الشحن من البائع</span></div>
+          <div class="trust-item">✅ <span id="t4">تحقق من البائع والموديل</span></div>
         </div>
 
         <!-- PayPal Button -->
-        <button class="paypal-btn" id="paypalBtn" onclick="payWithPayPal()">
+        <button class="paypal-btn" id="paypalBtn" disabled aria-disabled="true" title="الدفع عند البائع فقط">
           <span class="paypal-logo">Pay</span><span style="color:#ffd140;font-weight:900;font-style:italic">Pal</span>
-          <span id="paypal_btn_text">— ادفع بأمان</span>
+          <span id="paypal_btn_text">— معطّل: ادفع عند البائع</span>
         </button>
 
         <div class="or-divider" id="or_text">أو</div>
 
         <!-- Telegram Button -->
-        <button class="tg-btn" onclick="orderViaTelegram()">
+        <button class="tg-btn" onclick="window.open('https://t.me/NeoPulseBot','_blank')">
           <span>✈️</span>
-          <span id="tg_btn_text">اطلب عبر تيليجرام</span>
+          <span id="tg_btn_text">اسأل عبر تيليجرام</span>
         </button>
 
         <!-- Policy links -->
@@ -179,13 +180,13 @@
     <!-- RIGHT: ORDER SUMMARY -->
     <div>
       <div class="summary-card">
-        <div class="card-title" id="summary_title">📦 ملخص الطلب</div>
+        <div class="card-title" id="summary_title">📦 قائمة المقارنة</div>
         <div class="order-items" id="orderItems">
           <div class="empty-cart" id="empty_msg">🛒 السلة فارغة</div>
         </div>
         <div class="divider"></div>
         <div class="total-row"><span id="subtotal_label">المجموع الفرعي</span><span id="subtotalVal">$0.00</span></div>
-        <div class="total-row"><span id="shipping_label">الشحن</span><span id="shippingVal" style="color:var(--green)">مجاني</span></div>
+        <div class="total-row"><span id="shipping_label">الشحن</span><span id="shippingVal" style="color:var(--green)">عند البائع</span></div>
         <div class="total-row final"><span id="total_label">الإجمالي</span><span class="val" id="totalVal">$0.00</span></div>
       </div>
     </div>
@@ -206,38 +207,38 @@
 <script src="scripts/config.js"></script>
 <script src="scripts/storefront.js"></script>
 <script>
-const PAYPAL_EMAIL = 'saidchaik@gmail.com';
+// Direct payment disabled (affiliate-only). Re-enable only with real fulfilment.
 
 const T = {
   ar:{
-    title:'الدفع | NEO PULSE HUB',
+    title:'الشراء عند البائع | NEO PULSE HUB',affiliate_notice:'NEO PULSE HUB دليل منتجات بروابط أفلييت: لا نبيع ولا نشحن ولا نستلم الدفع هنا. هذه القائمة للمقارنة فقط؛ أكمل الشراء والدفع والشحن والإرجاع عند البائع (Amazon أو AliExpress) من صفحة المنتج.',
     nav_home:'الرئيسية',nav_products:'المنتجات',nav_about:'من نحن',nav_contact:'اتصل بنا',nav_cart:'🛒 السلة',
     m_home:'🏠 الرئيسية',m_products:'🛍️ المنتجات',m_about:'ℹ️ من نحن',m_contact:'📞 اتصل بنا',
-    back_btn:'← رجوع',page_title:'🔒 الدفع الآمن',secure_badge:'🔒 مشفر ومحمي',
-    pay_title:'💳 اختر طريقة الدفع',
-    t1:'دفع آمن 100%',t2:'إرجاع 30 يوم',t3:'شحن سريع',t4:'منتجات أصلية',
-    paypal_btn_text:'— ادفع بأمان',or_text:'أو',tg_btn_text:'اطلب عبر تيليجرام',
+    back_btn:'← رجوع',page_title:'🛒 الشراء عند البائع',secure_badge:'روابط أفلييت مع إفصاح',
+    pay_title:'الدفع يتم عند البائع فقط',
+    t1:'NEO لا يستلم الدفع',t2:'الإرجاع بشروط البائع',t3:'الشحن من البائع',t4:'تحقق من البائع والموديل',
+    paypal_btn_text:'— معطّل: ادفع عند البائع',or_text:'أو',tg_btn_text:'اسأل عبر تيليجرام',
     pl_ship:'سياسة الشحن',pl_return:'سياسة الإرجاع',pl_privacy:'الخصوصية',
-    summary_title:'📦 ملخص الطلب',empty_msg:'🛒 السلة فارغة',
+    summary_title:'📦 قائمة المقارنة',empty_msg:'🛒 السلة فارغة',
     subtotal_label:'المجموع الفرعي',shipping_label:'الشحن',total_label:'الإجمالي',
-    shippingVal:'مجاني',
+    shippingVal:'عند البائع',
     fc1_title:'NEO PULSE HUB',fc1_home:'الرئيسية',fc1_products:'المنتجات',fc1_about:'من نحن',fc1_contact:'اتصل بنا',
     fc2_title:'السياسات',fc2_ship:'سياسة الشحن',fc2_return:'سياسة الإرجاع',fc2_privacy:'سياسة الخصوصية',fc2_terms:'الشروط والأحكام',
     fc3_title:'الدعم',fc3_faq:'الأسئلة الشائعة',
     footer_copy:'© 2026 NEO PULSE HUB — جميع الحقوق محفوظة',
   },
   en:{
-    title:'Checkout | NEO PULSE HUB',
+    title:'Buy at the seller | NEO PULSE HUB',affiliate_notice:'NEO PULSE HUB is a product guide with affiliate links: we do not sell, ship or take payment here. This list is for comparison only; complete purchase, payment, shipping and returns at the seller (Amazon or AliExpress) from the product page.',
     nav_home:'Home',nav_products:'Products',nav_about:'About',nav_contact:'Contact',nav_cart:'🛒 Cart',
     m_home:'🏠 Home',m_products:'🛍️ Products',m_about:'ℹ️ About',m_contact:'📞 Contact',
-    back_btn:'← Back',page_title:'🔒 Secure Checkout',secure_badge:'🔒 Encrypted & Secure',
-    pay_title:'💳 Choose Payment Method',
-    t1:'100% Secure Payment',t2:'30-Day Returns',t3:'Fast Shipping',t4:'Genuine Products',
-    paypal_btn_text:'— Pay Securely',or_text:'or',tg_btn_text:'Order via Telegram',
+    back_btn:'← Back',page_title:'🛒 Buy at the seller',secure_badge:'Affiliate links, disclosed',
+    pay_title:'Payment happens only at the seller',
+    t1:'NEO takes no payment',t2:'Returns under seller terms',t3:'Shipping by the seller',t4:'Check seller & model',
+    paypal_btn_text:'— Disabled: pay at the seller',or_text:'or',tg_btn_text:'Ask on Telegram',
     pl_ship:'Shipping Policy',pl_return:'Return Policy',pl_privacy:'Privacy',
-    summary_title:'📦 Order Summary',empty_msg:'🛒 Your cart is empty',
+    summary_title:'📦 Comparison list',empty_msg:'🛒 Your cart is empty',
     subtotal_label:'Subtotal',shipping_label:'Shipping',total_label:'Total',
-    shippingVal:'Free',
+    shippingVal:'At the seller',
     fc1_title:'NEO PULSE HUB',fc1_home:'Home',fc1_products:'Products',fc1_about:'About Us',fc1_contact:'Contact',
     fc2_title:'Policies',fc2_ship:'Shipping Policy',fc2_return:'Return Policy',fc2_privacy:'Privacy Policy',fc2_terms:'Terms & Conditions',
     fc3_title:'Support',fc3_faq:'FAQ',
@@ -294,13 +295,13 @@ function renderCart() {
 
   if (items.length === 0) {
     itemsEl.innerHTML = `<div class="empty-cart">${T[lang].empty_msg}</div>`;
-    document.getElementById('subtotalVal').textContent = '$0.00';
-    document.getElementById('totalVal').textContent = '$0.00';
+    document.getElementById('subtotalVal').textContent = lang==='en'?'At the seller':'عند البائع';
+    document.getElementById('totalVal').textContent = lang==='en'?'At the seller':'عند البائع';
     document.getElementById('paypalBtn').disabled = true;
     return;
   }
 
-  document.getElementById('paypalBtn').disabled = false;
+  document.getElementById('paypalBtn').disabled = true; // affiliate-only: payment at seller
 
   function getItemName(item) {
   return lang === 'en' 
@@ -321,13 +322,13 @@ function renderCart() {
           <button type="button" onclick="changeCartQty('${item.id}', 0)">${lang==='en'?'Remove':'حذف'}</button>
         </div>
       </div>
-      <div class="item-price">$${((item.price||0) * item.qty).toFixed(2)}</div>
+      <div class="item-price">${lang==='en'?'Price at seller':'السعر عند البائع'}</div>
     </div>
   `).join('');
 
   const subtotal = items.reduce((s, i) => s + (i.price||0) * i.qty, 0);
-  document.getElementById('subtotalVal').textContent = `$${subtotal.toFixed(2)}`;
-  document.getElementById('totalVal').textContent = `$${subtotal.toFixed(2)}`;
+  document.getElementById('subtotalVal').textContent = lang==='en'?'At the seller':'عند البائع';
+  document.getElementById('totalVal').textContent = lang==='en'?'At the seller':'عند البائع';
 
   // حفظ للدفع
   window._checkoutItems = items;
@@ -340,22 +341,7 @@ function changeCartQty(id, qty) {
   else { cart = qty <= 0 ? cart.filter(i => i.id !== id) : cart.map(i => i.id === id ? {...i, qty} : i); localStorage.setItem('nph_cart', JSON.stringify(cart)); }
   renderCart(); updateCartBadge();
 }
-function payWithPayPal() {
-  const items = window._checkoutItems || [];
-  const total = window._checkoutTotal || 0;
-  if (items.length === 0) return;
-
-  if (items.length === 1) {
-    const p = items[0];
-    const name = encodeURIComponent(getItemName(p));
-    const url = `https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=${encodeURIComponent(PAYPAL_EMAIL)}&item_name=${name}&amount=${p.price}&quantity=${p.qty}&currency_code=USD&return=${encodeURIComponent(location.origin+'/thanks.html?id='+p.id+'&qty='+p.qty+'&total='+(p.price*p.qty))}&cancel_return=${encodeURIComponent(location.href)}`;
-    window.location.href = url;
-  } else {
-    const name = encodeURIComponent('NEO PULSE HUB Order');
-    const url = `https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=${encodeURIComponent(PAYPAL_EMAIL)}&item_name=${name}&amount=${total.toFixed(2)}&currency_code=USD&return=${encodeURIComponent(location.origin+'/thanks.html?total='+total.toFixed(2))}&cancel_return=${encodeURIComponent(location.href)}`;
-    window.location.href = url;
-  }
-}
+function payWithPayPal() { return; } // disabled: NEO is affiliate-only, payment happens at the seller
 
 function orderViaTelegram() {
   const items = window._checkoutItems || [];

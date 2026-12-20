@@ -103,7 +103,7 @@ def find_product(catalog: dict, node: dict):
 def product_page_url(product: dict) -> str:
     pid = str(product.get("id", "")).strip()
     if pid:
-        return f"https://{LIVE_HOST}/products.html?id={pid}"
+        return f"https://{LIVE_HOST}/product-detail.html?id={pid}"
     return f"https://{LIVE_HOST}/products.html"
 
 

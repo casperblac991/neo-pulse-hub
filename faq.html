@@ -18,21 +18,21 @@
   })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="الأسئلة الشائعة — كل ما تحتاج معرفته عن الشحن، الدفع، الإرجاع، والمنتجات.">
-  <meta name="keywords" content="أسئلة شائعة، شحن، دفع، إرجاع، ضمان">
-  <meta name="description:en" content="FAQ — shipping, payment, returns & products at NEO PULSE HUB.">
+  <meta name="description" content="أسئلة NEO PULSE HUB: دليل أفلييت لا يبيع ولا يشحن؛ الشحن والدفع والإرجاع والضمان عند البائع.">
+  <meta name="keywords" content="NEO PULSE HUB, أدلة منتجات, مقارنة, أفلييت">
+  <meta name="description:en" content="NEO PULSE HUB FAQ: an affiliate guide that does not sell or ship; shipping, payment, returns and warranty are at the seller.">
   <link rel="canonical" href="https://neo-pulse-hub.it.com/faq.html">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="الأسئلة الشائعة | NEO PULSE HUB">
-  <meta property="og:description" content="الأسئلة الشائعة — كل ما تحتاج معرفته عن الشحن، الدفع، الإرجاع، والمنتجات.">
+  <meta property="og:description" content="أسئلة NEO PULSE HUB: دليل أفلييت لا يبيع ولا يشحن؛ الشحن والدفع والإرجاع والضمان عند البائع.">
   <meta property="og:url" content="https://neo-pulse-hub.it.com/faq.html">
   <meta property="og:image" content="https://neo-pulse-hub.it.com/images/NPH-001.png">
   <meta property="og:site_name" content="NEO PULSE HUB">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="الأسئلة الشائعة | NEO PULSE HUB">
-  <meta name="twitter:description" content="الأسئلة الشائعة — كل ما تحتاج معرفته عن الشحن، الدفع، الإرجاع، والمنتجات.">
+  <meta name="twitter:description" content="أسئلة NEO PULSE HUB: دليل أفلييت لا يبيع ولا يشحن؛ الشحن والدفع والإرجاع والضمان عند البائع.">
   <meta name="twitter:image" content="https://neo-pulse-hub.it.com/images/NPH-001.png">
   <title>الأسئلة الشائعة | NEO PULSE HUB</title>  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
@@ -142,7 +142,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 <div class="page-hero">
   <div class="tag" id="pg_tag">مركز المساعدة</div>
   <h1 class="page-title" id="pg_title">الأسئلة الشائعة</h1>
-  <p class="page-sub" id="pg_sub">كل ما تحتاج معرفته عن التسوق في NEO PULSE HUB</p>
+  <p class="page-sub" id="pg_sub">كل ما تحتاج معرفته عن NEO كدليل أفلييت، وعن الشراء عند البائع</p>
   <div class="faq-search-wrap">
     <span class="search-icon">🔍</span>
     <input class="faq-search" id="searchInput" type="text" placeholder="ابحث عن سؤالك..." oninput="searchFAQ()">
@@ -151,35 +151,35 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 
 <main class="main">
   <div class="cat-nav">
-    <button class="cat-btn active" onclick="scrollCat('cat_ship',this)" id="btn_ship">🚚 الشحن</button>
-    <button class="cat-btn" onclick="scrollCat('cat_pay',this)" id="btn_pay">💳 الدفع</button>
-    <button class="cat-btn" onclick="scrollCat('cat_ret',this)" id="btn_ret">🔄 الإرجاع</button>
-    <button class="cat-btn" onclick="scrollCat('cat_prod',this)" id="btn_prod">🛍️ المنتجات</button>
-    <button class="cat-btn" onclick="scrollCat('cat_ord',this)" id="btn_ord">📦 الطلبات</button>
-    <button class="cat-btn" onclick="scrollCat('cat_acc',this)" id="btn_acc">👤 الحساب</button>
+    <button class="cat-btn active" onclick="scrollCat('cat_ship',this)" id="btn_ship">الشحن</button>
+    <button class="cat-btn" onclick="scrollCat('cat_pay',this)" id="btn_pay">الدفع</button>
+    <button class="cat-btn" onclick="scrollCat('cat_ret',this)" id="btn_ret">الإرجاع</button>
+    <button class="cat-btn" onclick="scrollCat('cat_prod',this)" id="btn_prod">المنتجات</button>
+    <button class="cat-btn" onclick="scrollCat('cat_ord',this)" id="btn_ord">الطلبات</button>
+    <button class="cat-btn" onclick="scrollCat('cat_acc',this)" id="btn_acc">الدعم</button>
   </div>
 
   <!-- SHIPPING -->
   <div class="faq-category" id="cat_ship">
     <div class="cat-header">
       <span class="cat-icon">🚚</span>
-      <span class="cat-title" id="cat_ship_title">الشحن والتوصيل</span>
+      <span class="cat-title" id="cat_ship_title">الشحن عند البائع</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q1">كم يستغرق وقت الشحن؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a1">وقت الشحن يختلف حسب الموقع وطريقة الشحن:<br><br><strong>• الشحن العادي:</strong> 7-14 يوم عمل<br><strong>• الشحن السريع:</strong> 3-7 أيام (متاح لبعض المناطق)<br><strong>• الشحن الاقتصادي:</strong> 14-21 يوم<br><br>ستصلك رسالة تتبع فور إرسال طلبك.</div></div>
+      <div class="faq-q"><span id="q1">كم يستغرق الشحن؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a1">NEO لا يشحن. مدة الشحن يعرضها البائع (Amazon أو AliExpress) لعنوانك قبل الدفع، وتختلف حسب البلد والبائع وخيار الشحن.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q2">هل الشحن مجاني؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a2">نعم! نوفر شحناً مجانياً للطلبات التي تتجاوز <strong>$150</strong>. للطلبات الأقل، رسوم الشحن تبدأ من <strong>$9.99</strong> حسب الوجهة والوزن.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a2">لا يوجد شحن من NEO أصلاً. هل الشحن مجاني أو مدفوع يحدده البائع ويظهر في إجمالي طلبك عنده قبل الدفع.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q3">ما الدول التي تشحنون إليها؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a3">نشحن إلى أكثر من <strong>20 دولة</strong>: السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، الأردن، مصر، المغرب، تونس، الجزائر، ليبيا، وغيرها.</div></div>
+      <div class="faq-q"><span id="q3">ما الدول المتاحة؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a3">الدول المتاحة هي ما يدعمه البائع لمنتجك وعنوانك؛ تحقق منها في صفحة المنتج عند البائع قبل الشراء.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q4">كيف أتتبع شحنتي؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a4">بعد شحن طلبك ستتلقى رسالة برقم التتبع. يمكنك أيضاً مراسلة <strong>@NeoPulseBot</strong> على تيليجرام برقم طلبك لمعرفة آخر تحديث فوراً.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a4">بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يتتبع الشحنات.</div></div>
     </div>
   </div>
 
@@ -187,19 +187,19 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   <div class="faq-category" id="cat_pay">
     <div class="cat-header">
       <span class="cat-icon">💳</span>
-      <span class="cat-title" id="cat_pay_title">الدفع والأمان</span>
+      <span class="cat-title" id="cat_pay_title">الدفع عند البائع</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q5">ما طرق الدفع المتاحة؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a5">نقبل: <strong>Visa، Mastercard، PayPal، Apple Pay، Google Pay</strong>، والعملات الرقمية (Bitcoin، USDT). جميع المعاملات مشفرة بـ <strong>SSL 256-bit</strong>.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a5">الدفع يتم عند البائع فقط، وطرقه هي ما يعرضه في صفحة إتمام الشراء لبلدك. NEO لا يقبل أي دفع ولا يستلم بيانات بطاقتك.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q6">هل الدفع آمن؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a6">نعم تماماً. نستخدم <strong>SSL 256-bit</strong> و<strong>PCI DSS</strong> و<strong>3D Secure</strong>. لا نحتفظ ببيانات بطاقتك — تُعالَج مباشرة عبر بوابات دفع معتمدة.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a6">أمان الدفع مسؤولية البائع ومزود الدفع عنده؛ ادفع فقط داخل موقع البائع الرسمي ولا ترسل بيانات بطاقتك لأي شخص.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q7">هل يمكنني الدفع بالتقسيط؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a7">خيار التقسيط متاح عبر بعض بطاقات الائتمان التي تدعم هذه الميزة تلقائياً. تواصل مع بنكك لمعرفة إمكانية التقسيط على مشترياتك الدولية.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a7">التقسيط إن توفر يكون عرضاً من البائع أو بنكك عند إتمام الشراء عنده؛ NEO لا يقدم تقسيطاً.</div></div>
     </div>
   </div>
 
@@ -207,19 +207,19 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   <div class="faq-category" id="cat_ret">
     <div class="cat-header">
       <span class="cat-icon">🔄</span>
-      <span class="cat-title" id="cat_ret_title">الإرجاع والاسترداد</span>
+      <span class="cat-title" id="cat_ret_title">الإرجاع عند البائع</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q8">ما هي سياسة الإرجاع؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a8"><strong>✅ 30 يوماً</strong> لإرجاع أي منتج من تاريخ الاستلام — المنتج بحالته الأصلية. استرداد كامل خلال 5-7 أيام عمل. شحن الإرجاع مجاني للمنتجات المعيبة.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a8">الإرجاع عند البائع وبشروطه ومهلته المعلنة لمنتجك وبلدك. راجعها قبل الشراء؛ NEO لا يستلم مرتجعات ولا يردّ مبالغ.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q9">كيف أطلب الإرجاع؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a9"><strong>1.</strong> تواصل معنا على @NeoPulseBot<br><strong>2.</strong> أخبرنا برقم طلبك وسبب الإرجاع<br><strong>3.</strong> سنرسل ملصق الشحن خلال 24 ساعة<br><strong>4.</strong> أرسل المنتج وسنستردّ المبلغ فور استلامه</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a9">من حسابك عند البائع: افتح الطلب، اختر الإرجاع أو المطالبة ضمن المهلة، واتبع تعليماته واحتفظ بإثبات الإرسال.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q10">كم يستغرق استرداد المبلغ؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a10">بعد استلام المنتج المُرجَع وفحصه:<br><strong>• بطاقة ائتمان:</strong> 5-7 أيام عمل<br><strong>• PayPal:</strong> 1-3 أيام<br><strong>• عملات رقمية:</strong> 24-48 ساعة</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a10">الاسترداد يصدره البائع بعد قبول الإرجاع وبمدده المعلنة، ثم يخضع ظهوره لبنكك أو مزود الدفع.</div></div>
     </div>
   </div>
 
@@ -227,15 +227,15 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   <div class="faq-category" id="cat_prod">
     <div class="cat-header">
       <span class="cat-icon">🛍️</span>
-      <span class="cat-title" id="cat_prod_title">المنتجات والجودة</span>
+      <span class="cat-title" id="cat_prod_title">المنتجات والضمان</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q11">هل المنتجات أصلية؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a11">نعم بالتأكيد. نتعامل فقط مع موردين موثوقين ومعتمدين. كل منتج يأتي بشهادة أصالة وضمان المصنع الرسمي.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a11">تحقق من البائع والموديل والتقييمات في صفحة البائع قبل الشراء. NEO لا يفحص المنتجات ولا يضمن أصالتها؛ حمايتك من شروط البائع ومنصته.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q12">ما مدة ضمان المنتجات؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a12">جميع منتجاتنا مضمونة:<br><strong>• معظم الأجهزة:</strong> 12 شهراً ضمان المصنع<br><strong>• الأجهزة المميزة:</strong> حتى 24 شهراً<br><strong>• دعم فني مجاني</strong> طوال فترة الضمان</div></div>
+      <div class="faq-q"><span id="q12">ما مدة الضمان؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a12">الضمان من المصنّع أو البائع وبمدته وتغطيته لبلدك كما يعلنانها. تحقق قبل الشراء خاصة للمنتجات المستوردة.</div></div>
     </div>
   </div>
 
@@ -243,15 +243,15 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   <div class="faq-category" id="cat_ord">
     <div class="cat-header">
       <span class="cat-icon">📦</span>
-      <span class="cat-title" id="cat_ord_title">الطلبات</span>
+      <span class="cat-title" id="cat_ord_title">طلبك عند البائع</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q13">هل يمكنني تعديل طلبي بعد تأكيده؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a13">يمكن تعديل الطلب خلال <strong>2 ساعة</strong> من التأكيد قبل بدء الشحن. تواصل معنا فوراً على @NeoPulseBot.</div></div>
+      <div class="faq-q"><span id="q13">هل يمكنني تعديل طلبي؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a13">تعديل الطلب يكون من حسابك عند البائع وضمن مهلته قبل الشحن؛ NEO لا يستطيع تعديل طلبات البائعين.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q14">هل يمكنني إلغاء الطلب؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a14"><strong>قبل الشحن:</strong> إلغاء واسترداد كامل فوراً<br><strong>بعد الشحن:</strong> انتظر وصول المنتج ثم اتبع خطوات الإرجاع</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a14">الإلغاء من حسابك عند البائع وبشروطه قبل الشحن عادة؛ بعد الشحن اتبع إجراءات الإرجاع عنده.</div></div>
     </div>
   </div>
 
@@ -259,25 +259,25 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   <div class="faq-category" id="cat_acc">
     <div class="cat-header">
       <span class="cat-icon">👤</span>
-      <span class="cat-title" id="cat_acc_title">الحساب والتواصل</span>
+      <span class="cat-title" id="cat_acc_title">الدعم والتواصل</span>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q15">كيف أتواصل مع خدمة العملاء؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a15"><strong>✈️ تيليجرام (فوري):</strong> @NeoPulseBot — مساعد AI متاح 24/7<br><strong>📧 البريد:</strong> Saidchaik@gmail.com<br><strong>⏰ الدعم البشري:</strong> الأحد–الخميس، 9ص–9م</div></div>
+      <div class="faq-q"><span id="q15">كيف أتواصل مع الدعم؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a15">لأسئلة محتوى الموقع: تيليجرام @NeoPulseBot أو البريد Saidchaik@gmail.com. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
-      <div class="faq-q"><span id="q16">هل لديكم برنامج نقاط أو ولاء؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a16">برنامج الولاء قادم قريباً! اشترك في نشرتنا البريدية لتكون أول من يعلم وتحصل على مكافأة ترحيبية.</div></div>
+      <div class="faq-q"><span id="q16">هل توجد نقاط أو ولاء؟</span><span class="faq-arrow">›</span></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a16">لا يوجد برنامج نقاط عند NEO. أي نقاط أو عروض ولاء تكون من البائع أو بنكك بشروطهما.</div></div>
     </div>
   </div>
 
   <!-- CTA -->
   <div class="faq-cta">
     <div class="cta-title" id="cta_title">لم تجد إجابتك؟</div>
-    <p class="cta-sub" id="cta_sub">فريقنا جاهز للمساعدة على الفور</p>
+    <p class="cta-sub" id="cta_sub">اسألنا عن محتوى الموقع؛ أما طلبك وشحنتك فعند البائع.</p>
     <div class="cta-btns">
-      <a href="https://t.me/NeoPulseBot" target="_blank" class="btn btn-primary" id="cta_btn1">✈️ تيليجرام (فوري)</a>
-      <a href="contact.html" class="btn btn-outline" id="cta_btn2">📧 أرسل رسالة</a>
+      <a href="https://t.me/NeoPulseBot" target="_blank" class="btn btn-primary" id="cta_btn1">✈️ تيليجرام</a>
+      <a href="contact.html" class="btn btn-outline" id="cta_btn2">📞 اتصل بنا</a>
     </div>
   </div>
 </main>
@@ -293,8 +293,8 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
       </div>
       <div class="footer-col">
         <h4 id="fc2_title">السياسات</h4>
-        <a href="shipping.html" id="fc2_ship">سياسة الشحن</a>
-        <a href="returns.html" id="fc2_return">سياسة الإرجاع</a>
+        <a href="shipping.html" id="fc2_ship">الشحن عند البائع</a>
+        <a href="returns.html" id="fc2_return">الإرجاع عند البائع</a>
         <a href="privacy.html" id="fc2_privacy">سياسة الخصوصية</a>
         <a href="terms.html" id="fc2_terms">الشروط والأحكام</a>
       </div>
@@ -305,7 +305,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
         <a href="faq.html" id="fc3_faq">الأسئلة الشائعة</a>
       </div>
     </div>
-    <div class="footer-bottom" id="footer_copy">© 2026 NEO PULSE HUB — جميع الحقوق محفوظة</div>
+    <div class="footer-bottom" id="footer_copy">© 2026 NEO PULSE HUB — جميع الحقوق محفوظة | neo-pulse-hub.it.com</div>
   </div>
 </footer>
 
@@ -313,89 +313,179 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 let lang = localStorage.getItem('nph_lang') || 'ar';
 
 const T = {
-  ar:{
-    title:'الأسئلة الشائعة | NEO PULSE HUB',
-    nav_home:'الرئيسية',nav_products:'المنتجات',nav_about:'من نحن',nav_contact:'اتصل بنا',nav_cart:'🛒 السلة',
-    m_home:'🏠 الرئيسية',m_products:'🛍️ المنتجات',m_about:'ℹ️ من نحن',m_contact:'📞 اتصل بنا',
-    pg_tag:'مركز المساعدة',pg_title:'الأسئلة الشائعة',pg_sub:'كل ما تحتاج معرفته عن التسوق في NEO PULSE HUB',
-    btn_ship:'🚚 الشحن',btn_pay:'💳 الدفع',btn_ret:'🔄 الإرجاع',btn_prod:'🛍️ المنتجات',btn_ord:'📦 الطلبات',btn_acc:'👤 الحساب',
-    cat_ship_title:'الشحن والتوصيل',cat_pay_title:'الدفع والأمان',cat_ret_title:'الإرجاع والاسترداد',
-    cat_prod_title:'المنتجات والجودة',cat_ord_title:'الطلبات',cat_acc_title:'الحساب والتواصل',
-    q1:'كم يستغرق وقت الشحن؟',q2:'هل الشحن مجاني؟',q3:'ما الدول التي تشحنون إليها؟',q4:'كيف أتتبع شحنتي؟',
-    q5:'ما طرق الدفع المتاحة؟',q6:'هل الدفع آمن؟',q7:'هل يمكنني الدفع بالتقسيط؟',
-    q8:'ما هي سياسة الإرجاع؟',q9:'كيف أطلب الإرجاع؟',q10:'كم يستغرق استرداد المبلغ؟',
-    q11:'هل المنتجات أصلية؟',q12:'ما مدة ضمان المنتجات؟',
-    q13:'هل يمكنني تعديل طلبي بعد تأكيده؟',q14:'هل يمكنني إلغاء الطلب؟',
-    q15:'كيف أتواصل مع خدمة العملاء؟',q16:'هل لديكم برنامج نقاط أو ولاء؟',
-    cta_title:'لم تجد إجابتك؟',cta_sub:'فريقنا جاهز للمساعدة على الفور',
-    cta_btn1:'✈️ تيليجرام (فوري)',cta_btn2:'📧 أرسل رسالة',
-    fc1_title:'NEO PULSE HUB',fc1_about:'من نحن',fc1_contact:'اتصل بنا',fc1_products:'المنتجات',
-    fc2_title:'السياسات',fc2_ship:'سياسة الشحن',fc2_return:'سياسة الإرجاع',fc2_privacy:'سياسة الخصوصية',fc2_terms:'الشروط والأحكام',
-    fc3_title:'الدعم',fc3_faq:'الأسئلة الشائعة',
-    footer_copy:'© 2026 NEO PULSE HUB — جميع الحقوق محفوظة',
-    search_placeholder:'ابحث عن سؤالك...'
+  "ar": {
+    "title": "الأسئلة الشائعة | NEO PULSE HUB",
+    "nav_home": "الرئيسية",
+    "nav_products": "المنتجات",
+    "nav_about": "من نحن",
+    "nav_contact": "اتصل بنا",
+    "nav_cart": "🛒 السلة",
+    "m_home": "🏠 الرئيسية",
+    "m_products": "🛍️ المنتجات",
+    "m_about": "ℹ️ من نحن",
+    "m_contact": "📞 اتصل بنا",
+    "footer_copy": "© 2026 NEO PULSE HUB — جميع الحقوق محفوظة | neo-pulse-hub.it.com",
+    "fc1_title": "NEO PULSE HUB",
+    "fc1_home": "الرئيسية",
+    "fc1_about": "من نحن",
+    "fc1_contact": "اتصل بنا",
+    "fc1_products": "المنتجات",
+    "fc2_title": "السياسات",
+    "fc2_ship": "الشحن عند البائع",
+    "fc2_return": "الإرجاع عند البائع",
+    "fc2_privacy": "سياسة الخصوصية",
+    "fc2_terms": "الشروط والأحكام",
+    "fc3_title": "الدعم",
+    "fc3_faq": "الأسئلة الشائعة",
+    "f_ship": "الشحن عند البائع",
+    "f_return": "الإرجاع عند البائع",
+    "f_privacy": "الخصوصية",
+    "f_terms": "الشروط",
+    "f_faq": "الأسئلة الشائعة",
+    "f_copy": "© 2026 NEO PULSE HUB — جميع الحقوق محفوظة",
+    "pg_tag": "مركز المساعدة",
+    "pg_title": "الأسئلة الشائعة",
+    "pg_sub": "كل ما تحتاج معرفته عن NEO كدليل أفلييت، وعن الشراء عند البائع",
+    "search_placeholder": "ابحث في الأسئلة...",
+    "btn_ship": "الشحن",
+    "btn_pay": "الدفع",
+    "btn_ret": "الإرجاع",
+    "btn_prod": "المنتجات",
+    "btn_ord": "الطلبات",
+    "btn_acc": "الدعم",
+    "cat_ship_title": "الشحن عند البائع",
+    "cat_pay_title": "الدفع عند البائع",
+    "cat_ret_title": "الإرجاع عند البائع",
+    "cat_prod_title": "المنتجات والضمان",
+    "cat_ord_title": "طلبك عند البائع",
+    "cat_acc_title": "الدعم والتواصل",
+    "q1": "كم يستغرق الشحن؟",
+    "q2": "هل الشحن مجاني؟",
+    "q3": "ما الدول المتاحة؟",
+    "q4": "كيف أتتبع شحنتي؟",
+    "q5": "ما طرق الدفع المتاحة؟",
+    "q6": "هل الدفع آمن؟",
+    "q7": "هل يمكنني الدفع بالتقسيط؟",
+    "q8": "ما هي سياسة الإرجاع؟",
+    "q9": "كيف أطلب الإرجاع؟",
+    "q10": "كم يستغرق استرداد المبلغ؟",
+    "q11": "هل المنتجات أصلية؟",
+    "q12": "ما مدة الضمان؟",
+    "q13": "هل يمكنني تعديل طلبي؟",
+    "q14": "هل يمكنني إلغاء الطلب؟",
+    "q15": "كيف أتواصل مع الدعم؟",
+    "q16": "هل توجد نقاط أو ولاء؟",
+    "cta_title": "لم تجد إجابتك؟",
+    "cta_sub": "اسألنا عن محتوى الموقع؛ أما طلبك وشحنتك فعند البائع.",
+    "cta_btn1": "✈️ تيليجرام",
+    "cta_btn2": "📞 اتصل بنا"
   },
-  en:{
-    title:'FAQ | NEO PULSE HUB',
-    nav_home:'Home',nav_products:'Products',nav_about:'About',nav_contact:'Contact',nav_cart:'🛒 Cart',
-    m_home:'🏠 Home',m_products:'🛍️ Products',m_about:'ℹ️ About',m_contact:'📞 Contact',
-    pg_tag:'Help Center',pg_title:'FAQ',pg_sub:'Everything you need to know about shopping at NEO PULSE HUB',
-    btn_ship:'🚚 Shipping',btn_pay:'💳 Payment',btn_ret:'🔄 Returns',btn_prod:'🛍️ Products',btn_ord:'📦 Orders',btn_acc:'👤 Account',
-    cat_ship_title:'Shipping & Delivery',cat_pay_title:'Payment & Security',cat_ret_title:'Returns & Refunds',
-    cat_prod_title:'Products & Quality',cat_ord_title:'Orders',cat_acc_title:'Account & Contact',
-    q1:'How long does shipping take?',q2:'Is shipping free?',q3:'Which countries do you ship to?',q4:'How do I track my shipment?',
-    q5:'What payment methods are available?',q6:'Is payment secure?',q7:'Can I pay in installments?',
-    q8:'What is your return policy?',q9:'How do I request a return?',q10:'How long does a refund take?',
-    q11:'Are the products authentic?',q12:'What is the product warranty period?',
-    q13:'Can I modify my order after confirmation?',q14:'Can I cancel my order?',
-    q15:'How do I contact customer service?',q16:'Do you have a loyalty program?',
-    cta_title:"Didn't find your answer?",cta_sub:'Our team is ready to help immediately',
-    cta_btn1:'✈️ Telegram (Instant)',cta_btn2:'📧 Send a Message',
-    fc1_title:'NEO PULSE HUB',fc1_about:'About Us',fc1_contact:'Contact',fc1_products:'Products',
-    fc2_title:'Policies',fc2_ship:'Shipping Policy',fc2_return:'Return Policy',fc2_privacy:'Privacy Policy',fc2_terms:'Terms & Conditions',
-    fc3_title:'Support',fc3_faq:'FAQ',
-    footer_copy:'© 2026 NEO PULSE HUB — All Rights Reserved',
-    search_placeholder:'Search your question...'
+  "en": {
+    "title": "FAQ | NEO PULSE HUB",
+    "nav_home": "Home",
+    "nav_products": "Products",
+    "nav_about": "About",
+    "nav_contact": "Contact",
+    "nav_cart": "🛒 Cart",
+    "m_home": "🏠 Home",
+    "m_products": "🛍️ Products",
+    "m_about": "ℹ️ About",
+    "m_contact": "📞 Contact",
+    "footer_copy": "© 2026 NEO PULSE HUB — All rights reserved | neo-pulse-hub.it.com",
+    "fc1_title": "NEO PULSE HUB",
+    "fc1_home": "Home",
+    "fc1_about": "About",
+    "fc1_contact": "Contact",
+    "fc1_products": "Products",
+    "fc2_title": "Policies",
+    "fc2_ship": "Shipping at the seller",
+    "fc2_return": "Returns at the seller",
+    "fc2_privacy": "Privacy Policy",
+    "fc2_terms": "Terms & Conditions",
+    "fc3_title": "Support",
+    "fc3_faq": "FAQ",
+    "f_ship": "Shipping at the seller",
+    "f_return": "Returns at the seller",
+    "f_privacy": "Privacy",
+    "f_terms": "Terms",
+    "f_faq": "FAQ",
+    "f_copy": "© 2026 NEO PULSE HUB — All rights reserved",
+    "pg_tag": "Help centre",
+    "pg_title": "Frequently asked questions",
+    "pg_sub": "What to know about NEO as an affiliate guide, and buying at the seller",
+    "search_placeholder": "Search questions...",
+    "btn_ship": "Shipping",
+    "btn_pay": "Payment",
+    "btn_ret": "Returns",
+    "btn_prod": "Products",
+    "btn_ord": "Orders",
+    "btn_acc": "Support",
+    "cat_ship_title": "Shipping at the seller",
+    "cat_pay_title": "Payment at the seller",
+    "cat_ret_title": "Returns at the seller",
+    "cat_prod_title": "Products & warranty",
+    "cat_ord_title": "Your order at the seller",
+    "cat_acc_title": "Support & contact",
+    "q1": "How long does shipping take?",
+    "q2": "Is shipping free?",
+    "q3": "Which countries are available?",
+    "q4": "How do I track my shipment?",
+    "q5": "What payment methods are available?",
+    "q6": "Is payment safe?",
+    "q7": "Can I pay in instalments?",
+    "q8": "What is the returns policy?",
+    "q9": "How do I request a return?",
+    "q10": "How long do refunds take?",
+    "q11": "Are the products genuine?",
+    "q12": "How long is the warranty?",
+    "q13": "Can I change my order?",
+    "q14": "Can I cancel my order?",
+    "q15": "How do I contact support?",
+    "q16": "Are there points or loyalty?",
+    "cta_title": "Did not find your answer?",
+    "cta_sub": "Ask us about site content; your order and shipment are with the seller.",
+    "cta_btn1": "✈️ Telegram",
+    "cta_btn2": "📞 Contact us"
   }
 };
 
 // الإجابات منفصلة — تُحدَّث عبر innerHTML لأنها تحتوي HTML markup
 const ANSWERS = {
-  ar:{
-    a1:'وقت الشحن يختلف حسب الموقع:<br><br><strong>• الشحن العادي:</strong> 7-14 يوم عمل<br><strong>• الشحن السريع:</strong> 3-7 أيام (متاح لبعض المناطق)<br><strong>• الشحن الاقتصادي:</strong> 14-21 يوم<br><br>ستصلك رسالة تتبع فور إرسال طلبك.',
-    a2:'نعم! نوفر شحناً مجانياً للطلبات التي تتجاوز <strong>$150</strong>. للطلبات الأقل، رسوم الشحن تبدأ من <strong>$9.99</strong> حسب الوجهة والوزن.',
-    a3:'نشحن إلى أكثر من <strong>20 دولة</strong>: السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، الأردن، مصر، المغرب، تونس، الجزائر، ليبيا، وغيرها.',
-    a4:'بعد شحن طلبك ستتلقى رسالة برقم التتبع. يمكنك أيضاً مراسلة <strong>@NeoPulseBot</strong> على تيليجرام برقم طلبك لمعرفة آخر تحديث.',
-    a5:'نقبل: <strong>Visa، Mastercard، PayPal، Apple Pay، Google Pay</strong>، والعملات الرقمية (Bitcoin، USDT). جميع المعاملات مشفرة بـ <strong>SSL 256-bit</strong>.',
-    a6:'نعم تماماً. نستخدم <strong>SSL 256-bit</strong> و<strong>PCI DSS</strong> و<strong>3D Secure</strong>. لا نحتفظ ببيانات بطاقتك — تُعالَج مباشرة عبر بوابات معتمدة.',
-    a7:'خيار التقسيط متاح عبر بعض بطاقات الائتمان تلقائياً. تواصل مع بنكك لمعرفة إمكانية التقسيط على مشترياتك الدولية.',
-    a8:'<strong>✅ 30 يوماً</strong> لإرجاع أي منتج من تاريخ الاستلام — المنتج بحالته الأصلية. استرداد كامل خلال 5-7 أيام عمل. شحن الإرجاع مجاني للمنتجات المعيبة.',
-    a9:'<strong>1.</strong> تواصل معنا على @NeoPulseBot<br><strong>2.</strong> أخبرنا برقم طلبك وسبب الإرجاع<br><strong>3.</strong> سنرسل ملصق الشحن خلال 24 ساعة<br><strong>4.</strong> أرسل المنتج وسنستردّ المبلغ فور استلامه',
-    a10:'بعد استلام المنتج وفحصه:<br><strong>• بطاقة ائتمان:</strong> 5-7 أيام عمل<br><strong>• PayPal:</strong> 1-3 أيام<br><strong>• عملات رقمية:</strong> 24-48 ساعة',
-    a11:'نعم بالتأكيد. نتعامل فقط مع موردين موثوقين ومعتمدين. كل منتج يأتي بشهادة أصالة وضمان المصنع الرسمي.',
-    a12:'جميع منتجاتنا مضمونة:<br><strong>• معظم الأجهزة:</strong> 12 شهراً ضمان المصنع<br><strong>• الأجهزة المميزة:</strong> حتى 24 شهراً<br><strong>• دعم فني مجاني</strong> طوال فترة الضمان',
-    a13:'يمكن تعديل الطلب خلال <strong>2 ساعة</strong> من التأكيد قبل بدء الشحن. تواصل معنا فوراً على @NeoPulseBot.',
-    a14:'<strong>قبل الشحن:</strong> إلغاء واسترداد كامل فوراً<br><strong>بعد الشحن:</strong> انتظر وصول المنتج ثم اتبع خطوات الإرجاع',
-    a15:'<strong>✈️ تيليجرام (فوري):</strong> @NeoPulseBot — مساعد AI متاح 24/7<br><strong>📧 البريد:</strong> Saidchaik@gmail.com<br><strong>⏰ الدعم البشري:</strong> الأحد–الخميس، 9ص–9م',
-    a16:'برنامج الولاء قادم قريباً! اشترك في نشرتنا البريدية لتكون أول من يعلم وتحصل على مكافأة ترحيبية.'
+  "ar": {
+    "a1": "NEO لا يشحن. مدة الشحن يعرضها البائع (Amazon أو AliExpress) لعنوانك قبل الدفع، وتختلف حسب البلد والبائع وخيار الشحن.",
+    "a2": "لا يوجد شحن من NEO أصلاً. هل الشحن مجاني أو مدفوع يحدده البائع ويظهر في إجمالي طلبك عنده قبل الدفع.",
+    "a3": "الدول المتاحة هي ما يدعمه البائع لمنتجك وعنوانك؛ تحقق منها في صفحة المنتج عند البائع قبل الشراء.",
+    "a4": "بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يتتبع الشحنات.",
+    "a5": "الدفع يتم عند البائع فقط، وطرقه هي ما يعرضه في صفحة إتمام الشراء لبلدك. NEO لا يقبل أي دفع ولا يستلم بيانات بطاقتك.",
+    "a6": "أمان الدفع مسؤولية البائع ومزود الدفع عنده؛ ادفع فقط داخل موقع البائع الرسمي ولا ترسل بيانات بطاقتك لأي شخص.",
+    "a7": "التقسيط إن توفر يكون عرضاً من البائع أو بنكك عند إتمام الشراء عنده؛ NEO لا يقدم تقسيطاً.",
+    "a8": "الإرجاع عند البائع وبشروطه ومهلته المعلنة لمنتجك وبلدك. راجعها قبل الشراء؛ NEO لا يستلم مرتجعات ولا يردّ مبالغ.",
+    "a9": "من حسابك عند البائع: افتح الطلب، اختر الإرجاع أو المطالبة ضمن المهلة، واتبع تعليماته واحتفظ بإثبات الإرسال.",
+    "a10": "الاسترداد يصدره البائع بعد قبول الإرجاع وبمدده المعلنة، ثم يخضع ظهوره لبنكك أو مزود الدفع.",
+    "a11": "تحقق من البائع والموديل والتقييمات في صفحة البائع قبل الشراء. NEO لا يفحص المنتجات ولا يضمن أصالتها؛ حمايتك من شروط البائع ومنصته.",
+    "a12": "الضمان من المصنّع أو البائع وبمدته وتغطيته لبلدك كما يعلنانها. تحقق قبل الشراء خاصة للمنتجات المستوردة.",
+    "a13": "تعديل الطلب يكون من حسابك عند البائع وضمن مهلته قبل الشحن؛ NEO لا يستطيع تعديل طلبات البائعين.",
+    "a14": "الإلغاء من حسابك عند البائع وبشروطه قبل الشحن عادة؛ بعد الشحن اتبع إجراءات الإرجاع عنده.",
+    "a15": "لأسئلة محتوى الموقع: تيليجرام @NeoPulseBot أو البريد Saidchaik@gmail.com. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.",
+    "a16": "لا يوجد برنامج نقاط عند NEO. أي نقاط أو عروض ولاء تكون من البائع أو بنكك بشروطهما."
   },
-  en:{
-    a1:'Delivery time varies by location:<br><br><strong>• Standard Shipping:</strong> 7-14 business days<br><strong>• Express Shipping:</strong> 3-7 days (available for select regions)<br><strong>• Economy Shipping:</strong> 14-21 days<br><br>You will receive a tracking message as soon as your order ships.',
-    a2:'Yes! We offer <strong>free shipping</strong> on orders over <strong>$150</strong>. For smaller orders, shipping starts from <strong>$9.99</strong> depending on destination and weight.',
-    a3:'We ship to over <strong>20 countries</strong> including Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman, Jordan, Egypt, Morocco, Tunisia, Algeria, Libya, and more.',
-    a4:'After your order ships, you will receive a tracking number. You can also message <strong>@NeoPulseBot</strong> on Telegram with your order number for instant updates.',
-    a5:'We accept: <strong>Visa, Mastercard, PayPal, Apple Pay, Google Pay</strong>, and crypto (Bitcoin, USDT). All transactions are secured with <strong>SSL 256-bit</strong> encryption.',
-    a6:'Absolutely. We use <strong>SSL 256-bit</strong>, <strong>PCI DSS</strong>, and <strong>3D Secure</strong>. We never store your card details — payments are processed through certified gateways.',
-    a7:'Installment payments are available through credit cards that support this feature automatically. Contact your bank for details on international installment options.',
-    a8:'<strong>✅ 30 days</strong> to return any product from the date of receipt — unused and in original condition. Full refund within 5-7 business days. Free return shipping for defective products.',
-    a9:'<strong>1.</strong> Contact us on @NeoPulseBot<br><strong>2.</strong> Provide your order number and reason for return<br><strong>3.</strong> We send a shipping label within 24 hours<br><strong>4.</strong> Ship the product and we refund upon receipt',
-    a10:'After receiving and inspecting the returned product:<br><strong>• Credit card:</strong> 5-7 business days<br><strong>• PayPal:</strong> 1-3 days<br><strong>• Crypto:</strong> 24-48 hours',
-    a11:'Absolutely. We only work with trusted certified suppliers. Every product comes with an authenticity certificate and official manufacturer warranty.',
-    a12:'All products are covered:<br><strong>• Most devices:</strong> 12-month manufacturer warranty<br><strong>• Premium devices:</strong> up to 24 months<br><strong>• Free technical support</strong> throughout the warranty period',
-    a13:'Orders can be modified within <strong>2 hours</strong> of confirmation before shipping begins. Contact us immediately on @NeoPulseBot.',
-    a14:'<strong>Before shipping:</strong> Cancel and receive a full refund immediately<br><strong>After shipping:</strong> Wait for delivery then follow return steps',
-    a15:'<strong>✈️ Telegram (Instant):</strong> @NeoPulseBot — AI assistant available 24/7<br><strong>📧 Email:</strong> Saidchaik@gmail.com<br><strong>⏰ Human support:</strong> Sun–Thu, 9AM–9PM',
-    a16:'Our loyalty program is coming soon! Subscribe to our newsletter to be the first to know and receive a welcome bonus.'
+  "en": {
+    "a1": "NEO does not ship. The seller (Amazon or AliExpress) shows shipping time for your address before payment; it varies by country, seller and shipping option.",
+    "a2": "There is no NEO shipping at all. Whether shipping is free or paid is set by the seller and shown in your order total with them before payment.",
+    "a3": "Available countries are those the seller supports for your product and address; check on the seller product page before buying.",
+    "a4": "After shipping, the seller sends tracking to your account and email with them. NEO holds no order data and tracks no shipments.",
+    "a5": "Payment happens only at the seller, by the methods they show at checkout for your country. NEO accepts no payment and never receives card details.",
+    "a6": "Payment safety is the seller and their payment provider responsibility; pay only on the official seller site and never send card details to anyone.",
+    "a7": "Instalments, if available, are an offer from the seller or your bank at their checkout; NEO offers no instalments.",
+    "a8": "Returns are at the seller under their stated terms and window for your product and country. Check before buying; NEO takes no returns and refunds no money.",
+    "a9": "From your seller account: open the order, choose return or claim within the deadline, follow their instructions and keep proof of posting.",
+    "a10": "The seller issues refunds after accepting a return, under their stated times; appearance then depends on your bank or payment provider.",
+    "a11": "Check the seller, model and reviews on the seller page before buying. NEO does not inspect products or guarantee authenticity; your protection is the seller and platform terms.",
+    "a12": "Warranty comes from the maker or seller, with the period and coverage for your country as they state. Check before buying, especially imports.",
+    "a13": "Order changes happen in your seller account within their deadline before shipping; NEO cannot change seller orders.",
+    "a14": "Cancellation is in your seller account under their terms, usually before shipping; after shipping, follow their return process.",
+    "a15": "For site content: Telegram @NeoPulseBot or Saidchaik@gmail.com. For orders, shipping and returns: the seller directly.",
+    "a16": "NEO has no points programme. Any points or loyalty offers come from the seller or your bank under their terms."
   }
 };
 
