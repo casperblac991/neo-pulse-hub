@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>المنتجات العالمية | NEO PULSE HUB</title>
-    <meta name="description" content="Global smart technology marketplace: discover smartwatches, earbuds, smart-home devices, and AI products in Arabic or English.">
+    <meta name="description" content="NEO PULSE HUB affiliate guide: only products with verified exact photos are shown. Check price, availability and shipping at the seller (Amazon/AliExpress).">
     <meta property="og:title" content="Global Smart Technology Marketplace | NEO PULSE HUB">
-    <meta property="og:description" content="Compare verified catalog products with multilingual browsing and multiple currencies.">
+    <meta property="og:description" content="Products with verified exact photos only. Affiliate links; check price at the seller.">
     <link rel="canonical" href="https://neo-pulse-hub.it.com/products.html">
     <link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/products.html">
     <link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/products.html?lang=en">
@@ -38,8 +38,7 @@
         .lang-switch { display: flex; background: var(--surface2); border: 1px solid var(--border); border-radius: var(--rp); overflow: hidden; }
         .lang-btn { padding: .3rem .8rem; font-size: .8rem; color: var(--muted); cursor: pointer; border: none; background: none; }
         .lang-btn.active { background: var(--blue); color: #fff; }
-        .currency-select { background: var(--surface2); color: var(--text); border: 1px solid var(--border); border-radius: var(--rp); padding: 0.3rem 0.5rem; font-size: 0.8rem; cursor: pointer; outline: none; }
-        .nav-cart { padding: 0.4rem 1rem; background: rgba(59, 130, 246, 0.1); border: 1px solid var(--border2); color: var(--blue2); border-radius: var(--rp); text-decoration: none; font-size: 0.85rem; display: flex; align-items: center; gap: 5px; }
+        .nav-pill { padding: 0.4rem 1rem; background: rgba(59, 130, 246, 0.1); border: 1px solid var(--border2); color: var(--blue2); border-radius: var(--rp); text-decoration: none; font-size: 0.85rem; display: flex; align-items: center; gap: 5px; }
 
         .header-section { margin-bottom: 1.5rem; text-align: right; }
         .header-section h1 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: .5rem; background: linear-gradient(135deg, #fff, var(--blue2) 48%, var(--cyan2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -92,17 +91,15 @@
         .product-info { padding: 1.1rem; }
         .spec-preview { display:flex; flex-wrap:wrap; gap:.35rem; margin:-.1rem 0 .9rem; }
         .spec-preview span { padding:.22rem .45rem; border-radius:6px; background:rgba(59,130,246,.08); color:var(--muted); font-size:.68rem; }
-        .card-actions { display:flex; gap:.5rem; }
-        .details-btn { flex:0 0 auto; padding:.8rem .7rem; border:1px solid var(--border2); border-radius:8px; color:var(--cyan2); font-size:.75rem; text-decoration:none; }
+        .card-actions { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; margin-top:.5rem; }
+        .card-actions-primary { grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); margin-top:0; }
+        .details-btn { padding:.7rem .5rem; border:1px solid var(--border2); border-radius:8px; color:var(--cyan2); font-size:.8rem; text-decoration:none; text-align:center; background:transparent; cursor:pointer; font:inherit; min-width:0; }
         .details-btn:hover { background:rgba(6,182,212,.1); }
         .product-category { font-size: 0.7rem; color: var(--cyan2); text-transform: uppercase; margin-bottom: 0.5rem; }
         .product-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.8rem; height: 2.6rem; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-        .product-rating { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; font-size: 0.85rem; color: var(--muted); }
-        .stars { color: #fbbf24; }
-        .price-row { display: flex; align-items: baseline; gap: 0.8rem; margin-bottom: 1.2rem; }
-        .price { font-size: 1.4rem; font-weight: 800; color: var(--blue2); font-family: 'Orbitron', sans-serif; }
-        .original-price { font-size: 0.9rem; color: var(--muted); text-decoration: line-through; }
-        .buy-btn { width: 100%; padding: 0.8rem; background: linear-gradient(135deg, var(--blue), var(--purple)); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s; text-align: center; text-decoration: none; display: block; }
+        .check-price { font-size:.85rem; font-weight:700; color:var(--cyan2); margin-bottom:1rem; }
+        .buy-btn { padding: 0.8rem .5rem; background: linear-gradient(135deg, var(--blue), #7c3aed); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s; text-align: center; text-decoration: none; display: block; min-width:0; font-size:.85rem; }
+        .buy-btn-alt { background:linear-gradient(135deg,#e62e04,#ff4747); }
         
         .user-dropdown { position: relative; display: inline-block; }
         .dropdown-content { display: none; position: absolute; right: 0; background: var(--surface); min-width: 160px; box-shadow: 0 8px 16px rgba(0,0,0,0.5); z-index: 300; border-radius: 8px; border: 1px solid var(--border); overflow: hidden; }
@@ -110,8 +107,43 @@
         .dropdown-content a:hover { background: rgba(59, 130, 246, 0.1); color: var(--blue2); }
         .user-dropdown:hover .dropdown-content { display: block; }
 
-        @media (max-width: 900px) { .marketplace-hero { flex-direction:column; align-items:stretch; } .marketplace-metrics { min-width:0; } .shop-layout { grid-template-columns:1fr; } .sidebar { position:static; } .categories { flex-direction:row; overflow:auto; } .category-btn { width:auto; white-space:nowrap; } }
-        @media (max-width: 640px) { .container { padding: 1rem; } .marketplace-toolbar { flex-direction:column; align-items:stretch; } .sort-select { width:100%; } .header-section { text-align:center; } .marketplace-metrics { grid-template-columns:repeat(3,1fr); } }
+        body { padding-bottom: 96px; }
+        @media (max-width: 900px) {
+            .marketplace-hero { flex-direction:column; align-items:stretch; padding:1.4rem; }
+            .marketplace-metrics { min-width:0; }
+            .shop-layout { grid-template-columns:minmax(0,1fr); gap:1rem; }
+            .sidebar { position:static; padding:.8rem; min-width:0; }
+            .sidebar-title { margin-bottom:.5rem; font-size:.9rem; }
+            .categories { flex-direction:row; flex-wrap:nowrap; overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; scrollbar-width:thin; padding-bottom:.35rem; scroll-snap-type:x proximity; }
+            .category-btn { width:auto; flex:0 0 auto; white-space:nowrap; scroll-snap-align:start; text-align:center; padding:.55rem .9rem; border:1px solid var(--border); border-radius:var(--rp); }
+            .trust-card { display:none; }
+            .products-grid { grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); }
+        }
+        @media (max-width: 640px) {
+            nav { padding:.7rem 1rem; flex-wrap:wrap; gap:.5rem; }
+            .nav-logo { font-size:1rem; }
+            .nav-right { gap:.5rem; flex-wrap:wrap; }
+            .container { padding:.75rem; }
+            .marketplace-hero { padding:1.1rem; border-radius:16px; }
+            .header-section { text-align:center; }
+            .header-section p { margin-inline:auto; font-size:.9rem; }
+            .marketplace-metrics { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.45rem; }
+            .metric-chip { padding:.6rem .3rem; } .metric-chip span { font-size:.62rem; }
+            .marketplace-toolbar { flex-direction:column; align-items:stretch; padding:.8rem; }
+            .search-box { min-width:0; }
+            .sort-select { width:100%; }
+            .toolbar-count { text-align:center; }
+            .products-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; }
+            .product-image { height:150px; }
+            .product-info { padding:.8rem; }
+            .product-name { font-size:.95rem; height:auto; min-height:2.6em; margin-bottom:.5rem; }
+            .check-price { font-size:.78rem; margin-bottom:.7rem; }
+            .spec-preview { display:none; }
+            .card-actions, .card-actions-primary { grid-template-columns:minmax(0,1fr); gap:.45rem; }
+            .buy-btn, .details-btn { padding:.65rem .4rem; font-size:.8rem; }
+            .visual-status { font-size:.58rem; inset-inline:6px; bottom:6px; }
+            .catalog-notice { font-size:.76rem; }
+        }
     </style>
 </head>
 <body>
@@ -122,14 +154,7 @@
                 <button class="lang-btn active" id="langAr" onclick="switchLanguage('ar')">عربي</button>
                 <button class="lang-btn" id="langEn" onclick="switchLanguage('en')">EN</button>
             </div>
-            <select class="currency-select" onchange="changeCurrency(this.value)">
-                <option value="USD">$ USD</option>
-                <option value="SAR">ر.س SAR</option>
-                <option value="AED">د.إ AED</option>
-                <option value="EUR">€ EUR</option>
-            </select>
-            <a class="nav-cart" href="site-index.html" data-ar="☰ الفهرس" data-en="☰ Index">☰ الفهرس</a>
-            <a class="nav-cart" href="checkout.html" data-cart-label>🛒 السلة</a>
+            <a class="nav-pill" href="site-index.html" data-ar="☰ الفهرس" data-en="☰ Index">☰ الفهرس</a>
             <div id="auth-nav-item"></div>
         </div>
     </nav>
@@ -137,12 +162,12 @@
     <div class="container">
         <section class="marketplace-hero">
             <div class="header-section">
-                <div class="hero-kicker" id="heroKicker">دليل أفلييت عالمي · Global Affiliate Guide</div>
-                <h1 id="pageTitle">دليل التقنية العالمي · Global Tech Guide</h1>
-                <p id="pageSub">قارن واكتشف منتجات ذكية بروابط أفلييت إلى أمازون وAliExpress؛ السعر والتوفر والشحن عند البائع. · Compare smart products via affiliate links to Amazon and AliExpress; price, availability and shipping are at the seller.</p>
+                <div class="hero-kicker" id="heroKicker">دليل أفلييت عالمي</div>
+                <h1 id="pageTitle">دليل تقنية بصور موثقة</h1>
+                <p id="pageSub">نعرض فقط المنتجات ذات الصورة الدقيقة الموثقة. روابط أفلييت إلى أمازون وAliExpress؛ تحقق من السعر والتوفر والشحن عند البائع.</p>
             </div>
             <div class="marketplace-metrics">
-                <div class="metric-chip"><strong id="totalMetric">—</strong><span data-ar="منتجات" data-en="Products">منتجات</span></div>
+                <div class="metric-chip"><strong id="totalMetric">—</strong><span data-ar="منتجاً بصور موثقة" data-en="Verified-photo products">منتجاً بصور موثقة</span></div>
                 <div class="metric-chip"><strong id="categoryMetric">—</strong><span data-ar="فئات" data-en="Categories">فئات</span></div>
                 <div class="metric-chip"><strong id="featuredMetric">—</strong><span data-ar="منتج مميز" data-en="Featured">منتج مميز</span></div>
             </div>
@@ -152,18 +177,16 @@
             <label class="search-box" for="productSearch"><span>⌕</span><input id="productSearch" type="search" data-ar-ph="ابحث عن ساعة، سماعة، كاميرا..." data-en-ph="Search watches, earbuds, cameras..." placeholder="ابحث عن ساعة، سماعة، كاميرا..." oninput="updateSearch(this.value)"></label>
             <select class="sort-select" id="sortProducts" onchange="sortCatalog(this.value)">
                 <option value="featured" data-ar="المميزة أولاً" data-en="Featured first">المميزة أولاً</option>
-                <option value="rating" data-ar="الأعلى تقييماً" data-en="Highest rated">الأعلى تقييماً</option>
-                <option value="price-low" data-ar="السعر: الأقل أولاً" data-en="Price: low to high">السعر: الأقل أولاً</option>
-                <option value="price-high" data-ar="السعر: الأعلى أولاً" data-en="Price: high to low">السعر: الأعلى أولاً</option>
+                <option value="name" data-ar="الاسم أ–ي" data-en="Name A–Z">الاسم أ–ي</option>
             </select>
             <span class="toolbar-count" id="toolbarCount">جاري التحميل...</span>
         </div>
 
         <div class="shop-layout">
             <aside class="sidebar">
-                <div class="sidebar-title" data-ar="تسوق حسب الفئة" data-en="Shop by category">تسوق حسب الفئة</div>
+                <div class="sidebar-title" data-ar="الفئات (صور موثقة فقط)" data-en="Categories (verified photos only)">الفئات (صور موثقة فقط)</div>
                 <div class="categories" id="categoryList">
-                    <button class="category-btn active" onclick="filterCategory('all', this)"><span data-ar="جميع المنتجات" data-en="All products">جميع المنتجات</span> (<span data-cat-count="all">—</span>)</button>
+                    <button class="category-btn active" onclick="filterCategory('all', this)"><span data-ar="الكل" data-en="All">الكل</span> (<span data-cat-count="all">—</span>)</button>
                     <button class="category-btn" onclick="filterCategory('smartwatch', this)"><span data-ar="ساعات ذكية" data-en="Smart watches">ساعات ذكية</span> (<span data-cat-count="smartwatch">—</span>)</button>
                     <button class="category-btn" onclick="filterCategory('earbuds', this)"><span data-ar="سماعات" data-en="Earbuds">سماعات</span> (<span data-cat-count="earbuds">—</span>)</button>
                     <button class="category-btn" onclick="filterCategory('smart-home', this)"><span data-ar="منزل ذكي" data-en="Smart home">منزل ذكي</span> (<span data-cat-count="smart-home">—</span>)</button>
@@ -179,13 +202,15 @@
                     <button class="category-btn" onclick="filterCategory('car', this)"><span data-ar="سيارة ذكية" data-en="Smart car">سيارة ذكية</span> (<span data-cat-count="car">—</span>)</button>
                     <button class="category-btn" onclick="filterCategory('kids', this)"><span data-ar="تقنية للأطفال" data-en="Kids tech">تقنية للأطفال</span> (<span data-cat-count="kids">—</span>)</button>
                 </div>
-                <div class="trust-card" data-ar="🛡️ تُؤكَّد الأسعار والتوفر على أمازون عند الشراء." data-en="🛡️ Prices and availability are confirmed on Amazon at checkout.">🛡️ تُؤكَّد الأسعار والتوفر على أمازون عند الشراء.</div>
+                <div class="trust-card" data-ar="🛡️ دليل أفلييت: لا نبيع ولا نشحن. تحقق من السعر والتوفر والشحن عند البائع." data-en="🛡️ Affiliate guide: we do not sell or ship. Check price, availability and shipping at the seller.">🛡️ دليل أفلييت: لا نبيع ولا نشحن. تحقق من السعر والتوفر والشحن عند البائع.</div>
             </aside>
             <main class="catalog-main">
-                <div class="catalog-heading"><h2 data-ar="اختيارات ذكية" data-en="Smart picks">اختيارات ذكية</h2><span id="visibleCount">—</span></div>
+                <div class="catalog-heading"><h2 data-ar="منتجات بصور دقيقة موثقة" data-en="Verified exact-photo products">منتجات بصور دقيقة موثقة</h2><span id="visibleCount">—</span></div>
                 <div class="products-grid" id="productsGrid" aria-live="polite" aria-busy="true">
                     <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
                 </div>
+            </main>
+        </div>
     </div>
 
     <script src="scripts/config.js"></script>

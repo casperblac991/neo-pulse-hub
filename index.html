@@ -105,8 +105,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .product-body{padding:1.25rem}
 .product-cat{font-size:.72rem;color:var(--cyan2);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}
 .product-name{font-size:1rem;font-weight:700;margin-bottom:.6rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.product-rating{display:flex;align-items:center;gap:.4rem;margin-bottom:.8rem}
-.stars{color:var(--gold);font-size:.85rem}.rating-num{font-size:.8rem;color:var(--muted)}
 .product-price-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .product-price{font-family:'Orbitron',sans-serif;font-size:1.2rem;font-weight:700;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .product-original{font-size:.82rem;color:var(--muted);text-decoration:line-through}
@@ -121,7 +119,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .buy-ali:hover{box-shadow:0 4px 16px rgba(230,46,4,.5);transform:translateY(-1px)}
 .buy-prime{background:linear-gradient(135deg,#00A8E1,#007DBC);font-size:.7rem;padding:.4rem .5rem}
 .buy-prime:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,168,225,.4)}
-.amazon-rating{display:inline-flex;align-items:center;gap:4px;font-size:.7rem;color:#FF9900;margin-top:4px}
 .commission-badge{display:inline-flex;align-items:center;gap:3px;font-size:.68rem;color:var(--green);background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.2);border-radius:999px;padding:.2rem .6rem}
 .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
 .feature-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);padding:2rem 1.5rem;position:relative;overflow:hidden;transition:all var(--ease)}
@@ -261,11 +258,6 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
   margin-bottom: 1rem;
 }
 
-.trending-rating {
-  color: var(--primary);
-  font-weight: bold;
-  margin-bottom: 1rem;
-}
 
 .btn-trending {
   display: block;
@@ -541,13 +533,6 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 	      <button class="lang-btn active" id="langAr" onclick="changeLang('ar')">عربي</button>
 	      <button class="lang-btn" id="langEn" onclick="changeLang('en')">EN</button>
 	    </div>
-        <select class="currency-select" onchange="changeCurrency(this.value)">
-            <option value="USD">$ USD</option>
-            <option value="SAR">ر.س SAR</option>
-            <option value="AED">د.إ AED</option>
-            <option value="EUR">€ EUR</option>
-        </select>
-        <a href="checkout.html" class="nav-cart" data-cart-label>🛒 السلة</a>
         <div id="auth-nav-item"></div>
 	    <button class="hamburger" id="hamburger" type="button" aria-label="فتح القائمة" data-i18n-aria="open_menu" aria-controls="mobileDrawer" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
 	  </div>
@@ -578,12 +563,12 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
     </div>
     <div class="growth-status" aria-live="polite">
       <div class="growth-status-main"><span class="growth-status-dot"></span><div><div class="growth-status-title" data-i18n="growth_title">محرك النمو العالمي يعمل</div><div class="growth-status-sub" id="growthCycleAt">تتم المزامنة كل 6 ساعات</div></div></div>
-      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">134</span><span class="growth-status-label" data-i18n="growth_products">منتج محمّل الآن</span></div>
+      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">23</span><span class="growth-status-label" data-i18n="growth_products">منتجاً بصور موثقة</span></div>
       <div class="growth-status-metric"><span class="growth-status-value" id="liveDataSource">JSON + AI</span><span class="growth-status-label" data-i18n="growth_source">مصدر البيانات</span></div>
     </div>
     <div class="hero-stats">
-      <div><div class="hero-stat-num" id="stat0">134</div><div class="hero-stat-label" data-i18n="stat_products">منتج ذكي</div></div>
-      <div><div class="hero-stat-num" id="stat1">14</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
+      <div><div class="hero-stat-num" id="stat0">23</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
+      <div><div class="hero-stat-num" id="stat1">11</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
       <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
       <div><div class="hero-stat-num" id="stat3">16</div><div class="hero-stat-label" data-i18n="stat_featured">منتج مميز</div></div>
     </div>
@@ -618,7 +603,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
     <div class="products-grid" id="productsGrid"></div>
     <p class="affiliate-note" style="margin-top:1.5rem" data-i18n="affiliate_note">⚠️ بعض الروابط روابط أفلييت — نحصل على عمولة صغيرة بدون تكلفة إضافية عليك</p>
     <div style="text-align:center;margin-top:2rem" class="reveal">
-      <a href="products.html" class="btn btn-outline"><span data-i18n="view_all">عرض جميع المنتجات ←</span></a>
+      <a href="products.html" class="btn btn-outline"><span data-i18n="view_all">عرض المنتجات الموثقة ←</span></a>
     </div>
   </div>
 </section>
@@ -714,7 +699,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 	      <div class="chat-message assistant" id="chatHello">🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.</div>
 	    </div>
 	    <div class="chat-prompts" aria-label="اقتراحات سريعة" data-i18n-aria="chat_prompts_aria">
-	      <button class="chat-prompt" type="button" onclick="useChatPrompt('أريد سماعات للموسيقى تحت 300 دولار، ماذا تقترح؟')" data-i18n="chat_prompt1">سماعات تحت 300$</button>
+	      <button class="chat-prompt" type="button" onclick="useChatPrompt('أريد سماعات للموسيقى بصور موثقة، ماذا تقترح؟')" data-i18n="chat_prompt1">سماعات بصور موثقة</button>
 	      <button class="chat-prompt" type="button" onclick="useChatPrompt('قارن لي بين أفضل ساعتين للرياضة')" data-i18n="chat_prompt2">قارن ساعتين للرياضة</button>
 	      <button class="chat-prompt" type="button" onclick="useChatPrompt('أريد هدية تقنية لصديق')" data-i18n="chat_prompt3">هدية تقنية لصديق</button>
 	    </div>
@@ -775,7 +760,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 
 const AMAZON_TAG = 'neopulsehub09-20';
 const MANAGER_URL = 'https://neo-pulse-manager.onrender.com';
-const APP_VERSION = '2026.12.21.featured-exact-v5';
+const APP_VERSION = '2026.12.21.catalog-exact-only-v6';
 
 // يتحقق من ملف إصدار غير مخزّن مؤقتاً؛ عند وصول إصدار أحدث يعيد فتح الصفحة برابط مميز بالنسخة.
 async function synchronizeBuildVersion() {
@@ -798,15 +783,15 @@ let currentFilter = 'featured';
 
 const T = {
   ar: {
-    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا", nav_gift:"🎁 هدايا AI", nav_deals:"⚡ عروض الساعة", nav_battle:"⚔️ معركة المنتجات", nav_explore:"🧭 استكشف", nav_index:"☰ الفهرس", buy_amazon_btn:"اشترِ من أمازون", add_cart:"أضف للسلة", compare_btn:"⚖️ قارن", added_cart:"تمت الإضافة للسلة", chat_title:"🤖 مساعد NEO PULSE", chat_placeholder:"اسأل عن منتج أو اطلب مقارنة…", chat_send:"إرسال", chat_hello:"🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.",
+    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا", nav_gift:"🎁 هدايا AI", nav_deals:"⚡ عروض الساعة", nav_battle:"⚔️ معركة المنتجات", nav_explore:"🧭 استكشف", nav_index:"☰ الفهرس", buy_amazon_btn:"اشترِ من أمازون", compare_btn:"⚖️ قارن", chat_title:"🤖 مساعد NEO PULSE", chat_placeholder:"اسأل عن منتج أو اطلب مقارنة…", chat_send:"إرسال", chat_hello:"🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.",
     hero_badge:"⚡ تحديث عالمي كل 6 ساعات — متاح الآن", hero_subtitle:"مستقبل التقنية بين يديك",
     hero_desc:"دليلك لأحدث منتجات الذكاء الاصطناعي والتقنية الذكية. قارن المواصفات، وتحقق من السعر النهائي عند البائع قبل الشراء.",
-    shop_now:"تسوق الآن", see_featured:"المنتجات المميزة", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتج محمّل الآن", growth_source:"مصدر البيانات",
-    stat_products:"منتجات ذكية", stat_customers:"فئات منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_featured:"منتجات مميزة",
+    shop_now:"تسوق الآن", see_featured:"المنتجات المميزة", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتجاً بصور موثقة", growth_source:"مصدر البيانات",
+    stat_products:"منتجاً بصور موثقة", stat_customers:"فئات منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_featured:"منتجات مميزة",
     categories_tag:"الفئات", categories_title:"تسوق حسب الفئة", categories_sub:"اختر من أحدث فئات التقنية الذكية",
     cat_smartwatch:"ساعات ذكية", cat_glasses:"نظارات ذكية", cat_health:"الصحة الذكية", cat_smarthome:"المنزل الذكي", cat_earbuds:"سماعات ذكية", cat_productivity:"الإنتاجية",
     products_tag:"المنتجات", products_title:"المنتجات المميزة", products_sub:"قارن عند البائع: السعر والضمان والشحن حسب المتجر وبلدك",
-    view_all:"عرض جميع المنتجات ←",
+    view_all:"عرض المنتجات الموثقة ←",
     features_tag:"لماذا نحن", features_title:"مميزات NEO PULSE HUB", features_sub:"تجربة تسوق مستقبلية مدعومة بالذكاء الاصطناعي",
     f1t:"روابط بائعين رسميين", f1d:"الضمان والإرجاع حسب البائع وبلدك — تحقق في صفحة المنتج قبل الشراء.",
     f2t:"قارن قبل الشراء", f2d:"نجمع المنتجات للمقارنة؛ السعر النهائي دائماً في صفحة البائع.",
@@ -822,18 +807,18 @@ const T = {
     affiliate_note:"⚠️ بعض الروابط روابط أفلييت — نحصل على عمولة صغيرة بدون تكلفة إضافية عليك",
     subscribe_ok:"تم الاشتراك! 🎉", subscribe_err:"يرجى إدخال بريد إلكتروني صحيح",
     load_error:"⚠️ تعذر تحميل المنتجات، يرجى تحديث الصفحة",
-    modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك", modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح تسوق ذكية من الخبراء", modal_b4:"أول من يعرف بالمنتجات الجديدة", modal_thanks:"شكراً لاشتراكك!", modal_soon:"سيصلك أول عرض خاص في أقرب وقت", modal_name:"الاسم الكامل", modal_email:"البريد الإلكتروني", modal_interests:"اهتماماتك (اختياري)", cnt_suffix:" منتجات", nav_guides:"📚 أدلة الشراء", close_menu:"إغلاق القائمة", disclosure_bar:"يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل", consent:"أوافق على استقبال عروض ترويجية (يمكنك إلغاء الاشتراك لاحقاً)", email_placeholder:"بريدك الإلكتروني...", footer_blog:"المدونة", footer_privacy:"سياسة الخصوصية", footer_terms:"الشروط والأحكام", footer_disclosure:"إفصاح الأفلييت", footer_telegram:"بوت تيليجرام", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة", affiliate_site:"موقع أفلييت · neo-pulse-hub.it.com", chat_prompt1:"سماعات تحت 300$", chat_prompt2:"قارن ساعتين للرياضة", chat_prompt3:"هدية تقنية لصديق", page_title:"NEO PULSE HUB | مستقبل التقنية بين يديك", meta_desc:"NEO PULSE HUB دليل عالمي للمنتجات التقنية الذكية: ساعات وسماعات ومنزل ذكي وأجهزة AI مع مقارنات واضحة وروابط بائعين.", open_menu:"فتح القائمة", chat_aria:"مساعد NEO PULSE", chat_close:"إغلاق المساعد", chat_prompts_aria:"اقتراحات سريعة", chat_input_aria:"رسالة إلى مساعد NEO PULSE", chat_btn_aria:"فتح مساعد AI", qr_aria:"رموز QR للمنصات والحسابات", social_facebook:"فيسبوك", social_instagram:"إنستغرام", social_youtube:"يوتيوب", blog_ar_link:"📝 مقالات عربية", blog_en_link:"📝 المدونة الإنجليزية", modal_name_ph:"أدخل اسمك", modal_interests_ph:"مثال: ساعات ذكية، سماعات", modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن", qr_title:"📱 امسح QR وافتح منصاتنا وحساباتنا مباشرة", qr_sub:"أو اضغط على أي بطاقة لفتح الرابط مباشرة · Weaver NEO MindWeave", social_desc:"🌙 تفسير الأحلام | 🛒 عروض تقنية | 🤖 أدوات AI | 📚 قصص أطفال عربية مجانية — Barcelona", eco_title:"🌐 منصاتنا الأربع — كل شيء في مكان واحد", eco_dream:"تفسير الأحلام", eco_neo:"عروض تقنية", eco_ai:"تعلّم الذكاء الاصطناعي", eco_kids:"قصص الأطفال"
+    modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك", modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح تسوق ذكية من الخبراء", modal_b4:"أول من يعرف بالمنتجات الجديدة", modal_thanks:"شكراً لاشتراكك!", modal_soon:"سيصلك أول عرض خاص في أقرب وقت", modal_name:"الاسم الكامل", modal_email:"البريد الإلكتروني", modal_interests:"اهتماماتك (اختياري)", cnt_suffix:" منتجات", nav_guides:"📚 أدلة الشراء", close_menu:"إغلاق القائمة", disclosure_bar:"يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل", consent:"أوافق على استقبال عروض ترويجية (يمكنك إلغاء الاشتراك لاحقاً)", email_placeholder:"بريدك الإلكتروني...", footer_blog:"المدونة", footer_privacy:"سياسة الخصوصية", footer_terms:"الشروط والأحكام", footer_disclosure:"إفصاح الأفلييت", footer_telegram:"بوت تيليجرام", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة", affiliate_site:"موقع أفلييت · neo-pulse-hub.it.com", chat_prompt1:"سماعات بصور موثقة", chat_prompt2:"قارن ساعتين للرياضة", chat_prompt3:"هدية تقنية لصديق", page_title:"NEO PULSE HUB | مستقبل التقنية بين يديك", meta_desc:"NEO PULSE HUB دليل عالمي للمنتجات التقنية الذكية: ساعات وسماعات ومنزل ذكي وأجهزة AI مع مقارنات واضحة وروابط بائعين.", open_menu:"فتح القائمة", chat_aria:"مساعد NEO PULSE", chat_close:"إغلاق المساعد", chat_prompts_aria:"اقتراحات سريعة", chat_input_aria:"رسالة إلى مساعد NEO PULSE", chat_btn_aria:"فتح مساعد AI", qr_aria:"رموز QR للمنصات والحسابات", social_facebook:"فيسبوك", social_instagram:"إنستغرام", social_youtube:"يوتيوب", blog_ar_link:"📝 مقالات عربية", blog_en_link:"📝 المدونة الإنجليزية", modal_name_ph:"أدخل اسمك", modal_interests_ph:"مثال: ساعات ذكية، سماعات", modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن", qr_title:"📱 امسح QR وافتح منصاتنا وحساباتنا مباشرة", qr_sub:"أو اضغط على أي بطاقة لفتح الرابط مباشرة · Weaver NEO MindWeave", social_desc:"🌙 تفسير الأحلام | 🛒 عروض تقنية | 🤖 أدوات AI | 📚 قصص أطفال عربية مجانية — Barcelona", eco_title:"🌐 منصاتنا الأربع — كل شيء في مكان واحد", eco_dream:"تفسير الأحلام", eco_neo:"عروض تقنية", eco_ai:"تعلّم الذكاء الاصطناعي", eco_kids:"قصص الأطفال"
   },
   en: {
-    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact", nav_gift:"🎁 AI Gifts", nav_deals:"⚡ Hourly Deals", nav_battle:"⚔️ Product Battle", nav_explore:"🧭 Explore", nav_index:"☰ Index", buy_amazon_btn:"Buy on Amazon", add_cart:"Add to cart", compare_btn:"⚖️ Compare", added_cart:"Added to cart", chat_title:"🤖 NEO PULSE Assistant", chat_placeholder:"Ask about a product or request a comparison…", chat_send:"Send", chat_hello:"🤖 Hello! Ask me about a catalog product or request a comparison.",
+    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact", nav_gift:"🎁 AI Gifts", nav_deals:"⚡ Hourly Deals", nav_battle:"⚔️ Product Battle", nav_explore:"🧭 Explore", nav_index:"☰ Index", buy_amazon_btn:"Buy on Amazon", compare_btn:"⚖️ Compare", chat_title:"🤖 NEO PULSE Assistant", chat_placeholder:"Ask about a product or request a comparison…", chat_send:"Send", chat_hello:"🤖 Hello! Ask me about a catalog product or request a comparison.",
     hero_badge:"⚡ Global refresh every 6 hours — Live", hero_subtitle:"The Future of Tech in Your Hands",
     hero_desc:"Your guide to the latest AI products and smart technology. Compare specs, and check the final price with the seller before buying.",
-    shop_now:"Shop Now", see_featured:"Featured Products", growth_title:"Global growth engine is live", growth_products:"products loaded now", growth_source:"data source",
-    stat_products:"Smart Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_featured:"Featured Products",
+    shop_now:"Shop Now", see_featured:"Featured Products", growth_title:"Global growth engine is live", growth_products:"verified-photo products", growth_source:"data source",
+    stat_products:"Verified-Photo Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_featured:"Featured Products",
     categories_tag:"Categories", categories_title:"Shop by Category", categories_sub:"Choose from the latest smart tech categories",
     cat_smartwatch:"Smart Watches", cat_glasses:"Smart Glasses", cat_health:"Smart Health", cat_smarthome:"Smart Home", cat_earbuds:"Smart Earbuds", cat_productivity:"Productivity",
     products_tag:"Products", products_title:"Featured Products", products_sub:"Compare at the seller: price, warranty and shipping depend on the store and your country",
-    view_all:"View All Products →",
+    view_all:"View Verified Products →",
     features_tag:"Why Us", features_title:"NEO PULSE HUB Features", features_sub:"Futuristic shopping experience powered by AI",
     f1t:"Seller links", f1d:"Warranty and returns depend on the seller and your country — check the product page before buying.",
     f2t:"Compare before buying", f2d:"We gather products for comparison; the final price is always on the seller page.",
@@ -849,7 +834,7 @@ const T = {
     affiliate_note:"⚠️ Some links are affiliate links — we earn a small commission at no extra cost to you",
     subscribe_ok:"Subscribed! 🎉", subscribe_err:"Please enter a valid email address",
     load_error:"⚠️ Failed to load products, please refresh",
-    modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best offers and new products directly in your inbox", modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Smart shopping tips from experts", modal_b4:"Be first to know about new products", modal_thanks:"Thanks for subscribing!", modal_soon:"Your first special offer will arrive soon", modal_name:"Full name", modal_email:"Email address", modal_interests:"Your interests (optional)", cnt_suffix:" products", nav_guides:"📚 Buying Guides", close_menu:"Close menu", disclosure_bar:"This site contains affiliate links — click for full disclosure", consent:"I agree to receive promotional offers (unsubscribe anytime)", email_placeholder:"Your email address...", footer_blog:"Blog", footer_privacy:"Privacy Policy", footer_terms:"Terms & Conditions", footer_disclosure:"Affiliate Disclosure", footer_telegram:"Telegram Bot", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved", affiliate_site:"Affiliate Site · neo-pulse-hub.it.com", chat_prompt1:"Earbuds under $300", chat_prompt2:"Compare two sports watches", chat_prompt3:"Tech gift for a friend", page_title:"NEO PULSE HUB | The Future of Tech in Your Hands", meta_desc:"NEO PULSE HUB is a global guide to smart tech: watches, earbuds, smart home and AI devices with clear comparisons and seller links.", open_menu:"Open menu", chat_aria:"NEO PULSE assistant", chat_close:"Close assistant", chat_prompts_aria:"Quick suggestions", chat_input_aria:"Message the NEO PULSE assistant", chat_btn_aria:"Open AI assistant", qr_aria:"QR codes for platforms and accounts", social_facebook:"Facebook", social_instagram:"Instagram", social_youtube:"YouTube", blog_ar_link:"📝 Arabic articles", blog_en_link:"📝 English blog", modal_name_ph:"Enter your name", modal_interests_ph:"Example: smart watches, earbuds", modal_agree:"I agree to receive email messages", modal_submit:"Subscribe now", qr_title:"📱 Scan a QR code to open our platforms and accounts", qr_sub:"Or tap any card to open the link directly · Weaver NEO MindWeave", social_desc:"🌙 Dream interpretation | 🛒 Tech deals | 🤖 AI tools | 📚 Free Arabic kids stories — Barcelona", eco_title:"🌐 Our four platforms — everything in one place", eco_dream:"Dream interpretation", eco_neo:"Tech deals", eco_ai:"Learn AI", eco_kids:"Kids stories"
+    modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best offers and new products directly in your inbox", modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Smart shopping tips from experts", modal_b4:"Be first to know about new products", modal_thanks:"Thanks for subscribing!", modal_soon:"Your first special offer will arrive soon", modal_name:"Full name", modal_email:"Email address", modal_interests:"Your interests (optional)", cnt_suffix:" products", nav_guides:"📚 Buying Guides", close_menu:"Close menu", disclosure_bar:"This site contains affiliate links — click for full disclosure", consent:"I agree to receive promotional offers (unsubscribe anytime)", email_placeholder:"Your email address...", footer_blog:"Blog", footer_privacy:"Privacy Policy", footer_terms:"Terms & Conditions", footer_disclosure:"Affiliate Disclosure", footer_telegram:"Telegram Bot", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved", affiliate_site:"Affiliate Site · neo-pulse-hub.it.com", chat_prompt1:"Verified-photo earbuds", chat_prompt2:"Compare two sports watches", chat_prompt3:"Tech gift for a friend", page_title:"NEO PULSE HUB | The Future of Tech in Your Hands", meta_desc:"NEO PULSE HUB is a global guide to smart tech: watches, earbuds, smart home and AI devices with clear comparisons and seller links.", open_menu:"Open menu", chat_aria:"NEO PULSE assistant", chat_close:"Close assistant", chat_prompts_aria:"Quick suggestions", chat_input_aria:"Message the NEO PULSE assistant", chat_btn_aria:"Open AI assistant", qr_aria:"QR codes for platforms and accounts", social_facebook:"Facebook", social_instagram:"Instagram", social_youtube:"YouTube", blog_ar_link:"📝 Arabic articles", blog_en_link:"📝 English blog", modal_name_ph:"Enter your name", modal_interests_ph:"Example: smart watches, earbuds", modal_agree:"I agree to receive email messages", modal_submit:"Subscribe now", qr_title:"📱 Scan a QR code to open our platforms and accounts", qr_sub:"Or tap any card to open the link directly · Weaver NEO MindWeave", social_desc:"🌙 Dream interpretation | 🛒 Tech deals | 🤖 AI tools | 📚 Free Arabic kids stories — Barcelona", eco_title:"🌐 Our four platforms — everything in one place", eco_dream:"Dream interpretation", eco_neo:"Tech deals", eco_ai:"Learn AI", eco_kids:"Kids stories"
   }
 };
 
@@ -951,17 +936,11 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
       if (chatInput) chatInput.placeholder = T[lang].chat_placeholder;
       const chatHello = document.getElementById('chatHello');
       if (chatHello) chatHello.textContent = T[lang].chat_hello;
-      window.NeoStore?.updateCartBadges();
       window.NeoStore?.renderCompareBar();
       window.AuthClient?.updateUI();
       if (PRODUCTS.length) { renderCategories(PRODUCTS); displayProducts(); } else loadProducts();
       requestAnimationFrame(() => window.scrollTo(0, scrollY));
 	}
-
-    function changeCurrency(newCurrency) {
-        localStorage.setItem('nph_currency', newCurrency);
-        loadProducts();
-    }
 
 function updateTranslations() {
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -978,8 +957,6 @@ function updateTranslations() {
   updateCycleAt();
   const email = document.getElementById('emailInput');
   if (email) email.placeholder = T[lang].email_placeholder;
-  const cart = document.querySelector('[data-cart-label]');
-  if (cart && !cart.querySelector('.cart-count')) cart.textContent = lang === 'en' ? '🛒 Cart' : '🛒 السلة';
   document.querySelectorAll('#qr-strip,#qr-strip + section,#qr-strip + section + section').forEach(el => el.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl'));
 }
 
@@ -1094,18 +1071,23 @@ async function loadProducts() {
     
     // Update PRODUCTS and display
     PRODUCTS = products;
-    window.NeoStore?.setCatalog(products);
-    renderCategories(products);
+    // Counts shown to visitors = verified exact-photo products only.
+    // Unverified catalog items stay in the data but are hidden everywhere.
+    const exactProducts = products.filter(p => p.image_exact === true && Boolean(p.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p.image || '')));
+    window.NeoStore?.setCatalog(exactProducts);
+    renderCategories(exactProducts);
     document.querySelectorAll('[data-cat-count]').forEach(el => {
-      const n = products.filter(p => p.category === el.getAttribute('data-cat-count')).length;
+      const n = exactProducts.filter(p => p.category === el.getAttribute('data-cat-count')).length;
       el.textContent = n + (lang === 'en' ? (n===1?' product':' products') : (n===1?' منتج':' منتجات'));
+      const card = el.closest('.cat-card');
+      if (card) card.style.display = n ? '' : 'none';
     });
     const stat3 = document.getElementById('stat3');
-    if (stat3) stat3.textContent = products.filter(p => p.featured).length.toLocaleString();
-    const stat0 = document.getElementById('stat0'); if (stat0 && products.length) stat0.textContent = products.length.toLocaleString();
-    const stat1 = document.getElementById('stat1'); if (stat1 && products.length) stat1.textContent = new Set(products.map(p => p.category).filter(Boolean)).size.toLocaleString();
+    if (stat3) stat3.textContent = exactProducts.filter(p => p.featured).length.toLocaleString();
+    const stat0 = document.getElementById('stat0'); if (stat0 && exactProducts.length) stat0.textContent = exactProducts.length.toLocaleString();
+    const stat1 = document.getElementById('stat1'); if (stat1 && exactProducts.length) stat1.textContent = new Set(exactProducts.map(p => p.category).filter(Boolean)).size.toLocaleString();
     const productCount = document.getElementById('liveProductCount');
-    if (productCount) productCount.textContent = products.length.toLocaleString();
+    if (productCount) productCount.textContent = exactProducts.length.toLocaleString();
     updateCycleAt();
     
     if (products.length === 0) {
@@ -1177,13 +1159,6 @@ function displayProducts() {
   window.NeoStore?.renderCompareBar();
 }
 
-function addProductToCart(id) {
-  const product = PRODUCTS.find(p => p.id === id);
-  if (!product || !window.NeoStore) return;
-  window.NeoStore.addToCart(product, 1);
-  showToast(T[lang].added_cart, '🛒');
-}
-
 // Intersection Observer for animations
 const observerOptions = { threshold: 0.1 };
 const observer = new IntersectionObserver(entries => {
@@ -1196,29 +1171,8 @@ const observer = new IntersectionObserver(entries => {
 
 	  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 	
-    function getFormattedPrice(product) {
-        const currency = localStorage.getItem('nph_currency') || 'USD';
-        const symbols = { 'USD': '$', 'SAR': 'ر.س', 'AED': 'د.إ', 'EUR': '€' };
-        const rates = { 'SAR': 3.75, 'AED': 3.67, 'EUR': 0.92, 'USD': 1 };
-        
-        let val = product.price;
-        if (!val) return '';
-
-        if (product.global_prices && product.global_prices[currency]) {
-            val = product.global_prices[currency];
-        } else {
-            val = (val * (rates[currency] || 1)).toFixed(2);
-        }
-        
-        return `${symbols[currency]} ${val}`;
-    }
-
 	// Initialize
 	window.addEventListener('load', () => {
-      const savedCurrency = localStorage.getItem('nph_currency') || 'USD';
-      const select = document.querySelector('.currency-select');
-      if (select) select.value = savedCurrency;
-      
 	  changeLang(lang);
 	});
 </script>

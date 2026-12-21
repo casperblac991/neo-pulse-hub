@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import {
   Search, ExternalLink, Loader2, RefreshCw, PackageSearch,
-  Sparkles, Star, ArrowLeft, SlidersHorizontal, TrendingUp, Zap,
+  Sparkles, ArrowLeft, SlidersHorizontal, TrendingUp, Zap,
 } from "lucide-react";
 import { useMemo, useState, useRef, useEffect } from "react";
 
@@ -19,11 +19,6 @@ const CATEGORY_LABELS: Record<string, string> = {
   car: "🚗 سيارة", kids: "👶 أطفال",
 };
 
-function displayPrice(value: unknown) {
-  if (value === null || value === undefined || value === "") return null;
-  const number = Number(value);
-  return Number.isFinite(number) ? `$${number.toFixed(2)}` : String(value);
-}
 function imageUrl(value: unknown) {
   return typeof value === "string" && value.trim() ? value : FALLBACK_IMAGE;
 }
@@ -46,7 +41,7 @@ function useAISearch(query: string, products: any[]) {
           body: JSON.stringify({
             messages: [{
               role: "user",
-              content: `من القائمة التالية من المنتجات، اختر أفضل 6 تناسب طلب المستخدم: "${query}"\n\nالمنتجات (IDs):\n${products.slice(0, 60).map(p => `${p.id}: ${p.title} (${p.category}) $${p.price}`).join("\n")}\n\nأجب بـ JSON فقط: {"ids": ["id1","id2",...]}`
+              content: `من القائمة التالية من المنتجات، اختر أفضل 6 تناسب طلب المستخدم: "${query}"\n\nالمنتجات (IDs):\n${products.slice(0, 60).map(p => `${p.id}: ${p.title} (${p.category})`).join("\n")}\n\nأجب بـ JSON فقط: {"ids": ["id1","id2",...]}`
             }],
           }),
         });
@@ -71,7 +66,7 @@ function useAISearch(query: string, products: any[]) {
 export default function Products() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
-  const [sort, setSort] = useState<"default" | "price_asc" | "price_desc" | "rating">("default");
+  const [sort, setSort] = useState<"default" | "name">("default");
   const [aiMode, setAiMode] = useState(false);
 
   const productsQuery = trpc.products.all.useQuery(undefined, { retry: 2, staleTime: 5 * 60 * 1000 });
@@ -93,9 +88,7 @@ export default function Products() {
       return (!q || title.includes(q) || cat.includes(q)) &&
              (!selectedCategory || p.category === selectedCategory);
     });
-    if (sort === "price_asc")  list = [...list].sort((a, b) => Number(a.price) - Number(b.price));
-    if (sort === "price_desc") list = [...list].sort((a, b) => Number(b.price) - Number(a.price));
-    if (sort === "rating")     list = [...list].sort((a, b) => Number(b.rating) - Number(a.rating));
+    if (sort === "name") list = [...list].sort((a, b) => String(a.title ?? "").localeCompare(String(b.title ?? ""), "ar"));
     return list;
   }, [products, searchTerm, selectedCategory, sort, aiMode, aiResults]);
 
@@ -108,7 +101,7 @@ export default function Products() {
             <a href="/" className="text-muted-foreground hover:text-primary transition-colors"><ArrowLeft className="h-5 w-5" /></a>
             <div>
               <h1 className="text-2xl font-bold text-gradient">كتالوج المنتجات</h1>
-              <p className="text-xs text-muted-foreground">{products.length} منتج · بيانات حقيقية</p>
+              <p className="text-xs text-muted-foreground">{products.length} منتج · تحقق من السعر عند البائع</p>
             </div>
           </div>
           <Button
@@ -165,9 +158,7 @@ export default function Products() {
             <SlidersHorizontal className="h-4 w-4 text-muted-foreground" />
             {[
               { key: "default", label: "الافتراضي" },
-              { key: "price_asc", label: "السعر ↑" },
-              { key: "price_desc", label: "السعر ↓" },
-              { key: "rating", label: "⭐ الأعلى تقييماً" },
+              { key: "name", label: "الاسم أ–ي" },
             ].map(({ key, label }) => (
               <Button key={key} size="sm" variant={sort === key ? "default" : "ghost"} onClick={() => setSort(key as any)}>
                 {label}
@@ -219,7 +210,6 @@ export default function Products() {
             </p>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {filteredProducts.map(product => {
-                const price = displayPrice(product.price);
                 return (
                   <Card key={product.id} className="group overflow-hidden border-primary/20 bg-card transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-lg">
                     <div className="relative overflow-hidden">
@@ -238,25 +228,12 @@ export default function Products() {
                     </div>
                     <div className="p-4 space-y-3">
                       <h2 className="line-clamp-2 font-semibold text-sm leading-snug">{product.title}</h2>
-                      <div className="flex items-center justify-between gap-2">
-                        {price
-                          ? <span className="text-xl font-black text-primary">{price}</span>
-                          : <span className="text-xs text-muted-foreground">السعر غير متوفر</span>
-                        }
-                        {product.rating && (
-                          <span className="flex items-center gap-1 text-xs text-yellow-400">
-                            <Star className="h-3 w-3 fill-current" /> {product.rating}
-                          </span>
-                        )}
-                      </div>
-                      {product.reviews
-                        ? <p className="text-xs text-muted-foreground">{Number(product.reviews).toLocaleString()} مراجعة</p>
-                        : null
-                      }
+                      <p className="text-sm font-bold text-primary">تحقق من السعر عند البائع</p>
+                      <p className="text-xs text-muted-foreground">صورة المنتج قيد التحقق — تحقق من الشكل والسعر والتوفر عند البائع قبل الشراء.</p>
                       {product.url && (
                         <Button size="sm" className="w-full gap-2" asChild>
                           <a href={product.url} target="_blank" rel="noopener noreferrer sponsored">
-                            عرض المنتج <ExternalLink className="h-3 w-3" />
+                            اشترِ من أمازون <ExternalLink className="h-3 w-3" />
                           </a>
                         </Button>
                       )}
