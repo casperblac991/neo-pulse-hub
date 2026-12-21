@@ -1,940 +1,798 @@
 {
-  "ar": [
-    {
-      "title": "كيف تختار مكنسة روبوت مناسبة لبيتك؟ دليل شراء عملي",
-      "file": "robot-vacuum-buying-guide.html",
-      "path": "blog/ar/robot-vacuum-buying-guide.html",
-      "product_id": "NPH-GUIDE-20261220",
-      "product_name": "مكنسة روبوت",
-      "category": "smart-home",
-      "date": "2026-12-20",
-      "created_at": "2026-12-20T11:05:00",
-      "affiliate_link": "https://www.amazon.com/s?k=robot+vacuum+lidar+mapping&tag=neopulsehub09-20"
-    },
-    {
-      "title": "مراجعة شاملة: ثلاجة ذكية Samsung - هل يستحق الشراء؟",
-      "file": "ثلاجة-ذكية-Samsung-review.html",
-      "path": "blog/ar/ثلاجة-ذكية-Samsung-review.html",
-      "product_id": "NPH-EXP-0104",
-      "product_name": "ثلاجة ذكية Samsung",
-      "category": "kitchen",
-      "date": "2026-08-12",
-      "created_at": "2026-08-12T15:53:22.353522",
-      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Smart+Fridge&tag=neopulsehub09-20",
-      "rating": 4.6
-    },
-    {
-      "title": "مراجعة شاملة: مقلاة هوائية Cosori - هل يستحق الشراء؟",
-      "file": "مقلاة-هوائية-Cosori-review.html",
-      "path": "blog/ar/مقلاة-هوائية-Cosori-review.html",
-      "product_id": "NPH-EXP-0098",
-      "product_name": "مقلاة هوائية Cosori",
-      "category": "kitchen",
-      "date": "2026-11-11",
-      "created_at": "2026-11-11T15:56:17.040632",
-      "affiliate_link": "https://www.amazon.com/s?k=Cosori+Air+Fryer+5.8qt&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "قلم أبل بنسل برو - هل هو أفضل خيار في فئته؟",
-      "file": "قلم-أبل-بنسل-برو-review.html",
-      "path": "blog/ar/قلم-أبل-بنسل-برو-review.html",
-      "product_id": "NPH-EXP-0063",
-      "product_name": "قلم أبل بنسل برو",
-      "category": "productivity",
-      "date": "2026-11-12",
-      "created_at": "2026-11-12T16:39:02.847383",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+Pencil+Pro&tag=neopulsehub09-20",
-      "rating": 4.8
-    },
-    {
-      "title": "دليل الشراء: جهاز تدليك الرقبة - كل ما تحتاج معرفته",
-      "file": "جهاز-تدليك-الرقبة-review.html",
-      "path": "blog/ar/جهاز-تدليك-الرقبة-review.html",
-      "product_id": "NPH-EXP-0051",
-      "product_name": "جهاز تدليك الرقبة",
-      "category": "health",
-      "date": "2026-11-13",
-      "created_at": "2026-11-13T15:58:11.813712",
-      "affiliate_link": "https://www.amazon.com/s?k=Neck+Massager+with+Heat&tag=neopulsehub09-20",
-      "rating": 4.4
-    },
-    {
-      "title": "لعبة ليغو Spike - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "لعبة-ليغو-Spike-review.html",
-      "path": "blog/ar/لعبة-ليغو-Spike-review.html",
-      "product_id": "NPH-EXP-0129",
-      "product_name": "لعبة ليغو Spike",
-      "category": "kids",
-      "date": "2026-11-14",
-      "created_at": "2026-11-14T14:51:33.446200",
-      "affiliate_link": "https://www.amazon.com/s?k=LEGO+Education+Spike&tag=neopulsehub09-20",
-      "rating": 4.8
-    },
-    {
-      "title": " اكتشف كاميرا ويب لوجيتك Brio 4K - مراجعة صادقة ومفصلة",
-      "file": "كاميرا-ويب-لوجيتك-Brio-4K-review.html",
-      "path": "blog/ar/كاميرا-ويب-لوجيتك-Brio-4K-review.html",
-      "product_id": "NPH-EXP-0082",
-      "product_name": "كاميرا ويب لوجيتك Brio 4K",
-      "category": "cameras",
-      "date": "2026-11-15",
-      "created_at": "2026-11-15T15:27:46.466013",
-      "affiliate_link": "https://www.amazon.com/s?k=Logitech+Brio+4K+Webcam&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "مراجعة شاملة: آيباد أبل اير 10.9 - هل يستحق الشراء؟",
-      "file": "آيباد-أبل-اير-10.9-review.html",
-      "path": "blog/ar/آيباد-أبل-اير-10.9-review.html",
-      "product_id": "NPH-EXP-0061",
-      "product_name": "آيباد أبل اير 10.9",
-      "category": "productivity",
-      "date": "2026-11-16",
-      "created_at": "2026-11-16T18:05:09.739505",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+iPad+Air+10.9+inch&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "ماوس جيمينج لوجيتك G Pro - هل هو أفضل خيار في فئته؟",
-      "file": "ماوس-جيمينج-لوجيتك-G-Pro-review.html",
-      "path": "blog/ar/ماوس-جيمينج-لوجيتك-G-Pro-review.html",
-      "product_id": "NPH-EXP-0073",
-      "product_name": "ماوس جيمينج لوجيتك G Pro",
-      "category": "gaming",
-      "date": "2026-11-17",
-      "created_at": "2026-11-17T17:27:22.527718",
-      "affiliate_link": "https://www.amazon.com/s?k=Logitech+G+Pro+X+Superlight+2&tag=neopulsehub09-20",
-      "rating": 4.9
-    },
-    {
-      "title": "مرتبة يوغا Gaiam - هل هو أفضل خيار في فئته؟",
-      "file": "مرتبة-يوغا-Gaiam-review.html",
-      "path": "blog/ar/مرتبة-يوغا-Gaiam-review.html",
-      "product_id": "NPH-EXP-0111",
-      "product_name": "مرتبة يوغا Gaiam",
-      "category": "sports",
-      "date": "2026-11-18",
-      "created_at": "2026-11-18T17:00:17.309140",
-      "affiliate_link": "https://www.amazon.com/s?k=Gaiam+Premium+Yoga+Mat&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "جهاز ماساج Theragun - مراجعة الخبراء والاختبارات",
-      "file": "جهاز-ماساج-Theragun-review.html",
-      "path": "blog/ar/جهاز-ماساج-Theragun-review.html",
-      "product_id": "NPH-EXP-0050",
-      "product_name": "جهاز ماساج Theragun",
-      "category": "health",
-      "date": "2026-11-19",
-      "created_at": "2026-11-19T17:09:31.502843",
-      "affiliate_link": "https://www.amazon.com/s?k=Theragun+Prime&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "فرشاة أسنان ألكسا - مراجعة الخبراء والاختبارات",
-      "file": "فرشاة-أسنان-ألكسا-review.html",
-      "path": "blog/ar/فرشاة-أسنان-ألكسا-review.html",
-      "product_id": "NPH-EXP-0049",
-      "product_name": "فرشاة أسنان ألكسا",
-      "category": "health",
-      "date": "2026-11-20",
-      "created_at": "2026-11-20T16:47:09.804463",
-      "affiliate_link": "https://www.amazon.com/s?k=Oral-B+iO+Series+9&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "سماعات Beats Studio 3: مراجعة شاملة مع verdict النهائي",
-      "file": "سماعات-Beats-Studio-3-review.html",
-      "path": "blog/ar/سماعات-Beats-Studio-3-review.html",
-      "product_id": "NPH-EXP-0031",
-      "product_name": "سماعات Beats Studio 3",
-      "category": "headphones",
-      "date": "2026-11-21",
-      "created_at": "2026-11-21T15:57:18.233046",
-      "affiliate_link": "https://www.amazon.com/s?k=Beats+Studio3+Wireless&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "سماعات SteelSeries Arctis Nova Pro - هل هو أفضل خيار في فئته؟",
-      "file": "سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
-      "path": "blog/ar/سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
-      "product_id": "NPH-EXP-0032",
-      "product_name": "سماعات SteelSeries Arctis Nova Pro",
-      "category": "headphones",
-      "date": "2026-11-22",
-      "created_at": "2026-11-22T16:01:10.099851",
-      "affiliate_link": "https://www.amazon.com/s?k=SteelSeries+Arctis+Nova+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "جهاز بلاي ستيشن 5 - هل هو أفضل خيار في فئته؟",
-      "file": "جهاز-بلاي-ستيشن-5-review.html",
-      "path": "blog/ar/جهاز-بلاي-ستيشن-5-review.html",
-      "product_id": "NPH-EXP-0065",
-      "product_name": "جهاز بلاي ستيشن 5",
-      "category": "gaming",
-      "date": "2026-11-23",
-      "created_at": "2026-11-23T19:56:40.781758",
-      "affiliate_link": "https://www.amazon.com/s?k=PlayStation+5&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.9
-    },
-    {
-      "title": "سماعات أبل إيربودز برو - مراجعة الخبراء والاختبارات",
-      "file": "سماعات-أبل-إيربودز-برو-review.html",
-      "path": "blog/ar/سماعات-أبل-إيربودز-برو-review.html",
-      "product_id": "AI-1777896009-367",
-      "product_name": "سماعات أبل إيربودز برو",
-      "category": "earbuds",
-      "date": "2026-11-24",
-      "created_at": "2026-11-24T19:24:26.876554",
-      "affiliate_link": "https://www.amazon.com/dp/B0BDN8TDMQ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-      "rating": 4.8
-    },
-    {
-      "title": "مسجل بيانات OBD2 - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "مسجل-بيانات-OBD2-review.html",
-      "path": "blog/ar/مسجل-بيانات-OBD2-review.html",
-      "product_id": "NPH-EXP-0122",
-      "product_name": "مسجل بيانات OBD2",
-      "category": "car",
-      "date": "2026-11-25",
-      "created_at": "2026-11-25T18:30:13.811573",
-      "affiliate_link": "https://www.amazon.com/s?k=OBD2+Bluetooth+Scanner&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "قفل August Smart Lock Pro - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "قفل-August-Smart-Lock-Pro-review.html",
-      "path": "blog/ar/قفل-August-Smart-Lock-Pro-review.html",
-      "product_id": "NPH-EXP-0042",
-      "product_name": "قفل August Smart Lock Pro",
-      "category": "smart-home",
-      "date": "2026-11-26",
-      "created_at": "2026-11-26T18:12:45.649712",
-      "affiliate_link": "https://www.amazon.com/s?k=August+Smart+Lock+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "قهوة Barista Express - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "قهوة-Barista-Express-review.html",
-      "path": "blog/ar/قهوة-Barista-Express-review.html",
-      "product_id": "NPH-EXP-0096",
-      "product_name": "قهوة Barista Express",
-      "category": "kitchen",
-      "date": "2026-11-27",
-      "created_at": "2026-11-27T17:55:12.601480",
-      "affiliate_link": "https://www.amazon.com/s?k=Breville+Barista+Express&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "دليل الشراء: ساعة Garmin Fenix 7X برو - كل ما تحتاج معرفته",
-      "file": "ساعة-Garmin-Fenix-7X-برو-review.html",
-      "path": "blog/ar/ساعة-Garmin-Fenix-7X-برو-review.html",
-      "product_id": "NPH-EXP-0007",
-      "product_name": "ساعة Garmin Fenix 7X برو",
-      "category": "smartwatch",
-      "date": "2026-11-28",
-      "created_at": "2026-11-28T16:41:15.615155",
-      "affiliate_link": "https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "حامل هاتف كويل - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "حامل-هاتف-كويل-review.html",
-      "path": "blog/ar/حامل-هاتف-كويل-review.html",
-      "product_id": "NPH-EXP-0089",
-      "product_name": "حامل هاتف كويل",
-      "category": "accessories",
-      "date": "2026-11-29",
-      "created_at": "2026-11-29T16:47:36.071881",
-      "affiliate_link": "https://www.amazon.com/s?k=Coil+Phone+Stand&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "مراجعة شاملة: كاميرا insta360 X4 - هل يستحق الشراء؟",
-      "file": "كاميرا-insta360-X4-review.html",
-      "path": "blog/ar/كاميرا-insta360-X4-review.html",
-      "product_id": "NPH-EXP-0081",
-      "product_name": "كاميرا insta360 X4",
-      "category": "cameras",
-      "date": "2026-11-30",
-      "created_at": "2026-11-30T20:55:53.211428",
-      "affiliate_link": "https://www.amazon.com/s?k=Insta360+X4&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "مرتبة CPAP ResMed - مراجعة تفصيلية وأراء المستخدمين",
-      "file": "مرتبة-CPAP-ResMed-review.html",
-      "path": "blog/ar/مرتبة-CPAP-ResMed-review.html",
-      "product_id": "NPH-EXP-0052",
-      "product_name": "مرتبة CPAP ResMed",
-      "category": "health",
-      "date": "2026-12-02",
-      "created_at": "2026-12-02T05:30:54.245119",
-      "affiliate_link": "https://www.amazon.com/s?k=ResMed+AirMini+CPAP&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "إضاءة LED سيارة - هل هو أفضل خيار في فئته؟",
-      "file": "إضاءة-LED-سيارة-review.html",
-      "path": "blog/ar/إضاءة-LED-سيارة-review.html",
-      "product_id": "NPH-EXP-0123",
-      "product_name": "إضاءة LED سيارة",
-      "category": "car",
-      "date": "2026-12-03",
-      "created_at": "2026-12-03T09:55:30.261606",
-      "affiliate_link": "https://www.amazon.com/s?k=Car+LED+Interior+Lights&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "سماعات Bose QuietComfort Ultra: مراجعة شاملة مع verdict النهائي",
-      "file": "سماعات-Bose-QuietComfort-Ultra-review.html",
-      "path": "blog/ar/سماعات-Bose-QuietComfort-Ultra-review.html",
-      "product_id": "NPH-EXP-0018",
-      "product_name": "سماعات Bose QuietComfort Ultra",
-      "category": "earbuds",
-      "date": "2026-12-04",
-      "created_at": "2026-12-04T16:41:57.515867",
-      "affiliate_link": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Earbuds&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "أفضل ميزان ذكي Withings في 2026 - مراجعة شاملة",
-      "file": "ميزان-ذكي-Withings-review.html",
-      "path": "blog/ar/ميزان-ذكي-Withings-review.html",
-      "product_id": "NPH-EXP-0053",
-      "product_name": "ميزان ذكي Withings",
-      "category": "health",
-      "date": "2026-12-05",
-      "created_at": "2026-12-05T16:52:53.530877",
-      "affiliate_link": "https://www.amazon.com/s?k=Withings+Body+Smart+Scale&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "كل ما تريد معرفته عن طاولة لعب Steam Deck",
-      "file": "طاولة-لعب-Steam-Deck-review.html",
-      "path": "blog/ar/طاولة-لعب-Steam-Deck-review.html",
-      "product_id": "NPH-EXP-0069",
-      "product_name": "طاولة لعب Steam Deck",
-      "category": "gaming",
-      "date": "2026-12-06",
-      "created_at": "2026-12-06T16:52:40.424407",
-      "affiliate_link": "https://www.amazon.com/s?k=Steam+Deck+OLED&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "جهاز air doctor - مراجعة الخبراء والاختبارات",
-      "file": "جهاز-air-doctor-review.html",
-      "path": "blog/ar/جهاز-air-doctor-review.html",
-      "product_id": "NPH-EXP-0048",
-      "product_name": "جهاز air doctor",
-      "category": "health",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07T21:30:53.054402",
-      "affiliate_link": "https://www.amazon.com/s?k=Air+Doctor+Pro+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "مراجعة شاملة: دراجة كهربائية للأطفال - هل يستحق الشراء؟",
-      "file": "دراجة-كهربائية-للأطفال-review.html",
-      "path": "blog/ar/دراجة-كهربائية-للأطفال-review.html",
-      "product_id": "NPH-EXP-0130",
-      "product_name": "دراجة كهربائية للأطفال",
-      "category": "kids",
-      "date": "2026-12-08",
-      "created_at": "2026-12-08T20:05:42.761764",
-      "affiliate_link": "https://www.amazon.com/s?k=Razor+Power+Core+E100&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "شاشة تلفزيون سامسونج ذكي 55 - مراجعة الخبراء والاختبارات",
-      "file": "شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
-      "path": "blog/ar/شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
-      "product_id": "NPH-EXP-0044",
-      "product_name": "شاشة تلفزيون سامسونج ذكي 55",
-      "category": "smart-home",
-      "date": "2026-12-09",
-      "created_at": "2026-12-09T23:11:12.253997",
-      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Smart+TV+55+inch&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "جراب AirPods برو: مراجعة شاملة مع verdict النهائي",
-      "file": "جراب-AirPods-برو-review.html",
-      "path": "blog/ar/جراب-AirPods-برو-review.html",
-      "product_id": "NPH-EXP-0093",
-      "product_name": "جراب AirPods برو",
-      "category": "accessories",
-      "date": "2026-12-11",
-      "created_at": "2026-12-11T01:14:40.910717",
-      "affiliate_link": "https://www.amazon.com/s?k=AirPods+Pro+Case&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "دليل الشراء: راديو اندرويد Joying - كل ما تحتاج معرفته",
-      "file": "راديو-اندرويد-Joying-review.html",
-      "path": "blog/ar/راديو-اندرويد-Joying-review.html",
-      "product_id": "NPH-EXP-0118",
-      "product_name": "راديو اندرويد Joying",
-      "category": "car",
-      "date": "2026-12-12",
-      "created_at": "2026-12-12T01:15:52.753138",
-      "affiliate_link": "https://www.amazon.com/s?k=Joying+Android+Car+Radio&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": " اكتشف ساعة Fossil Gen 6 - مراجعة صادقة ومفصلة",
-      "file": "ساعة-Fossil-Gen-6-review.html",
-      "path": "blog/ar/ساعة-Fossil-Gen-6-review.html",
-      "product_id": "NPH-EXP-0010",
-      "product_name": "ساعة Fossil Gen 6",
-      "category": "smartwatch",
-      "date": "2026-12-13",
-      "created_at": "2026-12-13T23:33:47.322379",
-      "affiliate_link": "https://www.amazon.com/s?k=Fossil+Gen+6+Smartwatch&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "تقرير كامل عن سماعة جاك Lightning: الميزات والعيوب",
-      "file": "سماعة-جاك-Lightning-review.html",
-      "path": "blog/ar/سماعة-جاك-Lightning-review.html",
-      "product_id": "NPH-EXP-0090",
-      "product_name": "سماعة جاك Lightning",
-      "category": "accessories",
-      "date": "2026-12-15",
-      "created_at": "2026-12-15T04:39:28.870195",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+EarPods+Lightning&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "تقرير كامل عن سماعات HyperX Cloud III: الميزات والعيوب",
-      "file": "سماعات-HyperX-Cloud-III-review.html",
-      "path": "blog/ar/سماعات-HyperX-Cloud-III-review.html",
-      "product_id": "NPH-EXP-0033",
-      "product_name": "سماعات HyperX Cloud III",
-      "category": "headphones",
-      "date": "2026-12-16",
-      "created_at": "2026-12-16T03:32:09.819412",
-      "affiliate_link": "https://www.amazon.com/s?k=HyperX+Cloud+III&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "ساعة سامسونج جالكسي واتش 5: مراجعة شاملة مع verdict النهائي",
-      "file": "ساعة-سامسونج-جالكسي-واتش-5-review.html",
-      "path": "blog/ar/ساعة-سامسونج-جالكسي-واتش-5-review.html",
-      "product_id": "AI-1777896006-328",
-      "product_name": "ساعة سامسونج جالكسي واتش 5",
-      "category": "smartwatch",
-      "date": "2026-12-17",
-      "created_at": "2026-12-17T14:56:09.056835",
-      "affiliate_link": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-      "rating": 4.5
-    },
-    {
-      "title": "إضاءة فيليبس هيو - هل هو أفضل خيار في فئته؟",
-      "file": "إضاءة-فيليبس-هيو-review.html",
-      "path": "blog/ar/إضاءة-فيليبس-هيو-review.html",
-      "product_id": "NPH-EXP-0040",
-      "product_name": "إضاءة فيليبس هيو",
-      "category": "smart-home",
-      "date": "2026-12-18",
-      "created_at": "2026-12-18T14:46:10.271840",
-      "affiliate_link": "https://www.amazon.com/s?k=Philips+Hue+Starter+Kit&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "تقرير كامل عن شنطة رياضة Under Armour: الميزات والعيوب",
-      "file": "شنطة-رياضة-Under-Armour-review.html",
-      "path": "blog/ar/شنطة-رياضة-Under-Armour-review.html",
-      "product_id": "NPH-EXP-0113",
-      "product_name": "شنطة رياضة Under Armour",
-      "category": "sports",
-      "date": "2026-12-19",
-      "created_at": "2026-12-19T13:55:05.423859",
-      "affiliate_link": "https://www.amazon.com/s?k=Under+Armour+Storm+Bag&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "دليل الشراء: شاحن سيارة ESR HaloLock مع CryoBoost - كل ما تحتاج معرفته",
-      "file": "شاحن-سيارة-ESR-HaloLock-مع-CryoBoost-review.html",
-      "path": "blog/ar/شاحن-سيارة-ESR-HaloLock-مع-CryoBoost-review.html",
-      "product_id": "NPH-EXP-0115",
-      "product_name": "شاحن سيارة ESR HaloLock مع CryoBoost",
-      "category": "car",
-      "date": "2026-12-21",
-      "created_at": "2026-12-21T17:41:01.029289",
-      "affiliate_link": "https://www.amazon.com/s?k=ESR+HaloLock+Wireless+Car+Charger+with+CryoBoost&tag=neopulsehub09-20&ref=nosim",
-      "rating": null
-    }
-  ],
-  "en": [
-    {
-      "title": "How to Choose a Robot Vacuum for Your Home: A Practical Buying Guide",
-      "file": "robot-vacuum-buying-guide.html",
-      "path": "blog/en/robot-vacuum-buying-guide.html",
-      "product_id": "NPH-GUIDE-20261220",
-      "product_name": "Robot Vacuum",
-      "category": "smart-home",
-      "date": "2026-12-20",
-      "created_at": "2026-12-20T11:05:00",
-      "affiliate_link": "https://www.amazon.com/s?k=robot+vacuum+lidar+mapping&tag=neopulsehub09-20"
-    },
-    {
-      "title": "Complete report on Samsung Smart Fridge: Pros and Cons",
-      "file": "Samsung-Smart-Fridge-review.html",
-      "path": "blog/en/Samsung-Smart-Fridge-review.html",
-      "product_id": "NPH-EXP-0104",
-      "product_name": "Samsung Smart Fridge",
-      "category": "kitchen",
-      "date": "2026-08-12",
-      "created_at": "2026-08-12T15:53:22.353598",
-      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Smart+Fridge&tag=neopulsehub09-20",
-      "rating": 4.6
-    },
-    {
-      "title": "Complete report on Cosori Air Fryer 5.8qt: Pros and Cons",
-      "file": "Cosori-Air-Fryer-5.8qt-review.html",
-      "path": "blog/en/Cosori-Air-Fryer-5.8qt-review.html",
-      "product_id": "NPH-EXP-0098",
-      "product_name": "Cosori Air Fryer 5.8qt",
-      "category": "kitchen",
-      "date": "2026-11-11",
-      "created_at": "2026-11-11T15:56:17.040756",
-      "affiliate_link": "https://www.amazon.com/s?k=Cosori+Air+Fryer+5.8qt&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "Everything you want to know about Apple Pencil Pro",
-      "file": "Apple-Pencil-Pro-review.html",
-      "path": "blog/en/Apple-Pencil-Pro-review.html",
-      "product_id": "NPH-EXP-0063",
-      "product_name": "Apple Pencil Pro",
-      "category": "productivity",
-      "date": "2026-11-12",
-      "created_at": "2026-11-12T16:39:02.847502",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+Pencil+Pro&tag=neopulsehub09-20",
-      "rating": 4.8
-    },
-    {
-      "title": "Everything you want to know about Neck Massager with Heat",
-      "file": "Neck-Massager-with-Heat-review.html",
-      "path": "blog/en/Neck-Massager-with-Heat-review.html",
-      "product_id": "NPH-EXP-0051",
-      "product_name": "Neck Massager with Heat",
-      "category": "health",
-      "date": "2026-11-13",
-      "created_at": "2026-11-13T15:58:11.813836",
-      "affiliate_link": "https://www.amazon.com/s?k=Neck+Massager+with+Heat&tag=neopulsehub09-20",
-      "rating": 4.4
-    },
-    {
-      "title": "Everything you want to know about LEGO Education Spike",
-      "file": "LEGO-Education-Spike-review.html",
-      "path": "blog/en/LEGO-Education-Spike-review.html",
-      "product_id": "NPH-EXP-0129",
-      "product_name": "LEGO Education Spike",
-      "category": "kids",
-      "date": "2026-11-14",
-      "created_at": "2026-11-14T14:51:33.446320",
-      "affiliate_link": "https://www.amazon.com/s?k=LEGO+Education+Spike&tag=neopulsehub09-20",
-      "rating": 4.8
-    },
-    {
-      "title": "Best Logitech Brio 4K Webcam in 2026 - Comprehensive review",
-      "file": "Logitech-Brio-4K-Webcam-review.html",
-      "path": "blog/en/Logitech-Brio-4K-Webcam-review.html",
-      "product_id": "NPH-EXP-0082",
-      "product_name": "Logitech Brio 4K Webcam",
-      "category": "cameras",
-      "date": "2026-11-15",
-      "created_at": "2026-11-15T15:27:46.466168",
-      "affiliate_link": "https://www.amazon.com/s?k=Logitech+Brio+4K+Webcam&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "Apple iPad Air 10.9 inch - Is it the best choice in its category?",
-      "file": "Apple-iPad-Air-10.9-inch-review.html",
-      "path": "blog/en/Apple-iPad-Air-10.9-inch-review.html",
-      "product_id": "NPH-EXP-0061",
-      "product_name": "Apple iPad Air 10.9 inch",
-      "category": "productivity",
-      "date": "2026-11-16",
-      "created_at": "2026-11-16T18:05:09.739596",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+iPad+Air+10.9+inch&tag=neopulsehub09-20",
-      "rating": 4.7
-    },
-    {
-      "title": "Logitech G Pro X Superlight 2: Full review with final verdict",
-      "file": "Logitech-G-Pro-X-Superlight-2-review.html",
-      "path": "blog/en/Logitech-G-Pro-X-Superlight-2-review.html",
-      "product_id": "NPH-EXP-0073",
-      "product_name": "Logitech G Pro X Superlight 2",
-      "category": "gaming",
-      "date": "2026-11-17",
-      "created_at": "2026-11-17T17:27:22.527812",
-      "affiliate_link": "https://www.amazon.com/s?k=Logitech+G+Pro+X+Superlight+2&tag=neopulsehub09-20",
-      "rating": 4.9
-    },
-    {
-      "title": "Buying Guide: Gaiam Premium Yoga Mat - Everything you need to know",
-      "file": "Gaiam-Premium-Yoga-Mat-review.html",
-      "path": "blog/en/Gaiam-Premium-Yoga-Mat-review.html",
-      "product_id": "NPH-EXP-0111",
-      "product_name": "Gaiam Premium Yoga Mat",
-      "category": "sports",
-      "date": "2026-11-18",
-      "created_at": "2026-11-18T17:00:17.309297",
-      "affiliate_link": "https://www.amazon.com/s?k=Gaiam+Premium+Yoga+Mat&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "Theragun Prime: Full review with final verdict",
-      "file": "Theragun-Prime-review.html",
-      "path": "blog/en/Theragun-Prime-review.html",
-      "product_id": "NPH-EXP-0050",
-      "product_name": "Theragun Prime",
-      "category": "health",
-      "date": "2026-11-19",
-      "created_at": "2026-11-19T17:09:31.502944",
-      "affiliate_link": "https://www.amazon.com/s?k=Theragun+Prime&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "Best Oral-B iO Series 9 in 2026 - Comprehensive review",
-      "file": "Oral-B-iO-Series-9-review.html",
-      "path": "blog/en/Oral-B-iO-Series-9-review.html",
-      "product_id": "NPH-EXP-0049",
-      "product_name": "Oral-B iO Series 9",
-      "category": "health",
-      "date": "2026-11-20",
-      "created_at": "2026-11-20T16:47:09.804552",
-      "affiliate_link": "https://www.amazon.com/s?k=Oral-B+iO+Series+9&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "Complete report on Beats Studio3 Wireless: Pros and Cons",
-      "file": "Beats-Studio3-Wireless-review.html",
-      "path": "blog/en/Beats-Studio3-Wireless-review.html",
-      "product_id": "NPH-EXP-0031",
-      "product_name": "Beats Studio3 Wireless",
-      "category": "headphones",
-      "date": "2026-11-21",
-      "created_at": "2026-11-21T15:57:18.233227",
-      "affiliate_link": "https://www.amazon.com/s?k=Beats+Studio3+Wireless&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "SteelSeries Arctis Nova Pro - Is it the best choice in its category?",
-      "file": "SteelSeries-Arctis-Nova-Pro-review.html",
-      "path": "blog/en/SteelSeries-Arctis-Nova-Pro-review.html",
-      "product_id": "NPH-EXP-0032",
-      "product_name": "SteelSeries Arctis Nova Pro",
-      "category": "headphones",
-      "date": "2026-11-22",
-      "created_at": "2026-11-22T16:01:10.099939",
-      "affiliate_link": "https://www.amazon.com/s?k=SteelSeries+Arctis+Nova+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "PlayStation 5: Full review with final verdict",
-      "file": "PlayStation-5-review.html",
-      "path": "blog/en/PlayStation-5-review.html",
-      "product_id": "NPH-EXP-0065",
-      "product_name": "PlayStation 5",
-      "category": "gaming",
-      "date": "2026-11-23",
-      "created_at": "2026-11-23T19:56:40.781858",
-      "affiliate_link": "https://www.amazon.com/s?k=PlayStation+5&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.9
-    },
-    {
-      "title": "Apple AirPods Pro: Full review with final verdict",
-      "file": "Apple-AirPods-Pro-review.html",
-      "path": "blog/en/Apple-AirPods-Pro-review.html",
-      "product_id": "AI-1777896009-367",
-      "product_name": "Apple AirPods Pro",
-      "category": "earbuds",
-      "date": "2026-11-24",
-      "created_at": "2026-11-24T19:24:26.876701",
-      "affiliate_link": "https://www.amazon.com/dp/B0BDN8TDMQ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-      "rating": 4.8
-    },
-    {
-      "title": "Everything you want to know about OBD2 Bluetooth Scanner",
-      "file": "OBD2-Bluetooth-Scanner-review.html",
-      "path": "blog/en/OBD2-Bluetooth-Scanner-review.html",
-      "product_id": "NPH-EXP-0122",
-      "product_name": "OBD2 Bluetooth Scanner",
-      "category": "car",
-      "date": "2026-11-25",
-      "created_at": "2026-11-25T18:30:13.811689",
-      "affiliate_link": "https://www.amazon.com/s?k=OBD2+Bluetooth+Scanner&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "Comprehensive Review: August Smart Lock Pro - Is it worth buying?",
-      "file": "August-Smart-Lock-Pro-review.html",
-      "path": "blog/en/August-Smart-Lock-Pro-review.html",
-      "product_id": "NPH-EXP-0042",
-      "product_name": "August Smart Lock Pro",
-      "category": "smart-home",
-      "date": "2026-11-26",
-      "created_at": "2026-11-26T18:12:45.649838",
-      "affiliate_link": "https://www.amazon.com/s?k=August+Smart+Lock+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "Breville Barista Express - Is it the best choice in its category?",
-      "file": "Breville-Barista-Express-review.html",
-      "path": "blog/en/Breville-Barista-Express-review.html",
-      "product_id": "NPH-EXP-0096",
-      "product_name": "Breville Barista Express",
-      "category": "kitchen",
-      "date": "2026-11-27",
-      "created_at": "2026-11-27T17:55:12.601636",
-      "affiliate_link": "https://www.amazon.com/s?k=Breville+Barista+Express&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "Buying Guide: Garmin Fenix 7X Pro - Everything you need to know",
-      "file": "Garmin-Fenix-7X-Pro-review.html",
-      "path": "blog/en/Garmin-Fenix-7X-Pro-review.html",
-      "product_id": "NPH-EXP-0007",
-      "product_name": "Garmin Fenix 7X Pro",
-      "category": "smartwatch",
-      "date": "2026-11-28",
-      "created_at": "2026-11-28T16:41:15.615303",
-      "affiliate_link": "https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "Everything you want to know about Coil Phone Stand",
-      "file": "Coil-Phone-Stand-review.html",
-      "path": "blog/en/Coil-Phone-Stand-review.html",
-      "product_id": "NPH-EXP-0089",
-      "product_name": "Coil Phone Stand",
-      "category": "accessories",
-      "date": "2026-11-29",
-      "created_at": "2026-11-29T16:47:36.071964",
-      "affiliate_link": "https://www.amazon.com/s?k=Coil+Phone+Stand&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "Insta360 X4 - Detailed review and user opinions",
-      "file": "Insta360-X4-review.html",
-      "path": "blog/en/Insta360-X4-review.html",
-      "product_id": "NPH-EXP-0081",
-      "product_name": "Insta360 X4",
-      "category": "cameras",
-      "date": "2026-11-30",
-      "created_at": "2026-11-30T20:55:53.211514",
-      "affiliate_link": "https://www.amazon.com/s?k=Insta360+X4&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "Discover ResMed AirMini CPAP - Honest and detailed review",
-      "file": "ResMed-AirMini-CPAP-review.html",
-      "path": "blog/en/ResMed-AirMini-CPAP-review.html",
-      "product_id": "NPH-EXP-0052",
-      "product_name": "ResMed AirMini CPAP",
-      "category": "health",
-      "date": "2026-12-02",
-      "created_at": "2026-12-02T05:30:54.245230",
-      "affiliate_link": "https://www.amazon.com/s?k=ResMed+AirMini+CPAP&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "Buying Guide: Car LED Interior Lights - Everything you need to know",
-      "file": "Car-LED-Interior-Lights-review.html",
-      "path": "blog/en/Car-LED-Interior-Lights-review.html",
-      "product_id": "NPH-EXP-0123",
-      "product_name": "Car LED Interior Lights",
-      "category": "car",
-      "date": "2026-12-03",
-      "created_at": "2026-12-03T09:55:30.261704",
-      "affiliate_link": "https://www.amazon.com/s?k=Car+LED+Interior+Lights&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "Comprehensive Review: Bose QuietComfort Ultra Earbuds - Is it worth buying?",
-      "file": "Bose-QuietComfort-Ultra-Earbuds-review.html",
-      "path": "blog/en/Bose-QuietComfort-Ultra-Earbuds-review.html",
-      "product_id": "NPH-EXP-0018",
-      "product_name": "Bose QuietComfort Ultra Earbuds",
-      "category": "earbuds",
-      "date": "2026-12-04",
-      "created_at": "2026-12-04T16:41:57.515985",
-      "affiliate_link": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Earbuds&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "Comprehensive Review: Withings Body Smart Scale - Is it worth buying?",
-      "file": "Withings-Body-Smart-Scale-review.html",
-      "path": "blog/en/Withings-Body-Smart-Scale-review.html",
-      "product_id": "NPH-EXP-0053",
-      "product_name": "Withings Body Smart Scale",
-      "category": "health",
-      "date": "2026-12-05",
-      "created_at": "2026-12-05T16:52:53.530986",
-      "affiliate_link": "https://www.amazon.com/s?k=Withings+Body+Smart+Scale&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.7
-    },
-    {
-      "title": "Steam Deck OLED - Expert review and tests",
-      "file": "Steam-Deck-OLED-review.html",
-      "path": "blog/en/Steam-Deck-OLED-review.html",
-      "product_id": "NPH-EXP-0069",
-      "product_name": "Steam Deck OLED",
-      "category": "gaming",
-      "date": "2026-12-06",
-      "created_at": "2026-12-06T16:52:40.424495",
-      "affiliate_link": "https://www.amazon.com/s?k=Steam+Deck+OLED&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "Air Doctor Pro Air Purifier - Detailed review and user opinions",
-      "file": "Air-Doctor-Pro-Air-Purifier-review.html",
-      "path": "blog/en/Air-Doctor-Pro-Air-Purifier-review.html",
-      "product_id": "NPH-EXP-0048",
-      "product_name": "Air Doctor Pro Air Purifier",
-      "category": "health",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07T21:30:53.054510",
-      "affiliate_link": "https://www.amazon.com/s?k=Air+Doctor+Pro+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "Everything you want to know about Razor Power Core E100",
-      "file": "Razor-Power-Core-E100-review.html",
-      "path": "blog/en/Razor-Power-Core-E100-review.html",
-      "product_id": "NPH-EXP-0130",
-      "product_name": "Razor Power Core E100",
-      "category": "kids",
-      "date": "2026-12-08",
-      "created_at": "2026-12-08T20:05:42.761904",
-      "affiliate_link": "https://www.amazon.com/s?k=Razor+Power+Core+E100&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "Best Samsung Smart TV 55 inch in 2026 - Comprehensive review",
-      "file": "Samsung-Smart-TV-55-inch-review.html",
-      "path": "blog/en/Samsung-Smart-TV-55-inch-review.html",
-      "product_id": "NPH-EXP-0044",
-      "product_name": "Samsung Smart TV 55 inch",
-      "category": "smart-home",
-      "date": "2026-12-09",
-      "created_at": "2026-12-09T23:11:12.254109",
-      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Smart+TV+55+inch&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "Comprehensive Review: AirPods Pro Case - Is it worth buying?",
-      "file": "AirPods-Pro-Case-review.html",
-      "path": "blog/en/AirPods-Pro-Case-review.html",
-      "product_id": "NPH-EXP-0093",
-      "product_name": "AirPods Pro Case",
-      "category": "accessories",
-      "date": "2026-12-11",
-      "created_at": "2026-12-11T01:14:40.910826",
-      "affiliate_link": "https://www.amazon.com/s?k=AirPods+Pro+Case&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.5
-    },
-    {
-      "title": "Buying Guide: Joying Android Car Radio - Everything you need to know",
-      "file": "Joying-Android-Car-Radio-review.html",
-      "path": "blog/en/Joying-Android-Car-Radio-review.html",
-      "product_id": "NPH-EXP-0118",
-      "product_name": "Joying Android Car Radio",
-      "category": "car",
-      "date": "2026-12-12",
-      "created_at": "2026-12-12T01:15:52.753239",
-      "affiliate_link": "https://www.amazon.com/s?k=Joying+Android+Car+Radio&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "Comprehensive Review: Fossil Gen 6 Smartwatch - Is it worth buying?",
-      "file": "Fossil-Gen-6-Smartwatch-review.html",
-      "path": "blog/en/Fossil-Gen-6-Smartwatch-review.html",
-      "product_id": "NPH-EXP-0010",
-      "product_name": "Fossil Gen 6 Smartwatch",
-      "category": "smartwatch",
-      "date": "2026-12-13",
-      "created_at": "2026-12-13T23:33:47.322525",
-      "affiliate_link": "https://www.amazon.com/s?k=Fossil+Gen+6+Smartwatch&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "Apple EarPods Lightning - Is it the best choice in its category?",
-      "file": "Apple-EarPods-Lightning-review.html",
-      "path": "blog/en/Apple-EarPods-Lightning-review.html",
-      "product_id": "NPH-EXP-0090",
-      "product_name": "Apple EarPods Lightning",
-      "category": "accessories",
-      "date": "2026-12-15",
-      "created_at": "2026-12-15T04:39:28.870315",
-      "affiliate_link": "https://www.amazon.com/s?k=Apple+EarPods+Lightning&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.4
-    },
-    {
-      "title": "HyperX Cloud III - Is it the best choice in its category?",
-      "file": "HyperX-Cloud-III-review.html",
-      "path": "blog/en/HyperX-Cloud-III-review.html",
-      "product_id": "NPH-EXP-0033",
-      "product_name": "HyperX Cloud III",
-      "category": "headphones",
-      "date": "2026-12-16",
-      "created_at": "2026-12-16T03:32:09.819521",
-      "affiliate_link": "https://www.amazon.com/s?k=HyperX+Cloud+III&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "Samsung Galaxy Watch 5: Full review with final verdict",
-      "file": "Samsung-Galaxy-Watch-5-review.html",
-      "path": "blog/en/Samsung-Galaxy-Watch-5-review.html",
-      "product_id": "AI-1777896006-328",
-      "product_name": "Samsung Galaxy Watch 5",
-      "category": "smartwatch",
-      "date": "2026-12-17",
-      "created_at": "2026-12-17T14:56:09.056958",
-      "affiliate_link": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-      "rating": 4.5
-    },
-    {
-      "title": "Philips Hue Starter Kit - Detailed review and user opinions",
-      "file": "Philips-Hue-Starter-Kit-review.html",
-      "path": "blog/en/Philips-Hue-Starter-Kit-review.html",
-      "product_id": "NPH-EXP-0040",
-      "product_name": "Philips Hue Starter Kit",
-      "category": "smart-home",
-      "date": "2026-12-18",
-      "created_at": "2026-12-18T14:46:10.271923",
-      "affiliate_link": "https://www.amazon.com/s?k=Philips+Hue+Starter+Kit&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.8
-    },
-    {
-      "title": "Best Under Armour Storm Bag in 2026 - Comprehensive review",
-      "file": "Under-Armour-Storm-Bag-review.html",
-      "path": "blog/en/Under-Armour-Storm-Bag-review.html",
-      "product_id": "NPH-EXP-0113",
-      "product_name": "Under Armour Storm Bag",
-      "category": "sports",
-      "date": "2026-12-19",
-      "created_at": "2026-12-19T13:55:05.424007",
-      "affiliate_link": "https://www.amazon.com/s?k=Under+Armour+Storm+Bag&tag=neopulsehub09-20&ref=nosim",
-      "rating": 4.6
-    },
-    {
-      "title": "ESR HaloLock Wireless Car Charger with CryoBoost - Expert review and tests",
-      "file": "ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html",
-      "path": "blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html",
-      "product_id": "NPH-EXP-0115",
-      "product_name": "ESR HaloLock Wireless Car Charger with CryoBoost",
-      "category": "car",
-      "date": "2026-12-21",
-      "created_at": "2026-12-21T17:41:01.029370",
-      "affiliate_link": "https://www.amazon.com/s?k=ESR+HaloLock+Wireless+Car+Charger+with+CryoBoost&tag=neopulsehub09-20&ref=nosim",
-      "rating": null
-    }
-  ]
+ "ar": [
+  {
+   "title": "شاحن سيارة ESR HaloLock مع CryoBoost",
+   "date": "2026-12-21",
+   "file": "شاحن-سيارة-ESR-HaloLock-مع-CryoBoost-review.html",
+   "path": "blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review.html"
+  },
+  {
+   "title": "شنطة رياضة Under Armour",
+   "date": "2026-12-19",
+   "file": "شنطة-رياضة-Under-Armour-review.html",
+   "path": "blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review.html"
+  },
+  {
+   "title": "إضاءة فيليبس هيو",
+   "date": "2026-12-18",
+   "file": "إضاءة-فيليبس-هيو-review.html",
+   "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review.html"
+  },
+  {
+   "title": "ساعة سامسونج جالكسي واتش 5",
+   "date": "2026-12-17",
+   "file": "ساعة-سامسونج-جالكسي-واتش-5-review.html",
+   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review.html"
+  },
+  {
+   "title": "سماعات HyperX Cloud III",
+   "date": "2026-12-16",
+   "file": "سماعات-HyperX-Cloud-III-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review.html"
+  },
+  {
+   "title": "سماعة جاك Lightning",
+   "date": "2026-12-15",
+   "file": "سماعة-جاك-Lightning-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review.html"
+  },
+  {
+   "title": "ساعة Fossil Gen 6",
+   "date": "2026-12-13",
+   "file": "ساعة-Fossil-Gen-6-review.html",
+   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review.html"
+  },
+  {
+   "title": "راديو اندرويد Joying",
+   "date": "2026-12-12",
+   "file": "راديو-اندرويد-Joying-review.html",
+   "path": "blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review.html"
+  },
+  {
+   "title": "جراب AirPods برو",
+   "date": "2026-12-11",
+   "file": "جراب-AirPods-برو-review.html",
+   "path": "blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review.html"
+  },
+  {
+   "title": "شاشة تلفزيون سامسونج ذكي 55",
+   "date": "2026-12-09",
+   "file": "شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
+   "path": "blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review.html"
+  },
+  {
+   "title": "دراجة كهربائية للأطفال",
+   "date": "2026-12-08",
+   "file": "دراجة-كهربائية-للأطفال-review.html",
+   "path": "blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
+  },
+  {
+   "title": "جهاز air doctor",
+   "date": "2026-12-07",
+   "file": "جهاز-air-doctor-review.html",
+   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review.html"
+  },
+  {
+   "title": "طاولة لعب Steam Deck",
+   "date": "2026-12-06",
+   "file": "طاولة-لعب-Steam-Deck-review.html",
+   "path": "blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review.html"
+  },
+  {
+   "title": "ميزان ذكي Withings",
+   "date": "2026-12-05",
+   "file": "ميزان-ذكي-Withings-review.html",
+   "path": "blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review.html"
+  },
+  {
+   "title": "سماعات Bose QuietComfort Ultra",
+   "date": "2026-12-04",
+   "file": "سماعات-Bose-QuietComfort-Ultra-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review.html"
+  },
+  {
+   "title": "إضاءة LED سيارة",
+   "date": "2026-12-03",
+   "file": "إضاءة-LED-سيارة-review.html",
+   "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review.html"
+  },
+  {
+   "title": "مرتبة CPAP ResMed",
+   "date": "2026-12-02",
+   "file": "مرتبة-CPAP-ResMed-review.html",
+   "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review.html"
+  },
+  {
+   "title": "كاميرا insta360 X4",
+   "date": "2026-11-30",
+   "file": "كاميرا-insta360-X4-review.html",
+   "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review.html"
+  },
+  {
+   "title": "حامل هاتف كويل",
+   "date": "2026-11-29",
+   "file": "حامل-هاتف-كويل-review.html",
+   "path": "blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review.html"
+  },
+  {
+   "title": "ساعة Garmin Fenix 7X برو",
+   "date": "2026-11-28",
+   "file": "ساعة-Garmin-Fenix-7X-برو-review.html",
+   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review.html"
+  },
+  {
+   "title": "قهوة Barista Express",
+   "date": "2026-11-27",
+   "file": "قهوة-Barista-Express-review.html",
+   "path": "blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review.html"
+  },
+  {
+   "title": "قفل August Smart Lock Pro",
+   "date": "2026-11-26",
+   "file": "قفل-August-Smart-Lock-Pro-review.html",
+   "path": "blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review.html"
+  },
+  {
+   "title": "مسجل بيانات OBD2",
+   "date": "2026-11-25",
+   "file": "مسجل-بيانات-OBD2-review.html",
+   "path": "blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review.html"
+  },
+  {
+   "title": "سماعات أبل إيربودز برو",
+   "date": "2026-11-24",
+   "file": "سماعات-أبل-إيربودز-برو-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review.html"
+  },
+  {
+   "title": "جهاز بلاي ستيشن 5",
+   "date": "2026-11-23",
+   "file": "جهاز-بلاي-ستيشن-5-review.html",
+   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review.html"
+  },
+  {
+   "title": "سماعات SteelSeries Arctis Nova Pro",
+   "date": "2026-11-22",
+   "file": "سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review.html"
+  },
+  {
+   "title": "سماعات Beats Studio 3",
+   "date": "2026-11-21",
+   "file": "سماعات-Beats-Studio-3-review.html",
+   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review.html"
+  },
+  {
+   "title": "فرشاة أسنان ألكسا",
+   "date": "2026-11-20",
+   "file": "فرشاة-أسنان-ألكسا-review.html",
+   "path": "blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review.html"
+  },
+  {
+   "title": "جهاز ماساج Theragun",
+   "date": "2026-11-19",
+   "file": "جهاز-ماساج-Theragun-review.html",
+   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review.html"
+  },
+  {
+   "title": "مرتبة يوغا Gaiam",
+   "date": "2026-11-18",
+   "file": "مرتبة-يوغا-Gaiam-review.html",
+   "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review.html"
+  },
+  {
+   "title": "ماوس جيمينج لوجيتك G Pro",
+   "date": "2026-11-17",
+   "file": "ماوس-جيمينج-لوجيتك-G-Pro-review.html",
+   "path": "blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review.html"
+  },
+  {
+   "title": "آيباد أبل اير 10.9",
+   "date": "2026-11-16",
+   "file": "آيباد-أبل-اير-10.9-review.html",
+   "path": "blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review.html"
+  },
+  {
+   "title": "كاميرا ويب لوجيتك Brio 4K",
+   "date": "2026-11-15",
+   "file": "كاميرا-ويب-لوجيتك-Brio-4K-review.html",
+   "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review.html"
+  },
+  {
+   "title": "لعبة ليغو Spike",
+   "date": "2026-11-14",
+   "file": "لعبة-ليغو-Spike-review.html",
+   "path": "blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review.html"
+  },
+  {
+   "title": "جهاز تدليك الرقبة",
+   "date": "2026-11-13",
+   "file": "جهاز-تدليك-الرقبة-review.html",
+   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review.html"
+  },
+  {
+   "title": "قلم أبل بنسل برو",
+   "date": "2026-11-12",
+   "file": "قلم-أبل-بنسل-برو-review.html",
+   "path": "blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review.html"
+  },
+  {
+   "title": "مقلاة هوائية Cosori",
+   "date": "2026-11-11",
+   "file": "مقلاة-هوائية-Cosori-review.html",
+   "path": "blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review.html"
+  },
+  {
+   "title": "ثلاجة ذكية Samsung",
+   "date": "2026-08-12",
+   "file": "ثلاجة-ذكية-Samsung-review.html",
+   "path": "blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review.html"
+  },
+  {
+   "title": "Label Maker - أدوات مكتبية ذكية",
+   "date": "2026-06-08",
+   "file": "2026-06-08-label-maker.html",
+   "path": "blog/ar/2026-06-08-label-maker.html"
+  },
+  {
+   "title": "ساعة Fossil Gen 6",
+   "date": "2026-06-07",
+   "file": "2026-06-07-fossil-gen-6-smartwatch.html",
+   "path": "blog/ar/2026-06-07-fossil-gen-6-smartwatch.html"
+  },
+  {
+   "title": "Drone Kids - تقنية أطفال",
+   "date": "2026-06-04",
+   "file": "Drone-Kids---تقنية-أطفال-review.html",
+   "path": "blog/ar/Drone-Kids---%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
+  },
+  {
+   "title": "Android Auto - إلكترونيات سيارات",
+   "date": "2026-06-01",
+   "file": "Android-Auto---إلكترونيات-سيارات-review.html",
+   "path": "blog/ar/Android-Auto---%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-review.html"
+  },
+  {
+   "title": "🎧 أفضل سماعات لاسلكية 2026",
+   "date": "2026-06",
+   "file": "best-earbuds-2026-guide.html",
+   "path": "blog/ar/best-earbuds-2026-guide.html"
+  },
+  {
+   "title": "⌚ أفضل ساعات ذكية 2026",
+   "date": "2026-06",
+   "file": "best-smartwatches-2026-guide.html",
+   "path": "blog/ar/best-smartwatches-2026-guide.html"
+  },
+  {
+   "title": "Amazfit GTR 4 - ساعة ذكية",
+   "date": "2026-04-29",
+   "file": "amazfit-gtr-4---ساعة-ذكية-review.html",
+   "path": "blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review.html"
+  },
+  {
+   "title": "Tile Mate 4-Pack - متتبع بلوتوث",
+   "date": "2026-04-29",
+   "file": "tile-mate-4-pack---متتبع-بلوتوث-review.html",
+   "path": "blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review.html"
+  },
+  {
+   "title": "TP-Link Kasa - مقبس ذكي 4 قطع",
+   "date": "2026-04-29",
+   "file": "tp-link-kasa---مقبس-ذكي-4-قطع-review.html",
+   "path": "blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review.html"
+  },
+  {
+   "title": "نظارات Ray-Ban Meta الذكية",
+   "date": "2026-04-29",
+   "file": "نظارات-ray-ban-meta-الذكية-review.html",
+   "path": "blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review.html"
+  },
+  {
+   "title": "📺 Amazon Fire TV Stick 4K Max",
+   "date": "2026-04-02",
+   "file": "amazon-fire-tv-stick-4k-max-review.html",
+   "path": "blog/ar/amazon-fire-tv-stick-4k-max-review.html"
+  },
+  {
+   "title": "🎧 Anker Soundcore Liberty 4 NC",
+   "date": "2026-04-02",
+   "file": "anker-soundcore-liberty-4-nc-review.html",
+   "path": "blog/ar/anker-soundcore-liberty-4-nc-review.html"
+  },
+  {
+   "title": "⌚ Google Pixel Watch 2: ساعة أندرويد المثالية",
+   "date": "2026-04-02",
+   "file": "google-pixel-watch-2-review.html",
+   "path": "blog/ar/google-pixel-watch-2-review.html"
+  },
+  {
+   "title": "جاري التحميل...",
+   "date": "2026-04-02",
+   "file": "top-5-wireless-earbuds-2026.html",
+   "path": "blog/ar/top-5-wireless-earbuds-2026.html"
+  },
+  {
+   "title": "⚖️ Withings Body Scan",
+   "date": "2026-04-02",
+   "file": "withings-body-scan-review.html",
+   "path": "blog/ar/withings-body-scan-review.html"
+  },
+  {
+   "title": "⌚ Fitbit Charge 6: أفضل متتبع لياقة ذكي",
+   "date": "2026-04-01",
+   "file": "fitbit-charge-6-review.html",
+   "path": "blog/ar/fitbit-charge-6-review.html"
+  },
+  {
+   "title": "🖱️ مراجعة Logitech MX Master 3S",
+   "date": "2026-04-01",
+   "file": "logitech-mx-master-3s-review.html",
+   "path": "blog/ar/logitech-mx-master-3s-review.html"
+  },
+  {
+   "title": "⌚ مراجعة ساعة أبل Watch Series 9",
+   "date": "2026-03-29",
+   "file": "review-apple2-watch.html",
+   "path": "blog/ar/review-apple2-watch.html"
+  },
+  {
+   "title": "🏠 دليل المنزل الذكي 2026: أفضل 5 أجهزة لتجربة منزل متكامل",
+   "date": "2026-03-29",
+   "file": "smart-home-guide.html",
+   "path": "blog/ar/smart-home-guide.html"
+  },
+  {
+   "title": "📰 أحدث اتجاهات التقنية في 2026",
+   "date": "2026-03-29",
+   "file": "tech-trends-2026.html",
+   "path": "blog/ar/tech-trends-2026.html"
+  },
+  {
+   "title": "⌚ مراجعة ساعة أبل Watch Series 9",
+   "date": "2026-03-28",
+   "file": "review-apple-watch.html",
+   "path": "blog/ar/review-apple-watch.html"
+  },
+  {
+   "title": "🎧 أفضل 5 سماعات لاسلكية لعام 2026",
+   "date": "2026-03-25",
+   "file": "review-earbuds.html",
+   "path": "blog/ar/review-earbuds.html"
+  },
+  {
+   "title": "🥽 Meta Quest 3 vs Apple Vision Pro: أيهما المستقبل؟",
+   "date": "2026-03-20",
+   "file": "review-glasses.html",
+   "path": "blog/ar/review-glasses.html"
+  },
+  {
+   "title": "دليل المنزل الذكي الشامل 2025: كيف تبدأ خطوة بخطوة؟",
+   "date": "2025-04-22",
+   "file": "smart-home-complete-guide-2025.html",
+   "path": "blog/ar/smart-home-complete-guide-2025.html"
+  },
+  {
+   "title": "Garmin Venu 3: الساعة الذكية للرياضيين الجادين",
+   "date": "2025-04-19",
+   "file": "garmin-venu-3-review.html",
+   "path": "blog/ar/garmin-venu-3-review.html"
+  },
+  {
+   "title": "Samsung Galaxy Buds2 Pro: أفضل سماعات لمستخدمي أندرويد",
+   "date": "2025-04-16",
+   "file": "samsung-galaxy-buds2-pro-review.html",
+   "path": "blog/ar/samsung-galaxy-buds2-pro-review.html"
+  },
+  {
+   "title": "Philips Hue Starter Kit: هل يستحق السعر عند البائع لتحويل منزلك؟",
+   "date": "2025-04-13",
+   "file": "philips-hue-starter-kit-review.html",
+   "path": "blog/ar/philips-hue-starter-kit-review.html"
+  },
+  {
+   "title": "Xiaomi Mi Band 8 Pro: أفضل متتبع لياقة خطوة بخطوة",
+   "date": "2025-04-10",
+   "file": "xiaomi-mi-band-8-pro.html",
+   "path": "blog/ar/xiaomi-mi-band-8-pro.html"
+  },
+  {
+   "title": "مراجعة Oura Ring Gen 3: هل يستحق خاتم السعر عند البائع؟",
+   "date": "2025-04-04",
+   "file": "oura-ring-gen3-review.html",
+   "path": "blog/ar/oura-ring-gen3-review.html"
+  },
+  {
+   "title": "Google Nest Thermostat: كيف يوفر لك المال تلقائياً؟",
+   "date": "2025-04-01",
+   "file": "google-nest-thermostat-review.html",
+   "path": "blog/ar/google-nest-thermostat-review.html"
+  },
+  {
+   "title": "Sony WH-1000XM5: ملك إلغاء الضوضاء منذ 3 أجيال",
+   "date": "2025-03-28",
+   "file": "sony-wh-1000XM5-review.html",
+   "path": "blog/ar/sony-wh-1000XM5-review.html"
+  },
+  {
+   "title": "Samsung Galaxy Watch 6 Classic: أفضل ساعة أندرويد في 2025",
+   "date": "2025-03-25",
+   "file": "samsung-galaxy-watch-6-Classic-review.html",
+   "path": "blog/ar/samsung-galaxy-watch-6-Classic-review.html"
+  },
+  {
+   "title": "Amazon Echo Show 10: الشاشة الذكية التي تتابعك أينما ذهبت",
+   "date": "2025-03-22",
+   "file": "amazon-Echo-Show-10-review.html",
+   "path": "blog/ar/amazon-Echo-Show-10-review.html"
+  },
+  {
+   "title": "AirPods Pro الجيل الثاني: لماذا تسيطر على سوق السماعات؟",
+   "date": "2025-03-16",
+   "file": "airpode-pro-2-review.html",
+   "path": "blog/ar/airpode-pro-2-review.html"
+  },
+  {
+   "title": "مراجعة نظارات Meta Ray-Ban الذكية Gen 2 — الأفضل في السوق؟",
+   "date": "2025-03-13",
+   "file": "meta-rayban-smart-glasses-review.html",
+   "path": "blog/ar/meta-rayban-smart-glasses-review.html"
+  },
+  {
+   "title": "مراجعة شاملة: ساعة Apple Watch Series 9 — هل تستحق السعر؟",
+   "date": "2025-03-10",
+   "file": "apple-watch-series-9-review.html",
+   "path": "blog/ar/apple-watch-series-9-review.html"
+  },
+  {
+   "title": "كيف تختار شاحن GaN سريعاً مناسباً لأجهزتك؟ دليل شراء عملي",
+   "date": "",
+   "file": "gan-fast-charger-buying-guide.html",
+   "path": "blog/ar/gan-fast-charger-buying-guide.html"
+  },
+  {
+   "title": "💡 Nanoleaf Shapes: مراجعة ألواح الإضاءة الذكية",
+   "date": "",
+   "file": "nanoleaf-shapes-review.html",
+   "path": "blog/ar/nanoleaf-shapes-review.html"
+  },
+  {
+   "title": "كيف تختار مكنسة روبوت مناسبة لبيتك؟ دليل شراء عملي",
+   "date": "",
+   "file": "robot-vacuum-buying-guide.html",
+   "path": "blog/ar/robot-vacuum-buying-guide.html"
+  },
+  {
+   "title": "Xiaomi Mi Band 8 Pro - سوار ذكي",
+   "date": "",
+   "file": "xiaomi-mi-band-8-pro---سوار-ذكي-review.html",
+   "path": "blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review.html"
+  }
+ ],
+ "en": [
+  {
+   "title": "ESR HaloLock Wireless Car Charger with CryoBoost",
+   "date": "2026-12-21",
+   "file": "ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html",
+   "path": "blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html"
+  },
+  {
+   "title": "Under Armour Storm Bag",
+   "date": "2026-12-19",
+   "file": "Under-Armour-Storm-Bag-review.html",
+   "path": "blog/en/Under-Armour-Storm-Bag-review.html"
+  },
+  {
+   "title": "Philips Hue Starter Kit",
+   "date": "2026-12-18",
+   "file": "Philips-Hue-Starter-Kit-review.html",
+   "path": "blog/en/Philips-Hue-Starter-Kit-review.html"
+  },
+  {
+   "title": "Samsung Galaxy Watch 5",
+   "date": "2026-12-17",
+   "file": "Samsung-Galaxy-Watch-5-review.html",
+   "path": "blog/en/Samsung-Galaxy-Watch-5-review.html"
+  },
+  {
+   "title": "Best GaN Chargers in 2026: A Global Buying Guide",
+   "date": "2026-12-17",
+   "file": "best-gan-chargers-2026-global-guide.html",
+   "path": "blog/en/best-gan-chargers-2026-global-guide.html"
+  },
+  {
+   "title": "Best Power Bank for Travel in 2026: Global Buying Guide",
+   "date": "2026-12-17",
+   "file": "best-power-bank-for-travel-2026-global-guide.html",
+   "path": "blog/en/best-power-bank-for-travel-2026-global-guide.html"
+  },
+  {
+   "title": "Best Smartwatches in 2026: A Global Buying Guide",
+   "date": "2026-12-17",
+   "file": "best-smartwatches-2026-global-guide.html",
+   "path": "blog/en/best-smartwatches-2026-global-guide.html"
+  },
+  {
+   "title": "Best Wireless Earbuds in 2026: A Global Buying Guide",
+   "date": "2026-12-17",
+   "file": "best-wireless-earbuds-2026-global-guide.html",
+   "path": "blog/en/best-wireless-earbuds-2026-global-guide.html"
+  },
+  {
+   "title": "HyperX Cloud III",
+   "date": "2026-12-16",
+   "file": "HyperX-Cloud-III-review.html",
+   "path": "blog/en/HyperX-Cloud-III-review.html"
+  },
+  {
+   "title": "Apple EarPods Lightning",
+   "date": "2026-12-15",
+   "file": "Apple-EarPods-Lightning-review.html",
+   "path": "blog/en/Apple-EarPods-Lightning-review.html"
+  },
+  {
+   "title": "Fossil Gen 6 Smartwatch",
+   "date": "2026-12-13",
+   "file": "Fossil-Gen-6-Smartwatch-review.html",
+   "path": "blog/en/Fossil-Gen-6-Smartwatch-review.html"
+  },
+  {
+   "title": "Joying Android Car Radio",
+   "date": "2026-12-12",
+   "file": "Joying-Android-Car-Radio-review.html",
+   "path": "blog/en/Joying-Android-Car-Radio-review.html"
+  },
+  {
+   "title": "AirPods Pro Case",
+   "date": "2026-12-11",
+   "file": "AirPods-Pro-Case-review.html",
+   "path": "blog/en/AirPods-Pro-Case-review.html"
+  },
+  {
+   "title": "Samsung Smart TV 55 inch",
+   "date": "2026-12-09",
+   "file": "Samsung-Smart-TV-55-inch-review.html",
+   "path": "blog/en/Samsung-Smart-TV-55-inch-review.html"
+  },
+  {
+   "title": "Razor Power Core E100",
+   "date": "2026-12-08",
+   "file": "Razor-Power-Core-E100-review.html",
+   "path": "blog/en/Razor-Power-Core-E100-review.html"
+  },
+  {
+   "title": "Air Doctor Pro Air Purifier",
+   "date": "2026-12-07",
+   "file": "Air-Doctor-Pro-Air-Purifier-review.html",
+   "path": "blog/en/Air-Doctor-Pro-Air-Purifier-review.html"
+  },
+  {
+   "title": "Steam Deck OLED",
+   "date": "2026-12-06",
+   "file": "Steam-Deck-OLED-review.html",
+   "path": "blog/en/Steam-Deck-OLED-review.html"
+  },
+  {
+   "title": "Withings Body Smart Scale",
+   "date": "2026-12-05",
+   "file": "Withings-Body-Smart-Scale-review.html",
+   "path": "blog/en/Withings-Body-Smart-Scale-review.html"
+  },
+  {
+   "title": "Bose QuietComfort Ultra Earbuds",
+   "date": "2026-12-04",
+   "file": "Bose-QuietComfort-Ultra-Earbuds-review.html",
+   "path": "blog/en/Bose-QuietComfort-Ultra-Earbuds-review.html"
+  },
+  {
+   "title": "Car LED Interior Lights",
+   "date": "2026-12-03",
+   "file": "Car-LED-Interior-Lights-review.html",
+   "path": "blog/en/Car-LED-Interior-Lights-review.html"
+  },
+  {
+   "title": "ResMed AirMini CPAP",
+   "date": "2026-12-02",
+   "file": "ResMed-AirMini-CPAP-review.html",
+   "path": "blog/en/ResMed-AirMini-CPAP-review.html"
+  },
+  {
+   "title": "Insta360 X4",
+   "date": "2026-11-30",
+   "file": "Insta360-X4-review.html",
+   "path": "blog/en/Insta360-X4-review.html"
+  },
+  {
+   "title": "Coil Phone Stand",
+   "date": "2026-11-29",
+   "file": "Coil-Phone-Stand-review.html",
+   "path": "blog/en/Coil-Phone-Stand-review.html"
+  },
+  {
+   "title": "Garmin Fenix 7X Pro",
+   "date": "2026-11-28",
+   "file": "Garmin-Fenix-7X-Pro-review.html",
+   "path": "blog/en/Garmin-Fenix-7X-Pro-review.html"
+  },
+  {
+   "title": "Breville Barista Express",
+   "date": "2026-11-27",
+   "file": "Breville-Barista-Express-review.html",
+   "path": "blog/en/Breville-Barista-Express-review.html"
+  },
+  {
+   "title": "August Smart Lock Pro",
+   "date": "2026-11-26",
+   "file": "August-Smart-Lock-Pro-review.html",
+   "path": "blog/en/August-Smart-Lock-Pro-review.html"
+  },
+  {
+   "title": "OBD2 Bluetooth Scanner",
+   "date": "2026-11-25",
+   "file": "OBD2-Bluetooth-Scanner-review.html",
+   "path": "blog/en/OBD2-Bluetooth-Scanner-review.html"
+  },
+  {
+   "title": "Apple AirPods Pro",
+   "date": "2026-11-24",
+   "file": "Apple-AirPods-Pro-review.html",
+   "path": "blog/en/Apple-AirPods-Pro-review.html"
+  },
+  {
+   "title": "PlayStation 5",
+   "date": "2026-11-23",
+   "file": "PlayStation-5-review.html",
+   "path": "blog/en/PlayStation-5-review.html"
+  },
+  {
+   "title": "SteelSeries Arctis Nova Pro",
+   "date": "2026-11-22",
+   "file": "SteelSeries-Arctis-Nova-Pro-review.html",
+   "path": "blog/en/SteelSeries-Arctis-Nova-Pro-review.html"
+  },
+  {
+   "title": "Beats Studio3 Wireless",
+   "date": "2026-11-21",
+   "file": "Beats-Studio3-Wireless-review.html",
+   "path": "blog/en/Beats-Studio3-Wireless-review.html"
+  },
+  {
+   "title": "Oral-B iO Series 9",
+   "date": "2026-11-20",
+   "file": "Oral-B-iO-Series-9-review.html",
+   "path": "blog/en/Oral-B-iO-Series-9-review.html"
+  },
+  {
+   "title": "Theragun Prime",
+   "date": "2026-11-19",
+   "file": "Theragun-Prime-review.html",
+   "path": "blog/en/Theragun-Prime-review.html"
+  },
+  {
+   "title": "Gaiam Premium Yoga Mat",
+   "date": "2026-11-18",
+   "file": "Gaiam-Premium-Yoga-Mat-review.html",
+   "path": "blog/en/Gaiam-Premium-Yoga-Mat-review.html"
+  },
+  {
+   "title": "Logitech G Pro X Superlight 2",
+   "date": "2026-11-17",
+   "file": "Logitech-G-Pro-X-Superlight-2-review.html",
+   "path": "blog/en/Logitech-G-Pro-X-Superlight-2-review.html"
+  },
+  {
+   "title": "Apple iPad Air 10.9 inch",
+   "date": "2026-11-16",
+   "file": "Apple-iPad-Air-10.9-inch-review.html",
+   "path": "blog/en/Apple-iPad-Air-10.9-inch-review.html"
+  },
+  {
+   "title": "Logitech Brio 4K Webcam",
+   "date": "2026-11-15",
+   "file": "Logitech-Brio-4K-Webcam-review.html",
+   "path": "blog/en/Logitech-Brio-4K-Webcam-review.html"
+  },
+  {
+   "title": "LEGO Education Spike",
+   "date": "2026-11-14",
+   "file": "LEGO-Education-Spike-review.html",
+   "path": "blog/en/LEGO-Education-Spike-review.html"
+  },
+  {
+   "title": "Neck Massager with Heat",
+   "date": "2026-11-13",
+   "file": "Neck-Massager-with-Heat-review.html",
+   "path": "blog/en/Neck-Massager-with-Heat-review.html"
+  },
+  {
+   "title": "Apple Pencil Pro",
+   "date": "2026-11-12",
+   "file": "Apple-Pencil-Pro-review.html",
+   "path": "blog/en/Apple-Pencil-Pro-review.html"
+  },
+  {
+   "title": "Cosori Air Fryer 5.8qt",
+   "date": "2026-11-11",
+   "file": "Cosori-Air-Fryer-5.8qt-review.html",
+   "path": "blog/en/Cosori-Air-Fryer-5.8qt-review.html"
+  },
+  {
+   "title": "Samsung Smart Fridge",
+   "date": "2026-08-12",
+   "file": "Samsung-Smart-Fridge-review.html",
+   "path": "blog/en/Samsung-Smart-Fridge-review.html"
+  },
+  {
+   "title": "Label Maker",
+   "date": "2026-06-08",
+   "file": "2026-06-08-label-maker.html",
+   "path": "blog/en/2026-06-08-label-maker.html"
+  },
+  {
+   "title": "Fossil Gen 6 Smartwatch",
+   "date": "2026-06-07",
+   "file": "2026-06-07-fossil-gen-6-smartwatch.html",
+   "path": "blog/en/2026-06-07-fossil-gen-6-smartwatch.html"
+  },
+  {
+   "title": "Amazfit GTR 4 Smartwatch GPS",
+   "date": "2026-04-29",
+   "file": "amazfit-gtr-4-smartwatch-gps-review.html",
+   "path": "blog/en/amazfit-gtr-4-smartwatch-gps-review.html"
+  },
+  {
+   "title": "Ray-Ban Meta Smart Glasses Gen 2",
+   "date": "2026-04-29",
+   "file": "ray-ban-meta-smart-glasses-gen-2-review.html",
+   "path": "blog/en/ray-ban-meta-smart-glasses-gen-2-review.html"
+  },
+  {
+   "title": "Tile Mate Bluetooth Tracker 4-Pack",
+   "date": "2026-04-29",
+   "file": "tile-mate-bluetooth-tracker-4-pack-review.html",
+   "path": "blog/en/tile-mate-bluetooth-tracker-4-pack-review.html"
+  },
+  {
+   "title": "TP-Link Kasa Smart Plug 4-Pack",
+   "date": "2026-04-29",
+   "file": "tp-link-kasa-smart-plug-4-pack-review.html",
+   "path": "blog/en/tp-link-kasa-smart-plug-4-pack-review.html"
+  },
+  {
+   "title": "⌚ Apple Watch Series 9 Review",
+   "date": "2026-03-28",
+   "file": "review-apple-watch.html",
+   "path": "blog/en/review-apple-watch.html"
+  },
+  {
+   "title": "🎧 Top 5 Wireless Earbuds 2026",
+   "date": "2026-03-25",
+   "file": "review-earbuds.html",
+   "path": "blog/en/review-earbuds.html"
+  },
+  {
+   "title": "🥽 Meta Quest 3 vs Apple Vision Pro: Which is the Future?",
+   "date": "2026-03-20",
+   "file": "review-glasses.html",
+   "path": "blog/en/review-glasses.html"
+  },
+  {
+   "title": "How to Choose the Right GaN Fast Charger: A Practical Buying Guide",
+   "date": "",
+   "file": "gan-fast-charger-buying-guide.html",
+   "path": "blog/en/gan-fast-charger-buying-guide.html"
+  },
+  {
+   "title": "How to Choose a Robot Vacuum for Your Home: A Practical Buying Guide",
+   "date": "",
+   "file": "robot-vacuum-buying-guide.html",
+   "path": "blog/en/robot-vacuum-buying-guide.html"
+  },
+  {
+   "title": "Xiaomi Smart Band 8 Pro",
+   "date": "",
+   "file": "xiaomi-smart-band-8-pro-review.html",
+   "path": "blog/en/xiaomi-smart-band-8-pro-review.html"
+  }
+ ]
 }
