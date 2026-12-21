@@ -414,3 +414,246 @@ Manufacturer images are used for nominative product identification on an affilia
 - Licence/basis: Manufacturer official product image (Garmin)
 - Credit: Garmin
 
+
+
+## Round 2 — 2026-12-21 (manufacturer official, visually verified)
+
+### Fitbit Sense 2
+- Image: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resize_image_all_FitS2_2022Q3_El.width-1200.format-webp.webp
+- Source: https://blog.google/products-and-platforms/devices/fitbit/versa-4-sense-2/
+- Licence/basis: Manufacturer official product image (Fitbit / Google)
+- Credit: Fitbit / Google
+
+### Fossil Gen 6 Smartwatch
+- Image: https://www.fossilgroup.com/wp-content/uploads/2021/08/Gen6-Side-A.png
+- Source: https://www.fossilgroup.com/fossil-announces-next-generation-of-wearables/
+- Licence/basis: Manufacturer official product image (Fossil Group)
+- Credit: Fossil Group
+
+### Sony WH-1000XM5
+- Image: https://cdn.shopify.com/s/files/1/0397/7166/8635/files/Picture1_1024x1024.jpg?v=1655689799
+- Source: https://store.sony.com.sg/blogs/buying-guides/the-best-headphones-based-on-your-lifestyle
+- Licence/basis: Manufacturer official product image (Sony)
+- Credit: Sony
+
+### Beats Studio3 Wireless
+- Image: https://www.beatsbydre.com/content/dam/beats-support/global/images/product-hero/set-up-and-use-studio-wireless.jpg.large.2x.jpg
+- Source: https://www.beatsbydre.com/support/headphones/studio-wireless
+- Licence/basis: Manufacturer official product image (Beats)
+- Credit: Beats
+
+### Amazon Echo Dot (5th Gen)
+- Image: https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg
+- Source: https://press.aboutamazon.com/in/2023/3/amazon-launches-its-best-sounding-echo-dot-5th-gen-at-an-introductory-price-of-inr-4-999
+- Licence/basis: Manufacturer official product image (Amazon)
+- Credit: Amazon
+
+### Google Nest Hub (2nd Gen)
+- Image: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nest_Hub_all_colors_1.width-1200.format-webp.webp
+- Source: https://blog.google/products-and-platforms/devices/google-nest/new-nest-hub-soli/
+- Licence/basis: Manufacturer official product image (Google)
+- Credit: Google
+
+### Arlo Ultra 2 Wireless 4K Security Camera (3-Camera Kit) VMS5340
+- Image: https://au.arlo.com/cdn/shop/files/ultra2-3cam-w.png?v=1754075908&width=1200
+- Source: https://au.arlo.com/products/arlo-ultra-2
+- Licence/basis: Manufacturer official product image (Arlo)
+- Credit: Arlo
+
+### Philips Hue White and Color Ambiance Starter Kit (2 A19 Bulbs + Bridge) 562918
+- Image: https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Philips-Hue_WCA-9_5W-A19-E26-2set-US-RTP?wid=800&hei=800&$jpglarge$
+- Source: https://www.philips-hue.com/content/hue/us/en/products/smart-light-starter-kits.html
+- Licence/basis: Manufacturer official product image (Philips Hue / Signify)
+- Credit: Philips Hue / Signify
+
+### ecobee Smart Thermostat Premium
+- Image: https://images.ctfassets.net/a3qyhfznts9y/7yzVFQYEMwpo2yK7v1WHww/a6fe1261b10bc4bad3dfc61e6c489ba4/save_automatically_USA.jpg?w=1080&h=1080&fl=progressive&q=80&fm=jpg
+- Source: https://www.ecobee.com/en-us/smart-thermostats/
+- Licence/basis: Manufacturer official product image (ecobee)
+- Credit: ecobee
+
+### Samsung 55 inch Class Crystal UHD U8000F 4K Smart TV UN55U8000FFXZA
+- Image: https://images.samsung.com/is/image/samsung/p6pim/us/un55u8000ffxza/gallery/us-uhd-u8000f-un55u8000ffxza-545908110?$product-details-thumbnail-jpg$
+- Source: https://www.samsung.com/us/business/tvs/uhd-4k-tv/55-inch-class-crystal-uhd-u8000f-4k-smart-tv-sku-un55u8000ffxza/
+- Licence/basis: Manufacturer official product image (Samsung)
+- Credit: Samsung
+
+### RENPHO U-Neck 2 Neck and Shoulder Massager with Heat
+- Image: https://cdn.shopify.com/s/files/1/0083/4630/4597/files/i_55_1024x1024.png?v=1751954283
+- Source: https://renpho.com/blogs/wellness-fitness-blog/renpho-s-top-prime-day-picks-for-every-wellness-lover
+- Licence/basis: Manufacturer official product image (RENPHO)
+- Credit: RENPHO
+
+### Withings Body Smart Scale (Black)
+- Image: https://www.withings.com/cdn/shop/files/body-smart-black-small.jpg?v=1782229030&width=800
+- Source: https://www.withings.com/en-eu/products/body-smart-black
+- Licence/basis: Manufacturer official product image (Withings)
+- Credit: Withings
+
+### Zacurate Pro Series 500DL Fingertip Pulse Oximeter (Black)
+- Image: https://zacurate.com/cdn/shop/products/black.jpg?v=1626883575
+- Source: https://zacurate.com/products/500dl-fingertip-pulse-oximeter-black
+- Licence/basis: Manufacturer official product image (Zacurate)
+- Credit: Zacurate
+
+### ASUS Zenbook 14 OLED (UX3405)
+- Image: https://dlcdnwebimgs.asus.com/files/media/87d135b1-7e5d-4637-8b58-a8651d4a4cc1/v1/features/images/large/1x/kv/kv.jpg
+- Source: https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-14-oled-ux3405/
+- Licence/basis: Manufacturer official product image (ASUS)
+- Credit: ASUS
+
+### Apple iPad Air 11-inch (M2)
+- Image: https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/article/Apple-iPad-Air-color-lineup-240507_photogrid.jpg.large.jpg
+- Source: https://www.apple.com/newsroom/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2
+- Licence/basis: Manufacturer official product image (Apple)
+- Credit: Apple
+
+### Samsung 40 inch Odyssey G7 G75F WUHD Curved Gaming Monitor
+- Image: https://images.samsung.com/is/image/samsung/p6pim/us/ls40fg75denxza/gallery/us-gaming-ls40fg75denxza-odyssey-g--g--f--k----hz-gaming-monitor-black-552060467?$product-details-thumbnail-jpg$
+- Source: https://www.samsung.com/us/business/monitors/gaming/40-inch-odyssey-g7-g75f-wuhd-curved-gaming-monitor-sku-ls40fg75denxza/
+- Licence/basis: Manufacturer official product image (Samsung)
+- Credit: Samsung
+
+### Insta360 X4
+- Image: https://res.insta360.com/static/36f3824cfdce114e06c7874750c2e837/pc%E9%9D%99%E6%80%81%E8%90%BD%E7%89%88%20(2).jpg
+- Source: https://www.insta360.com/product/insta360-x4
+- Licence/basis: Manufacturer official product image (Insta360)
+- Credit: Insta360
+
+### Ring Indoor Cam (2nd Generation)
+- Image: https://images.ctfassets.net/a3peezndovsu/1scNbQdbiWS65LaR6h3T9C/79159d3e51641c48127962b8feb561cb/ring_indoor_cam_white_tabletop_1500x1500.jpg
+- Source: https://ring.com/products/mini-indoor-security-camera-plug-in
+- Licence/basis: Manufacturer official product image (Ring)
+- Credit: Ring
+
+### Anker 525 Power Bank (PowerCore 20K) A1287
+- Image: https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096
+- Source: https://www.anker.com/nz/products/a1287
+- Licence/basis: Manufacturer official product image (Anker)
+- Credit: Anker
+
+### UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Stand 85400
+- Image: https://us.ugreen.com/cdn/shop/files/ugreen-qi22-25w-2-in-1-magnetic-wireless-charging-station-qi22-certified-compact-desktop-base-fast-charging-for-iphone-12-17-series-and-airpods-black-adapter-no-5681578.jpg?v=1786585632&width=800
+- Source: https://us.ugreen.com/products/85400?variant=43191422255166
+- Licence/basis: Manufacturer official product image (UGREEN)
+- Credit: UGREEN
+
+### Anker 333 USB-C to USB-C Cable (6ft Nylon, 2-Pack) A8757
+- Image: https://cdn.shopify.com/s/files/1/0493/7636/2660/files/c8d96943-d42c-4279-bf5f-fbbc06f3c6f9.jpg?v=1728652157
+- Source: https://www.anker.com/ca/products/b8757-sh
+- Licence/basis: Manufacturer official product image (Anker)
+- Credit: Anker
+
+### Spigen GLAS.tR EZ Fit Privacy Screen Protector for iPhone 15 Pro
+- Image: https://cdn.shopify.com/s/files/1/0808/0067/files/ld_ip15_ezfit_privacy_01_desktop.jpg?v=1699915857
+- Source: https://www.spigen.com/products/iphone-15-series-glas-tr-ez-fit-privacy
+- Licence/basis: Manufacturer official product image (Spigen)
+- Credit: Spigen
+
+### Breville the Barista Express BES870
+- Image: https://breville-production-aem-assets.s3.us-west-2.amazonaws.com/BES870/BES870US_DNA2.jpg
+- Source: https://www.breville.com/en-us/onramp/retail/bes870
+- Licence/basis: Manufacturer official product image (Breville)
+- Credit: Breville
+
+### George Foreman Beyond Grill 7-in-1 Electric Indoor Grill MCAFD800D
+- Image: https://www.georgeforemancooking.com/wp-content/uploads/2025/11/front-hero-new-1.jpg
+- Source: https://www.georgeforemancooking.com/products/george-foreman-beyond-grill-7-in-1-electric-indoor-grill-with-air-fry-technology/
+- Licence/basis: Manufacturer official product image (George Foreman)
+- Credit: George Foreman
+
+### COSORI TurboBlaze 6.0-Quart Air Fryer CAF-DC601-KUS
+- Image: https://cosori.com/cdn/shop/files/CGTM_2303_CAF-DC601-KUS_WA1_01_Front_v2_1_43fa6802-67e3-4603-9ad1-54c54f2e5a8a.png?v=1762457880&width=800
+- Source: https://cosori.com/products/turboblaze-air-fryer?view=amp
+- Licence/basis: Manufacturer official product image (COSORI)
+- Credit: COSORI
+
+### RENPHO Calibra 1 Smart Nutrition Scale (White)
+- Image: https://renpho.com/cdn/shop/files/SNG01_01_5cdcaa1c-f7d1-43d8-8131-78fd5057f39b.png?v=1767695349&width=800
+- Source: https://renpho.com/products/calibra-1-smart-nutrition-scale-white?variant=37783292149932
+- Licence/basis: Manufacturer official product image (RENPHO)
+- Credit: RENPHO
+
+### Twelve South HoverBar Duo iPad Stand (Black)
+- Image: https://www.twelvesouth.com/cdn/shop/files/hoverbar-duo-black-media-gallery-1_9dba5e7c-552d-4704-81eb-1feae5e2d71f.jpg?v=1792622910&width=1200
+- Source: https://www.twelvesouth.com/products/hoverbar-duo
+- Licence/basis: Manufacturer official product image (Twelve South)
+- Credit: Twelve South
+
+### Samsung Bespoke AI 4-Door Flex Family Hub 29 cu. ft. RF29DB990012AA
+- Image: https://images.samsung.com/is/image/samsung/p6pim/us/rf29db990012aa/gallery/us-t-style-french-door-32inch-family-hub-580110-rf29db990012aa-554361344?$product-details-jpg$
+- Source: https://www.samsung.com/us/refrigerators/french-door/bespoke-4-door-flex-refrigerator-29-cu-ft-with-family-hub-32-and-ai-vision-in-white-glass-sku-rf29db990012aa/
+- Licence/basis: Manufacturer official product image (Samsung)
+- Credit: Samsung
+
+### Peloton Bike+ (Original)
+- Image: https://images.onepeloton.com/peloton-cycle/image/fetch/dpr_1.0,f_auto,q_auto:good,w_600/https://images.ctfassets.net/7vk8puwnesgc/6y9wVic1Rci9SKQBCKFn21/a02962cb6b62ae73250a99f5cd346397/Mobile_Original_Bike__2x.jpg
+- Source: https://www.onepeloton.com/shop/opc/bike-plus?product-interest=refurbished
+- Licence/basis: Manufacturer official product image (Peloton)
+- Credit: Peloton
+
+### Garmin Forerunner 965
+- Image: https://s34181.pcdn.co/en-US/newsroom/wp-content/uploads/2023/03/Forerunner-965-family-for-newsroom.jpeg
+- Source: https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-adds-amoled-displays-to-its-next-gen-forerunner-265-and-forerunner-965-gps-running-watches/
+- Licence/basis: Manufacturer official product image (Garmin)
+- Credit: Garmin
+
+### RENPHO Smart Jump Rope 1
+- Image: https://cdn.shopify.com/s/files/1/0083/4630/4597/files/5_RENPHO_Gifts_for_Your_Friends_This_New_Year_2024_4_1024x1024.png?v=1702974787
+- Source: https://renpho.com/blogs/wellness-fitness-blog/5-renpho-gifts-for-your-friends-this-new-year-2024
+- Licence/basis: Manufacturer official product image (RENPHO)
+- Credit: RENPHO
+
+### Yonex NANOFLARE NEXTAGE Badminton Racquet
+- Image: https://www.yonex.com/cdn/shop/articles/news231130_960.png?v=1792387440&width=1100
+- Source: https://www.yonex.com/blogs/badminton/nanoflare-nextage-exhilarating-feel
+- Licence/basis: Manufacturer official product image (Yonex)
+- Credit: Yonex
+
+### Under Armour UA Undeniable 5.0 Medium Duffle Bag
+- Image: https://about.underarmour.com/content/ua/about/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming/_jcr_content/root/container/container/multiimage_1365142449/images/images1_7405146.coreimg.jpg
+- Source: https://about.underarmour.com/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming.html
+- Licence/basis: Manufacturer official product image (Under Armour)
+- Credit: Under Armour
+
+### Speedo Biofuse 2.0 Women's Swim Goggles 8-00377616736
+- Image: https://speedomalaysia.com/cdn/shop/files/SPEEDO-BIOFUSE-2_0-WOMENS-GOGGLE-Goggle-MARINE-BLUE-PEACOCK-FUNNY-PINK-HOT-MAUVE-8-00377616736.jpg?v=1780606812&width=800
+- Source: https://speedomalaysia.com/products/speedo-biofuse-2-0-womens-goggle-2
+- Licence/basis: Manufacturer official product image (Speedo Malaysia)
+- Credit: Speedo Malaysia
+
+### JBL Stage3 627F 6-1/2 inch 2-Way Coaxial Car Speaker
+- Image: https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw65f309c4/JBL_Stage3X627F_Hero_x1-1605x1605px.jpg?sw=800&sh=800&sm=fit&sfrm=png
+- Source: https://global.jbl.com/car-speakers/STAGE3+627F.html
+- Licence/basis: Manufacturer official product image (JBL / Harman)
+- Credit: JBL / Harman
+
+### Philips GoPure GP5212 Automotive Air Purifier
+- Image: https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg
+- Source: https://lumileds.com/philips-gopure-gp5212-automotive-air-purifier-removes-up-to-90-of-airborne-pollen-inside-vehicles/
+- Licence/basis: Manufacturer official product image (Lumileds / Philips)
+- Credit: Lumileds / Philips
+
+### Amazon Echo Dot Kids (5th Generation, 2022)
+- Image: https://assets.aboutamazon.com/dims4/default/dc62ef3/2147483647/strip/true/crop/1600x899+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F5e%2F1c%2Ffed191cc4536af5bc86c271b7c89%2Finline-echodotkids.jpg
+- Source: https://www.aboutamazon.com/news/devices/amazon-kids-devices-buying-guide
+- Licence/basis: Manufacturer official product image (Amazon)
+- Credit: Amazon
+
+### JBL Junior 320BT Wireless Kids Headphones (Blue)
+- Image: https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw20f3993f/01.LS_JBL_Junior_320BT_Product%20Image_Hero_Blue.jpg?sw=800&sh=800&sm=fit&sfrm=png
+- Source: https://ca.jbl.com/default/kids-headphones/
+- Licence/basis: Manufacturer official product image (JBL / Harman)
+- Credit: JBL / Harman
+
+### LeapFrog LeapPad Academy Learning Tablet 80-602210
+- Image: https://t7.leapfrog.com/images/detail-md/leappad-academy_80-602210_detail_1.jpg
+- Source: https://store.leapfrog.com/en-au/store/p/leappad-academy/_/A-prod80-602210
+- Licence/basis: Manufacturer official product image (LeapFrog)
+- Credit: LeapFrog
+
+### Owlet Dream Sight Smart 2K HD Video Baby Monitor
+- Image: https://owletcare.com/cdn/shop/files/owlet-dream-sight-whats-included-01-contents-20261116.jpg?v=1794849247&width=1200
+- Source: https://owletcare.com/products/dream-sight
+- Licence/basis: Manufacturer official product image (Owlet)
+- Credit: Owlet

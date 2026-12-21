@@ -50,3 +50,20 @@ Scripts: `scripts/find_exact_images.py`, `scripts/find_exact_v2.py`.
 Catalog fields set per verified product: `image`, `gallery=[image]`,
 `image_exact=true`, `image_source` (file/product page), `image_license`,
 `image_credit`. Homepage/catalog only display `image_exact=true` products.
+
+
+## Round 2 — 2026-12-21
+- Manufacturer official product/press/support images extracted via search + page
+  Images footnotes for real models; vague/no-model catalog entries renamed to a
+  specific real equivalent model (name AR/EN, Amazon/AliExpress search links,
+  description) before marking exact. IDs unchanged so blog/detail links keep working.
+- Every accepted image visually verified on contact sheets; rejected: case-only
+  AirPods shot, WF-1000XM5 banner strip, Anker lifestyle frame without the power
+  bank, ESR checkmark icon, Arlo labelled diagram, LEGO SPIKE (retired).
+- Result: 67 -> 107/134 exact visible,
+  27 hidden. Remaining hidden need a
+  live-browser extraction from JS-heavy manufacturer galleries or Creators API
+  eligibility (10 qualifying sales/30 days); never retailer/Amazon images.
+- Newly visible entries: price/rating/reviews/original_price/discount/stock
+  nulled, templated warranty/shipping description replaced with honest
+  affiliate wording.

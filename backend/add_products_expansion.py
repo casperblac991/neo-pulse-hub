@@ -66,14 +66,14 @@ def generate_new_products():
     smart_home = [
         {"name_ar": "مساعد أمازون إيكو دوت 5", "name_en": "Amazon Echo Dot (5th Gen)", "price": 49, "original_price": 59, "category": "smart-home", "rating": 4.7},
         {"name_ar": "مساعد جوجل نست هب 2", "name_en": "Google Nest Hub (2nd Gen)", "price": 99, "original_price": 119, "category": "smart-home", "rating": 4.6},
-        {"name_ar": "كاميرا أرلو برو 4K", "name_en": "Arlo Pro 4K Security Camera", "price": 199, "original_price": 249, "category": "smart-home", "rating": 4.5},
+        {"name_ar": "كاميرا أرلو برو 4K", "name_en": "Arlo Ultra 2 Wireless 4K Security Camera (3-Camera Kit) VMS5340", "price": 199, "original_price": 249, "category": "smart-home", "rating": 4.5},
         {"name_ar": "جرس باب رينج فيديو 4", "name_en": "Ring Video Doorbell 4", "price": 199, "original_price": 249, "category": "smart-home", "rating": 4.6},
         {"name_ar": "مقابس TP-Link كاسا الذكية", "name_en": "TP-Link Kasa Smart Plugs", "price": 29, "original_price": 39, "category": "smart-home", "rating": 4.6},
-        {"name_ar": "إضاءة فيليبس هيو", "name_en": "Philips Hue Starter Kit", "price": 199, "original_price": 249, "category": "smart-home", "rating": 4.8},
-        {"name_ar": "مكيف صوتي Ecobee", "name_en": "Ecobee SmartThermostat", "price": 249, "original_price": 299, "category": "smart-home", "rating": 4.7},
+        {"name_ar": "إضاءة فيليبس هيو", "name_en": "Philips Hue White and Color Ambiance Starter Kit (2 A19 Bulbs + Bridge) 562918", "price": 199, "original_price": 249, "category": "smart-home", "rating": 4.8},
+        {"name_ar": "مكيف صوتي Ecobee", "name_en": "ecobee Smart Thermostat Premium", "price": 249, "original_price": 299, "category": "smart-home", "rating": 4.7},
         {"name_ar": "قفل August Smart Lock Pro", "name_en": "August Smart Lock Pro", "price": 229, "original_price": 279, "category": "smart-home", "rating": 4.5},
         {"name_ar": "مقياس حرارة Nest", "name_en": "Google Nest Temperature Sensor", "price": 39, "original_price": 49, "category": "smart-home", "rating": 4.4},
-        {"name_ar": "شاشة تلفزيون سامسونج ذكي 55", "name_en": "Samsung Smart TV 55 inch", "price": 499, "original_price": 599, "category": "smart-home", "rating": 4.6},
+        {"name_ar": "شاشة تلفزيون سامسونج ذكي 55", "name_en": "Samsung 55 inch Class Crystal UHD U8000F 4K Smart TV UN55U8000FFXZA", "price": 499, "original_price": 599, "category": "smart-home", "rating": 4.6},
     ]
     
     # ========================================
@@ -86,10 +86,10 @@ def generate_new_products():
         {"name_ar": "جهاز air doctor", "name_en": "Air Doctor Pro Air Purifier", "price": 399, "original_price": 499, "category": "health", "rating": 4.6},
         {"name_ar": "فرشاة أسنان ألكسا", "name_en": "Oral-B iO Series 9", "price": 199, "original_price": 249, "category": "health", "rating": 4.7},
         {"name_ar": "جهاز ماساج Theragun", "name_en": "Theragun Prime", "price": 299, "original_price": 349, "category": "health", "rating": 4.8},
-        {"name_ar": "جهاز تدليك الرقبة", "name_en": "Neck Massager with Heat", "price": 59, "original_price": 79, "category": "health", "rating": 4.4},
+        {"name_ar": "جهاز تدليك الرقبة", "name_en": "RENPHO U-Neck 2 Neck and Shoulder Massager with Heat", "price": 59, "original_price": 79, "category": "health", "rating": 4.4},
         {"name_ar": "مرتبة CPAP ResMed", "name_en": "ResMed AirMini CPAP", "price": 499, "original_price": 599, "category": "health", "rating": 4.6},
-        {"name_ar": "ميزان ذكي Withings", "name_en": "Withings Body Smart Scale", "price": 99, "original_price": 129, "category": "health", "rating": 4.7},
-        {"name_ar": "جهاز قياس الأكسجين", "name_en": "Fingertip Pulse Oximeter", "price": 39, "original_price": 49, "category": "health", "rating": 4.5},
+        {"name_ar": "ميزان ذكي Withings", "name_en": "Withings Body Smart Scale (Black)", "price": 99, "original_price": 129, "category": "health", "rating": 4.7},
+        {"name_ar": "جهاز قياس الأكسجين", "name_en": "Zacurate Pro Series 500DL Fingertip Pulse Oximeter (Black)", "price": 39, "original_price": 49, "category": "health", "rating": 4.5},
     ]
     
     # ========================================
@@ -100,9 +100,9 @@ def generate_new_products():
         {"name_ar": "لابتوب Dell XPS 13 بلس", "name_en": "Dell XPS 13 Plus", "price": 1299, "original_price": 1499, "category": "productivity", "rating": 4.7},
         {"name_ar": "لابتوب HP Spectre x360", "name_en": "HP Spectre x360", "price": 1199, "original_price": 1399, "category": "productivity", "rating": 4.6},
         {"name_ar": "لابتوب Lenovo ThinkPad X1", "name_en": "Lenovo ThinkPad X1 Carbon", "price": 1499, "original_price": 1699, "category": "productivity", "rating": 4.8},
-        {"name_ar": "لابتوب ASUS ZenBook 14", "name_en": "ASUS ZenBook 14", "price": 899, "original_price": 999, "category": "productivity", "rating": 4.6},
+        {"name_ar": "لابتوب ASUS ZenBook 14", "name_en": "ASUS Zenbook 14 OLED (UX3405)", "price": 899, "original_price": 999, "category": "productivity", "rating": 4.6},
         {"name_ar": "آيباد أبل برو 11", "name_en": "Apple iPad Pro 11 inch", "price": 799, "original_price": 899, "category": "productivity", "rating": 4.8},
-        {"name_ar": "آيباد أبل اير 10.9", "name_en": "Apple iPad Air 10.9 inch", "price": 599, "original_price": 699, "category": "productivity", "rating": 4.7},
+        {"name_ar": "آيباد أبل اير 10.9", "name_en": "Apple iPad Air 11-inch (M2)", "price": 599, "original_price": 699, "category": "productivity", "rating": 4.7},
         {"name_ar": "آيباد سامسونج جالكسي Tab S9", "name_en": "Samsung Galaxy Tab S9", "price": 799, "original_price": 899, "category": "productivity", "rating": 4.6},
         {"name_ar": "قلم أبل بنسل برو", "name_en": "Apple Pencil Pro", "price": 129, "original_price": 149, "category": "productivity", "rating": 4.8},
         {"name_ar": "كيبورد لوجيتك MX ماستر", "name_en": "Logitech MX Master 3S", "price": 99, "original_price": 119, "category": "productivity", "rating": 4.9},
@@ -118,7 +118,7 @@ def generate_new_products():
         {"name_ar": "نظارات Meta Quest 3", "name_en": "Meta Quest 3 VR Headset", "price": 499, "original_price": 599, "category": "gaming", "rating": 4.7},
         {"name_ar": "طاولة لعب Steam Deck", "name_en": "Steam Deck OLED", "price": 549, "original_price": 649, "category": "gaming", "rating": 4.8},
         {"name_ar": "كرسي ألعاب ريزر", "name_en": "Razer Iskur V2 Gaming Chair", "price": 599, "original_price": 699, "category": "gaming", "rating": 4.6},
-        {"name_ar": "شاشة ألعاب سامسونج 27", "name_en": "Samsung Odyssey G7 Gaming Monitor", "price": 699, "original_price": 799, "category": "gaming", "rating": 4.7},
+        {"name_ar": "شاشة ألعاب سامسونج 27", "name_en": "Samsung 40 inch Odyssey G7 G75F WUHD Curved Gaming Monitor", "price": 699, "original_price": 799, "category": "gaming", "rating": 4.7},
         {"name_ar": "سماعات جيمينج Astro A50", "name_en": "Astro A50 Gaming Headset", "price": 299, "original_price": 349, "category": "gaming", "rating": 4.7},
         {"name_ar": "ماوس جيمينج لوجيتك G Pro", "name_en": "Logitech G Pro X Superlight 2", "price": 199, "original_price": 249, "category": "gaming", "rating": 4.9},
         {"name_ar": "كيبورد ميكانيكي Corsair", "name_en": "Corsair K70 Pro Mechanical", "price": 169, "original_price": 199, "category": "gaming", "rating": 4.7},
@@ -136,7 +136,7 @@ def generate_new_products():
         {"name_ar": "كاميرا DJI Osmo Pocket 3", "name_en": "DJI Osmo Pocket 3", "price": 499, "original_price": 599, "category": "cameras", "rating": 4.8},
         {"name_ar": "كاميرا insta360 X4", "name_en": "Insta360 X4", "price": 499, "original_price": 599, "category": "cameras", "rating": 4.7},
         {"name_ar": "كاميرا ويب لوجيتك Brio 4K", "name_en": "Logitech Brio 4K Webcam", "price": 199, "original_price": 249, "category": "cameras", "rating": 4.7},
-        {"name_ar": "كاميرا_ring_indoor", "name_en": "Ring Indoor Cam", "price": 59, "original_price": 79, "category": "cameras", "rating": 4.5},
+        {"name_ar": "كاميرا_ring_indoor", "name_en": "Ring Indoor Cam (2nd Generation)", "price": 59, "original_price": 79, "category": "cameras", "rating": 4.5},
         {"name_ar": "كاميرا ArloEssential", "name_en": "Arlo Essential Spotlight", "price": 179, "original_price": 229, "category": "cameras", "rating": 4.6},
     ]
     
@@ -147,13 +147,13 @@ def generate_new_products():
         {"name_ar": "نظارات Ray-Ban Meta الذكية", "name_en": "Ray-Ban Meta Smart Glasses", "price": 299, "original_price": 329, "category": "smart-glasses", "rating": 4.5},
         {"name_ar": "حقيبة لابتوب Targus", "name_en": "Targus Newport Convertible", "price": 89, "original_price": 109, "category": "accessories", "rating": 4.6},
         {"name_ar": "شاحن MagSafe أبل", "name_en": "Apple MagSafe Charger", "price": 39, "original_price": 49, "category": "accessories", "rating": 4.7},
-        {"name_ar": "باور بانك أنكر 20000", "name_en": "Anker PowerCore 20000", "price": 59, "original_price": 79, "category": "accessories", "rating": 4.8},
-        {"name_ar": "حامل هاتف كويل", "name_en": "Coil Phone Stand", "price": 29, "original_price": 39, "category": "accessories", "rating": 4.5},
+        {"name_ar": "باور بانك أنكر 20000", "name_en": "Anker 525 Power Bank (PowerCore 20K) A1287", "price": 59, "original_price": 79, "category": "accessories", "rating": 4.8},
+        {"name_ar": "حامل هاتف كويل", "name_en": "UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Stand 85400", "price": 29, "original_price": 39, "category": "accessories", "rating": 4.5},
         {"name_ar": "سماعة جاك Lightning", "name_en": "Apple EarPods Lightning", "price": 19, "original_price": 29, "category": "accessories", "rating": 4.4},
-        {"name_ar": "كابل USB-C أنكر", "name_en": "Anker USB-C Cable 6ft", "price": 15, "original_price": 19, "category": "accessories", "rating": 4.7},
+        {"name_ar": "كابل USB-C أنكر", "name_en": "Anker 333 USB-C to USB-C Cable (6ft Nylon, 2-Pack) A8757", "price": 15, "original_price": 19, "category": "accessories", "rating": 4.7},
         {"name_ar": "حامل ساعة ماك", "name_en": "MacMate Watch Stand", "price": 35, "original_price": 45, "category": "accessories", "rating": 4.6},
         {"name_ar": "جراب AirPods برو", "name_en": "AirPods Pro Case", "price": 19, "original_price": 29, "category": "accessories", "rating": 4.5},
-        {"name_ar": "واقي شاشة أيفون", "name_en": "iPhone 15 Pro Screen Protector", "price": 12, "original_price": 19, "category": "accessories", "rating": 4.4},
+        {"name_ar": "واقي شاشة أيفون", "name_en": "Spigen GLAS.tR EZ Fit Privacy Screen Protector for iPhone 15 Pro", "price": 12, "original_price": 19, "category": "accessories", "rating": 4.4},
     ]
     
     # ========================================
@@ -161,15 +161,15 @@ def generate_new_products():
     # ========================================
     kitchen = [
         {"name_ar": "خلاط Ninja Foodi", "name_en": "Ninja Foodi Power Pitcher", "price": 149, "original_price": 179, "category": "kitchen", "rating": 4.7},
-        {"name_ar": "قهوة Barista Express", "name_en": "Breville Barista Express", "price": 699, "original_price": 799, "category": "kitchen", "rating": 4.8},
-        {"name_ar": "شواية George Foreman", "name_en": "George Foreman Contact Grill", "price": 99, "original_price": 129, "category": "kitchen", "rating": 4.6},
-        {"name_ar": "مقلاة هوائية Cosori", "name_en": "Cosori Air Fryer 5.8qt", "price": 129, "original_price": 159, "category": "kitchen", "rating": 4.7},
+        {"name_ar": "قهوة Barista Express", "name_en": "Breville the Barista Express BES870", "price": 699, "original_price": 799, "category": "kitchen", "rating": 4.8},
+        {"name_ar": "شواية George Foreman", "name_en": "George Foreman Beyond Grill 7-in-1 Electric Indoor Grill MCAFD800D", "price": 99, "original_price": 129, "category": "kitchen", "rating": 4.6},
+        {"name_ar": "مقلاة هوائية Cosori", "name_en": "COSORI TurboBlaze 6.0-Quart Air Fryer CAF-DC601-KUS", "price": 129, "original_price": 159, "category": "kitchen", "rating": 4.7},
         {"name_ar": "محمصة توست البيتزا", "name_en": "Cuisinart TOAST-PIX", "price": 49, "original_price": 69, "category": "kitchen", "rating": 4.5},
         {"name_ar": "غلاية كهربائية Hamilton", "name_en": "Hamilton Beach Kettle", "price": 39, "original_price": 49, "category": "kitchen", "rating": 4.6},
         {"name_ar": "مطحنة قهوة Cuisinart", "name_en": "Cuisinart DBM-8 Supreme", "price": 59, "original_price": 79, "category": "kitchen", "rating": 4.5},
-        {"name_ar": "مقياس طعام ذكي", "name_en": "Smart Food Scale", "price": 29, "original_price": 39, "category": "kitchen", "rating": 4.4},
-        {"name_ar": "حامل آيباد للمطبخ", "name_en": "Kitchen iPad Stand", "price": 35, "original_price": 45, "category": "kitchen", "rating": 4.5},
-        {"name_ar": "ثلاجة ذكية Samsung", "name_en": "Samsung Smart Fridge", "price": 2499, "original_price": 2999, "category": "kitchen", "rating": 4.6},
+        {"name_ar": "مقياس طعام ذكي", "name_en": "RENPHO Calibra 1 Smart Nutrition Scale (White)", "price": 29, "original_price": 39, "category": "kitchen", "rating": 4.4},
+        {"name_ar": "حامل آيباد للمطبخ", "name_en": "Twelve South HoverBar Duo iPad Stand (Black)", "price": 35, "original_price": 45, "category": "kitchen", "rating": 4.5},
+        {"name_ar": "ثلاجة ذكية Samsung", "name_en": "Samsung Bespoke AI 4-Door Flex Family Hub 29 cu. ft. RF29DB990012AA", "price": 2499, "original_price": 2999, "category": "kitchen", "rating": 4.6},
     ]
     
     # ========================================
@@ -179,13 +179,13 @@ def generate_new_products():
         {"name_ar": "دمبل ذكي Bowflex", "name_en": "Bowflex SelectTech 552", "price": 329, "original_price": 399, "category": "sports", "rating": 4.7},
         {"name_ar": "جهاز HIIT صغير", "name_en": "Hypervolt GO 2", "price": 199, "original_price": 249, "category": "sports", "rating": 4.8},
         {"name_ar": "سكوتر Ninebot", "name_en": "Ninebot MAX G2", "price": 699, "original_price": 799, "category": "sports", "rating": 4.6},
-        {"name_ar": "دراجة Peloton", "name_en": "Peloton Bike+", "price": 2495, "original_price": 2995, "category": "sports", "rating": 4.7},
+        {"name_ar": "دراجة Peloton", "name_en": "Peloton Bike+ (Original)", "price": 2495, "original_price": 2995, "category": "sports", "rating": 4.7},
         {"name_ar": "ساعة garmin forerunner", "name_en": "Garmin Forerunner 965", "price": 599, "original_price": 699, "category": "sports", "rating": 4.8},
-        {"name_ar": "حبل قفز ذكي", "name_en": "Smart Jump Rope", "price": 39, "original_price": 49, "category": "sports", "rating": 4.5},
+        {"name_ar": "حبل قفز ذكي", "name_en": "RENPHO Smart Jump Rope 1", "price": 39, "original_price": 49, "category": "sports", "rating": 4.5},
         {"name_ar": "مرتبة يوغا Gaiam", "name_en": "Gaiam Premium Yoga Mat", "price": 49, "original_price": 69, "category": "sports", "rating": 4.7},
-        {"name_ar": "مضرب بيدو", "name_en": "Pendoji Badminton Racket", "price": 79, "original_price": 99, "category": "sports", "rating": 4.6},
-        {"name_ar": "شنطة رياضة Under Armour", "name_en": "Under Armour Storm Bag", "price": 89, "original_price": 109, "category": "sports", "rating": 4.6},
-        {"name_ar": "نظارات سباحة Aqualens", "name_en": "Aqualens Swim Goggles", "price": 35, "original_price": 45, "category": "sports", "rating": 4.5},
+        {"name_ar": "مضرب بيدو", "name_en": "Yonex NANOFLARE NEXTAGE Badminton Racquet", "price": 79, "original_price": 99, "category": "sports", "rating": 4.6},
+        {"name_ar": "شنطة رياضة Under Armour", "name_en": "Under Armour UA Undeniable 5.0 Medium Duffle Bag", "price": 89, "original_price": 109, "category": "sports", "rating": 4.6},
+        {"name_ar": "نظارات سباحة Aqualens", "name_en": "Speedo Biofuse 2.0 Women's Swim Goggles 8-00377616736", "price": 35, "original_price": 45, "category": "sports", "rating": 4.5},
     ]
     
     # ========================================
@@ -196,8 +196,8 @@ def generate_new_products():
         {"name_ar": "GPS Garmin Drive", "name_en": "Garmin Drive 52", "price": 199, "original_price": 249, "category": "car", "rating": 4.5},
         {"name_ar": "كاميرا سيارة Rexing", "name_en": "Rexing V1 Dash Cam", "price": 149, "original_price": 199, "category": "car", "rating": 4.7},
         {"name_ar": "راديو اندرويد Joying", "name_en": "Joying Android Car Radio", "price": 299, "original_price": 399, "category": "car", "rating": 4.4},
-        {"name_ar": "مكبر صوت سيارة JBL", "name_en": "JBL Car Speaker", "price": 89, "original_price": 109, "category": "car", "rating": 4.6},
-        {"name_ar": "منظف هواء سيارة", "name_en": "Car Air Purifier", "price": 49, "original_price": 69, "category": "car", "rating": 4.4},
+        {"name_ar": "مكبر صوت سيارة JBL", "name_en": "JBL Stage3 627F 6-1/2 inch 2-Way Coaxial Car Speaker", "price": 89, "original_price": 109, "category": "car", "rating": 4.6},
+        {"name_ar": "منظف هواء سيارة", "name_en": "Philips GoPure GP5212 Automotive Air Purifier", "price": 49, "original_price": 69, "category": "car", "rating": 4.4},
         {"name_ar": "حامل هاتف سيارة", "name_en": "Magnetic Car Phone Mount", "price": 25, "original_price": 35, "category": "car", "rating": 4.7},
         {"name_ar": "مسجل بيانات OBD2", "name_en": "OBD2 Bluetooth Scanner", "price": 79, "original_price": 99, "category": "car", "rating": 4.5},
         {"name_ar": "إضاءة LED سيارة", "name_en": "Car LED Interior Lights", "price": 29, "original_price": 39, "category": "car", "rating": 4.4},
@@ -211,13 +211,13 @@ def generate_new_products():
         {"name_ar": "ساعة أطفال Garmin", "name_en": "Garmin vívofit jr. 3", "price": 99, "original_price": 129, "category": "kids", "rating": 4.6},
         {"name_ar": "جهاز Kindle للأطفال", "name_en": "Amazon Fire Kids Tablet", "price": 149, "original_price": 189, "category": "kids", "rating": 4.5},
         {"name_ar": "روبوت Cozmo", "name_en": "Anki Cozmo Robot", "price": 299, "original_price": 349, "category": "kids", "rating": 4.7},
-        {"name_ar": "مساعد Echo Dot للأطفال", "name_en": "Echo Dot Kids Edition", "price": 44, "original_price": 59, "category": "kids", "rating": 4.6},
+        {"name_ar": "مساعد Echo Dot للأطفال", "name_en": "Amazon Echo Dot Kids (5th Generation, 2022)", "price": 44, "original_price": 59, "category": "kids", "rating": 4.6},
         {"name_ar": "لعبة ليغو Spike", "name_en": "LEGO Education Spike", "price": 329, "original_price": 399, "category": "kids", "rating": 4.8},
         {"name_ar": "دراجة كهربائية للأطفال", "name_en": "Razor Power Core E100", "price": 149, "original_price": 179, "category": "kids", "rating": 4.5},
         {"name_ar": "كاميرا أكشن للأطفال", "name_en": "VTech Kidizoom Camera", "price": 59, "original_price": 79, "category": "kids", "rating": 4.4},
-        {"name_ar": "سماعات للأطفال JBL", "name_en": "JBL Jr. headphones", "price": 29, "original_price": 39, "category": "kids", "rating": 4.5},
-        {"name_ar": "جهاز تعليمي تابلت", "name_en": "LeapFrog LeapTable", "price": 79, "original_price": 99, "category": "kids", "rating": 4.6},
-        {"name_ar": "مراقبة طفل OwlCam", "name_en": "Owl Camera Baby Monitor", "price": 149, "original_price": 189, "category": "kids", "rating": 4.7},
+        {"name_ar": "سماعات للأطفال JBL", "name_en": "JBL Junior 320BT Wireless Kids Headphones (Blue)", "price": 29, "original_price": 39, "category": "kids", "rating": 4.5},
+        {"name_ar": "جهاز تعليمي تابلت", "name_en": "LeapFrog LeapPad Academy Learning Tablet 80-602210", "price": 79, "original_price": 99, "category": "kids", "rating": 4.6},
+        {"name_ar": "مراقبة طفل OwlCam", "name_en": "Owlet Dream Sight Smart 2K HD Video Baby Monitor", "price": 149, "original_price": 189, "category": "kids", "rating": 4.7},
     ]
     
     all_products = (
