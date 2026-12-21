@@ -15,7 +15,7 @@ Premium electronics Device - منتج عالي الجودة بسعر تحقق م
 
 ## Price: تحقق من السعر عند البائع
 
-## Rating: 4.5/5
+## Rating: check at seller
 
 ## Internal Links
 

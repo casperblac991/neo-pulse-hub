@@ -5,8 +5,6 @@
       "ar": "ساعة Apple Watch Series 9",
       "en": "Apple Watch Series 9"
     },
-    "price": 399.0,
-    "rating": 4.8,
     "category": "smartwatch",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",
     "affiliate_amazon": "https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
@@ -18,17 +16,6 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 399.0,
-      "SAR": 1496.25,
-      "AED": 1464.33,
-      "EUR": 367.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 319.2
-    },
-    "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Series%25209",
     "featured": true,
@@ -37,7 +24,10 @@
     "image_license": "Wikimedia Commons (see file page)",
     "image_credit": "F ASTILY",
     "category_ar": "ساعات ذكية",
-    "category_en": "Smart Watches"
+    "category_en": "Smart Watches",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "AI-1777896006-328",
@@ -45,8 +35,6 @@
       "ar": "ساعة سامسونج جالكسي واتش 5",
       "en": "Samsung Galaxy Watch 5"
     },
-    "price": 279.99,
-    "rating": 4.5,
     "category": "smartwatch",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SAMSUNG%20Galaxy%20Watch%205%20%28cropped%29.jpg?width=800",
     "affiliate_amazon": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
@@ -58,17 +46,6 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 279.99,
-      "SAR": 1049.96,
-      "AED": 1027.56,
-      "EUR": 257.59
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 223.99
-    },
-    "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25205",
     "featured": true,
@@ -77,7 +54,10 @@
     "image_exact": true,
     "image_source": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Watch_5",
     "image_license": "Wikimedia Commons (see file page)",
-    "image_credit": "Wikimedia Commons"
+    "image_credit": "Wikimedia Commons",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "AI-1777896009-367",
@@ -85,8 +65,6 @@
       "ar": "سماعات أبل إيربودز برو",
       "en": "Apple AirPods Pro"
     },
-    "price": 249.0,
-    "rating": 4.8,
     "category": "earbuds",
     "image": "images/products/kgRdLhjYdmul.jpg",
     "affiliate_amazon": "https://www.amazon.com/dp/B0BDN8TDMQ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
@@ -101,22 +79,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 199.2
-    },
-    "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro",
     "featured": false,
     "category_ar": "سماعات لاسلكية",
-    "category_en": "Wireless Earbuds"
+    "category_en": "Wireless Earbuds",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "AI-1777896009-508",
@@ -124,8 +94,6 @@
       "ar": "سماعات سوني WF-1000XM4",
       "en": "Sony WF-1000XM4"
     },
-    "price": 279.0,
-    "rating": 4.7,
     "category": "earbuds",
     "image": "images/products/z3EeMLnHoL92.jpg",
     "affiliate_amazon": "https://www.amazon.com/dp/B094C4VDJZ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
@@ -140,22 +108,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 279.0,
-      "SAR": 1046.25,
-      "AED": 1023.93,
-      "EUR": 256.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 223.2
-    },
-    "reviews": 0,
     "updated_at": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM4",
     "featured": false,
     "category_ar": "سماعات لاسلكية",
-    "category_en": "Wireless Earbuds"
+    "category_en": "Wireless Earbuds",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0005",
@@ -166,11 +126,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 799.0,
     "original_price": 899,
     "discount": 11,
-    "rating": 4.9,
-    "reviews": 39282,
     "stock": 39,
     "image": "images/products/Lf6rD7HuugSb.jpg",
     "badge": {
@@ -212,17 +169,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 799.0,
-      "SAR": 2996.25,
-      "AED": 2932.33,
-      "EUR": 735.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 639.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0006",
@@ -233,11 +183,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 329.0,
     "original_price": 399,
     "discount": 17,
-    "rating": 4.7,
-    "reviews": 44368,
     "stock": 52,
     "image": "images/products/Nwz8VU3re2bv.jpg",
     "badge": {
@@ -279,17 +226,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 329.0,
-      "SAR": 1233.75,
-      "AED": 1207.43,
-      "EUR": 302.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 263.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0007",
@@ -300,11 +240,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 899.0,
     "original_price": 999,
     "discount": 10,
-    "rating": 4.8,
-    "reviews": 33544,
     "stock": 63,
     "image": "images/products/TvEXUBnP9BjG.jpg",
     "badge": {
@@ -346,17 +283,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 899.0,
-      "SAR": 3371.25,
-      "AED": 3299.33,
-      "EUR": 827.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 719.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0008",
@@ -367,11 +297,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 249.0,
     "original_price": 299,
     "discount": 16,
-    "rating": 4.5,
-    "reviews": 22068,
     "stock": 39,
     "image": "images/products/NLsOdopfrsBX.jpg",
     "badge": {
@@ -413,17 +340,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0009",
@@ -434,11 +354,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 179.0,
     "original_price": 219,
     "discount": 18,
-    "rating": 4.6,
-    "reviews": 22853,
     "stock": 81,
     "image": "images/products/rL6yuZKQseW1.jpg",
     "badge": {
@@ -480,17 +397,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 179.0,
-      "SAR": 671.25,
-      "AED": 656.93,
-      "EUR": 164.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 143.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0010",
@@ -501,11 +411,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 249.0,
     "original_price": 299,
     "discount": 16,
-    "rating": 4.4,
-    "reviews": 46402,
     "stock": 86,
     "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
     "badge": {
@@ -547,17 +454,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0011",
@@ -568,11 +468,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 229.0,
     "original_price": 279,
     "discount": 17,
-    "rating": 4.6,
-    "reviews": 46603,
     "stock": 74,
     "image": "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
     "badge": {
@@ -614,17 +511,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 229.0,
-      "SAR": 858.75,
-      "AED": 840.43,
-      "EUR": 210.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 183.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0012",
@@ -635,11 +525,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.5,
-    "reviews": 5962,
     "stock": 40,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mobvoi%20Ticwatch%20Pro%205%2C%20Sandstone.png?width=800",
     "badge": {
@@ -678,21 +565,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 239.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png",
     "image_license": "Wikimedia Commons (see file page)",
-    "image_credit": "Wikimedia Commons"
+    "image_credit": "Wikimedia Commons",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0013",
@@ -703,11 +583,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 249.0,
     "original_price": 299,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 17416,
     "stock": 65,
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
     "badge": {
@@ -749,17 +626,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0014",
@@ -770,11 +640,8 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "price": 249.0,
     "original_price": 299,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 45151,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?w=800&q=80",
     "badge": {
@@ -816,17 +683,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0015",
@@ -837,11 +697,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 249.0,
     "original_price": 279,
     "discount": 10,
-    "rating": 4.9,
-    "reviews": 40076,
     "stock": 47,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AirPods%20Pro%20%282nd%20generation%29.jpg?width=800",
     "badge": {
@@ -880,21 +737,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 199.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg",
     "image_license": "Wikimedia Commons (see file page)",
-    "image_credit": "Hajoon0102"
+    "image_credit": "Hajoon0102",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0016",
@@ -905,11 +755,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 189.0,
     "original_price": 229,
     "discount": 17,
-    "rating": 4.7,
-    "reviews": 23456,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -951,17 +798,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 189.0,
-      "SAR": 708.75,
-      "AED": 693.63,
-      "EUR": 173.88
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 151.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0017",
@@ -972,11 +812,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.8,
-    "reviews": 38495,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
     "badge": {
@@ -1018,17 +855,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 239.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0018",
@@ -1039,11 +869,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 299.0,
     "original_price": 329,
     "discount": 9,
-    "rating": 4.7,
-    "reviews": 38713,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
     "badge": {
@@ -1085,17 +912,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 239.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0019",
@@ -1106,11 +926,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 179.0,
     "original_price": 229,
     "discount": 21,
-    "rating": 4.6,
-    "reviews": 46666,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
     "badge": {
@@ -1152,17 +969,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 179.0,
-      "SAR": 671.25,
-      "AED": 656.93,
-      "EUR": 164.68
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 143.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0020",
@@ -1173,11 +983,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 79.0,
     "original_price": 99,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 19747,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
     "badge": {
@@ -1219,17 +1026,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 79.0,
-      "SAR": 296.25,
-      "AED": 289.93,
-      "EUR": 72.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 63.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0021",
@@ -1240,11 +1040,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 349.0,
     "original_price": 399,
     "discount": 12,
-    "rating": 4.8,
-    "reviews": 44008,
     "stock": 90,
     "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcc75?w=800&q=80",
     "badge": {
@@ -1286,17 +1083,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 349.0,
-      "SAR": 1308.75,
-      "AED": 1280.83,
-      "EUR": 321.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 279.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0022",
@@ -1307,11 +1097,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 349.0,
     "original_price": 399,
     "discount": 12,
-    "rating": 4.6,
-    "reviews": 23149,
     "stock": 82,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8ae?w=800&q=80",
     "badge": {
@@ -1353,17 +1140,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 349.0,
-      "SAR": 1308.75,
-      "AED": 1280.83,
-      "EUR": 321.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 279.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0023",
@@ -1374,11 +1154,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 7448,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80",
     "badge": {
@@ -1420,17 +1197,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0024",
@@ -1441,11 +1211,8 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "price": 149.0,
     "original_price": 179,
     "discount": 16,
-    "rating": 4.5,
-    "reviews": 41188,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
     "badge": {
@@ -1487,17 +1254,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 119.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0025",
@@ -1508,11 +1268,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 399.0,
     "original_price": 449,
     "discount": 11,
-    "rating": 4.9,
-    "reviews": 29286,
     "stock": 70,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1554,17 +1311,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 399.0,
-      "SAR": 1496.25,
-      "AED": 1464.33,
-      "EUR": 367.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 319.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0026",
@@ -1575,11 +1325,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 429.0,
     "original_price": 479,
     "discount": 10,
-    "rating": 4.8,
-    "reviews": 39754,
     "stock": 96,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1621,17 +1368,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 429.0,
-      "SAR": 1608.75,
-      "AED": 1574.43,
-      "EUR": 394.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 343.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0027",
@@ -1642,11 +1382,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 549.0,
     "original_price": 599,
     "discount": 8,
-    "rating": 4.7,
-    "reviews": 11066,
     "stock": 87,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1688,17 +1425,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 549.0,
-      "SAR": 2058.75,
-      "AED": 2014.83,
-      "EUR": 505.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 439.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0028",
@@ -1709,11 +1439,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 349.0,
     "original_price": 399,
     "discount": 12,
-    "rating": 4.8,
-    "reviews": 13777,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1755,17 +1482,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 349.0,
-      "SAR": 1308.75,
-      "AED": 1280.83,
-      "EUR": 321.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 279.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0029",
@@ -1776,11 +1496,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 149.0,
     "original_price": 179,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 7550,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1822,17 +1539,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 119.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0030",
@@ -1843,11 +1553,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.6,
-    "reviews": 37760,
     "stock": 64,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1889,17 +1596,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 239.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0031",
@@ -1910,11 +1610,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 279.0,
     "original_price": 329,
     "discount": 15,
-    "rating": 4.5,
-    "reviews": 10854,
     "stock": 61,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -1956,17 +1653,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 279.0,
-      "SAR": 1046.25,
-      "AED": 1023.93,
-      "EUR": 256.68
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 223.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0032",
@@ -1977,11 +1667,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 399.0,
     "original_price": 449,
     "discount": 11,
-    "rating": 4.7,
-    "reviews": 33426,
     "stock": 79,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -2023,17 +1710,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 399.0,
-      "SAR": 1496.25,
-      "AED": 1464.33,
-      "EUR": 367.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 319.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0033",
@@ -2044,11 +1724,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 99.0,
     "original_price": 119,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 22196,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -2090,17 +1767,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0034",
@@ -2111,11 +1781,8 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "price": 99.0,
     "original_price": 119,
     "discount": 16,
-    "rating": 4.5,
-    "reviews": 41120,
     "stock": 93,
     "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     "badge": {
@@ -2157,17 +1824,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0035",
@@ -2178,11 +1838,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 49.0,
     "original_price": 59,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 20405,
     "stock": 90,
     "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
     "badge": {
@@ -2224,17 +1881,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 49.0,
-      "SAR": 183.75,
-      "AED": 179.83,
-      "EUR": 45.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 39.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0036",
@@ -2245,11 +1895,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 99.0,
     "original_price": 119,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 43495,
     "stock": 70,
     "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
     "badge": {
@@ -2291,17 +1938,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0037",
@@ -2312,11 +1952,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 41524,
     "stock": 94,
     "image": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=800&q=80",
     "badge": {
@@ -2358,17 +1995,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0038",
@@ -2379,11 +2009,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 21202,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800&q=80",
     "badge": {
@@ -2425,17 +2052,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0039",
@@ -2446,11 +2066,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 29.0,
     "original_price": 39,
     "discount": 25,
-    "rating": 4.6,
-    "reviews": 29175,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1556911229-8d3734527a3d?w=800&q=80",
     "badge": {
@@ -2492,17 +2109,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 29.0,
-      "SAR": 108.75,
-      "AED": 106.43,
-      "EUR": 26.68
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 23.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0040",
@@ -2513,11 +2123,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.8,
-    "reviews": 15510,
     "stock": 69,
     "image": "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=800&q=80",
     "badge": {
@@ -2559,17 +2166,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0041",
@@ -2580,11 +2180,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 249.0,
     "original_price": 299,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 40656,
     "stock": 71,
     "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
     "badge": {
@@ -2626,17 +2223,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 249.0,
-      "SAR": 933.75,
-      "AED": 913.83,
-      "EUR": 229.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0042",
@@ -2647,11 +2237,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 229.0,
     "original_price": 279,
     "discount": 17,
-    "rating": 4.5,
-    "reviews": 36566,
     "stock": 73,
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
     "badge": {
@@ -2693,17 +2280,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 229.0,
-      "SAR": 858.75,
-      "AED": 840.43,
-      "EUR": 210.68
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 183.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0043",
@@ -2714,11 +2294,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 39.0,
     "original_price": 49,
     "discount": 20,
-    "rating": 4.4,
-    "reviews": 43698,
     "stock": 72,
     "image": "https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=800&q=80",
     "badge": {
@@ -2760,17 +2337,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 39.0,
-      "SAR": 146.25,
-      "AED": 143.13,
-      "EUR": 35.88
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 31.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0044",
@@ -2781,11 +2351,8 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "price": 499.0,
     "original_price": 599,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 47130,
     "stock": 98,
     "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
     "badge": {
@@ -2827,17 +2394,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0045",
@@ -2848,11 +2408,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 129.0,
     "original_price": 159,
     "discount": 18,
-    "rating": 4.7,
-    "reviews": 13044,
     "stock": 74,
     "image": "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?w=800&q=80",
     "badge": {
@@ -2894,17 +2451,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 129.0,
-      "SAR": 483.75,
-      "AED": 473.43,
-      "EUR": 118.68
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 103.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0046",
@@ -2915,11 +2465,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 279.0,
     "original_price": 329,
     "discount": 15,
-    "rating": 4.5,
-    "reviews": 2122,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     "badge": {
@@ -2961,17 +2508,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 279.0,
-      "SAR": 1046.25,
-      "AED": 1023.93,
-      "EUR": 256.68
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 223.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0047",
@@ -2982,11 +2522,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 159.0,
     "original_price": 199,
     "discount": 20,
-    "rating": 4.8,
-    "reviews": 24739,
     "stock": 66,
     "image": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=800&q=80",
     "badge": {
@@ -3028,17 +2565,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 159.0,
-      "SAR": 596.25,
-      "AED": 583.53,
-      "EUR": 146.28
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 127.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0048",
@@ -3049,11 +2579,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 399.0,
     "original_price": 499,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 27752,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
     "badge": {
@@ -3095,17 +2622,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 399.0,
-      "SAR": 1496.25,
-      "AED": 1464.33,
-      "EUR": 367.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 319.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0049",
@@ -3116,11 +2636,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.7,
-    "reviews": 38390,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
     "badge": {
@@ -3162,17 +2679,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0050",
@@ -3183,11 +2693,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.8,
-    "reviews": 25985,
     "stock": 75,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
     "badge": {
@@ -3229,23 +2736,16 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 239.2
-    },
     "updated_at": "",
     "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:Theragun_(51818229810).jpg",
     "image_license": "CC BY 2.0",
     "image_credit": "ajay_suresh",
     "image_badge_ar": "صورة سلسلة Theragun — لا تثبت موديل Prime",
-    "image_badge_en": "Theragun series photo — does not prove the Prime model"
+    "image_badge_en": "Theragun series photo — does not prove the Prime model",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0051",
@@ -3256,11 +2756,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 59.0,
     "original_price": 79,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 30786,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3302,17 +2799,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 59.0,
-      "SAR": 221.25,
-      "AED": 216.53,
-      "EUR": 54.28
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 47.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0052",
@@ -3323,11 +2813,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 499.0,
     "original_price": 599,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 22804,
     "stock": 89,
     "image": "https://media.resmed.com/20250226175815/healthcare-professionals-airmini-airmini-front.jpg",
     "badge": {
@@ -3366,21 +2853,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 399.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.resmed.com/en-us/health-professionals/products/cpap/machines/airmini/",
     "image_license": "Manufacturer official product image (ResMed)",
-    "image_credit": "ResMed"
+    "image_credit": "ResMed",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0053",
@@ -3391,11 +2871,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 99.0,
     "original_price": 129,
     "discount": 23,
-    "rating": 4.7,
-    "reviews": 5611,
     "stock": 62,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3437,17 +2914,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0054",
@@ -3458,11 +2928,8 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "price": 39.0,
     "original_price": 49,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 36271,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3504,17 +2971,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 39.0,
-      "SAR": 146.25,
-      "AED": 143.13,
-      "EUR": 35.88
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 31.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0055",
@@ -3525,11 +2985,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 1099.0,
     "original_price": 1199,
     "discount": 8,
-    "rating": 4.9,
-    "reviews": 27528,
     "stock": 90,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3571,17 +3028,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 1099.0,
-      "SAR": 4121.25,
-      "AED": 4033.33,
-      "EUR": 1011.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 879.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0056",
@@ -3592,11 +3042,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 1299.0,
     "original_price": 1499,
     "discount": 13,
-    "rating": 4.7,
-    "reviews": 44548,
     "stock": 51,
     "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-9320/pdp/laptop-xps-13-9320-pdp-mod01-gy.psd?fmt=png-alpha&wid=1200&hei=816",
     "badge": {
@@ -3635,21 +3082,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 1299.0,
-      "SAR": 4871.25,
-      "AED": 4767.33,
-      "EUR": 1195.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 1039.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.dell.com/csbapi/contentwebparts/nz/en/bsd/nzbsd1/xps-13-9320-laptop",
     "image_license": "Manufacturer official product image (Dell)",
-    "image_credit": "Dell"
+    "image_credit": "Dell",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0057",
@@ -3660,11 +3100,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 1199.0,
     "original_price": 1399,
     "discount": 14,
-    "rating": 4.6,
-    "reviews": 12767,
     "stock": 89,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3706,17 +3143,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 1199.0,
-      "SAR": 4496.25,
-      "AED": 4400.33,
-      "EUR": 1103.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 959.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0058",
@@ -3727,11 +3157,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 1499.0,
     "original_price": 1699,
     "discount": 11,
-    "rating": 4.8,
-    "reviews": 2148,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3773,17 +3200,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 1499.0,
-      "SAR": 5621.25,
-      "AED": 5501.33,
-      "EUR": 1379.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 1199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0059",
@@ -3794,11 +3214,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 899.0,
     "original_price": 999,
     "discount": 10,
-    "rating": 4.6,
-    "reviews": 16799,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3840,17 +3257,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 899.0,
-      "SAR": 3371.25,
-      "AED": 3299.33,
-      "EUR": 827.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 719.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0060",
@@ -3861,11 +3271,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 799.0,
     "original_price": 899,
     "discount": 11,
-    "rating": 4.8,
-    "reviews": 15075,
     "stock": 78,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3907,17 +3314,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 799.0,
-      "SAR": 2996.25,
-      "AED": 2932.33,
-      "EUR": 735.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 639.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0061",
@@ -3928,11 +3328,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 599.0,
     "original_price": 699,
     "discount": 14,
-    "rating": 4.7,
-    "reviews": 13279,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -3974,17 +3371,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 599.0,
-      "SAR": 2246.25,
-      "AED": 2198.33,
-      "EUR": 551.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 479.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0062",
@@ -3995,11 +3385,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 799.0,
     "original_price": 899,
     "discount": 11,
-    "rating": 4.6,
-    "reviews": 37682,
     "stock": 51,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg?width=800",
     "badge": {
@@ -4038,21 +3425,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 799.0,
-      "SAR": 2996.25,
-      "AED": 2932.33,
-      "EUR": 735.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 639.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg",
     "image_license": "CC BY-SA 3.0",
-    "image_credit": "Striker9498"
+    "image_credit": "Striker9498",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0063",
@@ -4063,11 +3443,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 129.0,
     "original_price": 149,
     "discount": 13,
-    "rating": 4.8,
-    "reviews": 16892,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4109,17 +3486,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 129.0,
-      "SAR": 483.75,
-      "AED": 473.43,
-      "EUR": 118.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 103.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0064",
@@ -4130,11 +3500,8 @@
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "price": 99.0,
     "original_price": 119,
     "discount": 16,
-    "rating": 4.9,
-    "reviews": 34588,
     "stock": 88,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4176,17 +3543,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0065",
@@ -4197,11 +3557,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 499.0,
     "original_price": 559,
     "discount": 10,
-    "rating": 4.9,
-    "reviews": 32384,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4243,17 +3600,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0066",
@@ -4264,11 +3614,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 499.0,
     "original_price": 559,
     "discount": 10,
-    "rating": 4.8,
-    "reviews": 15553,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4310,17 +3657,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0067",
@@ -4331,11 +3671,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 349.0,
     "original_price": 399,
     "discount": 12,
-    "rating": 4.8,
-    "reviews": 26368,
     "stock": 62,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%20OLED.jpg?width=800",
     "badge": {
@@ -4374,21 +3711,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 349.0,
-      "SAR": 1308.75,
-      "AED": 1280.83,
-      "EUR": 321.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 279.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED.jpg",
     "image_license": "Wikimedia Commons (see file page)",
-    "image_credit": "KK IN HK"
+    "image_credit": "KK IN HK",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0068",
@@ -4399,11 +3729,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 499.0,
     "original_price": 599,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 12377,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4445,17 +3772,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0069",
@@ -4466,11 +3786,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 549.0,
     "original_price": 649,
     "discount": 15,
-    "rating": 4.8,
-    "reviews": 24049,
     "stock": 20,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20Deck%20OLED%20framsida%20hemsk%C3%A4rm.jpg?width=800",
     "badge": {
@@ -4509,21 +3826,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 549.0,
-      "SAR": 2058.75,
-      "AED": 2014.83,
-      "EUR": 505.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 439.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "SparklesTrainNerd"
+    "image_credit": "SparklesTrainNerd",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0070",
@@ -4534,11 +3844,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 599.0,
     "original_price": 699,
     "discount": 14,
-    "rating": 4.6,
-    "reviews": 14994,
     "stock": 100,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4580,17 +3887,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 599.0,
-      "SAR": 2246.25,
-      "AED": 2198.33,
-      "EUR": 551.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 479.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0071",
@@ -4601,11 +3901,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 699.0,
     "original_price": 799,
     "discount": 12,
-    "rating": 4.7,
-    "reviews": 8052,
     "stock": 72,
     "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
     "badge": {
@@ -4647,23 +3944,16 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 699.0,
-      "SAR": 2621.25,
-      "AED": 2565.33,
-      "EUR": 643.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 559.2
-    },
     "updated_at": "",
     "image_exact": false,
     "image_source": "https://news.samsung.com/global/samsung-electronics-debuts-odyssey-g7-monitors-showcasing-top-games-on-its-displays-at-gamescom-2025",
     "image_license": "Manufacturer press image (Samsung Newsroom)",
     "image_credit": "Samsung Electronics",
     "image_badge_ar": "صورة سلسلة Odyssey G7",
-    "image_badge_en": "Odyssey G7 series photo"
+    "image_badge_en": "Odyssey G7 series photo",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0072",
@@ -4674,11 +3964,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.7,
-    "reviews": 3962,
     "stock": 100,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4720,17 +4007,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 239.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0073",
@@ -4741,11 +4021,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.9,
-    "reviews": 25940,
     "stock": 76,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4787,17 +4064,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0074",
@@ -4808,11 +4078,8 @@
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "price": 169.0,
     "original_price": 199,
     "discount": 15,
-    "rating": 4.7,
-    "reviews": 41624,
     "stock": 99,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -4854,17 +4121,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 169.0,
-      "SAR": 633.75,
-      "AED": 620.23,
-      "EUR": 155.48
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 135.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0075",
@@ -4875,11 +4135,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 2499.0,
     "original_price": 2799,
     "discount": 10,
-    "rating": 4.9,
-    "reviews": 19510,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80",
     "badge": {
@@ -4921,17 +4178,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 2499.0,
-      "SAR": 9371.25,
-      "AED": 9171.33,
-      "EUR": 2299.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 1999.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0076",
@@ -4942,11 +4192,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 2499.0,
     "original_price": 2799,
     "discount": 10,
-    "rating": 4.8,
-    "reviews": 26127,
     "stock": 60,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS%20R6%20Mark%20II%209%20jan%202023c.jpg?width=800",
     "badge": {
@@ -4985,21 +4232,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 2499.0,
-      "SAR": 9371.25,
-      "AED": 9171.33,
-      "EUR": 2299.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 1999.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023c.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Wikimedia Commons contributor"
+    "image_credit": "Wikimedia Commons contributor",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0077",
@@ -5010,11 +4250,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 1699.0,
     "original_price": 1899,
     "discount": 10,
-    "rating": 4.8,
-    "reviews": 33846,
     "stock": 85,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-T5%204%20nov%202022a.jpg?width=800",
     "badge": {
@@ -5053,21 +4290,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 1699.0,
-      "SAR": 6371.25,
-      "AED": 6235.33,
-      "EUR": 1563.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 1359.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Wikimedia Commons contributor"
+    "image_credit": "Wikimedia Commons contributor",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0078",
@@ -5078,11 +4308,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 3999.0,
     "original_price": 4499,
     "discount": 11,
-    "rating": 4.9,
-    "reviews": 16356,
     "stock": 35,
     "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
     "badge": {
@@ -5124,17 +4351,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 3999.0,
-      "SAR": 14996.25,
-      "AED": 14676.33,
-      "EUR": 3679.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 3199.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0079",
@@ -5145,11 +4365,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 399.0,
     "original_price": 449,
     "discount": 11,
-    "rating": 4.7,
-    "reviews": 49124,
     "stock": 97,
     "image": "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?w=800&q=80",
     "badge": {
@@ -5191,17 +4408,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 399.0,
-      "SAR": 1496.25,
-      "AED": 1464.33,
-      "EUR": 367.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 319.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0080",
@@ -5212,11 +4422,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 499.0,
     "original_price": 599,
     "discount": 16,
-    "rating": 4.8,
-    "reviews": 39266,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5258,17 +4465,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0081",
@@ -5279,11 +4479,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 499.0,
     "original_price": 599,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 49828,
     "stock": 72,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5325,17 +4522,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 499.0,
-      "SAR": 1871.25,
-      "AED": 1831.33,
-      "EUR": 459.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 399.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0082",
@@ -5346,11 +4536,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.7,
-    "reviews": 23575,
     "stock": 74,
     "image": "https://resource.logitech.com/w_422,h_220,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio/updated-assets-2025/brio-webcam-security-meets-convenience-key-feature-3.png",
     "badge": {
@@ -5389,21 +4576,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 159.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.logitech.com/en-ph/products/webcams/brio-4k-hdr-webcam.html",
     "image_license": "Manufacturer official product image (Logitech)",
-    "image_credit": "Logitech"
+    "image_credit": "Logitech",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0083",
@@ -5414,11 +4594,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 59.0,
     "original_price": 79,
     "discount": 25,
-    "rating": 4.5,
-    "reviews": 11401,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5460,17 +4637,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 59.0,
-      "SAR": 221.25,
-      "AED": 216.53,
-      "EUR": 54.28
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 47.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0084",
@@ -5481,11 +4651,8 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "price": 179.0,
     "original_price": 229,
     "discount": 21,
-    "rating": 4.6,
-    "reviews": 43003,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5527,17 +4694,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 179.0,
-      "SAR": 671.25,
-      "AED": 656.93,
-      "EUR": 164.68
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 143.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0085",
@@ -5548,11 +4708,8 @@
     "category": "smart-glasses",
     "category_ar": "نظارات ذكية",
     "category_en": "Smart Glasses",
-    "price": 299.0,
     "original_price": 329,
     "discount": 9,
-    "rating": 4.5,
-    "reviews": 44026,
     "stock": 29,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ray-Ban%20Meta%20Gen%201%20smart%20glasses%20with%20charging%20case.jpg?width=800",
     "badge": {
@@ -5591,21 +4748,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 239.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
     "image_license": "CC BY 4.0",
-    "image_credit": "CCadio"
+    "image_credit": "CCadio",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0086",
@@ -5616,11 +4766,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 89.0,
     "original_price": 109,
     "discount": 18,
-    "rating": 4.6,
-    "reviews": 48976,
     "stock": 53,
     "image": "https://cdn.shopify.com/s/files/1/0119/9259/6542/files/TSB965GL_premium_1.webp?710",
     "badge": {
@@ -5659,21 +4806,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 89.0,
-      "SAR": 333.75,
-      "AED": 326.63,
-      "EUR": 81.88
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 71.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.targus.com/ap/targus-newport-convertible-2-in-1-messenger-backpack-black",
     "image_license": "Manufacturer official product image (Targus)",
-    "image_credit": "Targus"
+    "image_credit": "Targus",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0087",
@@ -5684,11 +4824,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 39.0,
     "original_price": 49,
     "discount": 20,
-    "rating": 4.7,
-    "reviews": 7922,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5730,17 +4867,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 39.0,
-      "SAR": 146.25,
-      "AED": 143.13,
-      "EUR": 35.88
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 31.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0088",
@@ -5751,11 +4881,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 59.0,
     "original_price": 79,
     "discount": 25,
-    "rating": 4.8,
-    "reviews": 33057,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5797,17 +4924,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 59.0,
-      "SAR": 221.25,
-      "AED": 216.53,
-      "EUR": 54.28
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 47.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0089",
@@ -5818,11 +4938,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 29.0,
     "original_price": 39,
     "discount": 25,
-    "rating": 4.5,
-    "reviews": 35554,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5864,17 +4981,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 29.0,
-      "SAR": 108.75,
-      "AED": 106.43,
-      "EUR": 26.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 23.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0090",
@@ -5885,11 +4995,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 19.0,
     "original_price": 29,
     "discount": 34,
-    "rating": 4.4,
-    "reviews": 30745,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5931,17 +5038,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 19.0,
-      "SAR": 71.25,
-      "AED": 69.73,
-      "EUR": 17.48
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 15.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0091",
@@ -5952,11 +5052,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 15.0,
     "original_price": 19,
     "discount": 21,
-    "rating": 4.7,
-    "reviews": 26234,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -5998,17 +5095,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 15.0,
-      "SAR": 56.25,
-      "AED": 55.05,
-      "EUR": 13.8
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 12.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0092",
@@ -6019,11 +5109,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 35.0,
     "original_price": 45,
     "discount": 22,
-    "rating": 4.6,
-    "reviews": 32788,
     "stock": 67,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6065,17 +5152,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 35.0,
-      "SAR": 131.25,
-      "AED": 128.45,
-      "EUR": 32.2
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 28.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0093",
@@ -6086,11 +5166,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 19.0,
     "original_price": 29,
     "discount": 34,
-    "rating": 4.5,
-    "reviews": 1540,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6132,17 +5209,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 19.0,
-      "SAR": 71.25,
-      "AED": 69.73,
-      "EUR": 17.48
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 15.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0094",
@@ -6153,11 +5223,8 @@
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "price": 12.0,
     "original_price": 19,
     "discount": 36,
-    "rating": 4.4,
-    "reviews": 17917,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6199,17 +5266,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 12.0,
-      "SAR": 45.0,
-      "AED": 44.04,
-      "EUR": 11.04
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 9.6
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0095",
@@ -6220,11 +5280,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 149.0,
     "original_price": 179,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 5698,
     "stock": 62,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6266,17 +5323,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 119.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0096",
@@ -6287,11 +5337,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 699.0,
     "original_price": 799,
     "discount": 12,
-    "rating": 4.8,
-    "reviews": 25824,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6333,17 +5380,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 699.0,
-      "SAR": 2621.25,
-      "AED": 2565.33,
-      "EUR": 643.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 559.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0097",
@@ -6354,11 +5394,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 99.0,
     "original_price": 129,
     "discount": 23,
-    "rating": 4.6,
-    "reviews": 21675,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6400,17 +5437,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0098",
@@ -6421,11 +5451,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 129.0,
     "original_price": 159,
     "discount": 18,
-    "rating": 4.7,
-    "reviews": 13680,
     "stock": 64,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6467,17 +5494,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 129.0,
-      "SAR": 483.75,
-      "AED": 473.43,
-      "EUR": 118.68
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 103.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0099",
@@ -6488,11 +5508,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 49.0,
     "original_price": 69,
     "discount": 28,
-    "rating": 4.5,
-    "reviews": 48851,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6534,17 +5551,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 49.0,
-      "SAR": 183.75,
-      "AED": 179.83,
-      "EUR": 45.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 39.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0100",
@@ -6555,11 +5565,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 39.0,
     "original_price": 49,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 22795,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6601,17 +5608,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 39.0,
-      "SAR": 146.25,
-      "AED": 143.13,
-      "EUR": 35.88
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 31.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0101",
@@ -6622,11 +5622,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 59.0,
     "original_price": 79,
     "discount": 25,
-    "rating": 4.5,
-    "reviews": 16693,
     "stock": 39,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee%20grinder%20BW%202025-08-17%2014-47-13.jpg?width=800",
     "badge": {
@@ -6668,21 +5665,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 59.0,
-      "SAR": 221.25,
-      "AED": 216.53,
-      "EUR": 54.28
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 47.2
-    },
     "updated_at": "",
     "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:Coffee_grinder_BW_2025-08-17_14-47-13.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Berthold Werner"
+    "image_credit": "Berthold Werner",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0102",
@@ -6693,11 +5683,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 29.0,
     "original_price": 39,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 22376,
     "stock": 65,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6739,17 +5726,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 29.0,
-      "SAR": 108.75,
-      "AED": 106.43,
-      "EUR": 26.68
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 23.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0103",
@@ -6760,11 +5740,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 35.0,
     "original_price": 45,
     "discount": 22,
-    "rating": 4.5,
-    "reviews": 43092,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6806,17 +5783,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 35.0,
-      "SAR": 131.25,
-      "AED": 128.45,
-      "EUR": 32.2
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 28.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0104",
@@ -6827,11 +5797,8 @@
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "price": 2499.0,
     "original_price": 2999,
     "discount": 16,
-    "rating": 4.6,
-    "reviews": 48003,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -6873,17 +5840,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 2499.0,
-      "SAR": 9371.25,
-      "AED": 9171.33,
-      "EUR": 2299.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 1999.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0105",
@@ -6894,11 +5854,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 329.0,
     "original_price": 399,
     "discount": 17,
-    "rating": 4.7,
-    "reviews": 47484,
     "stock": 61,
     "image": "https://www.bowflex.com/cdn/shop/files/bowflex-selecttech-results-series-552-dumbbell-weights-hero-sqr-2000x2000.png?v=1784038624&width=1600",
     "badge": {
@@ -6937,21 +5894,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 329.0,
-      "SAR": 1233.75,
-      "AED": 1207.43,
-      "EUR": 302.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 263.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.bowflex.com/products/bowflex-results-series-552-selecttech-dumbbells?cgidmaster=selecttech-weights-comparison",
     "image_credit": "BowFlex",
-    "image_license": "Manufacturer official product image (BowFlex)"
+    "image_license": "Manufacturer official product image (BowFlex)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0106",
@@ -6962,11 +5912,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.8,
-    "reviews": 8919,
     "stock": 71,
     "image": "https://hyperice.com/cdn/shop/files/HypervoltGo21_02a97ff3-c9f6-406e-a922-e4067e94461e.png?v=1769209623&width=2100",
     "badge": {
@@ -7005,21 +5952,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 159.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://hyperice.com/products/hypervolt-go-2-black",
     "image_credit": "Hyperice",
-    "image_license": "Manufacturer official product image (Hyperice)"
+    "image_license": "Manufacturer official product image (Hyperice)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0107",
@@ -7030,11 +5970,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 699.0,
     "original_price": 799,
     "discount": 12,
-    "rating": 4.6,
-    "reviews": 47540,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7076,17 +6013,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 699.0,
-      "SAR": 2621.25,
-      "AED": 2565.33,
-      "EUR": 643.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 559.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0108",
@@ -7097,11 +6027,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 2495.0,
     "original_price": 2995,
     "discount": 16,
-    "rating": 4.7,
-    "reviews": 11152,
     "stock": 96,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7143,17 +6070,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 2495.0,
-      "SAR": 9356.25,
-      "AED": 9156.65,
-      "EUR": 2295.4
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 1996.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0109",
@@ -7164,11 +6084,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 599.0,
     "original_price": 699,
     "discount": 14,
-    "rating": 4.8,
-    "reviews": 15648,
     "stock": 93,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7210,17 +6127,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 599.0,
-      "SAR": 2246.25,
-      "AED": 2198.33,
-      "EUR": 551.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 479.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0110",
@@ -7231,11 +6141,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 39.0,
     "original_price": 49,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 39677,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7277,17 +6184,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 39.0,
-      "SAR": 146.25,
-      "AED": 143.13,
-      "EUR": 35.88
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 31.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0111",
@@ -7298,11 +6198,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 49.0,
     "original_price": 69,
     "discount": 28,
-    "rating": 4.7,
-    "reviews": 21940,
     "stock": 62,
     "image": "https://www.gaiam.com/cdn/shop/products/05-64299_6MM-PREMIUM-YOGA-MAT-CELESTIAL-BLUE_A.jpg?v=1630427945&width=1200",
     "badge": {
@@ -7341,21 +6238,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 49.0,
-      "SAR": 183.75,
-      "AED": 179.83,
-      "EUR": 45.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 39.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.gaiam.com/products/premium-celestial-blue-yoga-mat-6mm",
     "image_license": "Manufacturer official product image (Gaiam)",
-    "image_credit": "Gaiam"
+    "image_credit": "Gaiam",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0112",
@@ -7366,11 +6256,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 79.0,
     "original_price": 99,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 18633,
     "stock": 83,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7412,17 +6299,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 79.0,
-      "SAR": 296.25,
-      "AED": 289.93,
-      "EUR": 72.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 63.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0113",
@@ -7433,11 +6313,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 89.0,
     "original_price": 109,
     "discount": 18,
-    "rating": 4.6,
-    "reviews": 7021,
     "stock": 82,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7479,17 +6356,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 89.0,
-      "SAR": 333.75,
-      "AED": 326.63,
-      "EUR": 81.88
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 71.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0114",
@@ -7500,11 +6370,8 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "price": 35.0,
     "original_price": 45,
     "discount": 22,
-    "rating": 4.5,
-    "reviews": 18092,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7546,17 +6413,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 35.0,
-      "SAR": 131.25,
-      "AED": 128.45,
-      "EUR": 32.2
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 28.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0115",
@@ -7567,11 +6427,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 45.0,
     "original_price": 59,
     "discount": 23,
-    "rating": 4.6,
-    "reviews": 23107,
     "stock": 47,
     "image": "https://eu.esrtech.com/cdn/shop/files/Wireless-Car-Charger-with-CryoBoost-HaloLock-C01-ZT01-1_2cd02423-e9b2-4e5c-ad4e-1b4c84ec15b2.jpg?v=1773816377&width=360",
     "badge": {
@@ -7610,21 +6467,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 45.0,
-      "SAR": 168.75,
-      "AED": 165.15,
-      "EUR": 41.4
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 36.0
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://eu.esrtech.com/products/halolock-wireless-car-charger-with-cryoboost",
     "image_credit": "ESR",
-    "image_license": "Manufacturer official product image (ESR)"
+    "image_license": "Manufacturer official product image (ESR)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0116",
@@ -7635,11 +6485,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 199.0,
     "original_price": 249,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 8404,
     "stock": 92,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7681,17 +6528,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 199.0,
-      "SAR": 746.25,
-      "AED": 730.33,
-      "EUR": 183.08
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 159.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0117",
@@ -7702,11 +6542,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 149.0,
     "original_price": 199,
     "discount": 25,
-    "rating": 4.7,
-    "reviews": 32884,
     "stock": 70,
     "image": "https://www.rexingusa.com/wp-content/uploads/2021/06/71A2bzotBL._AC_SL1500_-1000x1024.jpg",
     "badge": {
@@ -7745,21 +6582,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 119.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.rexingusa.com/rexing-v1-4k-product-page/",
     "image_credit": "Rexing",
-    "image_license": "Manufacturer official product image (Rexing USA)"
+    "image_license": "Manufacturer official product image (Rexing USA)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0118",
@@ -7770,11 +6600,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 299.0,
     "original_price": 399,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 34910,
     "stock": 58,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/OSMAnd%20map%20on%20the%20screen%20of%20the%20infotainment%20system%20of%20an%20Opel%20car-110954367.jpg?width=800",
     "badge": {
@@ -7816,21 +6643,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 239.2
-    },
     "updated_at": "",
     "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:OSMAnd_map_on_the_screen_of_the_infotainment_system_of_an_Opel_car-110954367.jpg",
     "image_license": "Public domain",
-    "image_credit": "Raimond Spekking"
+    "image_credit": "Raimond Spekking",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0119",
@@ -7841,11 +6661,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 89.0,
     "original_price": 109,
     "discount": 18,
-    "rating": 4.6,
-    "reviews": 41711,
     "stock": 77,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7887,17 +6704,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 89.0,
-      "SAR": 333.75,
-      "AED": 326.63,
-      "EUR": 81.88
-    },
-    "wholesale": {
-      "moq": 100,
-      "bulk_price": 71.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0120",
@@ -7908,11 +6718,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 49.0,
     "original_price": 69,
     "discount": 28,
-    "rating": 4.4,
-    "reviews": 15410,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -7954,17 +6761,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 49.0,
-      "SAR": 183.75,
-      "AED": 179.83,
-      "EUR": 45.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 39.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0121",
@@ -7975,11 +6775,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 25.0,
     "original_price": 35,
     "discount": 28,
-    "rating": 4.7,
-    "reviews": 44668,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8021,17 +6818,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 25.0,
-      "SAR": 93.75,
-      "AED": 91.75,
-      "EUR": 23.0
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 20.0
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0122",
@@ -8042,11 +6832,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 79.0,
     "original_price": 99,
     "discount": 20,
-    "rating": 4.5,
-    "reviews": 43687,
     "stock": 41,
     "image": "https://www.obdlink.com/wp-content/uploads/bb-plugin/cache/MX_Renders-square-460d9d62e3451a6c61ed8a5c1770819f-uq68ptlbkmez.png",
     "badge": {
@@ -8085,21 +6872,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 79.0,
-      "SAR": 296.25,
-      "AED": 289.93,
-      "EUR": 72.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 63.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://www.obdlink.com/lp/mxp-1a/",
     "image_credit": "OBDLink",
-    "image_license": "Manufacturer official product image (OBDLink)"
+    "image_license": "Manufacturer official product image (OBDLink)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0123",
@@ -8110,11 +6890,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 29.0,
     "original_price": 39,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 11379,
     "stock": 70,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8156,17 +6933,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 29.0,
-      "SAR": 108.75,
-      "AED": 106.43,
-      "EUR": 26.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 23.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0124",
@@ -8177,11 +6947,8 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "price": 89.0,
     "original_price": 119,
     "discount": 25,
-    "rating": 4.5,
-    "reviews": 42035,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8223,17 +6990,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 89.0,
-      "SAR": 333.75,
-      "AED": 326.63,
-      "EUR": 81.88
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 71.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0125",
@@ -8244,11 +7004,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 99.0,
     "original_price": 129,
     "discount": 23,
-    "rating": 4.6,
-    "reviews": 39018,
     "stock": 70,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8290,17 +7047,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 99.0,
-      "SAR": 371.25,
-      "AED": 363.33,
-      "EUR": 91.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 79.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0126",
@@ -8311,11 +7061,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 149.0,
     "original_price": 189,
     "discount": 21,
-    "rating": 4.5,
-    "reviews": 33431,
     "stock": 57,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire%207%20Kids%20Edition.jpg?width=800",
     "badge": {
@@ -8354,21 +7101,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 119.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Fire_7_Kids_Edition.jpg",
     "image_credit": "KKPCW",
-    "image_license": "Wikimedia Commons (see file page)"
+    "image_license": "Wikimedia Commons (see file page)",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0127",
@@ -8379,11 +7119,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 299.0,
     "original_price": 349,
     "discount": 14,
-    "rating": 4.7,
-    "reviews": 28566,
     "stock": 20,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anki%20Cozmo.png?width=800",
     "badge": {
@@ -8422,21 +7159,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 299.0,
-      "SAR": 1121.25,
-      "AED": 1097.33,
-      "EUR": 275.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 239.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Anki_Cozmo.png",
     "image_credit": "DecafPotato",
-    "image_license": "CC BY-SA 4.0"
+    "image_license": "CC BY-SA 4.0",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0128",
@@ -8447,11 +7177,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 44.0,
     "original_price": 59,
     "discount": 25,
-    "rating": 4.6,
-    "reviews": 45152,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8493,17 +7220,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 44.0,
-      "SAR": 165.0,
-      "AED": 161.48,
-      "EUR": 40.48
-    },
-    "wholesale": {
-      "moq": 50,
-      "bulk_price": 35.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0129",
@@ -8514,11 +7234,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 329.0,
     "original_price": 399,
     "discount": 17,
-    "rating": 4.8,
-    "reviews": 39301,
     "stock": 93,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8560,17 +7277,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 329.0,
-      "SAR": 1233.75,
-      "AED": 1207.43,
-      "EUR": 302.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 263.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0130",
@@ -8581,11 +7291,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 149.0,
     "original_price": 179,
     "discount": 16,
-    "rating": 4.5,
-    "reviews": 3947,
     "stock": 67,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8627,17 +7334,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 119.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0131",
@@ -8648,11 +7348,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 59.0,
     "original_price": 79,
     "discount": 25,
-    "rating": 4.4,
-    "reviews": 1875,
     "stock": 63,
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vtech%20kidizoom%20duo%20digital%20camera%204x%20zoom%20%2854554016079%29.jpg?width=800",
     "badge": {
@@ -8691,21 +7388,14 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 59.0,
-      "SAR": 221.25,
-      "AED": 216.53,
-      "EUR": 54.28
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 47.2
-    },
     "updated_at": "",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554016079).jpg",
     "image_license": "CC BY (see file page)",
-    "image_credit": "Wikimedia Commons contributor"
+    "image_credit": "Wikimedia Commons contributor",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0132",
@@ -8716,11 +7406,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 29.0,
     "original_price": 39,
     "discount": 25,
-    "rating": 4.5,
-    "reviews": 1272,
     "stock": 66,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8762,17 +7449,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 29.0,
-      "SAR": 108.75,
-      "AED": 106.43,
-      "EUR": 26.68
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 23.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0133",
@@ -8783,11 +7463,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 79.0,
     "original_price": 99,
     "discount": 20,
-    "rating": 4.6,
-    "reviews": 17467,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8829,17 +7506,10 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 79.0,
-      "SAR": 296.25,
-      "AED": 289.93,
-      "EUR": 72.68
-    },
-    "wholesale": {
-      "moq": 5,
-      "bulk_price": 63.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   },
   {
     "id": "NPH-EXP-0134",
@@ -8850,11 +7520,8 @@
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "price": 149.0,
     "original_price": 189,
     "discount": 21,
-    "rating": 4.7,
-    "reviews": 5220,
     "stock": 71,
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
     "badge": {
@@ -8896,16 +7563,9 @@
       "ar": {},
       "en": {}
     },
-    "global_prices": {
-      "USD": 149.0,
-      "SAR": 558.75,
-      "AED": 546.83,
-      "EUR": 137.08
-    },
-    "wholesale": {
-      "moq": 10,
-      "bulk_price": 119.2
-    },
-    "updated_at": ""
+    "updated_at": "",
+    "price": null,
+    "rating": null,
+    "reviews": null
   }
 ]

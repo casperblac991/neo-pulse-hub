@@ -15,7 +15,7 @@ Premium electronics Device - Premium quality product at Check price at seller.
 
 ## Price: Check price at seller
 
-## Rating: 4.5/5
+## Rating: check at seller
 
 ## Internal Links
 
