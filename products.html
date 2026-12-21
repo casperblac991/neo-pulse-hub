@@ -13,7 +13,8 @@
     <link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/products.html?lang=en">
     <link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/products.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@700&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg: #020510;
@@ -151,6 +152,9 @@
 /* neo-products-inline-fix-20261221-inline1: plain system numerals, no display-font line through 0/6 */
 .marketplace-metrics .metric-chip strong,#totalMetric,#categoryMetric,#featuredMetric{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;font-weight:700!important;letter-spacing:0!important;text-decoration:none!important;background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important;line-height:1.2!important}
 .metric-chip{background:#020510!important}
+.product-card{content-visibility:auto;contain-intrinsic-size:auto 420px}
+.catalog-more{grid-column:1/-1;text-align:center;padding:1rem}
+.catalog-more-btn{min-width:min(420px,90%);cursor:pointer}
 </style>
 <script>
 /* neo-products-inline-fix-20261221-inline1: honour ?lang=en / saved EN before consent.js runs */
@@ -217,26 +221,26 @@
             </aside>
             <main class="catalog-main">
                 <div class="catalog-heading"><h2 data-ar="منتجات بصور دقيقة موثقة" data-en="Verified exact-photo products">منتجات بصور دقيقة موثقة</h2><span id="visibleCount">107 منتجاً بصور موثقة</span></div>
-                <div class="products-grid" id="productsGrid" aria-live="polite" aria-busy="true">
+                <div class="products-grid" id="productsGrid" aria-busy="true">
                     <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
                 </div>
             </main>
         </div>
     </div>
 
-    <script src="scripts/config.js?v=20261221-inline1"></script>
-    <script src="scripts/storefront.js?v=20261221-inline1"></script>
-    <script src="scripts/auth-client.js?v=20261221-inline1"></script>
+    <script defer src="scripts/config.js?v=20261221-perf1"></script>
+    <script defer src="scripts/storefront.js?v=20261221-perf1"></script>
+    <script defer src="scripts/auth-client.js?v=20261221-perf1"></script>
     <!-- Catalog logic: scripts/catalog-page.js (single source of truth) -->
-    <script src="scripts/product-visuals.js?v=20261221-inline1"></script>
-    <script src="scripts/catalog-page.js?v=20261221-inline1"></script>
-<script src="scripts/affiliate-tracker.js?v=20261221-inline1" defer></script>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" data-ar="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل" data-en="This site contains affiliate links — click for the full disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+    <script defer src="scripts/product-visuals.js?v=20261221-perf1"></script>
+    <script defer src="scripts/catalog-page.js?v=20261221-perf1"></script>
+<script src="scripts/affiliate-tracker.js?v=20261221-perf1" defer></script>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" data-ar="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل" data-en="This site contains affiliate links — click for the full disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 <noscript><p style="padding:1rem;text-align:center">هذه الصفحة تحتاج JavaScript لعرض الكتالوج. NEO PULSE HUB دليل بروابط أفلييت؛ السعر والتوفر والشحن والإرجاع عند البائع. <a href="guides.html">الأدلة</a> · <a href="affiliate-disclosure.html">إفصاح الأفلييت</a></p></noscript>
 <script>
 /* neo-products-inline-fix-20261221-inline1: EN title/privacy even if consent.js is cached */
-(function(){function en(){return window.__neoProductsLang==='en'||document.documentElement.lang==='en'||new URLSearchParams(location.search).get('lang')==='en'}function fix(){if(!en())return;document.documentElement.lang='en';document.documentElement.dir='ltr';document.title='Global Products | NEO PULSE HUB';var a=document.getElementById('neo-privacy-settings');if(a&&a.textContent!=='Privacy & measurement settings')a.textContent='Privacy & measurement settings';var d=document.querySelector('#nph-affiliate-disclosure a');if(d&&d.getAttribute('data-en'))d.textContent=d.getAttribute('data-en');}fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']});document.addEventListener('DOMContentLoaded',fix);window.addEventListener('load',fix);})();
+(function(){function en(){return window.__neoProductsLang==='en'||document.documentElement.lang==='en'||new URLSearchParams(location.search).get('lang')==='en'}function fix(){if(!en())return;document.documentElement.lang='en';document.documentElement.dir='ltr';document.title='Global Products | NEO PULSE HUB';var a=document.getElementById('neo-privacy-settings');if(a&&a.textContent!=='Privacy & measurement settings')a.textContent='Privacy & measurement settings';var d=document.querySelector('#nph-affiliate-disclosure a');if(d&&d.getAttribute('data-en'))d.textContent=d.getAttribute('data-en');}fix();new MutationObserver(fix).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.addEventListener('DOMContentLoaded',fix);window.addEventListener('load',fix);})();
 </script>
-<script defer src="scripts/consent.js?v=20261221-inline1"></script>
+<script defer src="scripts/consent.js?v=20261221-perf1"></script>
 </body>
 </html>
