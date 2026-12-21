@@ -9,9 +9,14 @@
 	<meta http-equiv="Pragma" content="no-cache">
 <script>
 (function(){
-  var l = localStorage.getItem('nph_lang') || 'ar';
+  var q = new URLSearchParams(location.search).get('lang');
+  var l = (q === 'en' || q === 'ar') ? q : (localStorage.getItem('nph_lang') || 'ar');
+  if (q === 'en' || q === 'ar') { try { localStorage.setItem('nph_lang', l); } catch (e) {} }
   document.documentElement.setAttribute('lang', l);
   document.documentElement.setAttribute('dir', l === 'en' ? 'ltr' : 'rtl');
+  document.addEventListener('DOMContentLoaded', function () {
+    document.title = l === 'en' ? 'NEO PULSE HUB | The Future of Tech in Your Hands' : 'NEO PULSE HUB | مستقبل التقنية بين يديك';
+  });
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -530,9 +535,13 @@ nav{min-height:64px;box-sizing:border-box}
 }
 </style>
 <style id="neo-retest-20261221">
-.hero-stat-num,.growth-status-value{text-decoration:none!important;background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:var(--cyan2)!important;color:var(--cyan2)!important;line-height:1.2}
-.hero-stats{border-top:none;background:#020510;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1.2rem}
-.growth-status{background:#020510}
+/* Stat numbers: plain system sans, solid colour. Orbitron's stylised 6/7 glyphs
+   rendered as a line through 107/16; no gradient text, no pseudo lines. */
+.hero-stat-num,.growth-status-value{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif!important;font-weight:700;letter-spacing:0;text-decoration:none!important;background:none!important;background-image:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#22d3ee!important;color:#22d3ee!important;line-height:1.25;text-shadow:none!important}
+.hero-stat-num::before,.hero-stat-num::after,.growth-status-value::before,.growth-status-value::after,.hero-stats::before,.hero-stats::after,.growth-status::before,.growth-status::after{content:none!important;display:none!important;background:none!important;border:none!important}
+.hero-stats{border-top:none;background:#020510!important;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1.2rem;position:relative;z-index:1}
+.hero-stats>div{background:#020510}
+.growth-status{background:#020510!important;position:relative;z-index:1}
 .product-img{background:linear-gradient(135deg,#e8eef7,#cbd5e1)}
 </style>
 </head>
@@ -800,7 +809,7 @@ async function synchronizeBuildVersion() {
 }
 synchronizeBuildVersion();
 
-let lang = localStorage.getItem('nph_lang') || 'ar';
+let lang = (() => { const q = new URLSearchParams(location.search).get('lang'); return (q === 'en' || q === 'ar') ? q : (localStorage.getItem('nph_lang') || 'ar'); })();
 let PRODUCTS = [];
 let currentFilter = 'featured';
 let productsPromise = null;
@@ -972,6 +981,7 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
       if (chatInput) chatInput.placeholder = T[lang].chat_placeholder;
       const chatHello = document.getElementById('chatHello');
       if (chatHello) chatHello.textContent = T[lang].chat_hello;
+      window.NeoConsent?.refresh?.();
       window.NeoStore?.renderCompareBar();
       window.AuthClient?.updateUI();
       document.querySelectorAll('[data-cat-count][data-count]').forEach(el => { const n = Number(el.getAttribute('data-count')); el.textContent = n + ' ' + productWord(n); });

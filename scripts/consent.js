@@ -8,7 +8,15 @@
   const ADSENSE_CLIENT = 'ca-pub-5154456531537651';
   const CF_BEACON_TOKEN = 'd969794039a64dc9ad1487624f0f6b61'; // public site token, loaded only after consent
   const KEY = 'neo_measurement_consent';
-  const lang = () => (document.documentElement.lang || localStorage.getItem('nph_lang') || 'ar').startsWith('en') ? 'en' : 'ar';
+  const lang = () => {
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'ar') return q;
+    return (document.documentElement.lang || localStorage.getItem('nph_lang') || 'ar').startsWith('en') ? 'en' : 'ar';
+  };
+  function refresh() {
+    const a = document.getElementById('neo-privacy-settings');
+    if (a) a.textContent = T[lang()].link;
+  }
   const T = {
     ar: { link: 'إعدادات الخصوصية والقياس', title: 'إعدادات الخصوصية والقياس', body: 'القياس (Google Analytics) والإعلانات مطفأة افتراضياً ولا تُحمَّل إلا بموافقتك الصريحة. الرفض لا يحجب أي محتوى.', accept: 'أوافق على القياس', refuse: 'أرفض القياس', close: 'إغلاق', statusOn: 'القياس يعمل بموافقتك.', statusOff: 'القياس مطفأ.' },
     en: { link: 'Privacy & measurement settings', title: 'Privacy & measurement settings', body: 'Measurement (Google Analytics) and ads are off by default and load only with your explicit consent. Refusing never blocks content.', accept: 'Accept measurement', refuse: 'Refuse measurement', close: 'Close', statusOn: 'Measurement is on with your consent.', statusOff: 'Measurement is off.' }
@@ -83,6 +91,7 @@
     icon.rel = 'icon'; icon.type = 'image/svg+xml'; icon.href = '/favicon.svg';
     document.head.appendChild(icon);
   }
-  window.NeoConsent = { openSettings, choice };
+  window.NeoConsent = { openSettings, choice, refresh };
+  new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addLink); else addLink();
 })();
