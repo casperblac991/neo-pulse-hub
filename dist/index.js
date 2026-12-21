@@ -1245,10 +1245,12 @@ function serveStatic(app) {
       const filePath = path4.resolve(distPath, "." + decodeURIComponent(reqPath));
       if (!filePath.startsWith(path4.resolve(distPath) + path4.sep)) return next();
       let html = await fs3.promises.readFile(filePath, "utf-8");
-      html = html.split("G-BVV5SDM5P").join("G-JSJYQX8V65");
-      if (!html.includes("G-JSJYQX8V65") && html.includes("</head>")) {
-        const ga = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-JSJYQX8V65"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JSJYQX8V65');</script>`;
-        html = html.replace("</head>", ga + "</head>");
+      html = html.replace(/<script[^>]*src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]*"[^>]*><\/script>/gi, "");
+      html = html.replace(/<script[^>]*src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]*"[^>]*><\/script>/gi, "");
+      if (!html.includes("scripts/consent.js") && html.includes("</body>")) {
+        const depth = Math.max(0, reqPath.split("/").length - 2);
+        const prefix = "../".repeat(depth);
+        html = html.replace("</body>", '<script defer src="' + prefix + 'scripts/consent.js"></script></body>');
       }
       if (!html.includes('property="og:image"') && html.includes("</head>")) {
         const tags = `<meta property="og:image" content="${OG_IMAGE}">` + (html.includes('name="twitter:card"') ? "" : '<meta name="twitter:card" content="summary_large_image">') + (html.includes('name="twitter:image"') ? "" : `<meta name="twitter:image" content="${OG_IMAGE}">`);

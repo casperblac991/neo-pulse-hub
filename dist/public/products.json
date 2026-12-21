@@ -3220,7 +3220,10 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
+      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
     ],
     "specifications": {
       "ar": {},
@@ -3237,10 +3240,12 @@
       "bulk_price": 239.2
     },
     "updated_at": "",
-    "image_exact": true,
+    "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:Theragun_(51818229810).jpg",
     "image_license": "CC BY 2.0",
-    "image_credit": "ajay_suresh"
+    "image_credit": "ajay_suresh",
+    "image_badge_ar": "صورة سلسلة Theragun — لا تثبت موديل Prime",
+    "image_badge_en": "Theragun series photo — does not prove the Prime model"
   },
   {
     "id": "NPH-EXP-0051",
@@ -6883,8 +6888,8 @@
   {
     "id": "NPH-EXP-0105",
     "name": {
-      "ar": "دمبل ذكي Bowflex",
-      "en": "Bowflex SelectTech 552"
+      "ar": "دمبل BowFlex Results Series 552 SelectTech",
+      "en": "BowFlex Results Series 552 SelectTech Dumbbells"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
@@ -6895,14 +6900,14 @@
     "rating": 4.7,
     "reviews": 47484,
     "stock": 61,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://www.bowflex.com/cdn/shop/files/bowflex-selecttech-results-series-552-dumbbell-weights-hero-sqr-2000x2000.png?v=1784038624&width=1600",
     "badge": {
       "ar": "جديد",
       "en": "Best Seller"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Bowflex+SelectTech+552&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=BowFlex+Results+Series+552+SelectTech+Dumbbells&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBowflex%2520SelectTech%2520552",
     "description": {
@@ -6926,10 +6931,7 @@
     "added_at": "2026-07-03T09:18:55.240035",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://www.bowflex.com/cdn/shop/files/bowflex-selecttech-results-series-552-dumbbell-weights-hero-sqr-2000x2000.png?v=1784038624&width=1600"
     ],
     "specifications": {
       "ar": {},
@@ -6945,13 +6947,17 @@
       "moq": 5,
       "bulk_price": 263.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://www.bowflex.com/products/bowflex-results-series-552-selecttech-dumbbells?cgidmaster=selecttech-weights-comparison",
+    "image_credit": "BowFlex",
+    "image_license": "Manufacturer official product image (BowFlex)"
   },
   {
     "id": "NPH-EXP-0106",
     "name": {
-      "ar": "جهاز HIIT صغير",
-      "en": "Hypervolt GO 2"
+      "ar": "مسدس تدليك Hyperice Hypervolt Go 2",
+      "en": "Hyperice Hypervolt Go 2"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
@@ -6962,14 +6968,14 @@
     "rating": 4.8,
     "reviews": 8919,
     "stock": 71,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://hyperice.com/cdn/shop/files/HypervoltGo21_02a97ff3-c9f6-406e-a922-e4067e94461e.png?v=1769209623&width=2100",
     "badge": {
       "ar": "جديد",
       "en": "Sale"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Hypervolt+GO+2&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Hyperice+Hypervolt+Go+2&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHypervolt%2520GO%25202",
     "description": {
@@ -6993,10 +6999,7 @@
     "added_at": "2026-07-03T09:18:55.240052",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://hyperice.com/cdn/shop/files/HypervoltGo21_02a97ff3-c9f6-406e-a922-e4067e94461e.png?v=1769209623&width=2100"
     ],
     "specifications": {
       "ar": {},
@@ -7012,7 +7015,11 @@
       "moq": 10,
       "bulk_price": 159.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://hyperice.com/products/hypervolt-go-2-black",
+    "image_credit": "Hyperice",
+    "image_license": "Manufacturer official product image (Hyperice)"
   },
   {
     "id": "NPH-EXP-0107",
@@ -7554,8 +7561,8 @@
   {
     "id": "NPH-EXP-0115",
     "name": {
-      "ar": "شاحن سيارة MagSafe",
-      "en": "MagSafe Car Charger"
+      "ar": "شاحن سيارة ESR HaloLock مع CryoBoost",
+      "en": "ESR HaloLock Wireless Car Charger with CryoBoost"
     },
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
@@ -7566,14 +7573,14 @@
     "rating": 4.6,
     "reviews": 23107,
     "stock": 47,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://eu.esrtech.com/cdn/shop/files/Wireless-Car-Charger-with-CryoBoost-HaloLock-C01-ZT01-1_2cd02423-e9b2-4e5c-ad4e-1b4c84ec15b2.jpg?v=1773816377&width=360",
     "badge": {
       "ar": "حصري",
       "en": "Best Seller"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=MagSafe+Car+Charger&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=ESR+HaloLock+Wireless+Car+Charger+with+CryoBoost&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMagSafe%2520Car%2520Charger",
     "description": {
@@ -7597,10 +7604,7 @@
     "added_at": "2026-07-03T09:18:55.240150",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://eu.esrtech.com/cdn/shop/files/Wireless-Car-Charger-with-CryoBoost-HaloLock-C01-ZT01-1_2cd02423-e9b2-4e5c-ad4e-1b4c84ec15b2.jpg?v=1773816377&width=360"
     ],
     "specifications": {
       "ar": {},
@@ -7616,7 +7620,11 @@
       "moq": 5,
       "bulk_price": 36.0
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://eu.esrtech.com/products/halolock-wireless-car-charger-with-cryoboost",
+    "image_credit": "ESR",
+    "image_license": "Manufacturer official product image (ESR)"
   },
   {
     "id": "NPH-EXP-0116",
@@ -7688,8 +7696,8 @@
   {
     "id": "NPH-EXP-0117",
     "name": {
-      "ar": "كاميرا سيارة Rexing",
-      "en": "Rexing V1 Dash Cam"
+      "ar": "كاميرا سيارة Rexing V1-4K",
+      "en": "Rexing V1-4K Dash Cam"
     },
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
@@ -7700,14 +7708,14 @@
     "rating": 4.7,
     "reviews": 32884,
     "stock": 70,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://www.rexingusa.com/wp-content/uploads/2021/06/71A2bzotBL._AC_SL1500_-1000x1024.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "New"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Rexing+V1+Dash+Cam&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Rexing+V1-4K+Dash+Cam&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRexing%2520V1%2520Dash%2520Cam",
     "description": {
@@ -7731,10 +7739,7 @@
     "added_at": "2026-07-03T09:18:55.240173",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://www.rexingusa.com/wp-content/uploads/2021/06/71A2bzotBL._AC_SL1500_-1000x1024.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -7750,7 +7755,11 @@
       "moq": 100,
       "bulk_price": 119.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://www.rexingusa.com/rexing-v1-4k-product-page/",
+    "image_credit": "Rexing",
+    "image_license": "Manufacturer official product image (Rexing USA)"
   },
   {
     "id": "NPH-EXP-0118",
@@ -8027,8 +8036,8 @@
   {
     "id": "NPH-EXP-0122",
     "name": {
-      "ar": "مسجل بيانات OBD2",
-      "en": "OBD2 Bluetooth Scanner"
+      "ar": "ماسح OBDLink MX+ بلوتوث OBD2",
+      "en": "OBDLink MX+ Bluetooth OBD2 Scanner"
     },
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
@@ -8039,14 +8048,14 @@
     "rating": 4.5,
     "reviews": 43687,
     "stock": 41,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://www.obdlink.com/wp-content/uploads/bb-plugin/cache/MX_Renders-square-460d9d62e3451a6c61ed8a5c1770819f-uq68ptlbkmez.png",
     "badge": {
       "ar": "خصم",
       "en": "Exclusive"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=OBD2+Bluetooth+Scanner&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=OBDLink+MX%2B+Bluetooth+OBD2+Scanner&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOBD2%2520Bluetooth%2520Scanner",
     "description": {
@@ -8070,10 +8079,7 @@
     "added_at": "2026-07-03T09:18:55.240224",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://www.obdlink.com/wp-content/uploads/bb-plugin/cache/MX_Renders-square-460d9d62e3451a6c61ed8a5c1770819f-uq68ptlbkmez.png"
     ],
     "specifications": {
       "ar": {},
@@ -8089,7 +8095,11 @@
       "moq": 5,
       "bulk_price": 63.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://www.obdlink.com/lp/mxp-1a/",
+    "image_credit": "OBDLink",
+    "image_license": "Manufacturer official product image (OBDLink)"
   },
   {
     "id": "NPH-EXP-0123",
@@ -8295,8 +8305,8 @@
   {
     "id": "NPH-EXP-0126",
     "name": {
-      "ar": "جهاز Kindle للأطفال",
-      "en": "Amazon Fire Kids Tablet"
+      "ar": "تابلت Amazon Fire 7 Kids Edition للأطفال",
+      "en": "Amazon Fire 7 Kids Edition Tablet"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
@@ -8307,14 +8317,14 @@
     "rating": 4.5,
     "reviews": 33431,
     "stock": 57,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire%207%20Kids%20Edition.jpg?width=800",
     "badge": {
       "ar": "تسريع",
       "en": "Exclusive"
     },
     "featured": false,
     "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Fire+Kids+Tablet&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Fire+7+Kids+Edition+Tablet&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%2520Fire%2520Kids%2520Tablet",
     "description": {
@@ -8338,10 +8348,7 @@
     "added_at": "2026-07-03T09:18:55.241178",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fire%207%20Kids%20Edition.jpg?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -8357,12 +8364,16 @@
       "moq": 5,
       "bulk_price": 119.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Fire_7_Kids_Edition.jpg",
+    "image_credit": "KKPCW",
+    "image_license": "Wikimedia Commons (see file page)"
   },
   {
     "id": "NPH-EXP-0127",
     "name": {
-      "ar": "روبوت Cozmo",
+      "ar": "روبوت Anki Cozmo",
       "en": "Anki Cozmo Robot"
     },
     "category": "kids",
@@ -8374,7 +8385,7 @@
     "rating": 4.7,
     "reviews": 28566,
     "stock": 20,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anki%20Cozmo.png?width=800",
     "badge": {
       "ar": "تسريع",
       "en": "Exclusive"
@@ -8405,10 +8416,7 @@
     "added_at": "2026-07-03T09:18:55.241190",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Anki%20Cozmo.png?width=800"
     ],
     "specifications": {
       "ar": {},
@@ -8424,7 +8432,11 @@
       "moq": 10,
       "bulk_price": 239.2
     },
-    "updated_at": ""
+    "updated_at": "",
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Anki_Cozmo.png",
+    "image_credit": "DecafPotato",
+    "image_license": "CC BY-SA 4.0"
   },
   {
     "id": "NPH-EXP-0128",
