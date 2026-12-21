@@ -502,8 +502,8 @@ category: "{category}"
                     <li>✅ {feature_2}</li>
                     <li>✅ {feature_3}</li>
                     <li>✅ {('جودة تصنيع عالية' if lang == 'ar' else 'High build quality')}</li>
-                    <li>✅ {('ضمان شامل' if lang == 'ar' else 'Full warranty')}</li>
-                    <li>✅ {('توصيل سريع' if lang == 'ar' else 'Fast delivery')}</li>
+                    <li>✅ {('تحقق من الضمان عند البائع' if lang == 'ar' else 'Check warranty at the seller')}</li>
+                    <li>✅ {('تحقق من الشحن لبلدك عند البائع' if lang == 'ar' else 'Check shipping to your country at the seller')}</li>
                 </ul>
             </section>
             

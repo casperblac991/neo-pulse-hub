@@ -56,9 +56,14 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
 
     product["id"] = product_id
     product["name"] = name
-    product["price"] = round(max(number(product.get("price")), 0), 2)
-    product["rating"] = round(min(max(number(product.get("rating")), 0), 5), 1)
-    product["reviews"] = max(integer(product.get("reviews")), 0)
+    # Affiliate-only: no static price/rating/review counts are published.
+    # Keep them null (price/rating/reviews live at the seller), never invent 0.
+    product["price"] = None
+    product["rating"] = None
+    product["reviews"] = None
+    product.pop("global_prices", None)
+    product.pop("globalPrices", None)
+    product.pop("wholesale", None)
     product["category"] = text(product.get("category")) or "other"
 
     gallery = product.get("gallery") if isinstance(product.get("gallery"), list) else []
@@ -81,8 +86,6 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
         product["specifications"] = product["specifications"]
     else:
         product["specifications"] = {"ar": {}, "en": {}}
-    if not isinstance(product.get("global_prices"), dict):
-        product["global_prices"] = product.get("global_prices") or product.get("globalPrices") or {}
     product["affiliate_amazon"] = text(product.get("affiliate_amazon"))
     product["affiliate_aliexpress"] = text(product.get("affiliate_aliexpress"))
     product["updated_at"] = text(product.get("updated_at") or product.get("updatedAt"))

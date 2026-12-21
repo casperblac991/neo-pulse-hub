@@ -82,6 +82,8 @@
         allProducts = await loadFrom(source);
         visibleProducts = allProducts.filter(hasExactPhoto);
         const requestedCategory = new URLSearchParams(window.location.search).get('category');
+        const requestedSearch = new URLSearchParams(window.location.search).get('search');
+        if (requestedSearch) { searchTerm = requestedSearch.trim(); const si = document.getElementById('productSearch'); if (si) si.value = searchTerm; }
         if (requestedCategory && visibleProducts.some((product) => product.category === requestedCategory)) {
           currentCategory = requestedCategory;
           document.querySelectorAll('.category-btn').forEach((item) => item.classList.toggle('active', item.getAttribute('onclick')?.includes(`'${requestedCategory}'`)));

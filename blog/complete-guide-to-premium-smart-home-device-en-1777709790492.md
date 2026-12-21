@@ -15,7 +15,7 @@ Premium smart-home Device - Premium quality product at Check price at seller.
 
 ## Price: Check price at seller
 
-## Rating: 3.7/5
+## Rating: check at seller
 
 ## Internal Links
 
