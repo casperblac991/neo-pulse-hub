@@ -300,44 +300,28 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "original_price": 299,
-    "discount": 16,
-    "stock": 39,
-    "image": "images/products/NLsOdopfrsBX.jpg",
-    "badge": {
-      "ar": "خصم",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resize_image_all_FitS2_2022Q3_El.width-1200.format-webp.webp",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Fitbit+Sense+2&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFitbit%2520Sense%25202",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFitbit%20Sense%202",
     "description": {
-      "ar": "ساعة Fitbit Sense 2 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Fitbit Sense 2 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ساعة Fitbit Sense 2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Fitbit Sense 2 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.238938",
     "added_by": "expansion_v1",
     "gallery": [
-      "images/products/NLsOdopfrsBX.jpg",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80"
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resize_image_all_FitS2_2022Q3_El.width-1200.format-webp.webp"
     ],
     "specifications": {
       "ar": {},
@@ -346,7 +330,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://blog.google/products-and-platforms/devices/fitbit/versa-4-sense-2/",
+    "image_license": "Manufacturer official product image (Fitbit / Google)",
+    "image_credit": "Fitbit / Google"
   },
   {
     "id": "NPH-EXP-0009",
@@ -414,44 +402,28 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "original_price": 299,
-    "discount": 16,
-    "stock": 86,
-    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-    "badge": {
-      "ar": "خصم",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.fossilgroup.com/wp-content/uploads/2021/08/Gen6-Side-A.png",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Fossil+Gen+6+Smartwatch&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFossil%2520Gen%25206%2520Smartwatch",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFossil%20Gen%206%20Smartwatch",
     "description": {
-      "ar": "ساعة Fossil Gen 6 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Fossil Gen 6 Smartwatch - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ساعة Fossil Gen 6 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Fossil Gen 6 Smartwatch — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.238955",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      "https://www.fossilgroup.com/wp-content/uploads/2021/08/Gen6-Side-A.png"
     ],
     "specifications": {
       "ar": {},
@@ -460,7 +432,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.fossilgroup.com/fossil-announces-next-generation-of-wearables/",
+    "image_license": "Manufacturer official product image (Fossil Group)",
+    "image_credit": "Fossil Group"
   },
   {
     "id": "NPH-EXP-0011",
@@ -1281,44 +1257,28 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "original_price": 449,
-    "discount": 11,
-    "stock": 70,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0397/7166/8635/files/Picture1_1024x1024.jpg?v=1655689799",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WH-1000XM5&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WH-1000XM5",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%20WH-1000XM5",
     "description": {
-      "ar": "سماعات Sony WH-1000XM5 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Sony WH-1000XM5 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Sony WH-1000XM5 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Sony WH-1000XM5 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239196",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0397/7166/8635/files/Picture1_1024x1024.jpg?v=1655689799"
     ],
     "specifications": {
       "ar": {},
@@ -1327,7 +1287,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://store.sony.com.sg/blogs/buying-guides/the-best-headphones-based-on-your-lifestyle",
+    "image_license": "Manufacturer official product image (Sony)",
+    "image_credit": "Sony"
   },
   {
     "id": "NPH-EXP-0026",
@@ -1626,44 +1590,28 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "original_price": 329,
-    "discount": 15,
-    "stock": 61,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.beatsbydre.com/content/dam/beats-support/global/images/product-hero/set-up-and-use-studio-wireless.jpg.large.2x.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Beats+Studio3+Wireless&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBeats%2520Studio3%2520Wireless",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBeats%20Studio3%20Wireless",
     "description": {
-      "ar": "سماعات Beats Studio 3 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Beats Studio3 Wireless - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Beats Studio 3 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Beats Studio3 Wireless — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239250",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://www.beatsbydre.com/content/dam/beats-support/global/images/product-hero/set-up-and-use-studio-wireless.jpg.large.2x.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1672,7 +1620,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.beatsbydre.com/support/headphones/studio-wireless",
+    "image_license": "Manufacturer official product image (Beats)",
+    "image_credit": "Beats"
   },
   {
     "id": "NPH-EXP-0032",
@@ -1857,44 +1809,28 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 59,
-    "discount": 16,
-    "stock": 90,
-    "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-    "badge": {
-      "ar": "خصم",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+%285th+Gen%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%2520Echo%2520Dot%2520%25285th%2520Gen%2529",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%20Echo%20Dot%20%285th%20Gen%29",
     "description": {
-      "ar": "مساعد أمازون إيكو دوت 5 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Amazon Echo Dot (5th Gen) - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "مساعد أمازون إيكو دوت 5 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Amazon Echo Dot (5th Gen) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239280",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80"
+      "https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1903,7 +1839,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://press.aboutamazon.com/in/2023/3/amazon-launches-its-best-sounding-echo-dot-5th-gen-at-an-introductory-price-of-inr-4-999",
+    "image_license": "Manufacturer official product image (Amazon)",
+    "image_credit": "Amazon"
   },
   {
     "id": "NPH-EXP-0036",
@@ -1914,44 +1854,28 @@
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 119,
-    "discount": 16,
-    "stock": 70,
-    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Exclusive"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nest_Hub_all_colors_1.width-1200.format-webp.webp",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Google+Nest+Hub+%282nd+Gen%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoogle%2520Nest%2520Hub%2520%25282nd%2520Gen%2529",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoogle%20Nest%20Hub%20%282nd%20Gen%29",
     "description": {
-      "ar": "مساعد جوجل نست هب 2 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Google Nest Hub (2nd Gen) - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "مساعد جوجل نست هب 2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Google Nest Hub (2nd Gen) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239286",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nest_Hub_all_colors_1.width-1200.format-webp.webp"
     ],
     "specifications": {
       "ar": {},
@@ -1960,55 +1884,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://blog.google/products-and-platforms/devices/google-nest/new-nest-hub-soli/",
+    "image_license": "Manufacturer official product image (Google)",
+    "image_credit": "Google"
   },
   {
     "id": "NPH-EXP-0037",
     "name": {
-      "ar": "كاميرا أرلو برو 4K",
-      "en": "Arlo Pro 4K Security Camera"
+      "ar": "كاميرات Arlo Ultra 2 بدقة 4K طقم 3 كاميرات",
+      "en": "Arlo Ultra 2 Wireless 4K Security Camera (3-Camera Kit) VMS5340"
     },
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 249,
-    "discount": 20,
-    "stock": 94,
-    "image": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://au.arlo.com/cdn/shop/files/ultra2-3cam-w.png?v=1754075908&width=1200",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Arlo+Pro+4K+Security+Camera&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Arlo+Ultra+2+Wireless+4K+Security+Camera+%283-Camera+Kit%29+VMS5340&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DArlo%2520Pro%25204K%2520Security%2520Camera",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DArlo%20Ultra%202%20Wireless%204K%20Security%20Camera%20%283-Camera%20Kit%29%20VMS5340",
     "description": {
-      "ar": "كاميرا أرلو برو 4K - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Arlo Pro 4K Security Camera - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كاميرات Arlo Ultra 2 بدقة 4K طقم 3 كاميرات — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Arlo Ultra 2 Wireless 4K Security Camera (3-Camera Kit) VMS5340 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239294",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=800&q=80",
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80"
+      "https://au.arlo.com/cdn/shop/files/ultra2-3cam-w.png?v=1754075908&width=1200"
     ],
     "specifications": {
       "ar": {},
@@ -2017,7 +1929,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://au.arlo.com/products/arlo-ultra-2",
+    "image_license": "Manufacturer official product image (Arlo)",
+    "image_credit": "Arlo"
   },
   {
     "id": "NPH-EXP-0038",
@@ -2136,50 +2052,34 @@
   {
     "id": "NPH-EXP-0040",
     "name": {
-      "ar": "إضاءة فيليبس هيو",
-      "en": "Philips Hue Starter Kit"
+      "ar": "طقم Philips Hue Starter Kit مصباحان مع Bridge",
+      "en": "Philips Hue White and Color Ambiance Starter Kit (2 A19 Bulbs + Bridge) 562918"
     },
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 249,
-    "discount": 20,
-    "stock": 69,
-    "image": "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Philips-Hue_WCA-9_5W-A19-E26-2set-US-RTP?wid=800&hei=800&$jpglarge$",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Philips+Hue+Starter+Kit&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Philips+Hue+White+and+Color+Ambiance+Starter+Kit+%282+A19+Bulbs+%2B+Bridge%29+562918&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPhilips%2520Hue%2520Starter%2520Kit",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPhilips%20Hue%20White%20and%20Color%20Ambiance%20Starter%20Kit%20%282%20A19%20Bulbs%20%2B%20Bridge%29%20562918",
     "description": {
-      "ar": "إضاءة فيليبس هيو - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Philips Hue Starter Kit - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "طقم Philips Hue Starter Kit مصباحان مع Bridge — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Philips Hue White and Color Ambiance Starter Kit (2 A19 Bulbs + Bridge) 562918 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239311",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80",
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80"
+      "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Philips-Hue_WCA-9_5W-A19-E26-2set-US-RTP?wid=800&hei=800&$jpglarge$"
     ],
     "specifications": {
       "ar": {},
@@ -2188,55 +2088,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.philips-hue.com/content/hue/us/en/products/smart-light-starter-kits.html",
+    "image_license": "Manufacturer official product image (Philips Hue / Signify)",
+    "image_credit": "Philips Hue / Signify"
   },
   {
     "id": "NPH-EXP-0041",
     "name": {
-      "ar": "مكيف صوتي Ecobee",
-      "en": "Ecobee SmartThermostat"
+      "ar": "ثرموستات ecobee Smart Thermostat Premium",
+      "en": "ecobee Smart Thermostat Premium"
     },
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 299,
-    "discount": 16,
-    "stock": 71,
-    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.ctfassets.net/a3qyhfznts9y/7yzVFQYEMwpo2yK7v1WHww/a6fe1261b10bc4bad3dfc61e6c489ba4/save_automatically_USA.jpg?w=1080&h=1080&fl=progressive&q=80&fm=jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ecobee+SmartThermostat&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=ecobee+Smart+Thermostat+Premium&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DEcobee%2520SmartThermostat",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3Decobee%20Smart%20Thermostat%20Premium",
     "description": {
-      "ar": "مكيف صوتي Ecobee - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Ecobee SmartThermostat - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ثرموستات ecobee Smart Thermostat Premium — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "ecobee Smart Thermostat Premium — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239318",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80",
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80"
+      "https://images.ctfassets.net/a3qyhfznts9y/7yzVFQYEMwpo2yK7v1WHww/a6fe1261b10bc4bad3dfc61e6c489ba4/save_automatically_USA.jpg?w=1080&h=1080&fl=progressive&q=80&fm=jpg"
     ],
     "specifications": {
       "ar": {},
@@ -2245,7 +2133,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.ecobee.com/en-us/smart-thermostats/",
+    "image_license": "Manufacturer official product image (ecobee)",
+    "image_credit": "ecobee"
   },
   {
     "id": "NPH-EXP-0042",
@@ -2366,50 +2258,34 @@
   {
     "id": "NPH-EXP-0044",
     "name": {
-      "ar": "شاشة تلفزيون سامسونج ذكي 55",
-      "en": "Samsung Smart TV 55 inch"
+      "ar": "تلفاز Samsung Crystal UHD U8000F مقاس 55 بوصة",
+      "en": "Samsung 55 inch Class Crystal UHD U8000F 4K Smart TV UN55U8000FFXZA"
     },
     "category": "smart-home",
     "category_ar": "المنزل الذكي",
     "category_en": "Smart Home",
-    "original_price": 599,
-    "discount": 16,
-    "stock": 98,
-    "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/un55u8000ffxza/gallery/us-uhd-u8000f-un55u8000ffxza-545908110?$product-details-thumbnail-jpg$",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Smart+TV+55+inch&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+55+inch+Class+Crystal+UHD+U8000F+4K+Smart+TV+UN55U8000FFXZA&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Smart%2520TV%252055%2520inch",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2055%20inch%20Class%20Crystal%20UHD%20U8000F%204K%20Smart%20TV%20UN55U8000FFXZA",
     "description": {
-      "ar": "شاشة تلفزيون سامسونج ذكي 55 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Samsung Smart TV 55 inch - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "تلفاز Samsung Crystal UHD U8000F مقاس 55 بوصة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Samsung 55 inch Class Crystal UHD U8000F 4K Smart TV UN55U8000FFXZA — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239341",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+      "https://images.samsung.com/is/image/samsung/p6pim/us/un55u8000ffxza/gallery/us-uhd-u8000f-un55u8000ffxza-545908110?$product-details-thumbnail-jpg$"
     ],
     "specifications": {
       "ar": {},
@@ -2418,7 +2294,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.samsung.com/us/business/tvs/uhd-4k-tv/55-inch-class-crystal-uhd-u8000f-4k-smart-tv-sku-un55u8000ffxza/",
+    "image_license": "Manufacturer official product image (Samsung)",
+    "image_credit": "Samsung"
   },
   {
     "id": "NPH-EXP-0045",
@@ -2769,50 +2649,34 @@
   {
     "id": "NPH-EXP-0051",
     "name": {
-      "ar": "جهاز تدليك الرقبة",
-      "en": "Neck Massager with Heat"
+      "ar": "جهاز تدليك الرقبة RENPHO U-Neck 2 بالحرارة",
+      "en": "RENPHO U-Neck 2 Neck and Shoulder Massager with Heat"
     },
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "original_price": 79,
-    "discount": 25,
-    "stock": 26,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0083/4630/4597/files/i_55_1024x1024.png?v=1751954283",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Neck+Massager+with+Heat&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+U-Neck+2+Neck+and+Shoulder+Massager+with+Heat&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DNeck%2520Massager%2520with%2520Heat",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20U-Neck%202%20Neck%20and%20Shoulder%20Massager%20with%20Heat",
     "description": {
-      "ar": "جهاز تدليك الرقبة - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Neck Massager with Heat - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "جهاز تدليك الرقبة RENPHO U-Neck 2 بالحرارة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "RENPHO U-Neck 2 Neck and Shoulder Massager with Heat — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239418",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0083/4630/4597/files/i_55_1024x1024.png?v=1751954283"
     ],
     "specifications": {
       "ar": {},
@@ -2821,7 +2685,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://renpho.com/blogs/wellness-fitness-blog/renpho-s-top-prime-day-picks-for-every-wellness-lover",
+    "image_license": "Manufacturer official product image (RENPHO)",
+    "image_credit": "RENPHO"
   },
   {
     "id": "NPH-EXP-0052",
@@ -2885,49 +2753,33 @@
     "id": "NPH-EXP-0053",
     "name": {
       "ar": "ميزان ذكي Withings",
-      "en": "Withings Body Smart Scale"
+      "en": "Withings Body Smart Scale (Black)"
     },
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "original_price": 129,
-    "discount": 23,
-    "stock": 62,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "الأكثر مبيعاً",
-      "en": "New"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.withings.com/cdn/shop/files/body-smart-black-small.jpg?v=1782229030&width=800",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Withings+Body+Smart+Scale&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Withings+Body+Smart+Scale+%28Black%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DWithings%2520Body%2520Smart%2520Scale",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DWithings%20Body%20Smart%20Scale%20%28Black%29",
     "description": {
-      "ar": "ميزان ذكي Withings - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Withings Body Smart Scale - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ميزان ذكي Withings — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Withings Body Smart Scale (Black) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239438",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://www.withings.com/cdn/shop/files/body-smart-black-small.jpg?v=1782229030&width=800"
     ],
     "specifications": {
       "ar": {},
@@ -2936,55 +2788,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.withings.com/en-eu/products/body-smart-black",
+    "image_license": "Manufacturer official product image (Withings)",
+    "image_credit": "Withings"
   },
   {
     "id": "NPH-EXP-0054",
     "name": {
-      "ar": "جهاز قياس الأكسجين",
-      "en": "Fingertip Pulse Oximeter"
+      "ar": "مقياس أكسجين Zacurate Pro Series 500DL",
+      "en": "Zacurate Pro Series 500DL Fingertip Pulse Oximeter (Black)"
     },
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "original_price": 49,
-    "discount": 20,
-    "stock": 60,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://zacurate.com/cdn/shop/products/black.jpg?v=1626883575",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Fingertip+Pulse+Oximeter&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Zacurate+Pro+Series+500DL+Fingertip+Pulse+Oximeter+%28Black%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFingertip%2520Pulse%2520Oximeter",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DZacurate%20Pro%20Series%20500DL%20Fingertip%20Pulse%20Oximeter%20%28Black%29",
     "description": {
-      "ar": "جهاز قياس الأكسجين - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Fingertip Pulse Oximeter - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "مقياس أكسجين Zacurate Pro Series 500DL — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Zacurate Pro Series 500DL Fingertip Pulse Oximeter (Black) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239446",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://zacurate.com/cdn/shop/products/black.jpg?v=1626883575"
     ],
     "specifications": {
       "ar": {},
@@ -2993,7 +2833,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://zacurate.com/products/500dl-fingertip-pulse-oximeter-black",
+    "image_license": "Manufacturer official product image (Zacurate)",
+    "image_credit": "Zacurate"
   },
   {
     "id": "NPH-EXP-0055",
@@ -3230,50 +3074,34 @@
   {
     "id": "NPH-EXP-0059",
     "name": {
-      "ar": "لابتوب ASUS ZenBook 14",
-      "en": "ASUS ZenBook 14"
+      "ar": "لابتوب ASUS Zenbook 14 OLED UX3405",
+      "en": "ASUS Zenbook 14 OLED (UX3405)"
     },
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "original_price": 999,
-    "discount": 10,
-    "stock": 46,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://dlcdnwebimgs.asus.com/files/media/87d135b1-7e5d-4637-8b58-a8651d4a4cc1/v1/features/images/large/1x/kv/kv.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=ASUS+ZenBook+14&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=ASUS+Zenbook+14+OLED+%28UX3405%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DASUS%2520ZenBook%252014",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DASUS%20Zenbook%2014%20OLED%20%28UX3405%29",
     "description": {
-      "ar": "لابتوب ASUS ZenBook 14 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "ASUS ZenBook 14 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "لابتوب ASUS Zenbook 14 OLED UX3405 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "ASUS Zenbook 14 OLED (UX3405) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239515",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://dlcdnwebimgs.asus.com/files/media/87d135b1-7e5d-4637-8b58-a8651d4a4cc1/v1/features/images/large/1x/kv/kv.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3282,7 +3110,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-14-oled-ux3405/",
+    "image_license": "Manufacturer official product image (ASUS)",
+    "image_credit": "ASUS"
   },
   {
     "id": "NPH-EXP-0060",
@@ -3345,50 +3177,34 @@
   {
     "id": "NPH-EXP-0061",
     "name": {
-      "ar": "آيباد أبل اير 10.9",
-      "en": "Apple iPad Air 10.9 inch"
+      "ar": "آيباد Apple iPad Air مقاس 11 بوصة M2",
+      "en": "Apple iPad Air 11-inch (M2)"
     },
     "category": "productivity",
     "category_ar": "الإنتاجية",
     "category_en": "Productivity",
-    "original_price": 699,
-    "discount": 14,
-    "stock": 37,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "New"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/article/Apple-iPad-Air-color-lineup-240507_photogrid.jpg.large.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+iPad+Air+10.9+inch&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+iPad+Air+11-inch+%28M2%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520iPad%2520Air%252010.9%2520inch",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%20iPad%20Air%2011-inch%20%28M2%29",
     "description": {
-      "ar": "آيباد أبل اير 10.9 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Apple iPad Air 10.9 inch - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "آيباد Apple iPad Air مقاس 11 بوصة M2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Apple iPad Air 11-inch (M2) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239533",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/article/Apple-iPad-Air-color-lineup-240507_photogrid.jpg.large.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3397,7 +3213,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.apple.com/newsroom/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2",
+    "image_license": "Manufacturer official product image (Apple)",
+    "image_credit": "Apple"
   },
   {
     "id": "NPH-EXP-0062",
@@ -3924,60 +3744,44 @@
   {
     "id": "NPH-EXP-0071",
     "name": {
-      "ar": "شاشة ألعاب Samsung Odyssey G7",
-      "en": "Samsung Odyssey G7 Gaming Monitor"
+      "ar": "شاشة Samsung Odyssey G7 G75F مقاس 40 بوصة",
+      "en": "Samsung 40 inch Odyssey G7 G75F WUHD Curved Gaming Monitor"
     },
     "category": "gaming",
     "category_ar": "ألعاب وترفيه",
     "category_en": "Gaming & Entertainment",
-    "original_price": 799,
-    "discount": 12,
-    "stock": 72,
-    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "New"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls40fg75denxza/gallery/us-gaming-ls40fg75denxza-odyssey-g--g--f--k----hz-gaming-monitor-black-552060467?$product-details-thumbnail-jpg$",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Odyssey+G7+G75F+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+40+inch+Odyssey+G7+G75F+WUHD+Curved+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Odyssey%2520G7%2520Gaming%2520Monitor",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2040%20inch%20Odyssey%20G7%20G75F%20WUHD%20Curved%20Gaming%20Monitor",
     "description": {
-      "ar": "شاشة ألعاب سامسونج 27 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Samsung Odyssey G7 Gaming Monitor - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "شاشة Samsung Odyssey G7 G75F مقاس 40 بوصة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Samsung 40 inch Odyssey G7 G75F WUHD Curved Gaming Monitor — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239634",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://img.global.news.samsung.com/global/wp-content/uploads/2025/08/Samsung-TVs-and-Displays-Odyssey-G7-Monitors-Gamescom-2025-Stellar-Blade-MONGIL_main2.jpg",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80"
+      "https://images.samsung.com/is/image/samsung/p6pim/us/ls40fg75denxza/gallery/us-gaming-ls40fg75denxza-odyssey-g--g--f--k----hz-gaming-monitor-black-552060467?$product-details-thumbnail-jpg$"
     ],
     "specifications": {
       "ar": {},
       "en": {}
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://news.samsung.com/global/samsung-electronics-debuts-odyssey-g7-monitors-showcasing-top-games-on-its-displays-at-gamescom-2025",
-    "image_license": "Manufacturer press image (Samsung Newsroom)",
-    "image_credit": "Samsung Electronics",
+    "image_exact": true,
+    "image_source": "https://www.samsung.com/us/business/monitors/gaming/40-inch-odyssey-g7-g75f-wuhd-curved-gaming-monitor-sku-ls40fg75denxza/",
+    "image_license": "Manufacturer official product image (Samsung)",
+    "image_credit": "Samsung",
     "image_badge_ar": "صورة سلسلة Odyssey G7",
     "image_badge_en": "Odyssey G7 series photo",
     "price": null,
@@ -4514,44 +4318,28 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "original_price": 599,
-    "discount": 16,
-    "stock": 72,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://res.insta360.com/static/36f3824cfdce114e06c7874750c2e837/pc%E9%9D%99%E6%80%81%E8%90%BD%E7%89%88%20(2).jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Insta360+X4&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DInsta360%2520X4",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DInsta360%20X4",
     "description": {
-      "ar": "كاميرا insta360 X4 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Insta360 X4 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كاميرا insta360 X4 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Insta360 X4 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239748",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://res.insta360.com/static/36f3824cfdce114e06c7874750c2e837/pc%E9%9D%99%E6%80%81%E8%90%BD%E7%89%88%20(2).jpg"
     ],
     "specifications": {
       "ar": {},
@@ -4560,7 +4348,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.insta360.com/product/insta360-x4",
+    "image_license": "Manufacturer official product image (Insta360)",
+    "image_credit": "Insta360"
   },
   {
     "id": "NPH-EXP-0082",
@@ -4623,50 +4415,34 @@
   {
     "id": "NPH-EXP-0083",
     "name": {
-      "ar": "كاميرا_ring_indoor",
-      "en": "Ring Indoor Cam"
+      "ar": "كاميرا Ring Indoor Cam الجيل الثاني",
+      "en": "Ring Indoor Cam (2nd Generation)"
     },
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "original_price": 79,
-    "discount": 25,
-    "stock": 60,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.ctfassets.net/a3peezndovsu/1scNbQdbiWS65LaR6h3T9C/79159d3e51641c48127962b8feb561cb/ring_indoor_cam_white_tabletop_1500x1500.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ring+Indoor+Cam&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Ring+Indoor+Cam+%282nd+Generation%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRing%2520Indoor%2520Cam",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRing%20Indoor%20Cam%20%282nd%20Generation%29",
     "description": {
-      "ar": "كاميرا_ring_indoor - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Ring Indoor Cam - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كاميرا Ring Indoor Cam الجيل الثاني — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Ring Indoor Cam (2nd Generation) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239776",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://images.ctfassets.net/a3peezndovsu/1scNbQdbiWS65LaR6h3T9C/79159d3e51641c48127962b8feb561cb/ring_indoor_cam_white_tabletop_1500x1500.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -4675,7 +4451,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://ring.com/products/mini-indoor-security-camera-plug-in",
+    "image_license": "Manufacturer official product image (Ring)",
+    "image_credit": "Ring"
   },
   {
     "id": "NPH-EXP-0084",
@@ -4910,50 +4690,34 @@
   {
     "id": "NPH-EXP-0088",
     "name": {
-      "ar": "باور بانك أنكر 20000",
-      "en": "Anker PowerCore 20000"
+      "ar": "باور بانك Anker 525 بسعة 20000",
+      "en": "Anker 525 Power Bank (PowerCore 20K) A1287"
     },
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "original_price": 79,
-    "discount": 25,
-    "stock": 33,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+PowerCore+20000&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+525+Power+Bank+%28PowerCore+20K%29+A1287&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%2520PowerCore%252020000",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%20525%20Power%20Bank%20%28PowerCore%2020K%29%20A1287",
     "description": {
-      "ar": "باور بانك أنكر 20000 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Anker PowerCore 20000 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "باور بانك Anker 525 بسعة 20000 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Anker 525 Power Bank (PowerCore 20K) A1287 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239823",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096"
     ],
     "specifications": {
       "ar": {},
@@ -4962,55 +4726,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.anker.com/nz/products/a1287",
+    "image_license": "Manufacturer official product image (Anker)",
+    "image_credit": "Anker"
   },
   {
     "id": "NPH-EXP-0089",
     "name": {
-      "ar": "حامل هاتف كويل",
-      "en": "Coil Phone Stand"
+      "ar": "حامل وشاحن UGREEN المغناطيسي 25W",
+      "en": "UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Stand 85400"
     },
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "original_price": 39,
-    "discount": 25,
-    "stock": 24,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://us.ugreen.com/cdn/shop/files/ugreen-qi22-25w-2-in-1-magnetic-wireless-charging-station-qi22-certified-compact-desktop-base-fast-charging-for-iphone-12-17-series-and-airpods-black-adapter-no-5681578.jpg?v=1786585632&width=800",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Coil+Phone+Stand&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=UGREEN+Qi2.2+25W+2-in-1+Magnetic+Wireless+Charging+Stand+85400&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCoil%2520Phone%2520Stand",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DUGREEN%20Qi2.2%2025W%202-in-1%20Magnetic%20Wireless%20Charging%20Stand%2085400",
     "description": {
-      "ar": "حامل هاتف كويل - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Coil Phone Stand - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "حامل وشاحن UGREEN المغناطيسي 25W — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Stand 85400 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239834",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://us.ugreen.com/cdn/shop/files/ugreen-qi22-25w-2-in-1-magnetic-wireless-charging-station-qi22-certified-compact-desktop-base-fast-charging-for-iphone-12-17-series-and-airpods-black-adapter-no-5681578.jpg?v=1786585632&width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5019,7 +4771,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://us.ugreen.com/products/85400?variant=43191422255166",
+    "image_license": "Manufacturer official product image (UGREEN)",
+    "image_credit": "UGREEN"
   },
   {
     "id": "NPH-EXP-0090",
@@ -5082,50 +4838,34 @@
   {
     "id": "NPH-EXP-0091",
     "name": {
-      "ar": "كابل USB-C أنكر",
-      "en": "Anker USB-C Cable 6ft"
+      "ar": "كابل Anker 333 USB-C بطول 6 أقدام (عبوة 2)",
+      "en": "Anker 333 USB-C to USB-C Cable (6ft Nylon, 2-Pack) A8757"
     },
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "original_price": 19,
-    "discount": 21,
-    "stock": 46,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "خصم",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0493/7636/2660/files/c8d96943-d42c-4279-bf5f-fbbc06f3c6f9.jpg?v=1728652157",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+USB-C+Cable+6ft&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+333+USB-C+to+USB-C+Cable+%286ft+Nylon%2C+2-Pack%29+A8757&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%2520USB-C%2520Cable%25206ft",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%20333%20USB-C%20to%20USB-C%20Cable%20%286ft%20Nylon%2C%202-Pack%29%20A8757",
     "description": {
-      "ar": "كابل USB-C أنكر - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Anker USB-C Cable 6ft - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كابل Anker 333 USB-C بطول 6 أقدام (عبوة 2) — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Anker 333 USB-C to USB-C Cable (6ft Nylon, 2-Pack) A8757 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239856",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0493/7636/2660/files/c8d96943-d42c-4279-bf5f-fbbc06f3c6f9.jpg?v=1728652157"
     ],
     "specifications": {
       "ar": {},
@@ -5134,7 +4874,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.anker.com/ca/products/b8757-sh",
+    "image_license": "Manufacturer official product image (Anker)",
+    "image_credit": "Anker"
   },
   {
     "id": "NPH-EXP-0092",
@@ -5254,50 +4998,34 @@
   {
     "id": "NPH-EXP-0094",
     "name": {
-      "ar": "واقي شاشة أيفون",
-      "en": "iPhone 15 Pro Screen Protector"
+      "ar": "واقي شاشة Spigen للخصوصية لآيفون 15 Pro",
+      "en": "Spigen GLAS.tR EZ Fit Privacy Screen Protector for iPhone 15 Pro"
     },
     "category": "accessories",
     "category_ar": "إكسسوارات",
     "category_en": "Accessories",
-    "original_price": 19,
-    "discount": 36,
-    "stock": 20,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0808/0067/files/ld_ip15_ezfit_privacy_01_desktop.jpg?v=1699915857",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=iPhone+15+Pro+Screen+Protector&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Spigen+GLAS.tR+EZ+Fit+Privacy+Screen+Protector+for+iPhone+15+Pro&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DiPhone%252015%2520Pro%2520Screen%2520Protector",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSpigen%20GLAS.tR%20EZ%20Fit%20Privacy%20Screen%20Protector%20for%20iPhone%2015%20Pro",
     "description": {
-      "ar": "واقي شاشة أيفون - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "iPhone 15 Pro Screen Protector - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "واقي شاشة Spigen للخصوصية لآيفون 15 Pro — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Spigen GLAS.tR EZ Fit Privacy Screen Protector for iPhone 15 Pro — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239888",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0808/0067/files/ld_ip15_ezfit_privacy_01_desktop.jpg?v=1699915857"
     ],
     "specifications": {
       "ar": {},
@@ -5306,7 +5034,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.spigen.com/products/iphone-15-series-glas-tr-ez-fit-privacy",
+    "image_license": "Manufacturer official product image (Spigen)",
+    "image_credit": "Spigen"
   },
   {
     "id": "NPH-EXP-0095",
@@ -5368,50 +5100,34 @@
   {
     "id": "NPH-EXP-0096",
     "name": {
-      "ar": "قهوة Barista Express",
-      "en": "Breville Barista Express"
+      "ar": "ماكينة إسبريسو Breville Barista Express BES870",
+      "en": "Breville the Barista Express BES870"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 799,
-    "discount": 12,
-    "stock": 27,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Exclusive"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://breville-production-aem-assets.s3.us-west-2.amazonaws.com/BES870/BES870US_DNA2.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Breville+Barista+Express&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Breville+the+Barista+Express+BES870&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBreville%2520Barista%2520Express",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBreville%20the%20Barista%20Express%20BES870",
     "description": {
-      "ar": "قهوة Barista Express - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Breville Barista Express - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ماكينة إسبريسو Breville Barista Express BES870 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Breville the Barista Express BES870 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239908",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://breville-production-aem-assets.s3.us-west-2.amazonaws.com/BES870/BES870US_DNA2.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -5420,55 +5136,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.breville.com/en-us/onramp/retail/bes870",
+    "image_license": "Manufacturer official product image (Breville)",
+    "image_credit": "Breville"
   },
   {
     "id": "NPH-EXP-0097",
     "name": {
-      "ar": "شواية George Foreman",
-      "en": "George Foreman Contact Grill"
+      "ar": "شواية George Foreman Beyond Grill 7 في 1",
+      "en": "George Foreman Beyond Grill 7-in-1 Electric Indoor Grill MCAFD800D"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 129,
-    "discount": 23,
-    "stock": 46,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.georgeforemancooking.com/wp-content/uploads/2025/11/front-hero-new-1.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=George+Foreman+Contact+Grill&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=George+Foreman+Beyond+Grill+7-in-1+Electric+Indoor+Grill+MCAFD800D&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGeorge%2520Foreman%2520Contact%2520Grill",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGeorge%20Foreman%20Beyond%20Grill%207-in-1%20Electric%20Indoor%20Grill%20MCAFD800D",
     "description": {
-      "ar": "شواية George Foreman - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "George Foreman Contact Grill - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "شواية George Foreman Beyond Grill 7 في 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "George Foreman Beyond Grill 7-in-1 Electric Indoor Grill MCAFD800D — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239917",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://www.georgeforemancooking.com/wp-content/uploads/2025/11/front-hero-new-1.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -5477,55 +5181,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.georgeforemancooking.com/products/george-foreman-beyond-grill-7-in-1-electric-indoor-grill-with-air-fry-technology/",
+    "image_license": "Manufacturer official product image (George Foreman)",
+    "image_credit": "George Foreman"
   },
   {
     "id": "NPH-EXP-0098",
     "name": {
-      "ar": "مقلاة هوائية Cosori",
-      "en": "Cosori Air Fryer 5.8qt"
+      "ar": "قلاية COSORI TurboBlaze بسعة 6 كوارت",
+      "en": "COSORI TurboBlaze 6.0-Quart Air Fryer CAF-DC601-KUS"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 159,
-    "discount": 18,
-    "stock": 64,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cosori.com/cdn/shop/files/CGTM_2303_CAF-DC601-KUS_WA1_01_Front_v2_1_43fa6802-67e3-4603-9ad1-54c54f2e5a8a.png?v=1762457880&width=800",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Cosori+Air+Fryer+5.8qt&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=COSORI+TurboBlaze+6.0-Quart+Air+Fryer+CAF-DC601-KUS&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCosori%2520Air%2520Fryer%25205.8qt",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCOSORI%20TurboBlaze%206.0-Quart%20Air%20Fryer%20CAF-DC601-KUS",
     "description": {
-      "ar": "مقلاة هوائية Cosori - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Cosori Air Fryer 5.8qt - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "قلاية COSORI TurboBlaze بسعة 6 كوارت — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "COSORI TurboBlaze 6.0-Quart Air Fryer CAF-DC601-KUS — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239930",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://cosori.com/cdn/shop/files/CGTM_2303_CAF-DC601-KUS_WA1_01_Front_v2_1_43fa6802-67e3-4603-9ad1-54c54f2e5a8a.png?v=1762457880&width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5534,7 +5226,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://cosori.com/products/turboblaze-air-fryer?view=amp",
+    "image_license": "Manufacturer official product image (COSORI)",
+    "image_credit": "COSORI"
   },
   {
     "id": "NPH-EXP-0099",
@@ -5714,50 +5410,34 @@
   {
     "id": "NPH-EXP-0102",
     "name": {
-      "ar": "مقياس طعام ذكي",
-      "en": "Smart Food Scale"
+      "ar": "ميزان طعام ذكي RENPHO Calibra 1",
+      "en": "RENPHO Calibra 1 Smart Nutrition Scale (White)"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 39,
-    "discount": 25,
-    "stock": 65,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://renpho.com/cdn/shop/files/SNG01_01_5cdcaa1c-f7d1-43d8-8131-78fd5057f39b.png?v=1767695349&width=800",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Smart+Food+Scale&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+Calibra+1+Smart+Nutrition+Scale+%28White%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSmart%2520Food%2520Scale",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20Calibra%201%20Smart%20Nutrition%20Scale%20%28White%29",
     "description": {
-      "ar": "مقياس طعام ذكي - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Smart Food Scale - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ميزان طعام ذكي RENPHO Calibra 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "RENPHO Calibra 1 Smart Nutrition Scale (White) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239972",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://renpho.com/cdn/shop/files/SNG01_01_5cdcaa1c-f7d1-43d8-8131-78fd5057f39b.png?v=1767695349&width=800"
     ],
     "specifications": {
       "ar": {},
@@ -5766,55 +5446,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://renpho.com/products/calibra-1-smart-nutrition-scale-white?variant=37783292149932",
+    "image_license": "Manufacturer official product image (RENPHO)",
+    "image_credit": "RENPHO"
   },
   {
     "id": "NPH-EXP-0103",
     "name": {
-      "ar": "حامل آيباد للمطبخ",
-      "en": "Kitchen iPad Stand"
+      "ar": "حامل آيباد Twelve South HoverBar Duo",
+      "en": "Twelve South HoverBar Duo iPad Stand (Black)"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 45,
-    "discount": 22,
-    "stock": 58,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.twelvesouth.com/cdn/shop/files/hoverbar-duo-black-media-gallery-1_9dba5e7c-552d-4704-81eb-1feae5e2d71f.jpg?v=1792622910&width=1200",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Kitchen+iPad+Stand&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Twelve+South+HoverBar+Duo+iPad+Stand+%28Black%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DKitchen%2520iPad%2520Stand",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTwelve%20South%20HoverBar%20Duo%20iPad%20Stand%20%28Black%29",
     "description": {
-      "ar": "حامل آيباد للمطبخ - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Kitchen iPad Stand - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "حامل آيباد Twelve South HoverBar Duo — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Twelve South HoverBar Duo iPad Stand (Black) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.239983",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://www.twelvesouth.com/cdn/shop/files/hoverbar-duo-black-media-gallery-1_9dba5e7c-552d-4704-81eb-1feae5e2d71f.jpg?v=1792622910&width=1200"
     ],
     "specifications": {
       "ar": {},
@@ -5823,55 +5491,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.twelvesouth.com/products/hoverbar-duo",
+    "image_license": "Manufacturer official product image (Twelve South)",
+    "image_credit": "Twelve South"
   },
   {
     "id": "NPH-EXP-0104",
     "name": {
-      "ar": "ثلاجة ذكية Samsung",
-      "en": "Samsung Smart Fridge"
+      "ar": "ثلاجة Samsung Bespoke Family Hub سعة 29 قدم",
+      "en": "Samsung Bespoke AI 4-Door Flex Family Hub 29 cu. ft. RF29DB990012AA"
     },
     "category": "kitchen",
     "category_ar": "مطبخ ذكي",
     "category_en": "Smart Kitchen",
-    "original_price": 2999,
-    "discount": 16,
-    "stock": 23,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/rf29db990012aa/gallery/us-t-style-french-door-32inch-family-hub-580110-rf29db990012aa-554361344?$product-details-jpg$",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Smart+Fridge&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Bespoke+AI+4-Door+Flex+Family+Hub+29+cu.+ft.+RF29DB990012AA&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Smart%2520Fridge",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%20Bespoke%20AI%204-Door%20Flex%20Family%20Hub%2029%20cu.%20ft.%20RF29DB990012AA",
     "description": {
-      "ar": "ثلاجة ذكية Samsung - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Samsung Smart Fridge - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ثلاجة Samsung Bespoke Family Hub سعة 29 قدم — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Samsung Bespoke AI 4-Door Flex Family Hub 29 cu. ft. RF29DB990012AA — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240017",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://images.samsung.com/is/image/samsung/p6pim/us/rf29db990012aa/gallery/us-t-style-french-door-32inch-family-hub-580110-rf29db990012aa-554361344?$product-details-jpg$"
     ],
     "specifications": {
       "ar": {},
@@ -5880,7 +5536,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.samsung.com/us/refrigerators/french-door/bespoke-4-door-flex-refrigerator-29-cu-ft-with-family-hub-32-and-ai-vision-in-white-glass-sku-rf29db990012aa/",
+    "image_license": "Manufacturer official product image (Samsung)",
+    "image_credit": "Samsung"
   },
   {
     "id": "NPH-EXP-0105",
@@ -6060,49 +5720,33 @@
     "id": "NPH-EXP-0108",
     "name": {
       "ar": "دراجة Peloton",
-      "en": "Peloton Bike+"
+      "en": "Peloton Bike+ (Original)"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 2995,
-    "discount": 16,
-    "stock": 96,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://images.onepeloton.com/peloton-cycle/image/fetch/dpr_1.0,f_auto,q_auto:good,w_600/https://images.ctfassets.net/7vk8puwnesgc/6y9wVic1Rci9SKQBCKFn21/a02962cb6b62ae73250a99f5cd346397/Mobile_Original_Bike__2x.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Peloton+Bike%2B&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Peloton+Bike%2B+%28Original%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPeloton%2520Bike%252B",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPeloton%20Bike%2B%20%28Original%29",
     "description": {
-      "ar": "دراجة Peloton - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Peloton Bike+ - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "دراجة Peloton — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Peloton Bike+ (Original) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240078",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://images.onepeloton.com/peloton-cycle/image/fetch/dpr_1.0,f_auto,q_auto:good,w_600/https://images.ctfassets.net/7vk8puwnesgc/6y9wVic1Rci9SKQBCKFn21/a02962cb6b62ae73250a99f5cd346397/Mobile_Original_Bike__2x.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -6111,7 +5755,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.onepeloton.com/shop/opc/bike-plus?product-interest=refurbished",
+    "image_license": "Manufacturer official product image (Peloton)",
+    "image_credit": "Peloton"
   },
   {
     "id": "NPH-EXP-0109",
@@ -6122,44 +5770,28 @@
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 699,
-    "discount": 14,
-    "stock": 93,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://s34181.pcdn.co/en-US/newsroom/wp-content/uploads/2023/03/Forerunner-965-family-for-newsroom.jpeg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Forerunner+965&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520Forerunner%2520965",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%20Forerunner%20965",
     "description": {
-      "ar": "ساعة garmin forerunner - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Garmin Forerunner 965 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ساعة garmin forerunner — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Garmin Forerunner 965 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240089",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://s34181.pcdn.co/en-US/newsroom/wp-content/uploads/2023/03/Forerunner-965-family-for-newsroom.jpeg"
     ],
     "specifications": {
       "ar": {},
@@ -6168,55 +5800,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-adds-amoled-displays-to-its-next-gen-forerunner-265-and-forerunner-965-gps-running-watches/",
+    "image_license": "Manufacturer official product image (Garmin)",
+    "image_credit": "Garmin"
   },
   {
     "id": "NPH-EXP-0110",
     "name": {
-      "ar": "حبل قفز ذكي",
-      "en": "Smart Jump Rope"
+      "ar": "حبل قفز ذكي RENPHO Smart Jump Rope 1",
+      "en": "RENPHO Smart Jump Rope 1"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 49,
-    "discount": 20,
-    "stock": 29,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Sale"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0083/4630/4597/files/5_RENPHO_Gifts_for_Your_Friends_This_New_Year_2024_4_1024x1024.png?v=1702974787",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Smart+Jump+Rope&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+Smart+Jump+Rope+1&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSmart%2520Jump%2520Rope",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20Smart%20Jump%20Rope%201",
     "description": {
-      "ar": "حبل قفز ذكي - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Smart Jump Rope - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "حبل قفز ذكي RENPHO Smart Jump Rope 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "RENPHO Smart Jump Rope 1 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240098",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0083/4630/4597/files/5_RENPHO_Gifts_for_Your_Friends_This_New_Year_2024_4_1024x1024.png?v=1702974787"
     ],
     "specifications": {
       "ar": {},
@@ -6225,7 +5845,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://renpho.com/blogs/wellness-fitness-blog/5-renpho-gifts-for-your-friends-this-new-year-2024",
+    "image_license": "Manufacturer official product image (RENPHO)",
+    "image_credit": "RENPHO"
   },
   {
     "id": "NPH-EXP-0111",
@@ -6288,50 +5912,34 @@
   {
     "id": "NPH-EXP-0112",
     "name": {
-      "ar": "مضرب بيدو",
-      "en": "Pendoji Badminton Racket"
+      "ar": "مضرب ريشة Yonex NANOFLARE NEXTAGE",
+      "en": "Yonex NANOFLARE NEXTAGE Badminton Racquet"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 99,
-    "discount": 20,
-    "stock": 83,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Exclusive"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.yonex.com/cdn/shop/articles/news231130_960.png?v=1792387440&width=1100",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Pendoji+Badminton+Racket&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Yonex+NANOFLARE+NEXTAGE+Badminton+Racquet&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPendoji%2520Badminton%2520Racket",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DYonex%20NANOFLARE%20NEXTAGE%20Badminton%20Racquet",
     "description": {
-      "ar": "مضرب بيدو - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Pendoji Badminton Racket - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "مضرب ريشة Yonex NANOFLARE NEXTAGE — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Yonex NANOFLARE NEXTAGE Badminton Racquet — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240120",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://www.yonex.com/cdn/shop/articles/news231130_960.png?v=1792387440&width=1100"
     ],
     "specifications": {
       "ar": {},
@@ -6340,55 +5948,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.yonex.com/blogs/badminton/nanoflare-nextage-exhilarating-feel",
+    "image_license": "Manufacturer official product image (Yonex)",
+    "image_credit": "Yonex"
   },
   {
     "id": "NPH-EXP-0113",
     "name": {
-      "ar": "شنطة رياضة Under Armour",
-      "en": "Under Armour Storm Bag"
+      "ar": "حقيبة Under Armour Undeniable 5.0 متوسطة",
+      "en": "Under Armour UA Undeniable 5.0 Medium Duffle Bag"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 109,
-    "discount": 18,
-    "stock": 82,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://about.underarmour.com/content/ua/about/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming/_jcr_content/root/container/container/multiimage_1365142449/images/images1_7405146.coreimg.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Under+Armour+Storm+Bag&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Under+Armour+UA+Undeniable+5.0+Medium+Duffle+Bag&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DUnder%2520Armour%2520Storm%2520Bag",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DUnder%20Armour%20UA%20Undeniable%205.0%20Medium%20Duffle%20Bag",
     "description": {
-      "ar": "شنطة رياضة Under Armour - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Under Armour Storm Bag - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "حقيبة Under Armour Undeniable 5.0 متوسطة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Under Armour UA Undeniable 5.0 Medium Duffle Bag — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240129",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://about.underarmour.com/content/ua/about/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming/_jcr_content/root/container/container/multiimage_1365142449/images/images1_7405146.coreimg.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -6397,55 +5993,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://about.underarmour.com/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming.html",
+    "image_license": "Manufacturer official product image (Under Armour)",
+    "image_credit": "Under Armour"
   },
   {
     "id": "NPH-EXP-0114",
     "name": {
-      "ar": "نظارات سباحة Aqualens",
-      "en": "Aqualens Swim Goggles"
+      "ar": "نظارات سباحة Speedo Biofuse 2.0 للنساء",
+      "en": "Speedo Biofuse 2.0 Women's Swim Goggles 8-00377616736"
     },
     "category": "sports",
     "category_ar": "رياضة ولياقة",
     "category_en": "Sports & Fitness",
-    "original_price": 45,
-    "discount": 22,
-    "stock": 53,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "تسريع",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://speedomalaysia.com/cdn/shop/files/SPEEDO-BIOFUSE-2_0-WOMENS-GOGGLE-Goggle-MARINE-BLUE-PEACOCK-FUNNY-PINK-HOT-MAUVE-8-00377616736.jpg?v=1780606812&width=800",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Aqualens+Swim+Goggles&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Speedo+Biofuse+2.0+Women%27s+Swim+Goggles+8-00377616736&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAqualens%2520Swim%2520Goggles",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSpeedo%20Biofuse%202.0%20Women%27s%20Swim%20Goggles%208-00377616736",
     "description": {
-      "ar": "نظارات سباحة Aqualens - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Aqualens Swim Goggles - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "نظارات سباحة Speedo Biofuse 2.0 للنساء — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Speedo Biofuse 2.0 Women's Swim Goggles 8-00377616736 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240141",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://speedomalaysia.com/cdn/shop/files/SPEEDO-BIOFUSE-2_0-WOMENS-GOGGLE-Goggle-MARINE-BLUE-PEACOCK-FUNNY-PINK-HOT-MAUVE-8-00377616736.jpg?v=1780606812&width=800"
     ],
     "specifications": {
       "ar": {},
@@ -6454,7 +6038,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://speedomalaysia.com/products/speedo-biofuse-2-0-womens-goggle-2",
+    "image_license": "Manufacturer official product image (Speedo Malaysia)",
+    "image_credit": "Speedo Malaysia"
   },
   {
     "id": "NPH-EXP-0115",
@@ -6693,50 +6281,34 @@
   {
     "id": "NPH-EXP-0119",
     "name": {
-      "ar": "مكبر صوت سيارة JBL",
-      "en": "JBL Car Speaker"
+      "ar": "سماعة سيارة JBL Stage3 627F",
+      "en": "JBL Stage3 627F 6-1/2 inch 2-Way Coaxial Car Speaker"
     },
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "original_price": 109,
-    "discount": 18,
-    "stock": 77,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw65f309c4/JBL_Stage3X627F_Hero_x1-1605x1605px.jpg?sw=800&sh=800&sm=fit&sfrm=png",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Car+Speaker&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Stage3+627F+6-1%2F2+inch+2-Way+Coaxial+Car+Speaker&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%2520Car%2520Speaker",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%20Stage3%20627F%206-1%2F2%20inch%202-Way%20Coaxial%20Car%20Speaker",
     "description": {
-      "ar": "مكبر صوت سيارة JBL - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "JBL Car Speaker - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعة سيارة JBL Stage3 627F — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "JBL Stage3 627F 6-1/2 inch 2-Way Coaxial Car Speaker — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240192",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw65f309c4/JBL_Stage3X627F_Hero_x1-1605x1605px.jpg?sw=800&sh=800&sm=fit&sfrm=png"
     ],
     "specifications": {
       "ar": {},
@@ -6745,55 +6317,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://global.jbl.com/car-speakers/STAGE3+627F.html",
+    "image_license": "Manufacturer official product image (JBL / Harman)",
+    "image_credit": "JBL / Harman"
   },
   {
     "id": "NPH-EXP-0120",
     "name": {
-      "ar": "منظف هواء سيارة",
-      "en": "Car Air Purifier"
+      "ar": "منقي هواء السيارة Philips GoPure GP5212",
+      "en": "Philips GoPure GP5212 Automotive Air Purifier"
     },
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "original_price": 69,
-    "discount": 28,
-    "stock": 46,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Car+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Philips+GoPure+GP5212+Automotive+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCar%2520Air%2520Purifier",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPhilips%20GoPure%20GP5212%20Automotive%20Air%20Purifier",
     "description": {
-      "ar": "منظف هواء سيارة - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Car Air Purifier - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "منقي هواء السيارة Philips GoPure GP5212 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Philips GoPure GP5212 Automotive Air Purifier — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.240201",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -6802,7 +6362,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://lumileds.com/philips-gopure-gp5212-automotive-air-purifier-removes-up-to-90-of-airborne-pollen-inside-vehicles/",
+    "image_license": "Manufacturer official product image (Lumileds / Philips)",
+    "image_credit": "Lumileds / Philips"
   },
   {
     "id": "NPH-EXP-0121",
@@ -7210,50 +6774,34 @@
   {
     "id": "NPH-EXP-0128",
     "name": {
-      "ar": "مساعد Echo Dot للأطفال",
-      "en": "Echo Dot Kids Edition"
+      "ar": "سماعة Amazon Echo Dot Kids الجيل الخامس",
+      "en": "Amazon Echo Dot Kids (5th Generation, 2022)"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "original_price": 59,
-    "discount": 25,
-    "stock": 52,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "New"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://assets.aboutamazon.com/dims4/default/dc62ef3/2147483647/strip/true/crop/1600x899+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F5e%2F1c%2Ffed191cc4536af5bc86c271b7c89%2Finline-echodotkids.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Echo+Dot+Kids+Edition&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+Kids+%285th+Generation%2C+2022%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DEcho%2520Dot%2520Kids%2520Edition",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%20Echo%20Dot%20Kids%20%285th%20Generation%2C%202022%29",
     "description": {
-      "ar": "مساعد Echo Dot للأطفال - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Echo Dot Kids Edition - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعة Amazon Echo Dot Kids الجيل الخامس — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Amazon Echo Dot Kids (5th Generation, 2022) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.241203",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://assets.aboutamazon.com/dims4/default/dc62ef3/2147483647/strip/true/crop/1600x899+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F5e%2F1c%2Ffed191cc4536af5bc86c271b7c89%2Finline-echodotkids.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -7262,7 +6810,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.aboutamazon.com/news/devices/amazon-kids-devices-buying-guide",
+    "image_license": "Manufacturer official product image (Amazon)",
+    "image_credit": "Amazon"
   },
   {
     "id": "NPH-EXP-0129",
@@ -7440,50 +6992,34 @@
   {
     "id": "NPH-EXP-0132",
     "name": {
-      "ar": "سماعات للأطفال JBL",
-      "en": "JBL Jr. headphones"
+      "ar": "سماعات أطفال JBL Junior 320BT زرقاء",
+      "en": "JBL Junior 320BT Wireless Kids Headphones (Blue)"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "original_price": 39,
-    "discount": 25,
-    "stock": 66,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw20f3993f/01.LS_JBL_Junior_320BT_Product%20Image_Hero_Blue.jpg?sw=800&sh=800&sm=fit&sfrm=png",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Jr.+headphones&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Junior+320BT+Wireless+Kids+Headphones+%28Blue%29&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%2520Jr.%2520headphones",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%20Junior%20320BT%20Wireless%20Kids%20Headphones%20%28Blue%29",
     "description": {
-      "ar": "سماعات للأطفال JBL - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "JBL Jr. headphones - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات أطفال JBL Junior 320BT زرقاء — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "JBL Junior 320BT Wireless Kids Headphones (Blue) — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.241245",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://ca.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw20f3993f/01.LS_JBL_Junior_320BT_Product%20Image_Hero_Blue.jpg?sw=800&sh=800&sm=fit&sfrm=png"
     ],
     "specifications": {
       "ar": {},
@@ -7492,55 +7028,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://ca.jbl.com/default/kids-headphones/",
+    "image_license": "Manufacturer official product image (JBL / Harman)",
+    "image_credit": "JBL / Harman"
   },
   {
     "id": "NPH-EXP-0133",
     "name": {
-      "ar": "جهاز تعليمي تابلت",
-      "en": "LeapFrog LeapTable"
+      "ar": "تابلت LeapFrog LeapPad Academy التعليمي",
+      "en": "LeapFrog LeapPad Academy Learning Tablet 80-602210"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "original_price": 99,
-    "discount": 20,
-    "stock": 27,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "خصم",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://t7.leapfrog.com/images/detail-md/leappad-academy_80-602210_detail_1.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=LeapFrog+LeapTable&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=LeapFrog+LeapPad+Academy+Learning+Tablet+80-602210&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLeapFrog%2520LeapTable",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLeapFrog%20LeapPad%20Academy%20Learning%20Tablet%2080-602210",
     "description": {
-      "ar": "جهاز تعليمي تابلت - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "LeapFrog LeapTable - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "تابلت LeapFrog LeapPad Academy التعليمي — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "LeapFrog LeapPad Academy Learning Tablet 80-602210 — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.241255",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://t7.leapfrog.com/images/detail-md/leappad-academy_80-602210_detail_1.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -7549,55 +7073,43 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://store.leapfrog.com/en-au/store/p/leappad-academy/_/A-prod80-602210",
+    "image_license": "Manufacturer official product image (LeapFrog)",
+    "image_credit": "LeapFrog"
   },
   {
     "id": "NPH-EXP-0134",
     "name": {
-      "ar": "مراقبة طفل OwlCam",
-      "en": "Owl Camera Baby Monitor"
+      "ar": "مراقب أطفال Owlet Dream Sight بدقة 2K",
+      "en": "Owlet Dream Sight Smart 2K HD Video Baby Monitor"
     },
     "category": "kids",
     "category_ar": "أطفال وتقنية",
     "category_en": "Kids Tech",
-    "original_price": 189,
-    "discount": 21,
-    "stock": 71,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "New"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://owletcare.com/cdn/shop/files/owlet-dream-sight-whats-included-01-contents-20261116.jpg?v=1794849247&width=1200",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Owl+Camera+Baby+Monitor&tag=neopulsehub09-20&ref=nosim",
+    "in_stock": null,
+    "affiliate_amazon": "https://www.amazon.com/s?k=Owlet+Dream+Sight+Smart+2K+HD+Video+Baby+Monitor&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOwl%2520Camera%2520Baby%2520Monitor",
+    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOwlet%20Dream%20Sight%20Smart%202K%20HD%20Video%20Baby%20Monitor",
     "description": {
-      "ar": "مراقبة طفل OwlCam - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Owl Camera Baby Monitor - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "مراقب أطفال Owlet Dream Sight بدقة 2K — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
+      "en": "Owlet Dream Sight Smart 2K HD Video Baby Monitor — check price, availability and shipping at the seller. Affiliate link."
     },
     "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
+      "ar": [],
+      "en": []
     },
     "added_at": "2026-07-03T09:18:55.241264",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://owletcare.com/cdn/shop/files/owlet-dream-sight-whats-included-01-contents-20261116.jpg?v=1794849247&width=1200"
     ],
     "specifications": {
       "ar": {},
@@ -7606,6 +7118,10 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://owletcare.com/products/dream-sight",
+    "image_license": "Manufacturer official product image (Owlet)",
+    "image_credit": "Owlet"
   }
 ]
