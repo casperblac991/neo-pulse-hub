@@ -95,22 +95,20 @@ class DailyArticleGenerator:
         name_ar = product.get('name', {}).get('ar', 'منتج')
         name_en = product.get('name', {}).get('en', 'Product')
         category = product.get('category', 'general')
-        price = product.get('price', 0)
-        original_price = product.get('original_price', 0)
-        rating = product.get('rating', 4.5)
-        reviews = product.get('reviews', 1000)
+        price = 'تحقق من السعر عند البائع'
+        original_price = ''
+        rating = None
+        reviews = None
         description = product.get('description', {}).get('ar', '')
         features = product.get('features', {}).get('ar', [])
         affiliate = product.get('affiliate_amazon', '')
         
-        rating_stars = "⭐" * int(rating)
+        rating_stars = ""
         
         content = f"""---
 title: "{name_ar}"
 date: "{datetime.now().strftime('%Y-%m-%d')}"
 category: "{category}"
-rating: {rating}
-price: {price}
 ---
 
 # {name_ar}
@@ -147,10 +145,7 @@ price: {price}
 | المواصفة | القيمة |
 |---------|--------|
 | **الاسم** | {name_en} |
-| **السعر الحالي** | ${price} |
-| **السعر الأصلي** | ${original_price} |
-| **التقييم** | {rating_stars} ({rating}/5) |
-| **عدد المراجعات** | {reviews:,} |
+| **السعر** | تحقق من السعر عند البائع |
 | **التصنيف** | {category} |
 
 ---
@@ -158,9 +153,8 @@ price: {price}
 ## verdict النهائي 🎯
 
 ### المميزات ✅
-- تقييم عالي {rating_stars}
-- سعر تنافسي مع خصم {int(((original_price - price) / original_price) * 100)}%
-- عدد مراجعات كبير ({reviews:,}) يدل على شعبية المنتج
+- مواصفات معلنة من الشركة المصنعة
+- تحقق من السعر الحالي عند البائع قبل الشراء
 - جودة تصنيع معتمدة
 
 ### العيوب المحتملة ❌
@@ -171,13 +165,13 @@ price: {price}
 
 ## الحكم النهائي 💡
 
-**{name_ar}** هو خيار ممتاز لأي شخص يبحث عن منتج عالي الجودة بسعر مناسب. التقييم {rating}/5 والعدد الكبير من المراجعات الإيجابية يؤكدان جودة هذا المنتج.
+**{name_ar}** هو خيار ممتاز لأي شخص يبحث عن منتج عالي الجودة بسعر مناسب. راجع المواصفات المعلنة والسعر الحالي عند البائع قبل اتخاذ قرار الشراء.
 
 ---
 
 ## أين تشتري؟ 🛒
 
-👈 [اشتري من أمازون الآن - ${price}]({affiliate}) - رابط تسويق مدعوم
+👈 [اشتري من أمازون - تحقق من السعر عند البائع]({affiliate}) - رابط تسويق مدعوم
 
 ---
 
@@ -193,32 +187,32 @@ price: {price}
         category = product.get('category', 'general')
         category_ar = product.get('category_ar', 'متفرقات')
         category_en = product.get('category_en', 'Miscellaneous')
-        price = product.get('price', 0)
-        original_price = product.get('original_price', 0)
-        rating = product.get('rating', 4.5)
-        reviews = product.get('reviews', 1000)
+        price = 'تحقق من السعر عند البائع'
+        original_price = ''
+        rating = None
+        reviews = None
         image = product.get('image', '')
         affiliate = product.get('affiliate_amazon', '')
-        discount = product.get('discount', 0)
+        discount = 0
         
-        rating_stars = "⭐" * int(rating)
+        rating_stars = ""
         
         if lang == 'ar':
             slug = name_ar.replace(' ', '-').replace('/', '-').replace(':', '').replace('"', '')[:50]
             title_tag = f"{name_ar} - مراجعة شاملة | NEO PULSE HUB"
-            desc_tag = f"مراجعة شاملة لـ {name_ar} - تقييم {rating}/5. اكتشف المميزات والعيوب والسعر الحالي على أمازون."
+            desc_tag = f"مراجعة شاملة لـ {name_ar}. اكتشف المميزات والعيوب، وتحقق من السعر الحالي عند البائع."
             dir_attr = 'rtl'
             lang_attr = 'ar'
             back_text = "← العودة للمدونة"
             back_link = "../blog_index_ar.html"
-            current_price_label = "السعر الحالي على أمازون"
-            buy_now_text = f"🛒 اشتري الآن من أمازون - ${price}"
+            current_price_label = "السعر"
+            buy_now_text = "🛒 اشتري من أمازون - تحقق من السعر عند البائع"
             review_title = "📝 مراجعة شاملة"
             review_desc = f"{name_ar} هو أحد أبرز المنتجات في فئته. في هذه المراجعة الشاملة، سنستعرض جميع جوانب هذا المنتج لمساعدتك في اتخاذ قرار الشراء الذكي."
             features_title = "⭐ المميزات"
-            feature_1 = f"تقييم عالي {rating_stars}"
-            feature_2 = f"سعر تنافسي مع خصم {discount}%"
-            feature_3 = f"عدد مراجعات كبير ({reviews:,})"
+            feature_1 = "مواصفات معلنة من الشركة المصنعة"
+            feature_2 = "تحقق من السعر الحالي عند البائع"
+            feature_3 = "قارن المواصفات قبل الشراء"
             specs_title = "📋 المواصفات التقنية"
             spec_name = "الاسم"
             spec_cat = "التصنيف"
@@ -226,32 +220,32 @@ price: {price}
             spec_reviews = "عدد المراجعات"
             pros_title = "✅ المميزات"
             cons_title = "❌ العيوب"
-            pro_1 = f"تقييم {rating}/5 ممتاز"
-            pro_2 = "سعر معقول"
+            pro_1 = "مواصفات قوية"
+            pro_2 = "تحقق من السعر عند البائع"
             pro_3 = "جودة عالية"
             con_1 = "قد يحتاج وقت للتعود"
             con_2 = "التوصيل 3-7 أيام"
             verdict_title = "🎯 الحكم النهائي"
-            verdict_desc = f"<strong>{name_ar}</strong> هو خيار ممتاز. التقييم العالي وعدد المراجعات الكبيرة يؤكدان جودة هذا المنتج. ننصح بالشراء!"
+            verdict_desc = f"<strong>{name_ar}</strong> خيار يستحق المقارنة. راجع المواصفات المعلنة والسعر الحالي عند البائع قبل الشراء."
             footer_text = f"🔄 هذا التقرير تم توليده تلقائياً يوم {datetime.now().strftime('%Y-%m-%d')}"
             cat_label = category_ar
             name_label = name_ar
         else:
             slug = name_en.replace(' ', '-').replace('/', '-').replace(':', '').replace('"', '')[:50]
             title_tag = f"{name_en} - Comprehensive Review | NEO PULSE HUB"
-            desc_tag = f"Comprehensive review of {name_en} - Rated {rating}/5. Discover features, pros, cons, and current price on Amazon."
+            desc_tag = f"Comprehensive review of {name_en}. Discover features and cons, and check the current price at the seller."
             dir_attr = 'ltr'
             lang_attr = 'en'
             back_text = "← Back to Blog"
             back_link = "../blog_index_en.html"
-            current_price_label = "Current Price on Amazon"
-            buy_now_text = f"🛒 Buy Now on Amazon - ${price}"
+            current_price_label = "Price"
+            buy_now_text = "🛒 Buy on Amazon - check price at seller"
             review_title = "📝 Comprehensive Review"
             review_desc = f"{name_en} is one of the leading products in its category. In this comprehensive review, we will explore all aspects of this product to help you make a smart buying decision."
             features_title = "⭐ Key Features"
-            feature_1 = f"High rating {rating_stars}"
-            feature_2 = f"Competitive price with {discount}% discount"
-            feature_3 = f"Large number of reviews ({reviews:,})"
+            feature_1 = "Manufacturer-stated specifications"
+            feature_2 = "Check the current price at the seller"
+            feature_3 = "Compare specifications before buying"
             specs_title = "📋 Technical Specifications"
             spec_name = "Name"
             spec_cat = "Category"
@@ -259,13 +253,13 @@ price: {price}
             spec_reviews = "Reviews Count"
             pros_title = "✅ Pros"
             cons_title = "❌ Cons"
-            pro_1 = f"Excellent {rating}/5 rating"
-            pro_2 = "Reasonable price"
+            pro_1 = "Strong specifications"
+            pro_2 = "Check price at seller"
             pro_3 = "High quality"
             con_1 = "May take time to get used to"
             con_2 = "Shipping takes 3-7 days"
             verdict_title = "🎯 Final Verdict"
-            verdict_desc = f"<strong>{name_en}</strong> is an excellent choice. The high rating and large number of reviews confirm the quality of this product. Highly recommended!"
+            verdict_desc = f"<strong>{name_en}</strong> is worth comparing. Check the manufacturer specifications and current seller price before buying."
             footer_text = f"🔄 This report was auto-generated on {datetime.now().strftime('%Y-%m-%d')}"
             cat_label = category_en
             name_label = name_en
@@ -484,8 +478,6 @@ price: {price}
                 <h1 class="article-title">{name_label}</h1>
                 <div class="article-meta">
                     <span>📅 {datetime.now().strftime('%Y-%m-%d')}</span>
-                    <span>⭐ {rating}/5</span>
-                    <span>👁️ {reviews:,} {('مراجعة' if lang == 'ar' else 'Reviews')}</span>
                 </div>
             </header>
             
@@ -493,9 +485,7 @@ price: {price}
             
             <div class="price-box">
                 <div class="price-label">{current_price_label}</div>
-                <div class="current-price">${price}</div>
-                <div class="original-price">${original_price}</div>
-                <span class="discount-badge">{('خصم' if lang == 'ar' else 'Discount')} {discount}%</span>
+                <div class="current-price">{price if lang == 'ar' else 'Check price at seller'}</div>
             </div>
             
             <a href="{affiliate}" target="_blank" class="buy-button">
@@ -522,8 +512,6 @@ price: {price}
                 <table class="specs-table">
                     <tr><th>{spec_name}</th><td>{name_label}</td></tr>
                     <tr><th>{spec_cat}</th><td>{cat_label}</td></tr>
-                    <tr><th>{spec_rating}</th><td>{rating}/5</td></tr>
-                    <tr><th>{spec_reviews}</th><td>{reviews:,}</td></tr>
                 </table>
             </section>
             
@@ -547,7 +535,6 @@ price: {price}
             
             <div class="verdict-box">
                 <h2>{verdict_title}</h2>
-                <div class="rating">{rating_stars} ({rating}/5)</div>
                 <p>{verdict_desc}</p>
             </div>
             
