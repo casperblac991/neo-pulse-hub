@@ -92,6 +92,6 @@
     document.head.appendChild(icon);
   }
   window.NeoConsent = { openSettings, choice, refresh };
-  new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  /* No MutationObserver: language switches call NeoConsent.refresh() / reload link text. */
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addLink); else addLink();
 })();
