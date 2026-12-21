@@ -1276,8 +1276,20 @@ function serveStatic(app) {
     }
   });
   app.use(express.static(distPath));
-  app.use("*", (_req, res) => {
-    res.sendFile(path4.resolve(distPath, "index.html"));
+  app.use("*", async (req, res) => {
+    if (req.path.startsWith("/api/")) {
+      return res.status(404).json({ success: false, error: "Not found" });
+    }
+    if ((req.method === "GET" || req.method === "HEAD") && !path4.extname(req.path)) {
+      const clean = req.path.replace(/\/+$/, "") || "/index";
+      const filePath = path4.resolve(distPath, "." + decodeURIComponent(clean) + ".html");
+      if (filePath.startsWith(path4.resolve(distPath) + path4.sep) && fs3.existsSync(filePath)) {
+        return res.sendFile(filePath);
+      }
+    }
+    const notFound = path4.resolve(distPath, "404.html");
+    if (fs3.existsSync(notFound)) return res.status(404).sendFile(notFound);
+    return res.status(404).type("text/plain").send("404 Not Found");
   });
 }
 
