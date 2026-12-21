@@ -35,14 +35,21 @@ export async function onRequestPost({request,env}){
     return json(request,{answer:language==='ar'?'لا تشارك معلوماتك الشخصية. اسألني عن الدرس وسأساعدك خطوة بخطوة.':'Do not share personal information. Ask me about the lesson and I will help step by step.',fallback:true,safety:true});
   }
   const history=Array.isArray(body.history)?body.history.slice(-6).map(e=>({role:e?.role==='assistant'?'assistant':'user',content:String(e?.content||'').slice(0,1000)})).filter(e=>e.content):[];
-  const system=`You are the ${site} assistant. Reply in language code ${language}. Be helpful, concise, truthful. Never invent prices, ratings, or availability. For shopping, tell users to check the retailer.`;
+  let catalogNames=[]; let grounded=false;
+  if(site==='neo'){
+    try{
+      const cr=await fetch(new URL('/products.json',request.url),{signal:AbortSignal.timeout(8000)});
+      if(cr.ok){const items=await cr.json(); catalogNames=(Array.isArray(items)?items:items.products||[]).filter(x=>x&&x.image_exact).map(x=>(x.name&&(x.name.en||x.name.ar))||x.name).filter(Boolean).slice(0,140); grounded=catalogNames.length>0;}
+    }catch{/* catalog unavailable: stay ungrounded and honest */}
+  }
+  const system=`You are the ${site} assistant. Reply in language code ${language}. Be helpful, concise, truthful. Never invent prices, ratings, or availability. For shopping, tell users to check the retailer.`+(grounded?` When recommending or comparing products, ONLY recommend from this exact NEO catalog list and never invent or recommend products outside it: ${catalogNames.join(' | ')}. If the user asks about a product not in the list, say it is not in the NEO catalog.`:'');
   for(const p of providers(env)){
     try{
       const r=await fetch(`${p.base}/chat/completions`,{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${p.key}`},body:JSON.stringify({model:p.model,messages:[{role:'system',content:system},...history,{role:'user',content:message}],max_tokens:500,temperature:0.4}),signal:AbortSignal.timeout(25000)});
       if(!r.ok) continue;
       const data=await r.json();
       const answer=data?.choices?.[0]?.message?.content?.trim();
-      if(answer) return json(request,{answer,model:p.model,grounded:false,latencyMs:Date.now()-t0});
+      if(answer) return json(request,{answer,model:p.model,grounded,latencyMs:Date.now()-t0});
     }catch{/* try next provider */}
   }
   return json(request,{answer:language==='ar'?'المساعد غير متاح مؤقتاً. تصفح الصفحات المتاحة وحاول لاحقاً.':'The assistant is temporarily unavailable. Please browse the available pages and try later.',fallback:true,latencyMs:Date.now()-t0});
