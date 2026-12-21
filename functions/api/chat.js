@@ -6,7 +6,7 @@ const CORS = new Set([
   'https://aidreamweaver.store','https://www.aidreamweaver.store',
   'https://mindweave.store','https://www.mindweave.store',
   'https://aifableforge.site','https://www.aifableforge.site',
-  'https://neo-pulse-hub.it.com','https://www.neo-pulse-hub.it.com'
+  'https://neo-pulse-hub.it.com','https://neo-pulse-hub.it.com'
 ]);
 function corsHeaders(req){
   const o=req.headers.get('Origin')||'';
