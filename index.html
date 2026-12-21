@@ -70,9 +70,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan2);animation:blink 1.5s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
 .hero-title{font-family:'Orbitron',sans-serif;font-size:clamp(2rem,6vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,#fff 0%,var(--blue2) 50%,var(--cyan2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown .9s ease both}
-.hero-sub-title{font-size:clamp(1rem,2vw,1.5rem);font-weight:700;color:var(--purple2);margin-bottom:1.2rem;animation:fadeUp .9s ease .2s both}
-.hero-desc{font-size:1rem;color:var(--muted);max-width:600px;margin:0 auto 2.5rem;animation:fadeUp .9s ease .3s both}
-.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;animation:fadeUp .9s ease .4s both}
+.hero-sub-title{font-size:clamp(1rem,2vw,1.5rem);font-weight:700;color:var(--purple2);margin-bottom:1.2rem;animation:fadeUp .45s ease both}
+.hero-desc{font-size:1rem;color:var(--muted);max-width:600px;margin:0 auto 2.5rem;animation:fadeUp .45s ease both}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;animation:fadeUp .45s ease both}
 .growth-status{max-width:780px;margin:1.8rem auto 0;padding:1rem 1.2rem;border:1px solid rgba(34,211,238,.25);border-radius:16px;background:linear-gradient(135deg,rgba(6,182,212,.08),rgba(124,58,237,.08));display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1rem;align-items:center;text-align:right;animation:fadeUp .9s ease .5s both}
 .growth-status-main{display:flex;align-items:center;gap:.7rem}.growth-status-dot{width:10px;height:10px;border-radius:50%;background:#10b981;box-shadow:0 0 14px rgba(16,185,129,.8);flex:0 0 auto}.growth-status-title{font-weight:800;color:#fff;font-size:.9rem}.growth-status-sub{font-size:.72rem;color:var(--muted)}.growth-status-metric{border-right:1px solid var(--border);padding-right:1rem}.growth-status-value{display:block;font-family:'Orbitron',sans-serif;color:var(--cyan2);font-size:1rem;font-weight:700}.growth-status-label{font-size:.7rem;color:var(--muted)}
 @media(max-width:768px){.growth-status{grid-template-columns:1fr;text-align:center}.growth-status-main{justify-content:center}.growth-status-metric{border-right:0;border-top:1px solid var(--border);padding: .7rem 0 0}}
@@ -81,7 +81,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 40px rgba(59,130,246,.6)}
 .btn-outline{background:rgba(6,182,212,.08);border:1px solid rgba(6,182,212,.4);color:var(--cyan2)}
 .btn-outline:hover{background:rgba(6,182,212,.15);box-shadow:var(--glow-c);transform:translateY(-2px)}
-.hero-stats{display:flex;gap:3rem;justify-content:center;flex-wrap:wrap;margin-top:4rem;padding-top:3rem;border-top:1px solid var(--border);animation:fadeUp .9s ease .6s both}
+.hero-stats{display:flex;gap:3rem;justify-content:center;flex-wrap:wrap;margin-top:4rem;padding-top:3rem;border-top:1px solid var(--border);animation:fadeUp .45s ease both}
 .hero-stat-num{font-family:'Orbitron',sans-serif;font-size:1.8rem;font-weight:700;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .hero-stat-label{font-size:.82rem;color:var(--muted);margin-top:2px}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
@@ -582,11 +582,11 @@ nav{min-height:64px;box-sizing:border-box}
     </div>
     <div class="growth-status" aria-live="polite">
       <div class="growth-status-main"><span class="growth-status-dot"></span><div><div class="growth-status-title" data-i18n="growth_title">محرك النمو العالمي يعمل</div><div class="growth-status-sub" id="growthCycleAt">تتم المزامنة كل 6 ساعات</div></div></div>
-      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">23</span><span class="growth-status-label" data-i18n="growth_products">منتجاً بصور موثقة</span></div>
+      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">67</span><span class="growth-status-label" data-i18n="growth_products">منتجاً بصور موثقة</span></div>
       <div class="growth-status-metric"><span class="growth-status-value" id="liveDataSource">JSON + AI</span><span class="growth-status-label" data-i18n="growth_source">مصدر البيانات</span></div>
     </div>
     <div class="hero-stats">
-      <div><div class="hero-stat-num" id="stat0">23</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
+      <div><div class="hero-stat-num" id="stat0">67</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
       <div><div class="hero-stat-num" id="stat1">11</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
       <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
       <div><div class="hero-stat-num" id="stat3">16</div><div class="hero-stat-label" data-i18n="stat_featured">منتجاً مميزاً</div></div>
@@ -1212,6 +1212,9 @@ const observer = new IntersectionObserver(entries => {
 	// Initialize
 	window.addEventListener('load', () => {
 	  changeLang(lang);
+	  loadProducts().catch(() => {});
+	  /* Reveal fallback: never leave hero/sections faded if IO misses */
+	  setTimeout(() => document.querySelectorAll('.reveal').forEach(el => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight * 1.2) el.classList.add('visible'); }), 900);
 	});
 </script>
 
