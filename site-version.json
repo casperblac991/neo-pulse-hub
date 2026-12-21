@@ -1,5 +1,5 @@
 {
-  "homeVersion": "2026.12.21.final-v4",
-  "updatedAt": "2026-12-21T00:57:00Z",
-  "message": "Final NEO fixes: Amazon button no wrap, QR grid, four platform cards, no newsletter popup, hero counts preset, chat chips wrap, clearer Brio exact photo."
+  "homeVersion": "2026.12.21.featured-exact-v5",
+  "updatedAt": "2026-12-21T01:00:00Z",
+  "message": "Featured grid: verified exact product photos only, no generic placeholders."
 }
