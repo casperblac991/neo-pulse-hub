@@ -116,8 +116,21 @@ export function serveStatic(app: Express) {
 
   app.use(express.static(distPath));
 
-  // fall through to index.html if the file doesn't exist
-  app.use("*", (_req, res) => {
-    res.sendFile(path.resolve(distPath, "index.html"));
+  // Clean URLs (/products -> products.html, /blog -> blog.html) and a real
+  // 404 for unknown paths. Never soft-404 unknown URLs with the homepage.
+  app.use("*", async (req, res) => {
+    if (req.path.startsWith("/api/")) {
+      return res.status(404).json({ success: false, error: "Not found" });
+    }
+    if ((req.method === "GET" || req.method === "HEAD") && !path.extname(req.path)) {
+      const clean = req.path.replace(/\/+$/, "") || "/index";
+      const filePath = path.resolve(distPath, "." + decodeURIComponent(clean) + ".html");
+      if (filePath.startsWith(path.resolve(distPath) + path.sep) && fs.existsSync(filePath)) {
+        return res.sendFile(filePath);
+      }
+    }
+    const notFound = path.resolve(distPath, "404.html");
+    if (fs.existsSync(notFound)) return res.status(404).sendFile(notFound);
+    return res.status(404).type("text/plain").send("404 Not Found");
   });
 }

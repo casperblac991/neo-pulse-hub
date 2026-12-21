@@ -515,7 +515,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 </head>
 <body>
 <div class="bg-grid"></div><div class="bg-grad"></div><div class="scanline"></div>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d969794039a64dc9ad1487624f0f6b61"}'></script>
+<!-- Cloudflare Web Analytics: OFF by default; scripts/consent.js loads it only after explicit consent -->
 <nav>
   <a href="index.html" class="nav-logo">NEO PULSE HUB</a>
   <ul class="nav-links">
@@ -840,7 +840,7 @@ const T = {
 
 // مساعد الصفحة الرئيسية: لا تُمرَّر مفاتيح API إلى المتصفح؛ يستدعي API المنشور على Render فقط.
 const NEO_CFG = window.NEO_CONFIG || {};
-const CHAT_API_URL = NEO_CFG.chatApiUrl || '/api/chat'; // مساعد ذكي حقيقي، والكتالوج المحلي احتياط عند الفشل
+const CHAT_API_URL = NEO_CFG.chatApiUrl || (location.hostname.endsWith('.workers.dev') ? '' : '/api/chat'); // static preview has no backend: use local catalog assistant immediately, no 35s hang // مساعد ذكي حقيقي، والكتالوج المحلي احتياط عند الفشل
 let chatHistory = [];
 
 	function toggleChat(forceState) {
@@ -938,7 +938,7 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
       if (chatHello) chatHello.textContent = T[lang].chat_hello;
       window.NeoStore?.renderCompareBar();
       window.AuthClient?.updateUI();
-      if (PRODUCTS.length) { renderCategories(PRODUCTS); displayProducts(); } else loadProducts();
+      if (PRODUCTS.length) { renderCategories(PRODUCTS.filter(p => p.image_exact === true && Boolean(p.image_source))); displayProducts(); } else loadProducts();
       requestAnimationFrame(() => window.scrollTo(0, scrollY));
 	}
 
@@ -958,6 +958,7 @@ function updateTranslations() {
   const email = document.getElementById('emailInput');
   if (email) email.placeholder = T[lang].email_placeholder;
   document.querySelectorAll('#qr-strip,#qr-strip + section,#qr-strip + section + section').forEach(el => el.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl'));
+  document.querySelectorAll('a[data-i18n="nav_blog_ar"]').forEach(a => { a.href = lang === 'en' ? 'blog/en/' : 'blog/ar/'; });
 }
 
 function updateCycleAt() {

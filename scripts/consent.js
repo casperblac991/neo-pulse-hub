@@ -6,6 +6,7 @@
 (() => {
   const GA_ID = 'G-JSJYQX8V65';
   const ADSENSE_CLIENT = 'ca-pub-5154456531537651';
+  const CF_BEACON_TOKEN = 'd969794039a64dc9ad1487624f0f6b61'; // public site token, loaded only after consent
   const KEY = 'neo_measurement_consent';
   const lang = () => (document.documentElement.lang || localStorage.getItem('nph_lang') || 'ar').startsWith('en') ? 'en' : 'ar';
   const T = {
@@ -21,6 +22,10 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date()); window.gtag('config', GA_ID);
+    const cf = document.createElement('script');
+    cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    cf.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
+    document.head.appendChild(cf);
     if (document.querySelector('ins.adsbygoogle, [data-neo-adsense]')) {
       const ads = document.createElement('script');
       ads.async = true; ads.crossOrigin = 'anonymous';
