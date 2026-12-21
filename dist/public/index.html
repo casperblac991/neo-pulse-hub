@@ -41,7 +41,6 @@ body{font-family:'Cairo','Poppins',sans-serif;background:var(--bg);color:var(--t
 a{color:inherit;text-decoration:none}button{cursor:pointer;border:none;background:none;font-family:inherit}img{max-width:100%;display:block}
 .bg-grid{position:fixed;inset:0;z-index:-3;background-image:linear-gradient(rgba(59,130,246,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.04) 1px,transparent 1px);background-size:50px 50px;opacity:.5}
 .bg-grad{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse 80% 50% at 20% 20%,rgba(124,58,237,.12),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(6,182,212,.08),transparent 60%)}
-.scanline{position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.03) 2px,rgba(0,0,0,.03) 4px);opacity:.4}
 nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2.5rem;gap:1rem;background:rgba(2,5,16,.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
 .nav-logo{font-family:'Orbitron',sans-serif;font-size:1.1rem;font-weight:700;letter-spacing:.08em;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .nav-links{display:flex;align-items:center;gap:.2rem;list-style:none}
@@ -108,7 +107,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .product-name{font-size:1rem;font-weight:700;margin-bottom:.6rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .product-price-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .product-price{font-family:'Orbitron',sans-serif;font-size:1.2rem;font-weight:700;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.product-original{font-size:.82rem;color:var(--muted);text-decoration:line-through}
 .buy-btns{display:flex;gap:8px;margin-top:.9rem}
 .buy-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:.6rem .8rem;border-radius:var(--rp);font-size:.8rem;font-weight:700;cursor:pointer;transition:all var(--ease);color:#fff;text-decoration:none;border:none;position:relative;overflow:hidden}
 .buy-btn::after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transition:left .5s}
@@ -531,9 +529,15 @@ nav{min-height:64px;box-sizing:border-box}
  .chat-bubble{max-height:calc(100dvh - 112px)}
 }
 </style>
+<style id="neo-retest-20261221">
+.hero-stat-num,.growth-status-value{text-decoration:none}
+.hero-stats{border-top:none;background:rgba(2,5,16,.72);border:1px solid var(--border);border-radius:16px;padding:1.4rem 1.2rem}
+.growth-status{background:rgba(2,5,16,.72)}
+.product-img{background:linear-gradient(135deg,#e8eef7,#cbd5e1)}
+</style>
 </head>
 <body>
-<div class="bg-grid"></div><div class="bg-grad"></div><div class="scanline"></div>
+<div class="bg-grid"></div><div class="bg-grad"></div>
 <!-- Cloudflare Web Analytics: OFF by default; scripts/consent.js loads it only after explicit consent -->
 <nav>
   <a href="index.html" class="nav-logo">NEO PULSE HUB</a>
@@ -582,12 +586,12 @@ nav{min-height:64px;box-sizing:border-box}
     </div>
     <div class="growth-status" aria-live="polite">
       <div class="growth-status-main"><span class="growth-status-dot"></span><div><div class="growth-status-title" data-i18n="growth_title">محرك النمو العالمي يعمل</div><div class="growth-status-sub" id="growthCycleAt">تتم المزامنة كل 6 ساعات</div></div></div>
-      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">67</span><span class="growth-status-label" data-i18n="growth_products">منتجاً بصور موثقة</span></div>
+      <div class="growth-status-metric"><span class="growth-status-value" id="liveProductCount">107</span><span class="growth-status-label" data-i18n="growth_products">منتجاً بصور موثقة</span></div>
       <div class="growth-status-metric"><span class="growth-status-value" id="liveDataSource">JSON + AI</span><span class="growth-status-label" data-i18n="growth_source">مصدر البيانات</span></div>
     </div>
     <div class="hero-stats">
-      <div><div class="hero-stat-num" id="stat0">67</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
-      <div><div class="hero-stat-num" id="stat1">11</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
+      <div><div class="hero-stat-num" id="stat0">107</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
+      <div><div class="hero-stat-num" id="stat1">14</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
       <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
       <div><div class="hero-stat-num" id="stat3">16</div><div class="hero-stat-label" data-i18n="stat_featured">منتجاً مميزاً</div></div>
     </div>
@@ -602,12 +606,12 @@ nav{min-height:64px;box-sizing:border-box}
       <p class="section-sub" data-i18n="categories_sub">اختر من أحدث فئات التقنية الذكية</p>
     </div>
     <div class="categories-grid reveal" id="categoriesGrid">
-      <button type="button" class="cat-card" onclick="filterProducts(\'smartwatch\')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch">—</div></button>
-      <button type="button" class="cat-card" onclick="filterProducts(\'smart-glasses\')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count" data-cat-count="smart-glasses">—</div></button>
-      <button type="button" class="cat-card" onclick="filterProducts(\'health\')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count" data-cat-count="health">—</div></button>
-      <button type="button" class="cat-card" onclick="filterProducts(\'smart-home\')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count" data-cat-count="smart-home">—</div></button>
-      <button type="button" class="cat-card" onclick="filterProducts(\'earbuds\')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count" data-cat-count="earbuds">—</div></button>
-      <button type="button" class="cat-card" onclick="filterProducts(\'productivity\')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count" data-cat-count="productivity">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smartwatch\')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch" data-count="10">10 منتجات</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smart-glasses\')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count" data-cat-count="smart-glasses" data-count="1">1 منتج</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'health\')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count" data-cat-count="health" data-count="6">6 منتجات</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smart-home\')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count" data-cat-count="smart-home" data-count="8">8 منتجات</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'earbuds\')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count" data-cat-count="earbuds" data-count="9">9 منتجات</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'productivity\')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count" data-cat-count="productivity" data-count="10">10 منتجات</div></button>
     </div>
   </div>
 </section>
@@ -773,7 +777,7 @@ nav{min-height:64px;box-sizing:border-box}
     <script src="scripts/config.js"></script>
     <script src="scripts/storefront.js"></script>
     <script src="scripts/auth-client.js"></script>
-    <script src="scripts/product-visuals.js"></script>
+    <script src="scripts/product-visuals.js?v=20261221-thumb"></script>
 	<script>
 	'use strict';
 
@@ -970,6 +974,7 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
       if (chatHello) chatHello.textContent = T[lang].chat_hello;
       window.NeoStore?.renderCompareBar();
       window.AuthClient?.updateUI();
+      document.querySelectorAll('[data-cat-count][data-count]').forEach(el => { const n = Number(el.getAttribute('data-count')); el.textContent = n + ' ' + productWord(n); });
       if (PRODUCTS.length) { const exact = PRODUCTS.filter(p => p.image_exact === true && Boolean(p.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''))); renderCategories(exact); syncCountLabels(exact); displayProducts(); } else loadProducts();
       requestAnimationFrame(() => window.scrollTo(0, scrollY));
 	}
@@ -1176,7 +1181,7 @@ function displayProducts() {
     return `
     <div class="product-card">
       <div class="product-img">
-        <img src="${esc(visual.src)}" alt="${esc(visual.alt || pname)}" loading="lazy">
+        <img src="${esc(visual.src)}" alt="${esc(visual.alt || pname)}" loading="${currentFilter === 'featured' ? 'eager' : 'lazy'}" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()">
       </div>
       <div class="product-body">
         <span class="guide-label">${visual.verified ? (lang === 'en' ? 'Exact product photo' : 'صورة المنتج نفسه') : esc(visual.label || (lang === 'en' ? 'Category visual' : 'صورة توضيحية للفئة'))}</span>

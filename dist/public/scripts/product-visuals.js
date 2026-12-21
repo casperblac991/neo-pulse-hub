@@ -31,15 +31,61 @@
     return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
   }
 
+
+  /* MD5 (RFC 1321) — needed to derive Wikimedia thumbnail paths locally.
+     commons.wikimedia.org/wiki/Special:FilePath/... hotlinks are rate-limited
+     (HTTP 429) and render as blank cards; the same exact photo served from
+     thumb.wikimedia.org/.../960px-<file> loads reliably. Catalog data is
+     untouched: only the display URL is rewritten to the identical image. */
+  function md5hex(input) {
+    const bytes = new TextEncoder().encode(input);
+    const S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+    const K = []; for (let i = 0; i < 64; i++) K[i] = Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296);
+    const origLen = bytes.length;
+    const padded = new Uint8Array(((origLen + 9 + 63) >> 6) << 6);
+    padded.set(bytes); padded[origLen] = 0x80;
+    const dv = new DataView(padded.buffer);
+    dv.setUint32(padded.length - 8, (origLen << 3) >>> 0, true);
+    dv.setUint32(padded.length - 4, Math.floor(origLen / 536870912), true);
+    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+    const rot = (x, c) => (x << c) | (x >>> (32 - c));
+    for (let off = 0; off < padded.length; off += 64) {
+      const M = []; for (let i = 0; i < 16; i++) M[i] = dv.getUint32(off + i * 4, true);
+      let A = a0, B = b0, C = c0, D = d0;
+      for (let i = 0; i < 64; i++) {
+        let F, g;
+        if (i < 16) { F = (B & C) | (~B & D); g = i; }
+        else if (i < 32) { F = (D & B) | (~D & C); g = (5 * i + 1) % 16; }
+        else if (i < 48) { F = B ^ C ^ D; g = (3 * i + 5) % 16; }
+        else { F = C ^ (B | ~D); g = (7 * i) % 16; }
+        F = (F + A + K[i] + M[g]) >>> 0;
+        A = D; D = C; C = B;
+        B = (B + rot(F, S[i])) >>> 0;
+      }
+      a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
+    }
+    return [a0, b0, c0, d0].map((n) => [0, 8, 16, 24].map((sh) => ((n >>> sh) & 0xff).toString(16).padStart(2, '0')).join('')).join('');
+  }
+  function resolveImageUrl(url) {
+    const m = String(url || '').match(/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)/);
+    if (!m) return url;
+    let file; try { file = decodeURIComponent(m[1]); } catch (_) { return url; }
+    file = file.replace(/ /g, '_');
+    if (!/\.(?:jpe?g|png|webp|gif)$/i.test(file)) return url;
+    const h = md5hex(file);
+    const enc = encodeURIComponent(file);
+    return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.slice(0, 2)}/${enc}/960px-${enc}`;
+  }
+
   function get(product, lang = document.documentElement.lang || 'ar') {
     const verified = isVerifiedExact(product); const badge = lang === 'en' ? product?.image_badge_en : product?.image_badge_ar; const useImage = verified || Boolean(badge && /^https:\/\//.test(String(product?.image || '')));
     return {
       verified,
-      src: useImage ? product.image : categoryVisual(product, lang),
+      src: useImage ? resolveImageUrl(product.image) : categoryVisual(product, lang),
       alt: useImage ? localizedName(product, lang) : `${localizedName(product, lang)} — ${lang === 'en' ? 'category visual' : 'صورة توضيحية للفئة'}`,
       label: verified ? '' : (badge || (lang === 'en' ? 'Category visual — product photo pending verification' : 'صورة الفئة — صورة المنتج قيد التحقق')),
     };
   }
 
-  window.NeoPulseVisuals = { get, isVerifiedLocal, isVerifiedExact, localizedName };
+  window.NeoPulseVisuals = { get, isVerifiedLocal, isVerifiedExact, localizedName, resolveImageUrl };
 })();

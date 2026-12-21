@@ -54,8 +54,6 @@
     const lang = copy();
     grid.setAttribute('aria-busy', state === 'loading' ? 'true' : 'false');
     if (state === 'loading') {
-      text('toolbarCount', currentLang === 'en' ? 'Loading…' : 'جارٍ التحميل…');
-      text('visibleCount', '—');
       grid.innerHTML = '<div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>';
       return;
     }
@@ -104,13 +102,12 @@
       } catch (error) { lastError = error; }
     }
     console.error('Catalog loading failed:', lastError);
-    text('totalMetric', '—');
     showStatus('error');
   }
 
   function renderProducts() {
     const grid = $('productsGrid');
-    if (!grid) return;
+    if (!grid || !visibleProducts.length) return;
     const lang = copy();
     let filtered = visibleProducts.filter((product) => {
       const terms = `${localize(product.name)} ${localize(product.name, 'ar')} ${localize(product.name, 'en')} ${product.category || ''} ${product.category_ar || ''} ${product.category_en || ''}`.toLowerCase();
@@ -127,14 +124,14 @@
     }
     const hidden = Math.max(0, allProducts.length - visibleProducts.length);
     const notice = `<div class="catalog-notice" role="status">● ${escapeHTML(lang.notice(visibleProducts.length, hidden))}</div>`;
-    grid.innerHTML = notice + filtered.map((product) => {
+    grid.innerHTML = notice + filtered.map((product, idx) => {
       const name = escapeHTML(localize(product.name));
       const category = escapeHTML(currentLang === 'en' ? product.category_en : product.category_ar);
       const badge = product.featured ? lang.featured : '';
       const specs = Object.entries(localize(product.specifications) || localize(product.specs) || {}).slice(0, 3).map(([key, value]) => `<span>${escapeHTML(key)}: ${escapeHTML(localize(value))}</span>`).join('');
       const amazon = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : '';
       const aliexpress = /^https:\/\//.test(product.affiliate_aliexpress || '') ? product.affiliate_aliexpress : '';
-      return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(product.image)}" alt="${name}" loading="lazy"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">${escapeHTML(lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt">AliExpress</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
+      return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${idx < 12 ? 'eager' : 'lazy'}" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">${escapeHTML(lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt">AliExpress</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
     }).join('');
     window.NeoStore?.renderCompareBar();
   }
