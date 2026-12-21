@@ -3055,7 +3055,7 @@
     "rating": 4.6,
     "reviews": 27752,
     "stock": 20,
-    "image": "",
+    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
     "badge": {
       "ar": "مميز",
       "en": "Sale"
@@ -3085,7 +3085,12 @@
     },
     "added_at": "2026-07-03T09:18:55.239387",
     "added_by": "expansion_v1",
-    "gallery": [],
+    "gallery": [
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
+      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+    ],
     "specifications": {
       "ar": {},
       "en": {}
