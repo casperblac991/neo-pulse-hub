@@ -18,17 +18,17 @@
   const copy = () => currentLang === 'en' ? {
     loadingTitle: 'Loading the catalog', loadingBody: 'We are bringing the verified-photo products into the guide.',
     errorTitle: 'The catalog could not be loaded', errorBody: 'Please check your connection and try again. Your filters are ready once the catalog returns.', retry: 'Try again',
-    empty: 'No verified-photo products match yet. Try another term or category.', visible: 'verified-photo products',
+    empty: 'No verified-photo products match yet. Try another term or category.', visible: 'verified-photo products', visibleOne: 'verified-photo product',
     checkPrice: 'Check price at seller', buyAmazon: 'Buy on Amazon', details: 'Read guide', compare: '⚖️ Compare',
     exactPhoto: '✓ Exact product photo — verified', featured: 'Featured',
-    notice: (shown, hidden) => `Showing ${shown} products with verified exact photos only. ${hidden} more catalog items stay hidden until an exact photo is verified — no placeholder images, no unverified prices or ratings. Links are affiliate links; we may earn a commission at no extra cost to you. Check price, availability and shipping at the seller.`
+    notice: (shown, hidden) => `Showing ${shown} ${shown === 1 ? 'product' : 'products'} with verified exact photos only. ${hidden} more catalog ${hidden === 1 ? 'item stays' : 'items stay'} hidden until an exact photo is verified — no placeholder images, no unverified prices or ratings. Links are affiliate links; we may earn a commission at no extra cost to you. Check price, availability and shipping at the seller.`
   } : {
     loadingTitle: 'جارٍ تحميل الكتالوج', loadingBody: 'نحضّر المنتجات ذات الصور الموثقة لعرضها في الدليل.',
     errorTitle: 'تعذر تحميل الكتالوج', errorBody: 'تحقق من اتصالك ثم حاول مجدداً. ستصبح الفلاتر جاهزة فور عودة الكتالوج.', retry: 'إعادة المحاولة',
     empty: 'لا توجد منتجات بصور موثقة مطابقة حالياً. جرّب كلمة أو فئة أخرى.', visible: 'منتجاً بصور موثقة',
     checkPrice: 'تحقق من السعر عند البائع', buyAmazon: 'اشترِ من أمازون', details: 'اقرأ الدليل', compare: '⚖️ قارن',
     exactPhoto: '✓ صورة المنتج نفسه — موثقة', featured: 'مميز',
-    notice: (shown, hidden) => `نعرض ${shown} منتجاً بصور دقيقة موثقة فقط. ${hidden} منتجاً آخر في الكتالوج مخفي حتى تتوفر له صورة دقيقة موثقة — بلا صور عامة وبلا أسعار أو تقييمات غير موثقة. الروابط أفلييت؛ قد نحصل على عمولة بدون تكلفة إضافية عليك. تحقق من السعر والتوفر والشحن عند البائع.`
+    notice: (shown, hidden) => `نعرض ${shown} ${shown === 1 ? 'منتج' : shown === 2 ? 'منتجين' : 'منتجاً'} بصور دقيقة موثقة فقط. ${hidden} ${hidden === 1 ? 'منتج آخر' : hidden === 2 ? 'منتجان آخران' : 'منتجاً آخر'} في الكتالوج ${hidden === 2 ? 'مخفيان' : 'مخفي'} حتى تتوفر له صورة دقيقة موثقة — بلا صور عامة وبلا أسعار أو تقييمات غير موثقة. الروابط أفلييت؛ قد نحصل على عمولة بدون تكلفة إضافية عليك. تحقق من السعر والتوفر والشحن عند البائع.`
   };
 
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
@@ -118,7 +118,7 @@
     });
     if (sortMode === 'name') filtered.sort((a, b) => localize(a.name).localeCompare(localize(b.name), currentLang));
     else filtered.sort((a, b) => ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) || localize(a.name).localeCompare(localize(b.name), currentLang));
-    text('visibleCount', `${filtered.length} ${lang.visible}`);
+    text('visibleCount', `${filtered.length} ${filtered.length === 1 && lang.visibleOne ? lang.visibleOne : lang.visible}`);
     text('toolbarCount', `${filtered.length} ${currentLang === 'en' ? 'of' : 'من'} ${visibleProducts.length}`);
     grid.setAttribute('aria-busy', 'false');
     if (!filtered.length) {
