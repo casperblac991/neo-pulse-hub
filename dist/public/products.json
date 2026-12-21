@@ -3598,7 +3598,7 @@
       "ar": "الأكثر مبيعاً",
       "en": "Sale"
     },
-    "featured": false,
+    "featured": true,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Dell+XPS+13+Plus+9320&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
@@ -4607,7 +4607,7 @@
       "ar": "عرض محدود",
       "en": "New"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": true,
     "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Odyssey+G7+G75F+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
     "asin": "",

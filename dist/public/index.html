@@ -783,7 +783,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 
 const AMAZON_TAG = 'neopulsehub09-20';
 const MANAGER_URL = 'https://neo-pulse-manager.onrender.com';
-const APP_VERSION = '2026.12.21.final-v4';
+const APP_VERSION = '2026.12.21.featured-exact-v5';
 
 // يتحقق من ملف إصدار غير مخزّن مؤقتاً؛ عند وصول إصدار أحدث يعيد فتح الصفحة برابط مميز بالنسخة.
 async function synchronizeBuildVersion() {
@@ -1144,15 +1144,17 @@ function renderCategories(products) {
 function displayProducts() {
   const grid = document.getElementById('productsGrid');
   let filtered;
+  const hasExactPhoto = p => p.image_exact === true && Boolean(p.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
   if (currentFilter !== 'featured') {
-    filtered = PRODUCTS.filter(p => p.category === currentFilter).slice(0, 12);
+    // Homepage grid never shows generic category placeholders as product cards.
+    filtered = PRODUCTS.filter(p => p.category === currentFilter && hasExactPhoto(p)).slice(0, 12);
   } else {
-    // Featured first (real `featured` flag), then rating — never just file order.
-    const featured = PRODUCTS.filter(p => p.featured);
-    const rest = PRODUCTS.filter(p => !p.featured)
-      ; // unverified ratings are not used for ranking
-    filtered = featured.concat(rest).slice(0, NEO_CFG.featuredLimit || 16);
+    // Featured = flagged AND verified exact real photo only. Never fill with unverified products.
+    filtered = PRODUCTS.filter(p => p.featured && hasExactPhoto(p)).slice(0, NEO_CFG.featuredLimit || 16);
   }
+  const titleEl = document.getElementById('productsTitle');
+  if (titleEl) titleEl.textContent = currentFilter === 'featured' ? T[lang].products_title : ((PRODUCTS.find(p=>p.category===currentFilter)||{})[lang==='en'?'category_en':'category_ar'] || currentFilter);
+  if (!filtered.length) { grid.innerHTML = '<p style="text-align:center;padding:40px;color:#94a3b8;">' + (lang==='en' ? 'Verified product photos for this category are being prepared.' : 'صور منتجات موثقة لهذه الفئة قيد التجهيز.') + '</p>'; return; }
   const esc = window.NeoStore ? window.NeoStore.esc : (v => String(v ?? ''));
   grid.innerHTML = filtered.map(product => {
     const visual = window.NeoPulseVisuals?.get(product, lang) || { src: 'images/product-fallback.svg', alt: '' };
