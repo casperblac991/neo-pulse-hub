@@ -32,8 +32,8 @@ nav{position:sticky;top:0;z-index:200;display:flex;align-items:center;justify-co
 .nav-links a{font-size:.85rem;color:var(--muted);padding:.35rem .8rem;border-radius:var(--rp);transition:color var(--ease),background var(--ease)}
 .nav-links a:hover{color:var(--cyan2);background:rgba(6,182,212,.08)}
 .nav-right{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
-.nav-cart{display:flex;align-items:center;gap:6px;font-size:.85rem;font-weight:600;color:var(--text);background:rgba(59,130,246,.1);border:1px solid var(--border2);border-radius:var(--rp);padding:.4rem 1rem;transition:all var(--ease);white-space:nowrap}
-.nav-cart:hover{background:rgba(59,130,246,.2);color:var(--blue2)}
+.nav-pill{display:flex;align-items:center;gap:6px;font-size:.85rem;font-weight:600;color:var(--text);background:rgba(59,130,246,.1);border:1px solid var(--border2);border-radius:var(--rp);padding:.4rem 1rem;transition:all var(--ease);white-space:nowrap}
+.nav-pill:hover{background:rgba(59,130,246,.2);color:var(--blue2)}
 .lang-switch{display:flex;background:var(--surface2);border:1px solid var(--border);border-radius:var(--rp);overflow:hidden}
 .lang-btn{padding:.3rem .8rem;font-size:.8rem;font-weight:600;color:var(--muted);transition:all var(--ease)}
 .lang-btn.active{background:var(--blue);color:#fff}
@@ -49,25 +49,15 @@ nav{position:sticky;top:0;z-index:200;display:flex;align-items:center;justify-co
 .sep{color:rgba(99,179,237,.3)}
 .product-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-bottom:3rem}
 .img-box{border-radius:var(--r2);overflow:hidden;background:var(--surface2);border:1px solid var(--border);aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative}
-.img-box img{width:100%;height:100%;object-fit:cover}
+.img-box img{width:100%;height:100%;object-fit:contain;padding:1rem;box-sizing:border-box}
 .badge{position:absolute;top:1rem;right:1rem;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-size:.78rem;font-weight:700;padding:.25rem .8rem;border-radius:var(--rp)}
 .product-cat{font-size:.72rem;color:var(--cyan2);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.6rem}
 .product-name{font-size:clamp(1.3rem,2.5vw,1.9rem);font-weight:900;line-height:1.25;margin-bottom:.8rem}
-.stars-row{display:flex;align-items:center;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
-.stars{color:var(--gold);font-size:1rem}
-.rev{font-size:.82rem;color:var(--muted)}
 .price-box{display:flex;align-items:baseline;gap:.8rem;margin-bottom:1.5rem;flex-wrap:wrap}
-.price-big{font-family:'Orbitron',sans-serif;font-size:2rem;font-weight:700;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.orig-price{font-size:1rem;color:var(--muted);text-decoration:line-through}
+.price-big{font-size:1.35rem;font-weight:700;background:linear-gradient(135deg,var(--blue2),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .stock-indicator{display:flex;align-items:center;gap:.5rem;font-size:.85rem;margin-bottom:1.5rem;flex-wrap:wrap}
 .stock-dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:blink 1.5s infinite;flex-shrink:0}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
-.qty-row{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem}
-.qty-label{font-size:.85rem;color:var(--muted)}
-.qty-control{display:flex;align-items:center;gap:.5rem;background:var(--surface2);border:1px solid var(--border2);border-radius:var(--rp);padding:.2rem .4rem}
-.qty-btn{width:28px;height:28px;border-radius:50%;background:rgba(59,130,246,.1);color:var(--blue2);font-size:1.1rem;font-weight:700;display:flex;align-items:center;justify-content:center;transition:background var(--ease)}
-.qty-btn:hover{background:rgba(59,130,246,.25)}
-.qty-num{min-width:2rem;text-align:center;font-weight:700;font-size:1rem}
 .action-row{display:flex;gap:.8rem;margin-bottom:1.5rem;flex-wrap:wrap}
 .btn{padding:.75rem 1.8rem;border-radius:var(--rp);font-size:.95rem;font-weight:700;transition:all var(--ease)}
 .btn-primary{background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;flex:1;min-width:140px}
@@ -111,7 +101,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 .fc a{display:block;font-size:.84rem;color:var(--muted);margin-bottom:.45rem;transition:color var(--ease)}
 .fc a:hover{color:var(--cyan2)}
 .fb{font-size:.78rem;color:rgba(226,232,240,.3);text-align:center;padding-top:1.2rem;border-top:1px solid var(--border)}
-@media(max-width:768px){.product-layout{grid-template-columns:1fr}.nav-links{display:none}.hamburger{display:flex}}
+@media(max-width:768px){.product-layout{grid-template-columns:minmax(0,1fr);gap:1.5rem}.nav-links{display:none}.hamburger{display:flex}.action-row{flex-direction:column}.action-row .btn{width:100%;text-align:center;box-sizing:border-box}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding-bottom:96px}}
 @media(max-width:600px){.fg{grid-template-columns:1fr}}
     .user-dropdown { position: relative; display: inline-block; }
     .dropdown-content {
@@ -135,17 +125,6 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
     }
     .dropdown-content a:hover { background: rgba(59, 130, 246, 0.1); color: var(--blue2); }
     .user-dropdown:hover .dropdown-content { display: block; }
-    .currency-select {
-        background: var(--surface2);
-        color: var(--text);
-        border: 1px solid var(--border);
-        border-radius: var(--rp);
-        padding: 0.3rem 0.5rem;
-        font-size: 0.8rem;
-        cursor: pointer;
-        outline: none;
-        margin-right: 10px;
-    }
 	</style>
     <script src="scripts/config.js"></script>
     <script src="scripts/storefront.js"></script>
@@ -168,13 +147,6 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 	      <button class="lang-btn active" id="langAr" onclick="changeLang('ar')">عربي</button>
 	      <button class="lang-btn" id="langEn" onclick="changeLang('en')">EN</button>
 	    </div>
-        <select class="currency-select" onchange="changeCurrency(this.value)">
-            <option value="USD">$ USD</option>
-            <option value="SAR">ر.س SAR</option>
-            <option value="AED">د.إ AED</option>
-            <option value="EUR">€ EUR</option>
-        </select>
-	    <a href="checkout.html" class="nav-cart" id="cartLink"><span id="nav_cart" data-cart-label>&#x1F6D2; السلة</span></a>
         <div id="auth-nav-item"></div>
 	    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
 	      <span></span><span></span><span></span>
@@ -252,25 +224,10 @@ var T = {
     loading_text: 'جاري التحميل...',
     desc_title: 'وصف المنتج',
     related_title: 'منتجات مشابهة',
-    qty_label: 'الكمية:',
-    add_cart: 'أضف للسلة',
-    in_cart: 'في السلة',
-    buy_now: 'اشتر الآن',
-    in_stock: 'متوفر',
-    ships_in: 'شحن خلال',
-    days: 'أيام',
-    reviews: 'تقييم',
-    out_of: 'من',
-    warranty: 'ضمان',
-    months: 'شهر',
-    t1: 'إرجاع 30 يوم',
-    t2: 'دفع آمن',
-    t3: 'شحن سريع',
     nav_home: 'الرئيسية',
     nav_products: 'المنتجات',
     nav_about: 'من نحن',
     nav_contact: 'اتصل بنا',
-    nav_cart: 'السلة',
     m_home: 'الرئيسية',
     m_products: 'المنتجات',
     m_about: 'من نحن',
@@ -289,9 +246,6 @@ var T = {
     fc3_title: 'الدعم',
     fc3_faq: 'الأسئلة الشائعة',
     footer_copy: 'جميع الحقوق محفوظة 2026',
-    toast_added: 'تمت الإضافة للسلة',
-    toast_already: 'المنتج موجود في السلة',
-    only_left: 'باقي فقط',
     buy_amazon: 'اشترِ من أمازون',
     buy_aliexpress: 'اشترِ من AliExpress'
   },
@@ -300,25 +254,10 @@ var T = {
     loading_text: 'Loading...',
     desc_title: 'Product Description',
     related_title: 'Related Products',
-    qty_label: 'Quantity:',
-    add_cart: 'Add to Cart',
-    in_cart: 'In Cart',
-    buy_now: 'Buy Now',
-    in_stock: 'In Stock',
-    ships_in: 'Ships in',
-    days: 'days',
-    reviews: 'reviews',
-    out_of: 'out of',
-    warranty: 'Warranty',
-    months: 'mo',
-    t1: '30-Day Returns',
-    t2: 'Secure Payment',
-    t3: 'Fast Shipping',
     nav_home: 'Home',
     nav_products: 'Products',
     nav_about: 'About',
     nav_contact: 'Contact',
-    nav_cart: 'Cart',
     m_home: 'Home',
     m_products: 'Products',
     m_about: 'About',
@@ -337,17 +276,13 @@ var T = {
     fc3_title: 'Support',
     fc3_faq: 'FAQ',
     footer_copy: 'All Rights Reserved 2026',
-    toast_added: 'Added to cart',
-    toast_already: 'Already in cart',
-    only_left: 'Only',
-    buy_amazon: 'Buy from Amazon',
+    buy_amazon: 'Buy on Amazon',
     buy_aliexpress: 'Buy from AliExpress'
   }
 };
 
 var lang = 'ar';
 var product = null;
-var qty = 1;
 var allProducts = [];
 
 function safeStorage(action, key, val) {
@@ -356,17 +291,6 @@ function safeStorage(action, key, val) {
     if (action === 'set') localStorage.setItem(key, val);
   } catch(e) {}
   return null;
-}
-
-function getCart() {
-  try {
-    var c = safeStorage('get', 'nph_cart');
-    return c ? JSON.parse(c) : [];
-  } catch(e) { return []; }
-}
-
-function saveCart(c) {
-  try { safeStorage('set', 'nph_cart', JSON.stringify(c)); } catch(e) {}
 }
 
 function applyLang(l) {
@@ -384,10 +308,9 @@ function applyLang(l) {
     var el = document.getElementById(keys[i]);
     if (el) el.textContent = tObj[keys[i]];
   }
-  updateCartBadge();
   if (window.AuthClient) window.AuthClient.updateUI();
   if (product) {
-    if (window.NeoStore) window.NeoStore.setCatalog(allProducts);
+    if (window.NeoStore) window.NeoStore.setCatalog(allProducts.filter(hasExactPhoto));
     renderProduct();
     renderRelated();
     if (window.NeoStore) window.NeoStore.renderCompareBar();
@@ -395,33 +318,6 @@ function applyLang(l) {
 }
 
 function changeLang(l) { applyLang(l); }
-
-function changeCurrency(newCurrency) {
-    localStorage.setItem('nph_currency', newCurrency);
-    if (product) renderProduct();
-}
-
-function formatProductPrice(item, amount, useGlobal) {
-  var currency = safeStorage('get', 'nph_currency') || 'USD';
-  var symbols = { USD: '$', SAR: 'ر.س', AED: 'د.إ', EUR: '€' };
-  var rates = { USD: 1, SAR: 3.75, AED: 3.67, EUR: 0.92 };
-  var value = Number(amount || 0);
-  if (useGlobal && item && item.global_prices && item.global_prices[currency] != null) {
-    value = Number(item.global_prices[currency]);
-  } else {
-    value = value * (rates[currency] || 1);
-  }
-  var locale = lang === 'ar' ? 'ar-SA' : 'en-US';
-  return symbols[currency] + ' ' + value.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-}
-
-function updateCartBadge() {
-  if (window.NeoStore) { window.NeoStore.updateCartBadges(); return; }
-  var cart = getCart();
-  var n = cart.reduce(function (sum, i) { return sum + (Number(i.qty) || 1); }, 0);
-  var el = document.getElementById('nav_cart');
-  if (el) el.textContent = n > 0 ? '🛒 ' + T[lang].nav_cart + ' (' + n + ')' : '🛒 ' + T[lang].nav_cart;
-}
 
 function toggleMenu() {
   var d = document.getElementById('mobileDrawer');
@@ -450,53 +346,25 @@ function showToast(icon, msg) {
   setTimeout(function() { t.className = 'toast'; }, 2500);
 }
 
-function changeQty(delta) {
-  qty = qty + delta;
-  if (qty < 1) qty = 1;
-  var maxStock = product ? Number(product.stock || 25) : 25;
-  if (qty > maxStock) qty = maxStock;
-  var el = document.getElementById('qtyNum');
-  if (el) el.textContent = qty;
-}
-
-function addToCart() {
-  if (!product) return;
-  var t = T[lang];
-  if (window.NeoStore) window.NeoStore.addToCart(product, qty);
-  else {
-    var cart = getCart(); var found = null;
-    for (var i = 0; i < cart.length; i++) if (cart[i].id === product.id) found = cart[i];
-    if (found) found.qty = (Number(found.qty) || 1) + qty;
-    else cart.push({ id: product.id, name_ar: (product.name && product.name.ar) || '', name_en: (product.name && product.name.en) || '', price: product.price, image: product.image, qty: qty });
-    saveCart(cart);
-  }
-  updateCartBadge();
-  var pname = lang === 'en' ? ((product.name && product.name.en) || '') : ((product.name && product.name.ar) || '');
-  showToast('OK', t.toast_added + ': ' + pname);
-  var btn = document.getElementById('cartBtn');
-  if (btn) btn.textContent = t.in_cart;
-}
-
-function buyNow() {
-  if (!product) return;
-  addToCart();
-  setTimeout(function() {
-    window.location.href = 'checkout.html?id=' + product.id + '&qty=' + qty;
-  }, 300);
-}
-
 function el(id) { return document.getElementById(id); }
+
+function hasExactPhoto(p) {
+  return p && p.image_exact === true && Boolean(p.image_source) &&
+    /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
+}
 
 function renderProduct() {
   var layout = el('productLayout');
   if (!layout || !product) return;
 
   var t = T[lang];
-  var cart = getCart();
-  var stock = Number(product.stock || 25);
-  var inCart = false;
-  for (var i = 0; i < cart.length; i++) {
-    if (cart[i].id === product.id) { inCart = true; break; }
+  var exact = hasExactPhoto(product);
+  if (!exact) {
+    // Hidden from the catalog grid until an exact photo is verified:
+    // keep the URL working for existing links, honestly labelled, noindex.
+    var robots = document.querySelector('meta[name="robots"]');
+    if (!robots) { robots = document.createElement('meta'); robots.setAttribute('name', 'robots'); document.head.appendChild(robots); }
+    robots.setAttribute('content', 'noindex,follow');
   }
 
   var pname = lang === 'en' 
@@ -504,23 +372,16 @@ function renderProduct() {
     : (product.name_ar || (product.name && product.name.ar) || product.name_en || (product.name && product.name.en) || '');
   var pcat  = lang === 'en' ? (product.category_en || product.category_ar || '') : (product.category_ar || '');
   var pdesc = lang === 'en' ? (product.description_en || (product.description && product.description.en) || product.description_ar || (product.description && product.description.ar) || '') : (product.description_ar || (product.description && product.description.ar) || product.description_en || (product.description && product.description.en) || '');
-  var pbadge = lang === 'en' ? (product.badge_en || (product.badge && product.badge.en) || (typeof product.badge === 'string' ? product.badge : '') || '') : ((product.badge && product.badge.ar) || (typeof product.badge === 'string' ? product.badge : '') || product.badge_en || '');
   var features = lang === 'en' ? (product.features_en || (product.features && product.features.en) || product.features_ar || (product.features && product.features.ar) || []) : (product.features_ar || (product.features && product.features.ar) || product.features_en || (product.features && product.features.en) || []);
 
   document.title = pname + ' | NEO PULSE HUB';
   var bread = el('breadProduct');
   if (bread) bread.textContent = pname;
 
-  var rf = Math.floor(product.rating || 4);
-  var stars = '';
-  for (var s = 0; s < rf; s++) stars += '\u2605';
-  for (var s = rf; s < 5; s++) stars += '\u2606';
 
   var stockHtml = '<span style="color:var(--muted);font-weight:600">' + (lang === 'en' ? 'Availability, shipping & returns at the seller' : 'التوفر والشحن والإرجاع عند البائع') + '</span>';
 
 
-  var badgeHtml = pbadge
-    ? '<span class="badge">' + pbadge + '</span>' : '';
 
   var featHtml = '';
   if (features.length) {
@@ -531,10 +392,7 @@ function renderProduct() {
     featHtml += '</ul>';
   }
 
-  var warranty = product.rating > 4.5 ? 24 : 12;
-
-  // Global Price Selection
-  var priceLabel = lang === 'en' ? 'Price at seller' : 'السعر عند البائع';
+  var priceLabel = lang === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع';
 
   // Gallery HTML
   var galleryHtml = '<div class="gallery-container">';
@@ -543,7 +401,7 @@ function renderProduct() {
   galleryHtml += '<div class="main-img-box img-box">'
     + '<img id="mainProductImg" src="' + gallery[0] + '" alt="' + visual.alt + '">'
     + (visual.label ? '<span style="position:absolute;bottom:1rem;inset-inline:1rem;padding:.4rem .6rem;text-align:center;background:rgba(2,5,16,.7);border:1px solid var(--border2);border-radius:8px;color:#c7f4fb;font-size:.72rem">' + visual.label + '</span>' : '')
-    + badgeHtml + '</div>';
+    + '</div>';
   
   if (gallery.length > 1) {
     galleryHtml += '<div class="thumb-row">';
@@ -557,8 +415,12 @@ function renderProduct() {
   }
   galleryHtml += '</div>';
 
+  var noticeHtml = exact
+    ? '<div style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(34,211,238,.3);border-radius:10px;background:rgba(34,211,238,.07);color:#c7f4fb;font-size:.82rem">' + (lang === 'en' ? '✓ Exact product photo — verified. Affiliate link: check price, availability and shipping at the seller.' : '✓ صورة المنتج نفسه — موثقة. رابط أفلييت: تحقق من السعر والتوفر والشحن عند البائع.') + '</div>'
+    : '<div role="status" style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(251,191,36,.4);border-radius:10px;background:rgba(251,191,36,.08);color:#fde68a;font-size:.82rem">' + (lang === 'en' ? 'This product is hidden from the catalog until a verified exact photo is available, so no placeholder image is shown as the product. The affiliate link still works; check price, availability and shipping at the seller.' : 'هذا المنتج مخفي من الكتالوج حتى تتوفر له صورة دقيقة موثقة، فلا نعرض صورة عامة على أنها المنتج. رابط الأفلييت يعمل؛ تحقق من السعر والتوفر والشحن عند البائع.') + '</div>';
   var html = galleryHtml
     + '<div class="product-info">'
+    + noticeHtml
     + '<div class="product-cat">' + pcat + '</div>'
     + '<h1 class="product-name">' + pname + '</h1>'
     + '<div class="price-box">'
@@ -608,7 +470,7 @@ function renderRelated() {
   for (var i = 0; i < allProducts.length; i++) {
     var p = allProducts[i];
     if (p.active === false) continue;
-    if (p.category === product.category && p.id !== product.id) {
+    if (p.category === product.category && p.id !== product.id && hasExactPhoto(p)) {
       related.push(p);
       if (related.length >= 4) break;
     }
@@ -634,7 +496,7 @@ function renderRelated() {
       + '<img src="' + relatedVisual.src + '" alt="' + relatedVisual.alt + '" loading="lazy">'
       + '<div class="rc-info">'
       + '<div class="rc-name">' + n + '</div>'
-      + '<div class="rc-price">' + (lang === 'en' ? 'Price at seller' : 'السعر عند البائع') + '</div>'
+      + '<div class="rc-price">' + (lang === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع') + '</div>'
       + '</div></div>';
   }
   grid.innerHTML = html;
@@ -707,11 +569,7 @@ function init() {
     var elem = el(keys[i]);
     if (elem) elem.textContent = tObj[keys[i]];
   }
-	  updateCartBadge();
-      
-      const savedCurrency = localStorage.getItem('nph_currency') || 'USD';
-      const select = document.querySelector('.currency-select');
-      if (select) select.value = savedCurrency;
+	      
 
 	  loadProduct();
 	}

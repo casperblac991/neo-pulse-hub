@@ -20,7 +20,8 @@
     status.textContent = message;
   };
   const clearStatus = () => { const status = $('giftStatus'); status.className = 'form-status'; status.textContent = ''; };
-  const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || 'images/product-fallback.svg', price: Number(p.price) || 0 });
+  const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || '' });
+  const hasExactPhoto = (p) => p?.image_exact === true && Boolean(p?.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p?.image || ''));
   const name = (p) => p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي';
   const description = (p) => p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج';
   const image = (p) => p.image || 'images/product-fallback.svg';
@@ -30,10 +31,9 @@
   function localRecommendations(products, interests, budget) {
     const tokens = interests.toLowerCase().split(/[،,\s]+/).map((item) => item.trim()).filter((item) => item.length > 1);
     const budgetLimit = maxBudget(budget);
-    return products.map((product) => {
+    return products.filter(hasExactPhoto).map((product) => {
       const terms = categoryTerms(product);
-      let score = Number(product.rating || 0) * 5;
-      if (product.price <= budgetLimit) score += 24; else score -= Math.min(30, Math.ceil((product.price - budgetLimit) / 20));
+      let score = product.featured ? 10 : 0;
       tokens.forEach((token) => { if (terms.includes(token)) score += 18; });
       Object.entries(intentMap).forEach(([category, hints]) => { if (product.category === category && hints.some((hint) => tokens.some((token) => token.includes(hint) || hint.includes(token)))) score += 15; });
       return { product, score };
@@ -58,10 +58,10 @@
     const results = $('giftResults'); const grid = $('resultsGrid');
     const label = mode === 'ai' ? 'توصية مخصصة بالذكاء الاصطناعي' : 'اقتراح ذكي من الكتالوج';
     const note = `<div class="recommendation-note"><strong>${label}</strong> · ${escapeHTML(reason || `اختيرت الخيارات بعد مواءمة الاهتمامات مع ${budgetLabels[budget] || 'الميزانية المحددة'}.`)}<br><small>ملف الهدية: ${escapeHTML(recipient)} · ${escapeHTML(budgetLabels[budget] || '')}</small></div>`;
-    grid.innerHTML = note + products.map((product) => {
+    grid.innerHTML = note + products.filter(hasExactPhoto).map((product) => {
       const link = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : `product-detail.html?id=${encodeURIComponent(product.id || '')}`;
       const visual = window.NeoPulseVisuals?.get(product, document.documentElement.lang || 'ar') || { src: image(product), alt: name(product), label: '' };
-      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy">${visual.label ? `<small class="recommendation-visual-note">${escapeHTML(visual.label)}</small>` : ''}<h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">$${Number(product.price || 0).toLocaleString()}</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">عرض المنتج</a></article>`;
+      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">تحقق من السعر عند البائع</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">اشترِ من أمازون</a></article>`;
     }).join('');
     results.style.display = 'block'; results.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }

@@ -1,9 +1,9 @@
-/* NEO PULSE HUB — shared storefront: real cart, client-side compare,
-   and a client-side catalog assistant. Works with or without config.js. */
+/* NEO PULSE HUB — shared storefront: client-side compare and a client-side
+   catalog assistant. Affiliate guide only: no cart, no static prices,
+   ratings or review counts — check price at the seller. */
 (function (global) {
   'use strict';
   var cfg = function () { return global.NEO_CONFIG || {}; };
-  var CART_KEY = function () { return cfg().cartKey || 'nph_cart'; };
   var COMPARE_KEY = function () { return cfg().compareKey || 'nph_compare'; };
   var catalog = [];
 
@@ -28,51 +28,6 @@
   }
   function writeJSON(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
 
-  /* ---------- cart (real, persisted, quantity-aware) ---------- */
-  function getCart() {
-    var c = readJSON(CART_KEY(), []);
-    return Array.isArray(c) ? c.filter(function (i) { return i && i.id; }) : [];
-  }
-  function saveCart(c) { writeJSON(CART_KEY(), c); updateCartBadges(); return c; }
-  function cartCount(c) { return (c || getCart()).reduce(function (s, i) { return s + (Number(i.qty) || 1); }, 0); }
-  function addToCart(product, qty) {
-    if (!product || !product.id) return getCart();
-    qty = Math.max(1, Number(qty) || 1);
-    var cart = getCart();
-    var found = null;
-    cart.forEach(function (i) { if (i.id === product.id) found = i; });
-    if (found) found.qty = (Number(found.qty) || 1) + qty;
-    else cart.push({
-      id: product.id,
-      name_ar: localize(product.name, 'ar') || product.name_ar || '',
-      name_en: localize(product.name, 'en') || product.name_en || '',
-      price: Number(product.price) || 0,
-      image: product.image || '',
-      qty: qty
-    });
-    return saveCart(cart);
-  }
-  function setCartQty(id, qty) {
-    var cart = getCart();
-    qty = Number(qty) || 0;
-    if (qty <= 0) cart = cart.filter(function (i) { return i.id !== id; });
-    else cart.forEach(function (i) { if (i.id === id) i.qty = qty; });
-    return saveCart(cart);
-  }
-  function removeFromCart(id) { return setCartQty(id, 0); }
-  function updateCartBadges() {
-    if (typeof document === 'undefined') return;
-    var n = cartCount();
-    document.querySelectorAll('[data-cart-count], #cartCount').forEach(function (el) {
-      el.textContent = n;
-      el.style.display = n > 0 ? 'inline-flex' : 'none';
-    });
-    document.querySelectorAll('[data-cart-label]').forEach(function (el) {
-      var base = lang() === 'en' ? '🛒 Cart' : '🛒 السلة';
-      el.textContent = n > 0 ? base + ' (' + n + ')' : base;
-    });
-  }
-
   /* ---------- compare (real, client-side, max 3) ---------- */
   function getCompare() {
     var c = readJSON(COMPARE_KEY(), []);
@@ -96,15 +51,6 @@
     return getCompare().map(function (id) {
       return catalog.filter(function (p) { return p.id === id; })[0];
     }).filter(Boolean);
-  }
-  function priceText(p) {
-    var cur = 'USD';
-    try { cur = localStorage.getItem('nph_currency') || cfg().defaultCurrency || 'USD'; } catch (e) {}
-    var symbols = cfg().currencySymbols || { USD: '$', SAR: 'ر.س', AED: 'د.إ', EUR: '€' };
-    var rates = cfg().currencyRates || { USD: 1, SAR: 3.75, AED: 3.67, EUR: 0.92 };
-    var v = (p.global_prices && p.global_prices[cur] != null)
-      ? Number(p.global_prices[cur]) : (Number(p.price) || 0) * (rates[cur] || 1);
-    return (symbols[cur] || '$') + ' ' + v.toFixed(2);
   }
   function specRows(p, l) {
     var specs = (p.specifications && (p.specifications[l] || p.specifications.en || p.specifications.ar)) || {};
@@ -184,10 +130,6 @@
       '<table><tr><th></th>' + items.map(function (p) {
         return '<th>' + esc(nameOf(p, l)) + '</th>';
       }).join('') + '</tr>' +
-      row(l === 'en' ? 'Price' : 'السعر', function (p) { return esc(priceText(p)); }) +
-      row(l === 'en' ? 'Rating' : 'التقييم', function (p) {
-        return p.rating ? esc(p.rating) + '/5' + (p.reviews ? ' (' + Number(p.reviews).toLocaleString() + ')' : '') : '—';
-      }) +
       row(l === 'en' ? 'Category' : 'الفئة', function (p) {
         return esc(l === 'en' ? (p.category_en || p.category || '') : (p.category_ar || p.category || ''));
       }) +
@@ -201,8 +143,8 @@
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +
       '</table><p style="margin-top:.7rem;font-size:.75rem;opacity:.75">' +
-      (l === 'en' ? 'Prices are confirmed on Amazon at checkout.'
-                  : 'تُؤكَّد الأسعار على أمازون عند إتمام الشراء.') + '</p>';
+      (l === 'en' ? 'Affiliate links: check price, availability and shipping at the seller.'
+                  : 'روابط أفلييت: تحقق من السعر والتوفر والشحن عند البائع.') + '</p>';
     modal.classList.add('open');
   }
 
@@ -233,38 +175,40 @@
     }
     var budgetMatch = q.match(/(\d+(?:[.,]\d+)?)/);
     var budget = budgetMatch ? parseFloat(budgetMatch[1].replace(',', '.')) : null;
+    // Only verified exact-photo products are recommended; prices are not
+    // verified here, so a budget cannot be used to filter honestly.
+    list = list.filter(function (p) {
+      return p && p.image_exact === true && Boolean(p.image_source) &&
+        /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
+    });
     var category = null;
     CATEGORY_KEYWORDS.forEach(function (pair) {
       if (!category && pair[1].some(function (k) { return q.indexOf(k) >= 0; })) category = pair[0];
     });
     var pool = list.filter(function (p) { return !category || p.category === category; });
-    if (budget) {
-      var under = pool.filter(function (p) { return Number(p.price) <= budget; });
-      if (under.length) pool = under;
-    }
     var wantsCompare = /قارن|مقارنة|compare|vs/.test(q);
-    var wantsCheap = /أرخص|ارخص|cheap|lowest|أقل سعر/.test(q);
     pool = pool.slice().sort(function (a, b) {
-      if (wantsCheap) return (a.price || 0) - (b.price || 0);
       return ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) ||
-             ((b.rating || 0) - (a.rating || 0)) || ((a.price || 0) - (b.price || 0));
+             nameOf(a, l).localeCompare(nameOf(b, l), l);
     });
     var top = pool.slice(0, wantsCompare ? 2 : 3);
     if (!top.length) {
-      return l === 'en' ? 'No matching products in the catalog yet. Try another category or budget.'
-                        : 'لا توجد منتجات مطابقة في الكتالوج حالياً. جرّب فئة أو ميزانية أخرى.';
+      return l === 'en' ? 'No verified-photo products match yet. Try another category.'
+                        : 'لا توجد منتجات بصور موثقة مطابقة حالياً. جرّب فئة أخرى.';
     }
     var lines = top.map(function (p, i) {
-      return (i + 1) + '. ' + nameOf(p, l) + ' — ' + priceText(p) +
-        (p.rating ? ' · ⭐ ' + p.rating + '/5' : '') +
+      return (i + 1) + '. ' + nameOf(p, l) + ' — ' +
+        (l === 'en' ? 'check price at seller' : 'تحقق من السعر عند البائع') +
         '\n   product-detail.html?id=' + p.id;
     });
     var head = wantsCompare
       ? (l === 'en' ? 'Here is a quick comparison of the top two:' : 'إليك مقارنة سريعة بين أفضل خيارين:')
       : (l === 'en' ? 'From our catalog, I suggest:' : 'من كتالوجنا أقترح عليك:');
     var tail = l === 'en'
-      ? 'Use the ⚖️ Compare button on any product for a side-by-side table. Prices are confirmed on Amazon.'
-      : 'استخدم زر ⚖️ قارن على أي منتج لجدول مقارنة كامل. تُؤكَّد الأسعار على أمازون.';
+      ? 'Use the ⚖️ Compare button on any product for a side-by-side table.' +
+        (budget ? ' We do not show unverified prices, so please check your budget at the seller.' : ' Check price at the seller.')
+      : 'استخدم زر ⚖️ قارن على أي منتج لجدول مقارنة كامل.' +
+        (budget ? ' لا نعرض أسعاراً غير موثقة، فتحقق من ميزانيتك عند البائع.' : ' تحقق من السعر عند البائع.');
     return head + '\n' + lines.join('\n') + '\n' + tail;
   }
   function ensureCatalog() {
@@ -281,9 +225,7 @@
   }
 
   var api = {
-    lang: lang, esc: esc, localize: localize, nameOf: nameOf, priceText: priceText,
-    getCart: getCart, saveCart: saveCart, addToCart: addToCart, setCartQty: setCartQty,
-    removeFromCart: removeFromCart, cartCount: cartCount, updateCartBadges: updateCartBadges,
+    lang: lang, esc: esc, localize: localize, nameOf: nameOf,
     getCompare: getCompare, toggleCompare: toggleCompare, clearCompare: clearCompare,
     openCompare: openCompare, renderCompareBar: renderCompareBar,
     setCatalog: setCatalog, ensureCatalog: ensureCatalog,
@@ -293,7 +235,6 @@
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', function () {
-      updateCartBadges();
       renderCompareBar();
     });
   }
