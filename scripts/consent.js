@@ -11,7 +11,7 @@
   const lang = () => {
     const q = new URLSearchParams(location.search).get('lang');
     if (q === 'en' || q === 'ar') return q;
-    return (document.documentElement.lang || localStorage.getItem('nph_lang') || 'ar').startsWith('en') ? 'en' : 'ar';
+    let saved=null; try{saved=localStorage.getItem('nph_lang')}catch(e){} return ((saved==='en'||saved==='ar') ? saved : (document.documentElement.lang || 'ar')).startsWith('en') ? 'en' : 'ar'; /* neo-products-inline-fix-20261221-inline1 */
   };
   function refresh() {
     const a = document.getElementById('neo-privacy-settings');

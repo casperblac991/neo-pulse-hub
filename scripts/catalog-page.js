@@ -11,7 +11,7 @@
   let currentCategory = 'all';
   let searchTerm = '';
   let sortMode = 'featured';
-  let currentLang = localStorage.getItem('nph_lang') || 'ar';
+  let currentLang = (() => { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') return q; return localStorage.getItem('nph_lang') || 'ar'; })(); /* neo-products-inline-fix-20261221-inline1 */
 
   const $ = (id) => document.getElementById(id);
   const text = (id, value) => { const el = $(id); if (el) el.textContent = value; };
@@ -142,7 +142,7 @@
   window.filterCategory = (category, button) => { currentCategory = category; document.querySelectorAll('.category-btn').forEach((item) => item.classList.remove('active')); button?.classList.add('active'); button?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); renderProducts(); };
   window.switchLanguage = (lang) => {
     currentLang = lang; localStorage.setItem('nph_lang', lang);
-    document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; document.title = lang === 'en' ? 'Global Products | NEO PULSE HUB' : 'المنتجات العالمية | NEO PULSE HUB'; const pv=document.getElementById('neo-privacy-settings'); if(pv) pv.textContent = lang==='en' ? 'Privacy & measurement settings' : 'إعدادات الخصوصية والقياس';
     $('langAr')?.classList.toggle('active', lang === 'ar'); $('langEn')?.classList.toggle('active', lang === 'en');
     document.querySelectorAll('[data-ar][data-en]').forEach((el) => { el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ar'); });
     document.querySelectorAll('[data-ar-ph][data-en-ph]').forEach((el) => { el.placeholder = lang === 'en' ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph'); });
@@ -152,5 +152,5 @@
     window.NeoStore?.renderCompareBar(); window.AuthClient?.updateUI();
     renderProducts();
   };
-  window.onload = () => { window.switchLanguage(localStorage.getItem('nph_lang') || 'ar'); fetchProducts(); };
+  window.onload = () => { window.switchLanguage(currentLang); fetchProducts(); };
 })();
