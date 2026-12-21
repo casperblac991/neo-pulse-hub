@@ -234,20 +234,20 @@ def create_product_object(product, index, base_id="NPH-EXP"):
     
     # صور بناءً على التصنيف
     category_images = {
-        "smartwatch": "https://m.media-amazon.com/images/I/71rSQvzS8QL._AC_SY679_.jpg",
-        "earbuds": "https://m.media-amazon.com/images/I/65bsB9JfUvL._AC_SY679_.jpg",
+        "smartwatch": "",
+        "earbuds": "",
         "headphones": "https://m.media-amazon.com/images/I/72TpY5M8JRL._AC_SY679_.jpg",
         "smart-home": "https://m.media-amazon.com/images/I/61ERwZ1H8eL._AC_SY679_.jpg",
         "health": "https://m.media-amazon.com/images/I/71X-4ycOHBL._AC_SY679_.jpg",
         "productivity": "https://m.media-amazon.com/images/I/61GN5Y+k8XL._AC_SY679_.jpg",
-        "gaming": "https://m.media-amazon.com/images/I/81tCtIXGKFL._AC_SY679_.jpg",
+        "gaming": "",
         "cameras": "https://m.media-amazon.com/images/I/51KzXhX+L0L._AC_SY679_.jpg",
         "smart-glasses": "https://m.media-amazon.com/images/I/71p0U-c1D9L._AC_SY679_.jpg",
         "accessories": "https://m.media-amazon.com/images/I/51KzXhX+L0L._AC_SY679_.jpg",
-        "kitchen": "https://m.media-amazon.com/images/I/71yvxNx9g2L._AC_SY679_.jpg",
+        "kitchen": "",
         "sports": "https://m.media-amazon.com/images/I/71X-4ycOHBL._AC_SY679_.jpg",
         "car": "https://m.media-amazon.com/images/I/71J8TZ3V3VL._AC_SY679_.jpg",
-        "kids": "https://m.media-amazon.com/images/I/714fP0K2VXL._AC_SY679_.jpg",
+        "kids": "",
     }
     
     category_ar = {

@@ -12,19 +12,19 @@ def get_smart_link(name, tag="neopulsehub09-20"):
 
 def get_reliable_image(category):
     images = {
-        "smartwatch": "https://m.media-amazon.com/images/I/71rSQvzS8QL._AC_SL1500_.jpg",
-        "earbuds": "https://m.media-amazon.com/images/I/65bsB9JfUvL._AC_SL1500_.jpg",
+        "smartwatch": "",
+        "earbuds": "",
         "headphones": "https://m.media-amazon.com/images/I/72TpY5M8JRL._AC_SL1500_.jpg",
         "smart-home": "https://m.media-amazon.com/images/I/61ERwZ1H8eL._AC_SL1500_.jpg",
         "health": "https://m.media-amazon.com/images/I/71X-4ycOHBL._AC_SL1500_.jpg",
         "productivity": "https://m.media-amazon.com/images/I/61GN5Y+k8XL._AC_SL1500_.jpg",
-        "gaming": "https://m.media-amazon.com/images/I/81tCtIXGKFL._AC_SL1500_.jpg",
+        "gaming": "",
         "cameras": "https://m.media-amazon.com/images/I/51KzXhX+L0L._AC_SL1500_.jpg",
         "smart-glasses": "https://m.media-amazon.com/images/I/71p0U-c1D9L._AC_SL1500_.jpg",
         "car": "https://m.media-amazon.com/images/I/71J8TZ3V3VL._AC_SL1500_.jpg",
-        "kids": "https://m.media-amazon.com/images/I/714fP0K2VXL._AC_SL1500_.jpg",
+        "kids": "",
     }
-    return images.get(category, images["smartwatch"])
+    return images.get(category, "")  # no generic substitute: empty = no verified exact photo
 
 def sync():
     print("🚀 Starting Store & Warehouse Sync...")

@@ -62,7 +62,6 @@ TECH_IMAGES = {
         "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=800&q=80",
         "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
         "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
-        "https://images.unsplash.com/photo-1526738549149-8e07eca270b4?w=800&q=80",
         "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?w=800&q=80"
     ]
 }

@@ -135,7 +135,6 @@ IMAGE_LIBRARY = {
         "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&q=80",
         "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600&q=80",
         "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=600&q=80",
-        "https://images.unsplash.com/photo-1594882645560-3e93f0b74e31?w=600&q=80",
     ],
     "smart-home": [
         "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&q=80",

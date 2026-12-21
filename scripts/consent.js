@@ -77,6 +77,12 @@
     wrap.appendChild(a);
     (document.querySelector('footer') || document.body).appendChild(wrap);
   }
+  // Favicon: pages without a declared icon get the site icon.
+  if (!document.querySelector('link[rel~="icon"]')) {
+    const icon = document.createElement('link');
+    icon.rel = 'icon'; icon.type = 'image/svg+xml'; icon.href = '/favicon.svg';
+    document.head.appendChild(icon);
+  }
   window.NeoConsent = { openSettings, choice };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addLink); else addLink();
 })();

@@ -38,7 +38,7 @@ AMAZON_PRODUCTS = {
         "discount": 11,
         "rating": 4.8,
         "reviews": 15432,
-        "image": "https://m.media-amazon.com/images/I/81tCtIXGKFL._AC_SY679_.jpg",
+        "image": "",
         "prime": True,
         "badge": {"ar": "الأكثر مبيعاً", "en": "Best Seller"}
     },
@@ -52,7 +52,7 @@ AMAZON_PRODUCTS = {
         "discount": 14,
         "rating": 4.7,
         "reviews": 8934,
-        "image": "https://m.media-amazon.com/images/I/71rSQvzS8QL._AC_SY679_.jpg",
+        "image": "",
         "prime": True,
         "badge": {"ar": "جديد", "en": "New"}
     },
@@ -82,7 +82,7 @@ AMAZON_PRODUCTS = {
         "discount": 10,
         "rating": 4.8,
         "reviews": 28347,
-        "image": "https://m.media-amazon.com/images/I/65bsB9JfUvL._AC_SY679_.jpg",
+        "image": "",
         "prime": True,
         "badge": {"ar": "الأكثر طلباً", "en": "Most Wanted"}
     },
