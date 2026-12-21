@@ -107,7 +107,8 @@
 
   function renderProducts() {
     const grid = $('productsGrid');
-    if (!grid || !visibleProducts.length) return;
+    if (!grid) return;
+    if (!visibleProducts.length) { const lang0 = copy(); const n0 = parseInt(($('visibleCount')?.textContent||'').replace(/[^0-9]/g,''),10)||0; text('visibleCount', `${n0} ${n0===1&&lang0.visibleOne?lang0.visibleOne:lang0.visible}`); text('toolbarCount', `${n0} ${currentLang === 'en' ? 'of' : 'من'} ${n0}`); return; }
     const lang = copy();
     let filtered = visibleProducts.filter((product) => {
       const terms = `${localize(product.name)} ${localize(product.name, 'ar')} ${localize(product.name, 'en')} ${product.category || ''} ${product.category_ar || ''} ${product.category_en || ''}`.toLowerCase();
