@@ -513,6 +513,24 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 .product-img{background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:14px}
 @media(max-width:640px){.buy-btns{grid-template-columns:1fr 1fr}.buy-btns .buy-amazon{grid-column:1/-1}}
 </style>
+<style id="neo-phone-qa-20261221">
+html{scroll-padding-top:84px}[id]{scroll-margin-top:84px}
+nav{min-height:64px;box-sizing:border-box}
+.mobile-drawer{top:64px;height:calc(100dvh - 64px);overflow-y:auto;justify-content:flex-start}
+.hero{min-height:auto;padding-top:7.5rem}
+.growth-status{flex-wrap:wrap;max-width:100%}.growth-status-metric{min-width:0}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.cat-card{width:100%;font:inherit;color:inherit;text-align:center;cursor:pointer;min-height:112px}
+.cat-card:focus-visible{outline:3px solid var(--cyan2);outline-offset:3px}
+.toast{bottom:calc(92px + env(safe-area-inset-bottom));inset-inline-start:14px;left:auto;max-width:calc(100vw - 28px)}
+@media(max-width:768px){
+ .hero{padding:6.2rem 1rem 3rem}.hero-title{font-size:clamp(1.7rem,9vw,2.6rem);overflow-wrap:anywhere}
+ .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2.2rem;padding-top:1.6rem}
+ .growth-status{flex-direction:column;align-items:stretch;text-align:center}
+ .newsletter-form{flex-direction:column}.newsletter-input,.newsletter-form .btn{width:100%;min-height:52px;box-sizing:border-box}
+ .chat-bubble{max-height:calc(100dvh - 112px)}
+}
+</style>
 </head>
 <body>
 <div class="bg-grid"></div><div class="bg-grad"></div><div class="scanline"></div>
@@ -571,7 +589,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
       <div><div class="hero-stat-num" id="stat0">23</div><div class="hero-stat-label" data-i18n="stat_products">منتجاً بصور موثقة</div></div>
       <div><div class="hero-stat-num" id="stat1">11</div><div class="hero-stat-label" data-i18n="stat_customers">فئة منتجات</div></div>
       <div><div class="hero-stat-num" id="stat2">2</div><div class="hero-stat-label" data-i18n="stat_satisfaction">لغتان: عربي وإنجليزي</div></div>
-      <div><div class="hero-stat-num" id="stat3">16</div><div class="hero-stat-label" data-i18n="stat_featured">منتج مميز</div></div>
+      <div><div class="hero-stat-num" id="stat3">16</div><div class="hero-stat-label" data-i18n="stat_featured">منتجاً مميزاً</div></div>
     </div>
   </div>
 </section>
@@ -584,12 +602,12 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
       <p class="section-sub" data-i18n="categories_sub">اختر من أحدث فئات التقنية الذكية</p>
     </div>
     <div class="categories-grid reveal" id="categoriesGrid">
-      <div class="cat-card" onclick="filterProducts('smartwatch')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch">—</div></div>
-      <div class="cat-card" onclick="filterProducts('smart-glasses')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count" data-cat-count="smart-glasses">—</div></div>
-      <div class="cat-card" onclick="filterProducts('health')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count" data-cat-count="health">—</div></div>
-      <div class="cat-card" onclick="filterProducts('smart-home')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count" data-cat-count="smart-home">—</div></div>
-      <div class="cat-card" onclick="filterProducts('earbuds')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count" data-cat-count="earbuds">—</div></div>
-      <div class="cat-card" onclick="filterProducts('productivity')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count" data-cat-count="productivity">—</div></div>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smartwatch\')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smart-glasses\')"><div class="cat-icon">🥽</div><div class="cat-name" data-i18n="cat_glasses">نظارات وكاميرات</div><div class="cat-count" data-cat-count="smart-glasses">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'health\')"><div class="cat-icon">❤️</div><div class="cat-name" data-i18n="cat_health">الصحة الذكية</div><div class="cat-count" data-cat-count="health">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'smart-home\')"><div class="cat-icon">🏠</div><div class="cat-name" data-i18n="cat_smarthome">المنزل الذكي</div><div class="cat-count" data-cat-count="smart-home">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'earbuds\')"><div class="cat-icon">🎧</div><div class="cat-name" data-i18n="cat_earbuds">سماعات ذكية</div><div class="cat-count" data-cat-count="earbuds">—</div></button>
+      <button type="button" class="cat-card" onclick="filterProducts(\'productivity\')"><div class="cat-icon">💼</div><div class="cat-name" data-i18n="cat_productivity">الإنتاجية</div><div class="cat-count" data-cat-count="productivity">—</div></button>
     </div>
   </div>
 </section>
@@ -636,7 +654,7 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
 	      <button class="btn btn-primary" onclick="subscribeEmail()"><span data-i18n="newsletter_btn">اشترك ⚡</span></button>
 	    </div>
         <div style="margin-top:10px; font-size:0.75rem; color:var(--muted)">
-            <input type="checkbox" id="marketingConsent" checked> 
+            <input type="checkbox" id="marketingConsent"> 
             <label for="marketingConsent" data-i18n="consent">أوافق على استقبال عروض ترويجية (يمكنك إلغاء الاشتراك لاحقاً)</label>
         </div>
   </div>
@@ -658,10 +676,10 @@ body{padding-bottom:104px}.newsletter-inner{padding-inline-end:112px}@media(max-
       <div>
         <div class="footer-col-title" data-i18n="footer_store">الفئات</div>
         <ul class="footer-links">
-          <li><a href="#" onclick="filterProducts('smartwatch')" data-i18n="cat_smartwatch">⌚ ساعات ذكية</a></li>
-          <li><a href="#" onclick="filterProducts('health')" data-i18n="cat_health">❤️ الصحة الذكية</a></li>
-          <li><a href="#" onclick="filterProducts('smart-home')" data-i18n="cat_smarthome">🏠 المنزل الذكي</a></li>
-          <li><a href="#" onclick="filterProducts('earbuds')" data-i18n="cat_earbuds">🎧 سماعات ذكية</a></li>
+          <li><a href="#" onclick="event.preventDefault();filterProducts('smartwatch')" data-i18n="cat_smartwatch">⌚ ساعات ذكية</a></li>
+          <li><a href="#" onclick="event.preventDefault();filterProducts('health')" data-i18n="cat_health">❤️ الصحة الذكية</a></li>
+          <li><a href="#" onclick="event.preventDefault();filterProducts('smart-home')" data-i18n="cat_smarthome">🏠 المنزل الذكي</a></li>
+          <li><a href="#" onclick="event.preventDefault();filterProducts('earbuds')" data-i18n="cat_earbuds">🎧 سماعات ذكية</a></li>
         </ul>
       </div>
       <div>
@@ -781,6 +799,19 @@ synchronizeBuildVersion();
 let lang = localStorage.getItem('nph_lang') || 'ar';
 let PRODUCTS = [];
 let currentFilter = 'featured';
+let productsPromise = null;
+function arCount(n, one, two, few, many) { return n === 1 ? one : n === 2 ? two : (n >= 3 && n <= 10 ? few : many); }
+function productWord(n) { return lang === 'en' ? (n === 1 ? 'product' : 'products') : arCount(n, 'منتج', 'منتجان', 'منتجات', 'منتجاً'); }
+function categoryWord(n) { return lang === 'en' ? (n === 1 ? 'category' : 'categories') : arCount(n, 'فئة', 'فئتان', 'فئات', 'فئة'); }
+function featuredWord(n) { return lang === 'en' ? (n === 1 ? 'featured product' : 'featured products') : arCount(n, 'منتج مميز', 'منتجان مميزان', 'منتجات مميزة', 'منتجاً مميزاً'); }
+function syncCountLabels(exact) {
+  const total = exact.length, cats = new Set(exact.map(p => p.category).filter(Boolean)).size, feat = exact.filter(p => p.featured).length;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  set('stat0', total.toLocaleString()); set('stat1', cats.toLocaleString()); set('stat3', feat.toLocaleString()); set('liveProductCount', total.toLocaleString());
+  document.querySelectorAll('[data-i18n="stat_products"],[data-i18n="growth_products"]').forEach(el => el.textContent = lang === 'en' ? 'verified-photo ' + productWord(total) : productWord(total) + ' بصور موثقة');
+  document.querySelectorAll('[data-i18n="stat_customers"]').forEach(el => el.textContent = lang === 'en' ? 'product ' + categoryWord(cats) : categoryWord(cats) + ' منتجات');
+  document.querySelectorAll('[data-i18n="stat_featured"]').forEach(el => el.textContent = featuredWord(feat));
+}
 
 const T = {
   ar: {
@@ -939,7 +970,7 @@ document.getElementById('chatInput')?.addEventListener('keydown', (event) => {
       if (chatHello) chatHello.textContent = T[lang].chat_hello;
       window.NeoStore?.renderCompareBar();
       window.AuthClient?.updateUI();
-      if (PRODUCTS.length) { renderCategories(PRODUCTS.filter(p => p.image_exact === true && Boolean(p.image_source))); displayProducts(); } else loadProducts();
+      if (PRODUCTS.length) { const exact = PRODUCTS.filter(p => p.image_exact === true && Boolean(p.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''))); renderCategories(exact); syncCountLabels(exact); displayProducts(); } else loadProducts();
       requestAnimationFrame(() => window.scrollTo(0, scrollY));
 	}
 
@@ -992,11 +1023,16 @@ async function subscribeEmail() {
     showToast(T[lang].subscribe_err, '❌');
     return;
   }
+  if (!document.getElementById('marketingConsent')?.checked) {
+    showToast(lang === 'en' ? 'Please tick the consent box first.' : 'يرجى وضع علامة على خانة الموافقة أولاً.', '❌');
+    document.getElementById('marketingConsent')?.focus();
+    return;
+  }
   try {
     const response = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, source: 'legacy-home-newsletter' }),
+      body: JSON.stringify({ email, source: 'legacy-home-newsletter', marketingConsent: true }),
     });
     if (!response.ok) throw new Error('subscription failed');
     showToast(T[lang].subscribe_ok, '✅');
@@ -1037,11 +1073,16 @@ function trackAffiliateClick(productId, source) {
 // Filter products
 function filterProducts(category) {
   currentFilter = category;
-  loadProducts();
+  const show = () => { displayProducts(); document.getElementById('products')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  if (PRODUCTS.length) show(); else loadProducts().then(show);
 }
 
-// Load and display products
-async function loadProducts() {
+// Load and display products (single-flight: filter/language clicks share one fetch)
+function loadProducts() {
+  if (!productsPromise) productsPromise = loadProductsOnce().catch(err => { productsPromise = null; throw err; });
+  return productsPromise;
+}
+async function loadProductsOnce() {
   const grid = document.getElementById('productsGrid');
   
   try {
@@ -1080,16 +1121,11 @@ async function loadProducts() {
     renderCategories(exactProducts);
     document.querySelectorAll('[data-cat-count]').forEach(el => {
       const n = exactProducts.filter(p => p.category === el.getAttribute('data-cat-count')).length;
-      el.textContent = n + (lang === 'en' ? (n===1?' product':' products') : (n===1?' منتج':' منتجات'));
+      el.textContent = n + ' ' + productWord(n);
       const card = el.closest('.cat-card');
       if (card) card.style.display = n ? '' : 'none';
     });
-    const stat3 = document.getElementById('stat3');
-    if (stat3) stat3.textContent = exactProducts.filter(p => p.featured).length.toLocaleString();
-    const stat0 = document.getElementById('stat0'); if (stat0 && exactProducts.length) stat0.textContent = exactProducts.length.toLocaleString();
-    const stat1 = document.getElementById('stat1'); if (stat1 && exactProducts.length) stat1.textContent = new Set(exactProducts.map(p => p.category).filter(Boolean)).size.toLocaleString();
-    const productCount = document.getElementById('liveProductCount');
-    if (productCount) productCount.textContent = exactProducts.length.toLocaleString();
+    if (exactProducts.length) syncCountLabels(exactProducts);
     updateCycleAt();
     
     if (products.length === 0) {
@@ -1114,7 +1150,7 @@ function renderCategories(products) {
   grid.innerHTML = cats.map(p => {
     const n = products.filter(x=>x.category===p.category).length;
     const name = names[p.category]?.[lang==='en'?1:0] || (lang==='en' ? (p.category_en||p.category) : (p.category_ar||p.category));
-    return `<div class="cat-card" onclick="filterProducts('${p.category}')"><div class="cat-icon">${icons[p.category]||'✦'}</div><div class="cat-name">${name}</div><div class="cat-count">${n} ${lang==='en'?(n===1?'product':'products'):(n===1?'منتج':'منتجات')}</div></div>`;
+    return `<button type="button" class="cat-card" onclick="filterProducts(\'${p.category}\')"><div class="cat-icon">${icons[p.category]||'✦'}</div><div class="cat-name">${name}</div><div class="cat-count">${n} ${productWord(n)}</div></button>`;
   }).join('');
 }
 function displayProducts() {
