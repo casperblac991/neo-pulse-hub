@@ -95,14 +95,11 @@
       "en": "Sony WF-1000XM4"
     },
     "category": "earbuds",
-    "image": "images/products/z3EeMLnHoL92.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_WF-1000XM4.jpg/960px-Sony_WF-1000XM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "affiliate_amazon": "https://www.amazon.com/dp/B094C4VDJZ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
     "asin": "B094C4VDJZ",
     "gallery": [
-      "images/products/z3EeMLnHoL92.jpg",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_WF-1000XM4.jpg/960px-Sony_WF-1000XM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -115,7 +112,11 @@
     "category_en": "Wireless Earbuds",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ASony_WF-1000XM4.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "KKPCW（Kyu3）"
   },
   {
     "id": "NPH-EXP-0005",
@@ -129,7 +130,7 @@
     "original_price": 899,
     "discount": 11,
     "stock": 39,
-    "image": "images/products/Lf6rD7HuugSb.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Apple_Watch_Ultra_2.jpg/960px-Apple_Watch_Ultra_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Hot"
@@ -160,10 +161,7 @@
     "added_at": "2026-07-03T09:18:55.238895",
     "added_by": "expansion_v1",
     "gallery": [
-      "images/products/Lf6rD7HuugSb.jpg",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Apple_Watch_Ultra_2.jpg/960px-Apple_Watch_Ultra_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -172,7 +170,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_Watch_Ultra_2.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Pangalau"
   },
   {
     "id": "NPH-EXP-0006",
@@ -186,7 +188,7 @@
     "original_price": 399,
     "discount": 17,
     "stock": 52,
-    "image": "images/products/Nwz8VU3re2bv.jpg",
+    "image": "https://img.global.news.samsung.com/br/wp-content/uploads/2024/08/002-handson-galaxy-watch7-silver.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Best Seller"
@@ -217,10 +219,7 @@
     "added_at": "2026-07-03T09:18:55.238918",
     "added_by": "expansion_v1",
     "gallery": [
-      "images/products/Nwz8VU3re2bv.jpg",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80"
+      "https://img.global.news.samsung.com/br/wp-content/uploads/2024/08/002-handson-galaxy-watch7-silver.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -229,7 +228,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://news.samsung.com/br/",
+    "image_license": "Manufacturer official product image (Samsung Newsroom)",
+    "image_credit": "Samsung Newsroom"
   },
   {
     "id": "NPH-EXP-0007",
@@ -471,7 +474,7 @@
     "original_price": 279,
     "discount": 17,
     "stock": 74,
-    "image": "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
+    "image": "https://consumer-res.huawei.com/content/dam/community/uk/2024/watch%20gt%204-2520x800px.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Featured"
@@ -502,10 +505,7 @@
     "added_at": "2026-07-03T09:18:55.238962",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      "https://consumer-res.huawei.com/content/dam/community/uk/2024/watch%20gt%204-2520x800px.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -514,7 +514,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://consumer.huawei.com/uk/community/",
+    "image_license": "Manufacturer official product image (Huawei)",
+    "image_credit": "Huawei"
   },
   {
     "id": "NPH-EXP-0012",
@@ -586,7 +590,7 @@
     "original_price": 299,
     "discount": 16,
     "stock": 65,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Samsung_Galaxy_Watch_6.jpg/960px-Samsung_Galaxy_Watch_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Limited"
@@ -617,10 +621,7 @@
     "added_at": "2026-07-03T09:18:55.238977",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Samsung_Galaxy_Watch_6.jpg/960px-Samsung_Galaxy_Watch_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -629,7 +630,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ASamsung_Galaxy_Watch_6.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Ganesh Mohan T"
   },
   {
     "id": "NPH-EXP-0014",
@@ -643,7 +648,7 @@
     "original_price": 299,
     "discount": 16,
     "stock": 31,
-    "image": "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg/960px-Apple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Featured"
@@ -674,10 +679,7 @@
     "added_at": "2026-07-03T09:18:55.238983",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg/960px-Apple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -686,7 +688,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg",
+    "image_license": "CC0",
+    "image_credit": "AzureSaturn"
   },
   {
     "id": "NPH-EXP-0015",
@@ -758,7 +764,7 @@
     "original_price": 229,
     "discount": 17,
     "stock": 43,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Samsung_Galaxy_Buds2_Pro.jpg/960px-Samsung_Galaxy_Buds2_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "خصم",
       "en": "Limited"
@@ -789,10 +795,7 @@
     "added_at": "2026-07-03T09:18:55.239029",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Samsung_Galaxy_Buds2_Pro.jpg/960px-Samsung_Galaxy_Buds2_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -801,7 +804,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ASamsung_Galaxy_Buds2_Pro.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Vis M"
   },
   {
     "id": "NPH-EXP-0017",
@@ -872,7 +879,7 @@
     "original_price": 329,
     "discount": 9,
     "stock": 55,
-    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
+    "image": "https://assets.bosecreative.com/transform/21a8072e-c3ac-4ed4-bf2b-32b2c77edba3/SF_SCOTTY_PDP_IMG-3-BLACK?io=transform:crop,height:1920,width:1920,path:square&quality=95",
     "badge": {
       "ar": "تسريع",
       "en": "New"
@@ -903,10 +910,7 @@
     "added_at": "2026-07-03T09:18:55.239061",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://assets.bosecreative.com/transform/21a8072e-c3ac-4ed4-bf2b-32b2c77edba3/SF_SCOTTY_PDP_IMG-3-BLACK?io=transform:crop,height:1920,width:1920,path:square&quality=95"
     ],
     "specifications": {
       "ar": {},
@@ -915,7 +919,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.bose.co.uk/p/service/bose-quietcomfort-ultra-earbuds/QCUE-HEADPHONEIN-D60E-WW.html",
+    "image_license": "Manufacturer official product image (Bose)",
+    "image_credit": "Bose"
   },
   {
     "id": "NPH-EXP-0019",
@@ -986,7 +994,7 @@
     "original_price": 99,
     "discount": 20,
     "stock": 32,
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3936012_3840x.png?v=1749638951",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Featured"
@@ -1017,10 +1025,7 @@
     "added_at": "2026-07-03T09:18:55.239085",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3936012_3840x.png?v=1749638951"
     ],
     "specifications": {
       "ar": {},
@@ -1029,7 +1034,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.soundcore.com/products/space-a40-a3936011",
+    "image_license": "Manufacturer official product image (soundcore (Anker))",
+    "image_credit": "soundcore (Anker)"
   },
   {
     "id": "NPH-EXP-0021",
@@ -1043,7 +1052,7 @@
     "original_price": 399,
     "discount": 12,
     "stock": 90,
-    "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcc75?w=800&q=80",
+    "image": "https://cdn.assets.prezly.com/d79cea16-6028-46fe-831f-167e9fa54479/-/preview/1000x1000/-/preview/-/format/auto/MOMENTUM_4_Wireless_Denim_Isofront.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Limited"
@@ -1074,10 +1083,7 @@
     "added_at": "2026-07-03T09:18:55.239097",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcc75?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80"
+      "https://cdn.assets.prezly.com/d79cea16-6028-46fe-831f-167e9fa54479/-/preview/1000x1000/-/preview/-/format/auto/MOMENTUM_4_Wireless_Denim_Isofront.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1086,7 +1092,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://newsroom.sennheiser.com/first-class-and-nonstop-e1xn64",
+    "image_license": "Manufacturer official product image (Sennheiser)",
+    "image_credit": "Sennheiser"
   },
   {
     "id": "NPH-EXP-0022",
@@ -1100,7 +1110,7 @@
     "original_price": 399,
     "discount": 12,
     "stock": 82,
-    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8ae?w=800&q=80",
+    "image": "https://www.beatsbydre.com/content/dam/beats/web/product/headphones/studiopro-wireless/pdp/studiopro-pdp-p10.png.large.2x.png",
     "badge": {
       "ar": "تسريع",
       "en": "Best Seller"
@@ -1131,10 +1141,7 @@
     "added_at": "2026-07-03T09:18:55.239107",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1590658268037-6bf12165a8ae?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+      "https://www.beatsbydre.com/content/dam/beats/web/product/headphones/studiopro-wireless/pdp/studiopro-pdp-p10.png.large.2x.png"
     ],
     "specifications": {
       "ar": {},
@@ -1143,7 +1150,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.beatsbydre.com/headphones/studio-pro-wireless/MQTR3/sandstone",
+    "image_license": "Manufacturer official product image (Beats)",
+    "image_credit": "Beats"
   },
   {
     "id": "NPH-EXP-0023",
@@ -1157,7 +1168,7 @@
     "original_price": 249,
     "discount": 20,
     "stock": 27,
-    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Pixel_Buds_Pro_Lifestyle_6.width-1200.format-webp.webp",
     "badge": {
       "ar": "مميز",
       "en": "Best Seller"
@@ -1188,10 +1199,7 @@
     "added_at": "2026-07-03T09:18:55.239174",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Pixel_Buds_Pro_Lifestyle_6.width-1200.format-webp.webp"
     ],
     "specifications": {
       "ar": {},
@@ -1200,7 +1208,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://blog.google/products-and-platforms/devices/pixel/pixel-buds-pro-io-2022/",
+    "image_license": "Manufacturer official product image (Google)",
+    "image_credit": "Google"
   },
   {
     "id": "NPH-EXP-0024",
@@ -1214,7 +1226,7 @@
     "original_price": 179,
     "discount": 16,
     "stock": 24,
-    "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
+    "image": "https://oasis.opstatics.com/content/dam/oasis/product-asset-library/galileo/en/module-kv/module-kv-handset-1440.jpg",
     "badge": {
       "ar": "جديد",
       "en": "Featured"
@@ -1245,10 +1257,7 @@
     "added_at": "2026-07-03T09:18:55.239184",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://oasis.opstatics.com/content/dam/oasis/product-asset-library/galileo/en/module-kv/module-kv-handset-1440.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1257,7 +1266,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.oneplus.com/ua/oneplus-buds-pro-2",
+    "image_license": "Manufacturer official product image (OnePlus)",
+    "image_credit": "OnePlus"
   },
   {
     "id": "NPH-EXP-0025",
@@ -1385,7 +1398,7 @@
     "original_price": 599,
     "discount": 8,
     "stock": 87,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Apple_AirPods_Max.jpg/960px-Apple_AirPods_Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Limited"
@@ -1416,10 +1429,7 @@
     "added_at": "2026-07-03T09:18:55.239221",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Apple_AirPods_Max.jpg/960px-Apple_AirPods_Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -1428,7 +1438,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_AirPods_Max.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "SimonWaldherr"
   },
   {
     "id": "NPH-EXP-0028",
@@ -1442,7 +1456,7 @@
     "original_price": 399,
     "discount": 12,
     "stock": 27,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://cdn.assets.prezly.com/d79cea16-6028-46fe-831f-167e9fa54479/-/preview/1000x1000/-/preview/-/format/auto/MOMENTUM_4_Wireless_Denim_Isofront.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Featured"
@@ -1473,10 +1487,7 @@
     "added_at": "2026-07-03T09:18:55.239229",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://cdn.assets.prezly.com/d79cea16-6028-46fe-831f-167e9fa54479/-/preview/1000x1000/-/preview/-/format/auto/MOMENTUM_4_Wireless_Denim_Isofront.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1485,7 +1496,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://newsroom.sennheiser.com/first-class-and-nonstop-e1xn64",
+    "image_license": "Manufacturer official product image (Sennheiser)",
+    "image_credit": "Sennheiser"
   },
   {
     "id": "NPH-EXP-0029",
@@ -1556,7 +1571,7 @@
     "original_price": 349,
     "discount": 14,
     "stock": 64,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw753dcc75/pdp/JBL_Tour_One_M2_Lifestyle_Image_Champ_904x560.png?sw=904&sh=560",
     "badge": {
       "ar": "عرض محدود",
       "en": "New"
@@ -1587,10 +1602,7 @@
     "added_at": "2026-07-03T09:18:55.239243",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw753dcc75/pdp/JBL_Tour_One_M2_Lifestyle_Image_Champ_904x560.png?sw=904&sh=560"
     ],
     "specifications": {
       "ar": {},
@@ -1599,7 +1611,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://global.jbl.com/over-ear-headphones/TOUR-ONE-M2.html",
+    "image_license": "Manufacturer official product image (JBL)",
+    "image_credit": "JBL"
   },
   {
     "id": "NPH-EXP-0031",
@@ -1670,7 +1686,7 @@
     "original_price": 449,
     "discount": 11,
     "stock": 79,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://images.ctfassets.net/w5r1fvmogo3f/mRP773c3rKPRu3umCmRwe/3a1cc33721dc688bc0baf35d88d12cd7/arctis_nova_pro_black_pdp_tiles_multisystem_d-1.png?fm=webp&q=90&fit=scale&w=1920",
     "badge": {
       "ar": "حصري",
       "en": "Best Seller"
@@ -1701,10 +1717,7 @@
     "added_at": "2026-07-03T09:18:55.239258",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://images.ctfassets.net/w5r1fvmogo3f/mRP773c3rKPRu3umCmRwe/3a1cc33721dc688bc0baf35d88d12cd7/arctis_nova_pro_black_pdp_tiles_multisystem_d-1.png?fm=webp&q=90&fit=scale&w=1920"
     ],
     "specifications": {
       "ar": {},
@@ -1713,7 +1726,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://steelseries.com/gaming-headsets/arctis-nova-pro",
+    "image_license": "Manufacturer official product image (SteelSeries)",
+    "image_credit": "SteelSeries"
   },
   {
     "id": "NPH-EXP-0033",
@@ -1727,7 +1744,7 @@
     "original_price": 119,
     "discount": 16,
     "stock": 52,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/kf-1-hyperx-cloud-iii-wired-gaming-headset.jpg",
     "badge": {
       "ar": "تسريع",
       "en": "Exclusive"
@@ -1758,10 +1775,7 @@
     "added_at": "2026-07-03T09:18:55.239266",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/kf-1-hyperx-cloud-iii-wired-gaming-headset.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1770,7 +1784,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
+    "image_license": "Manufacturer official product image (HyperX)",
+    "image_credit": "HyperX"
   },
   {
     "id": "NPH-EXP-0034",
@@ -1784,7 +1802,7 @@
     "original_price": 119,
     "discount": 16,
     "stock": 93,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+    "image": "https://assets2.razerzone.com/images/pnx.assets/1d90fb0fb09996eb2a6ed1878b1a42df/razer-blackshark-v2-2020-hero-mobile.jpg",
     "badge": {
       "ar": "حصري",
       "en": "Exclusive"
@@ -1815,10 +1833,7 @@
     "added_at": "2026-07-03T09:18:55.239272",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://assets2.razerzone.com/images/pnx.assets/1d90fb0fb09996eb2a6ed1878b1a42df/razer-blackshark-v2-2020-hero-mobile.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -1827,7 +1842,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.razer.com/gb-en/gaming-headsets/razer-blackshark-v2",
+    "image_license": "Manufacturer official product image (Razer)",
+    "image_credit": "Razer"
   },
   {
     "id": "NPH-EXP-0035",
@@ -2240,7 +2259,7 @@
     "original_price": 279,
     "discount": 17,
     "stock": 73,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+    "image": "https://august.com/cdn/shop/files/ASLP_connect-Silver_2x_30e9f7e4-4f04-45d9-b16d-87ac94f127ea_800x.png?v=1613557807",
     "badge": {
       "ar": "جديد",
       "en": "Hot"
@@ -2271,10 +2290,7 @@
     "added_at": "2026-07-03T09:18:55.239327",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
-      "https://images.unsplash.com/photo-1558021212-9f277a9a6ef0?w=800&q=80"
+      "https://august.com/cdn/shop/files/ASLP_connect-Silver_2x_30e9f7e4-4f04-45d9-b16d-87ac94f127ea_800x.png?v=1613557807"
     ],
     "specifications": {
       "ar": {},
@@ -2283,7 +2299,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://august.com/pages/renters",
+    "image_license": "Manufacturer official product image (August)",
+    "image_credit": "August"
   },
   {
     "id": "NPH-EXP-0043",
@@ -2297,7 +2317,7 @@
     "original_price": 49,
     "discount": 20,
     "stock": 72,
-    "image": "https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=800&q=80",
+    "image": "https://storage.googleapis.com/support-kms-prod/zLEgCEwQOoWhapLLUYvly8tnTHhy4NVBym0g",
     "badge": {
       "ar": "مميز",
       "en": "Featured"
@@ -2328,10 +2348,7 @@
     "added_at": "2026-07-03T09:18:55.239335",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=800&q=80",
-      "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-      "https://images.unsplash.com/photo-1585060544812-6b45742d762a?w=800&q=80",
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+      "https://storage.googleapis.com/support-kms-prod/zLEgCEwQOoWhapLLUYvly8tnTHhy4NVBym0g"
     ],
     "specifications": {
       "ar": {},
@@ -2340,7 +2357,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://support.google.com/googlenest/answer/9248154",
+    "image_license": "Manufacturer official product image (Google Nest Help)",
+    "image_credit": "Google Nest Help"
   },
   {
     "id": "NPH-EXP-0044",
@@ -2639,7 +2660,7 @@
     "original_price": 249,
     "discount": 20,
     "stock": 28,
-    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
+    "image": "https://cdn11.bigcommerce.com/s-2idmiil7bp/images/stencil/500x659/products/1553/14410/OralB_iO9-Professional-Care_Secondary-Images_US_Black_Position--1_138517199__37927__17947__63997.1792099721.jpg?c=1",
     "badge": {
       "ar": "خصم",
       "en": "Sale"
@@ -2670,10 +2691,7 @@
     "added_at": "2026-07-03T09:18:55.239397",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://cdn11.bigcommerce.com/s-2idmiil7bp/images/stencil/500x659/products/1553/14410/OralB_iO9-Professional-Care_Secondary-Images_US_Black_Position--1_138517199__37927__17947__63997.1792099721.jpg?c=1"
     ],
     "specifications": {
       "ar": {},
@@ -2682,7 +2700,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://oralb.com/en-us/products/io-series-9-genius-rechargeable-electric-toothbrush-black-onyx-dd/",
+    "image_license": "Manufacturer official product image (Oral-B)",
+    "image_credit": "Oral-B"
   },
   {
     "id": "NPH-EXP-0050",
@@ -2696,7 +2718,7 @@
     "original_price": 349,
     "discount": 14,
     "stock": 75,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
+    "image": "https://www.therabody.com/cdn/shop/files/Theragun-Prime-G6-Whats-Included.webp?v=1758992797&width=550",
     "badge": {
       "ar": "حصري",
       "en": "Sale"
@@ -2727,20 +2749,17 @@
     "added_at": "2026-07-03T09:18:55.239407",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Theragun%20%2851818229810%29.jpg?width=800",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://www.therabody.com/cdn/shop/files/Theragun-Prime-G6-Whats-Included.webp?v=1758992797&width=550"
     ],
     "specifications": {
       "ar": {},
       "en": {}
     },
     "updated_at": "",
-    "image_exact": false,
-    "image_source": "https://commons.wikimedia.org/wiki/File:Theragun_(51818229810).jpg",
-    "image_license": "CC BY 2.0",
-    "image_credit": "ajay_suresh",
+    "image_exact": true,
+    "image_source": "https://www.therabody.com/products/theragun-prime-gen-6-massage-gun",
+    "image_license": "Manufacturer official product image (Therabody)",
+    "image_credit": "Therabody",
     "image_badge_ar": "صورة سلسلة Theragun — لا تثبت موديل Prime",
     "image_badge_en": "Theragun series photo — does not prove the Prime model",
     "price": null,
@@ -2988,7 +3007,7 @@
     "original_price": 1199,
     "discount": 8,
     "stock": 90,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://www.apple.com/newsroom/images/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/article/Apple-MacBook-Air-2-up-front-240304_big.jpg.large.jpg",
     "badge": {
       "ar": "مميز",
       "en": "Hot"
@@ -3019,10 +3038,7 @@
     "added_at": "2026-07-03T09:18:55.239461",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://www.apple.com/newsroom/images/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/article/Apple-MacBook-Air-2-up-front-240304_big.jpg.large.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3031,7 +3047,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.apple.com/newsroom/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/",
+    "image_license": "Manufacturer official product image (Apple Newsroom)",
+    "image_credit": "Apple Newsroom"
   },
   {
     "id": "NPH-EXP-0056",
@@ -3103,7 +3123,7 @@
     "original_price": 1399,
     "discount": 14,
     "stock": 89,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Hp_Spectre_x360.jpg/960px-Hp_Spectre_x360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Limited"
@@ -3134,10 +3154,7 @@
     "added_at": "2026-07-03T09:18:55.239492",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Hp_Spectre_x360.jpg/960px-Hp_Spectre_x360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3146,7 +3163,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AHp_Spectre_x360.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Lokeish"
   },
   {
     "id": "NPH-EXP-0058",
@@ -3160,7 +3181,7 @@
     "original_price": 1699,
     "discount": 11,
     "stock": 28,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lenovo_ThinkPad_X1_Carbon_Ultrabook.jpg/960px-Lenovo_ThinkPad_X1_Carbon_Ultrabook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Sale"
@@ -3191,10 +3212,7 @@
     "added_at": "2026-07-03T09:18:55.239503",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lenovo_ThinkPad_X1_Carbon_Ultrabook.jpg/960px-Lenovo_ThinkPad_X1_Carbon_Ultrabook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3203,7 +3221,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ALenovo_ThinkPad_X1_Carbon_Ultrabook.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Elroygoh"
   },
   {
     "id": "NPH-EXP-0059",
@@ -3274,7 +3296,7 @@
     "original_price": 899,
     "discount": 11,
     "stock": 78,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Apple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg/960px-Apple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Best Seller"
@@ -3305,10 +3327,7 @@
     "added_at": "2026-07-03T09:18:55.239524",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Apple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg/960px-Apple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3317,7 +3336,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "P1898"
   },
   {
     "id": "NPH-EXP-0061",
@@ -3446,7 +3469,7 @@
     "original_price": 149,
     "discount": 13,
     "stock": 36,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/article/Apple-iPad-Pro-Apple-Pencil-Pro-240507_big.jpg.large.jpg",
     "badge": {
       "ar": "خصم",
       "en": "Hot"
@@ -3477,10 +3500,7 @@
     "added_at": "2026-07-03T09:18:55.239554",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://www.apple.com/newsroom/images/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/article/Apple-iPad-Pro-Apple-Pencil-Pro-240507_big.jpg.large.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -3489,7 +3509,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/",
+    "image_license": "Manufacturer official product image (Apple Newsroom)",
+    "image_credit": "Apple Newsroom"
   },
   {
     "id": "NPH-EXP-0064",
@@ -3503,7 +3527,7 @@
     "original_price": 119,
     "discount": 16,
     "stock": 88,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Logitech_MX_Master_3S_HS03.jpg/960px-Logitech_MX_Master_3S_HS03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "مميز",
       "en": "Featured"
@@ -3534,10 +3558,7 @@
     "added_at": "2026-07-03T09:18:55.239564",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Logitech_MX_Master_3S_HS03.jpg/960px-Logitech_MX_Master_3S_HS03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3546,7 +3567,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS03.jpg",
+    "image_license": "CC BY 4.0",
+    "image_credit": "Hayden Schiff"
   },
   {
     "id": "NPH-EXP-0065",
@@ -3560,7 +3585,7 @@
     "original_price": 559,
     "discount": 10,
     "stock": 25,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Best Seller"
@@ -3591,10 +3616,7 @@
     "added_at": "2026-07-03T09:18:55.239574",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3603,7 +3625,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "image_license": "CC0",
+    "image_credit": "Howardcorn33"
   },
   {
     "id": "NPH-EXP-0066",
@@ -3617,7 +3643,7 @@
     "original_price": 559,
     "discount": 10,
     "stock": 27,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Xbox_Series_%28X%29.jpg/960px-Xbox_Series_%28X%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "عرض محدود",
       "en": "Best Seller"
@@ -3648,10 +3674,7 @@
     "added_at": "2026-07-03T09:18:55.239584",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Xbox_Series_%28X%29.jpg/960px-Xbox_Series_%28X%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3660,7 +3683,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AXbox_Series_%28X%29.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Der. Bellemer"
   },
   {
     "id": "NPH-EXP-0067",
@@ -3732,7 +3759,7 @@
     "original_price": 599,
     "discount": 16,
     "stock": 39,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Visitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg/960px-Visitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Exclusive"
@@ -3763,10 +3790,7 @@
     "added_at": "2026-07-03T09:18:55.239605",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Visitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg/960px-Visitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -3775,7 +3799,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AVisitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Siarhei Besarab"
   },
   {
     "id": "NPH-EXP-0069",
@@ -3847,7 +3875,7 @@
     "original_price": 699,
     "discount": 14,
     "stock": 100,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://assets2.razerzone.com/images/pnx.assets/99cc6c2712cfc8d334304bcc331d976b/razer-iskur-v2-500x500.webp",
     "badge": {
       "ar": "مميز",
       "en": "Featured"
@@ -3878,10 +3906,7 @@
     "added_at": "2026-07-03T09:18:55.239625",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://assets2.razerzone.com/images/pnx.assets/99cc6c2712cfc8d334304bcc331d976b/razer-iskur-v2-500x500.webp"
     ],
     "specifications": {
       "ar": {},
@@ -3890,7 +3915,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.razer.com/ca-en/gaming-chairs/razer-iskur-v2",
+    "image_license": "Manufacturer official product image (Razer)",
+    "image_credit": "Razer"
   },
   {
     "id": "NPH-EXP-0071",
@@ -3967,7 +3996,7 @@
     "original_price": 349,
     "discount": 14,
     "stock": 100,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://resource.logitechg.com/w_1440,h_660,ar_24:11,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/audio/a50-gen4/blade-1.jpg",
     "badge": {
       "ar": "مميز",
       "en": "Sale"
@@ -3998,10 +4027,7 @@
     "added_at": "2026-07-03T09:18:55.239646",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://resource.logitechg.com/w_1440,h_660,ar_24:11,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/audio/a50-gen4/blade-1.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -4010,7 +4036,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.logitechg.com/en-us/shop/p/a50-gen-4",
+    "image_license": "Manufacturer official product image (Logitech G / Astro)",
+    "image_credit": "Logitech G / Astro"
   },
   {
     "id": "NPH-EXP-0073",
@@ -4024,7 +4054,7 @@
     "original_price": 249,
     "discount": 20,
     "stock": 76,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logitech_Pro_X_Superlight_2_sample_20231216.jpg/960px-Logitech_Pro_X_Superlight_2_sample_20231216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "خصم",
       "en": "New"
@@ -4055,10 +4085,7 @@
     "added_at": "2026-07-03T09:18:55.239655",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logitech_Pro_X_Superlight_2_sample_20231216.jpg/960px-Logitech_Pro_X_Superlight_2_sample_20231216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -4067,7 +4094,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ALogitech_Pro_X_Superlight_2_sample_20231216.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Solomon203"
   },
   {
     "id": "NPH-EXP-0074",
@@ -4081,7 +4112,7 @@
     "original_price": 199,
     "discount": 15,
     "stock": 99,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://res.cloudinary.com/corsair-pwa/image/upload/f_auto,q_auto/akamai/pdp/keyboards/k70-rgb-pro/assets/images/k70-legend.png",
     "badge": {
       "ar": "عرض محدود",
       "en": "New"
@@ -4112,10 +4143,7 @@
     "added_at": "2026-07-03T09:18:55.239673",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://res.cloudinary.com/corsair-pwa/image/upload/f_auto,q_auto/akamai/pdp/keyboards/k70-rgb-pro/assets/images/k70-legend.png"
     ],
     "specifications": {
       "ar": {},
@@ -4124,7 +4152,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.corsair.com/ww/en/p/accessories/ch-910941a-na/k70-pro-rgb-optical-mechanical-gaming-keyboard-with-pbt-double-shot-pro-keycaps-ch-910941a-na",
+    "image_license": "Manufacturer official product image (Corsair)",
+    "image_credit": "Corsair"
   },
   {
     "id": "NPH-EXP-0075",
@@ -4138,7 +4170,7 @@
     "original_price": 2799,
     "discount": 10,
     "stock": 42,
-    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sony_Alpha_7_Mark_IV.jpg/960px-Sony_Alpha_7_Mark_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "New"
@@ -4169,10 +4201,7 @@
     "added_at": "2026-07-03T09:18:55.239685",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sony_Alpha_7_Mark_IV.jpg/960px-Sony_Alpha_7_Mark_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -4181,7 +4210,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ASony_Alpha_7_Mark_IV.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Macflies"
   },
   {
     "id": "NPH-EXP-0076",
@@ -4311,7 +4344,7 @@
     "original_price": 4499,
     "discount": 11,
     "stock": 35,
-    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nikon_Z_8_27_may_2023c.jpg/960px-Nikon_Z_8_27_may_2023c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "عرض محدود",
       "en": "New"
@@ -4342,10 +4375,7 @@
     "added_at": "2026-07-03T09:18:55.239718",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nikon_Z_8_27_may_2023c.jpg/960px-Nikon_Z_8_27_may_2023c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -4354,7 +4384,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File:Nikon_Z_8_27_may_2023c.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "昼落ち"
   },
   {
     "id": "NPH-EXP-0079",
@@ -4425,7 +4459,7 @@
     "original_price": 599,
     "discount": 16,
     "stock": 24,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/DJI_Osmo_Pocket_3_-_1.jpg/960px-DJI_Osmo_Pocket_3_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "تسريع",
       "en": "Limited"
@@ -4456,10 +4490,7 @@
     "added_at": "2026-07-03T09:18:55.239739",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/DJI_Osmo_Pocket_3_-_1.jpg/960px-DJI_Osmo_Pocket_3_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -4468,7 +4499,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3ADJI_Osmo_Pocket_3_-_1.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "Kyu3a"
   },
   {
     "id": "NPH-EXP-0081",
@@ -4998,7 +5033,7 @@
     "original_price": 29,
     "discount": 34,
     "stock": 44,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MMTN2?wid=890&hei=890&fmt=jpeg&qlt=95&.v=VXJacC9QaDhEelNvUG1qcFAwM0xXNHExblZJSGFXSFVPMUE2c2RxMy8rTHVNak4rcS9UYkx2ZU9SRkRBZ3RZZThCMTdQOG5IKzFCSGY4NkE5ZzFRUWc",
     "badge": {
       "ar": "حصري",
       "en": "Hot"
@@ -5029,10 +5064,7 @@
     "added_at": "2026-07-03T09:18:55.239844",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MMTN2?wid=890&hei=890&fmt=jpeg&qlt=95&.v=VXJacC9QaDhEelNvUG1qcFAwM0xXNHExblZJSGFXSFVPMUE2c2RxMy8rTHVNak4rcS9UYkx2ZU9SRkRBZ3RZZThCMTdQOG5IKzFCSGY4NkE5ZzFRUWc"
     ],
     "specifications": {
       "ar": {},
@@ -5041,7 +5073,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.apple.com/shop/product/MMTN2AM/A/earpods-with-lightning-connector",
+    "image_license": "Manufacturer official product image (Apple)",
+    "image_credit": "Apple"
   },
   {
     "id": "NPH-EXP-0091",
@@ -5169,7 +5205,7 @@
     "original_price": 29,
     "discount": 34,
     "stock": 37,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/AirPods_Pro_case.jpg/960px-AirPods_Pro_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "badge": {
       "ar": "خصم",
       "en": "Limited"
@@ -5200,10 +5236,7 @@
     "added_at": "2026-07-03T09:18:55.239875",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/AirPods_Pro_case.jpg/960px-AirPods_Pro_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     ],
     "specifications": {
       "ar": {},
@@ -5212,7 +5245,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://commons.wikimedia.org/wiki/File%3AAirPods_Pro_case.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_credit": "— aconcagua  (  talk  )"
   },
   {
     "id": "NPH-EXP-0094",
@@ -5973,7 +6010,7 @@
     "original_price": 799,
     "discount": 12,
     "stock": 38,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://th.segway.com/cdn/shop/files/NinebotKickScooterMaxG2.webp?v=1722678844",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Exclusive"
@@ -6004,10 +6041,7 @@
     "added_at": "2026-07-03T09:18:55.240066",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://th.segway.com/cdn/shop/files/NinebotKickScooterMaxG2.webp?v=1722678844"
     ],
     "specifications": {
       "ar": {},
@@ -6016,7 +6050,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://th.segway.com/en/products/ninebot-kickscooter-max-g2",
+    "image_license": "Manufacturer official product image (Segway-Ninebot)",
+    "image_credit": "Segway-Ninebot"
   },
   {
     "id": "NPH-EXP-0108",
@@ -7007,7 +7045,7 @@
     "original_price": 129,
     "discount": 23,
     "stock": 70,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://res.garmin.com/en/products/010-02441-22/g/31490-s3-f1-1947d6ce-ee8f-4453-8294-b6a92ecee9e1.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Hot"
@@ -7038,10 +7076,7 @@
     "added_at": "2026-07-03T09:18:55.241168",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80"
+      "https://res.garmin.com/en/products/010-02441-22/g/31490-s3-f1-1947d6ce-ee8f-4453-8294-b6a92ecee9e1.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -7050,7 +7085,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.garmin.com/en-US/p/707332/pn/010-02441-22",
+    "image_license": "Manufacturer official product image (Garmin)",
+    "image_credit": "Garmin"
   },
   {
     "id": "NPH-EXP-0126",
@@ -7294,7 +7333,7 @@
     "original_price": 179,
     "discount": 16,
     "stock": 67,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
+    "image": "https://razor.com/wp-content/uploads/2025/06/PC_E100_pu_Product_photo_001_LowRes-300x300.jpg",
     "badge": {
       "ar": "الأكثر مبيعاً",
       "en": "Sale"
@@ -7325,10 +7364,7 @@
     "added_at": "2026-07-03T09:18:55.241224",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80",
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80"
+      "https://razor.com/wp-content/uploads/2025/06/PC_E100_pu_Product_photo_001_LowRes-300x300.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -7337,7 +7373,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://razor.com/product/power-core-e100/",
+    "image_license": "Manufacturer official product image (Razor)",
+    "image_credit": "Razor"
   },
   {
     "id": "NPH-EXP-0131",
