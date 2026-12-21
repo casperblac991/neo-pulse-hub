@@ -11,6 +11,13 @@ import json
 import random
 import os
 from datetime import datetime, timedelta
+try:
+    from zoneinfo import ZoneInfo
+    _TZ = ZoneInfo("Europe/Madrid")
+except Exception:
+    _TZ = None
+def _now():
+    return datetime.now(_TZ) if _TZ else datetime.now()
 from pathlib import Path
 
 class DailyArticleGenerator:
@@ -274,6 +281,8 @@ category: "{category}"
     <title>{title_tag}</title>
     <meta name="description" content="{desc_tag}">
     <link rel="canonical" href="https://neo-pulse-hub.it.com/blog/{lang}/{filename}">
+    <meta property="article:published_time" content="{_now().isoformat(timespec='minutes')}">
+    <link rel="stylesheet" href="../../scripts/article-template.css">
     
     <style>
         :root {{
@@ -548,6 +557,7 @@ category: "{category}"
             <p><a href="{back_link}" class="back-link">{back_text}</a></p>
         </footer>
     </div>
+<script defer src="../../scripts/article-template.js"></script>
 </body>
 </html>"""
         

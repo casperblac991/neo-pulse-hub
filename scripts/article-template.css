@@ -10,3 +10,13 @@
 .neo-article-related{max-width:860px;margin:22px auto 34px;padding:16px 18px;border-radius:16px;background:rgba(15,23,42,.55);color:#e2e8f0;font-family:system-ui,sans-serif;line-height:1.9}
 .neo-article-related a{color:#7dd3fc}
 @media (max-width:640px){.neo-article-meta,.neo-article-toc,.neo-article-share,.neo-article-related{margin-inline:12px}.neo-article-meta .neo-meta-row{flex-direction:column;gap:2px}}
+
+/* 2026-12-22 mobile blog fixes: nav must not vanish, nothing scrolls sideways */
+html,body{overflow-x:hidden}img,video,table{max-width:100%}
+@media (max-width:640px){
+ .nav-links{display:flex!important;flex-wrap:wrap;gap:.6rem;font-size:.8rem}
+ nav{flex-wrap:wrap;gap:.5rem}
+ .article-hero{height:auto;min-height:220px}
+ .pros-cons-grid,.pros-cons,.article-nav{grid-template-columns:1fr!important}
+ .article-meta{flex-wrap:wrap}
+}

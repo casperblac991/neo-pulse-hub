@@ -33,6 +33,12 @@
     }
     const time = document.querySelector('time[datetime]');
     if (time) return time.getAttribute('datetime');
+    const bodyText = document.body ? document.body.innerText : '';
+    const iso = bodyText.match(/(?:📅|Date|التاريخ)[^0-9]{0,30}(20\d\d-\d\d-\d\d)/);
+    if (iso) return iso[1];
+    const arMonths = {'يناير':1,'فبراير':2,'مارس':3,'أبريل':4,'مايو':5,'يونيو':6,'يوليو':7,'أغسطس':8,'سبتمبر':9,'أكتوبر':10,'نوفمبر':11,'ديسمبر':12};
+    const ar = bodyText.match(/(\d{1,2})\s+(يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)\s+(20\d\d)/);
+    if (ar) return ar[3] + '-' + String(arMonths[ar[2]]).padStart(2,'0') + '-' + String(ar[1]).padStart(2,'0');
     const fileDate = path.match(/(20\d\d-\d\d-\d\d)/);
     if (fileDate) return fileDate[1];
     return '';
@@ -66,7 +72,7 @@
   h1.insertAdjacentElement('afterend', meta);
 
   const headings = [...document.querySelectorAll('h2, h3')].filter((h) => h.textContent.trim());
-  if (headings.length >= 2) {
+  if (headings.length >= 2 && !document.querySelector('.toc-section, .neo-article-toc')) {
     const toc = document.createElement('nav');
     toc.className = 'neo-article-toc'; toc.setAttribute('dir', isEn ? 'ltr' : 'rtl');
     toc.innerHTML = '<strong></strong><ol></ol>';
