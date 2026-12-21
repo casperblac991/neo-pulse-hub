@@ -98,3 +98,52 @@ Manufacturer images are used for nominative product identification on an affilia
 - Source: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg
 - Licence/basis: CC BY 4.0
 - Credit: SimonWaldherr
+
+## Catalog exact images added 2026-12-21 (named in owner screenshots)
+
+### BowFlex Results Series 552 SelectTech Dumbbells (NPH-EXP-0105)
+- Image: https://www.bowflex.com/cdn/shop/files/bowflex-selecttech-results-series-552-dumbbell-weights-hero-sqr-2000x2000.png?v=1784038624&width=1600
+- Source: https://www.bowflex.com/products/bowflex-results-series-552-selecttech-dumbbells?cgidmaster=selecttech-weights-comparison
+- Licence/basis: Manufacturer official product image (BowFlex)
+- Credit: BowFlex
+
+### Hyperice Hypervolt Go 2 (NPH-EXP-0106)
+- Image: https://hyperice.com/cdn/shop/files/HypervoltGo21_02a97ff3-c9f6-406e-a922-e4067e94461e.png?v=1769209623&width=2100
+- Source: https://hyperice.com/products/hypervolt-go-2-black
+- Licence/basis: Manufacturer official product image (Hyperice)
+- Credit: Hyperice
+
+### ESR HaloLock Wireless Car Charger with CryoBoost (NPH-EXP-0115)
+- Image: https://eu.esrtech.com/cdn/shop/files/Wireless-Car-Charger-with-CryoBoost-HaloLock-C01-ZT01-1_2cd02423-e9b2-4e5c-ad4e-1b4c84ec15b2.jpg?v=1773816377&width=360
+- Source: https://eu.esrtech.com/products/halolock-wireless-car-charger-with-cryoboost
+- Licence/basis: Manufacturer official product image (ESR)
+- Credit: ESR
+
+### Rexing V1-4K Dash Cam (NPH-EXP-0117)
+- Image: https://www.rexingusa.com/wp-content/uploads/2021/06/71A2bzotBL._AC_SL1500_-1000x1024.jpg
+- Source: https://www.rexingusa.com/rexing-v1-4k-product-page/
+- Licence/basis: Manufacturer official product image (Rexing USA)
+- Credit: Rexing
+
+### OBDLink MX+ Bluetooth OBD2 Scanner (NPH-EXP-0122)
+- Image: https://www.obdlink.com/wp-content/uploads/bb-plugin/cache/MX_Renders-square-460d9d62e3451a6c61ed8a5c1770819f-uq68ptlbkmez.png
+- Source: https://www.obdlink.com/lp/mxp-1a/
+- Licence/basis: Manufacturer official product image (OBDLink)
+- Credit: OBDLink
+
+### Amazon Fire 7 Kids Edition Tablet (NPH-EXP-0126)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Fire%207%20Kids%20Edition.jpg?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Fire_7_Kids_Edition.jpg
+- Licence/basis: Wikimedia Commons (see file page)
+- Credit: KKPCW
+
+### Anki Cozmo Robot (NPH-EXP-0127)
+- Image: https://commons.wikimedia.org/wiki/Special:FilePath/Anki%20Cozmo.png?width=800
+- Source: https://commons.wikimedia.org/wiki/File:Anki_Cozmo.png
+- Licence/basis: CC BY-SA 4.0
+- Credit: DecafPotato
+
+## Honesty corrections 2026-12-21
+- Theragun Prime (NPH-EXP-0050): photo shows the Theragun series and does not prove the Prime model; image_exact set to false with a series badge.
+- Samsung Odyssey G7 (NPH-EXP-0071): series photo, not featured, series badge retained.
+- Featured 16 are only products with image_exact=true plus source metadata; the homepage grid never fills featured/category cards with generic placeholders.

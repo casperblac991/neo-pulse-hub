@@ -1,0 +1,12 @@
+/* NEO PULSE HUB — unified article template (2026-12-21) */
+.neo-article-meta{max-width:860px;margin:18px auto;padding:14px 18px;border:1px solid rgba(125,211,252,.35);border-radius:16px;background:rgba(15,23,42,.55);color:#e2e8f0;font-family:system-ui,sans-serif;line-height:1.8}
+.neo-article-meta .neo-meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.95rem}
+.neo-article-meta .neo-disclosure{margin-top:8px;font-size:.9rem;color:#bae6fd}
+.neo-article-toc{max-width:860px;margin:14px auto;padding:12px 18px;border-radius:16px;background:rgba(30,41,59,.55);color:#e2e8f0;font-family:system-ui,sans-serif}
+.neo-article-toc a{color:#7dd3fc;text-decoration:none}
+.neo-article-toc li{margin:6px 0}
+.neo-article-share{max-width:860px;margin:22px auto;display:flex;flex-wrap:wrap;gap:10px;font-family:system-ui,sans-serif}
+.neo-article-share a,.neo-article-share button{min-height:48px;display:inline-flex;align-items:center;padding:10px 16px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;text-decoration:none;cursor:pointer}
+.neo-article-related{max-width:860px;margin:22px auto 34px;padding:16px 18px;border-radius:16px;background:rgba(15,23,42,.55);color:#e2e8f0;font-family:system-ui,sans-serif;line-height:1.9}
+.neo-article-related a{color:#7dd3fc}
+@media (max-width:640px){.neo-article-meta,.neo-article-toc,.neo-article-share,.neo-article-related{margin-inline:12px}.neo-article-meta .neo-meta-row{flex-direction:column;gap:2px}}

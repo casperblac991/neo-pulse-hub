@@ -69,14 +69,15 @@ export function serveStatic(app: Express) {
       const filePath = path.resolve(distPath, "." + decodeURIComponent(reqPath));
       if (!filePath.startsWith(path.resolve(distPath) + path.sep)) return next();
       let html = await fs.promises.readFile(filePath, "utf-8");
-      // GA4: one correct ID everywhere. Some blog pages carried a wrong ID
-      // (G-BVV5SDM5P) and most guide/article pages had none.
-      html = html.split("G-BVV5SDM5P").join("G-JSJYQX8V65");
-      if (!html.includes("G-JSJYQX8V65") && html.includes("</head>")) {
-        const ga =
-          '<script async src="https://www.googletagmanager.com/gtag/js?id=G-JSJYQX8V65"></script>' +
-          "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JSJYQX8V65');</script>";
-        html = html.replace("</head>", ga + "</head>");
+      // Privacy (2026-12-21): GA/AdSense are OFF by default. Never inject
+      // gtag directly; scripts/consent.js loads measurement only after the
+      // visitor explicitly accepts from the small footer settings link.
+      html = html.replace(/<script[^>]*src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]*"[^>]*><\/script>/gi, "");
+      html = html.replace(/<script[^>]*src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]*"[^>]*><\/script>/gi, "");
+      if (!html.includes("scripts/consent.js") && html.includes("</body>")) {
+        const depth = Math.max(0, reqPath.split("/").length - 2);
+        const prefix = "../".repeat(depth);
+        html = html.replace("</body>", '<script defer src="' + prefix + 'scripts/consent.js"></script></body>');
       }
       if (!html.includes('property="og:image"') && html.includes("</head>")) {
         const tags =
