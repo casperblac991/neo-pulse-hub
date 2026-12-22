@@ -74,7 +74,7 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
   <p style="text-align:center;font-size:.78rem;color:var(--muted);padding-bottom:2rem">إفصاح: بعض الروابط روابط تسويق بالعمولة — نحصل على عمولة صغيرة عند الشراء دون تكلفة إضافية عليك، ولا يؤثر ذلك على أي مقارنة. الأسعار المعروضة مرجعية وقد تختلف لحظة الشراء على صفحة المتجر.</p>
 </div>
 <footer>
-  <p>NEO PULSE HUB © 2026 — <a href="https://neo-pulse-hub.it.com">الرئيسية</a> · <a href="https://neo-pulse-hub.it.com/products.html">المنتجات</a> · <a href="https://neo-pulse-hub.it.com/how-we-test.html">كيف نقيّم</a></p>
+  <p>NEO PULSE HUB © 2026 — <a href="">الرئيسية</a> · <a href="/products">المنتجات</a> · <a href="/how-we-test">كيف نقيّم</a></p>
 </footer>
 <script>
 (function () {
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
     render((data && data.products) || []);
   }).catch(function () {
     document.getElementById("compareGrid").innerHTML =
-      '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">تعذر تحميل المقارنات — <a href="products.html" style="color:var(--cyan2);font-weight:700">تصفح المنتجات</a></div>';
+      '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">تعذر تحميل المقارنات — <a href="/products" style="color:var(--cyan2);font-weight:700">تصفح المنتجات</a></div>';
   });
 
   function fmt(v) { return "$" + Number(v).toFixed(2); }
@@ -123,8 +123,8 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
             '<div class="store' + (it.cheaper_store === "aliexpress" ? " best" : "") + '"><div class="store-name">AliExpress</div><div class="store-price">' + fmt(s.price) + "</div></div>" +
           "</div>" +
           '<div class="actions">' +
-            '<a class="btn amazon" href="' + a.url + '" target="_blank" rel="nofollow sponsored noopener">⚡ أمازون</a>' +
-            '<a class="btn ali" href="' + s.url + '" target="_blank" rel="nofollow sponsored noopener">🛒 AliExpress</a>' +
+            '<a class="btn amazon" href="/%27%20%2B%20a.url%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener">⚡ أمازون</a>' +
+            '<a class="btn ali" href="/%27%20%2B%20s.url%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener">🛒 AliExpress</a>' +
           "</div>" +
         "</article>";
       }).join("");
@@ -134,7 +134,7 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
 })();
 </script>
 <script src="scripts/affiliate-tracker.js" defer></script>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 <script defer src="scripts/consent.js"></script>
 </body>
 </html>

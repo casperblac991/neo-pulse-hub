@@ -111,19 +111,19 @@
 <div class="bg-grid"></div><div class="bg-grad"></div>
 
 <nav>
-  <a href="index.html" class="nav-logo">NEO PULSE HUB</a>
+  <a href="/" class="nav-logo">NEO PULSE HUB</a>
   <ul class="nav-links">
-    <li><a href="index.html" id="nav_home">الرئيسية</a></li>
-    <li><a href="products.html" id="nav_products">المنتجات</a></li>
-    <li><a href="about.html" id="nav_about" class="active">من نحن</a></li>
-    <li><a href="contact.html" id="nav_contact">اتصل بنا</a></li>
+    <li><a href="/" id="nav_home">الرئيسية</a></li>
+    <li><a href="/products" id="nav_products">المنتجات</a></li>
+    <li><a href="/about" id="nav_about" class="active">من نحن</a></li>
+    <li><a href="/contact" id="nav_contact">اتصل بنا</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:.8rem">
     <div class="lang-switch">
       <button class="lang-btn active" id="langAr" onclick="changeLang('ar')">عربي</button>
       <button class="lang-btn" id="langEn" onclick="changeLang('en')">EN</button>
     </div>
-    <a href="index.html" class="nav-cart">
+    <a href="/" class="nav-cart">
       <span id="nav_cart">🛒 السلة</span>
       <span class="cart-count" id="cartCount">0</span>
     </a>
@@ -132,10 +132,10 @@
 </nav>
 
 <div class="mobile-drawer" id="mobileDrawer">
-  <a href="index.html" id="m_home" onclick="closeMenu()">🏠 الرئيسية</a>
-  <a href="products.html" id="m_products" onclick="closeMenu()">🛍️ المنتجات</a>
-  <a href="about.html" id="m_about" onclick="closeMenu()">ℹ️ من نحن</a>
-  <a href="contact.html" id="m_contact" onclick="closeMenu()">📞 اتصل بنا</a>
+  <a href="/" id="m_home" onclick="closeMenu()">🏠 الرئيسية</a>
+  <a href="/products" id="m_products" onclick="closeMenu()">🛍️ المنتجات</a>
+  <a href="/about" id="m_about" onclick="closeMenu()">ℹ️ من نحن</a>
+  <a href="/contact" id="m_contact" onclick="closeMenu()">📞 اتصل بنا</a>
 </div>
 
 <!-- HERO -->
@@ -208,8 +208,8 @@
   <h2 class="cta-title" id="cta_title">ابدأ المقارنة</h2>
   <p class="cta-sub" id="cta_sub">تصفح الأدلة والمنتجات، ثم أكمل الشراء عند البائع.</p>
   <div class="btns">
-    <a href="products.html" class="btn btn-primary" id="cta_shop">🛍️ تصفح المنتجات</a>
-    <a href="contact.html" class="btn btn-outline" id="cta_contact">📞 تواصل معنا</a>
+    <a href="/products" class="btn btn-primary" id="cta_shop">🛍️ تصفح المنتجات</a>
+    <a href="/contact" class="btn btn-outline" id="cta_contact">📞 تواصل معنا</a>
   </div>
 </div>
 
@@ -422,17 +422,17 @@ document.addEventListener('DOMContentLoaded', () => applyLang(lang));
 <footer style="background:#0a0d1a;border-top:1px solid rgba(99,179,237,.12);padding:1.5rem 2rem;margin-top:auto">
   <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center">
     <div style="display:flex;flex-wrap:wrap;gap:1rem">
-      <a href="shipping.html" id="f_ship" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none;transition:color .3s" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الشحن عند البائع</a>
-      <a href="returns.html" id="f_return" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الإرجاع عند البائع</a>
-      <a href="privacy.html" id="f_privacy" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الخصوصية</a>
-      <a href="terms.html" id="f_terms" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الشروط</a>
-      <a href="faq.html" id="f_faq" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الأسئلة الشائعة</a>
+      <a href="/shipping" id="f_ship" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none;transition:color .3s" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الشحن عند البائع</a>
+      <a href="/returns" id="f_return" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الإرجاع عند البائع</a>
+      <a href="/privacy" id="f_privacy" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الخصوصية</a>
+      <a href="/terms" id="f_terms" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الشروط</a>
+      <a href="/faq" id="f_faq" style="font-size:.78rem;color:rgba(226,232,240,.4);text-decoration:none" onmouseover="this.style.color='#22d3ee'" onmouseout="this.style.color='rgba(226,232,240,.4)'">الأسئلة الشائعة</a>
     </div>
     <span id="f_copy" style="font-size:.73rem;color:rgba(226,232,240,.2)">© 2026 NEO PULSE HUB — جميع الحقوق محفوظة</span>
   </div>
 </footer>
 <script src="scripts/affiliate-tracker.js" defer></script>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 <script defer src="scripts/consent.js"></script>
 </body>
 </html>

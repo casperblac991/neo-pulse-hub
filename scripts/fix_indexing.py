@@ -34,7 +34,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-HOSTS = {"neo-pulse-hub.it.com", "www.neo-pulse-hub.it.com"}
+HOSTS = {"neo-pulse-hub.it.com", "neo-pulse-hub.it.com"}
 ASSET_RE = re.compile(r"\.(css|js|mjs|png|jpe?g|gif|svg|webp|ico|xml|txt|json|woff2?|mp4|pdf)$", re.I)
 ANCHOR_RE = re.compile(r'(<a\b[^>]*?\bhref=)(["\'])(.*?)\2', re.I | re.S)
 

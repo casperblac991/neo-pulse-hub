@@ -94,27 +94,27 @@
 <body>
 <div class="bg-grid"></div><div class="bg-grad"></div>
 <nav>
-  <a href="index.html" class="nav-logo">NEO PULSE HUB</a>
+  <a href="/" class="nav-logo">NEO PULSE HUB</a>
   <ul class="nav-links">
-    <li><a href="index.html" id="nav_home">الرئيسية</a></li>
-    <li><a href="products.html" id="nav_products">المنتجات</a></li>
-    <li><a href="about.html" id="nav_about">من نحن</a></li>
-    <li><a href="contact.html" id="nav_contact">اتصل بنا</a></li>
+    <li><a href="/" id="nav_home">الرئيسية</a></li>
+    <li><a href="/products" id="nav_products">المنتجات</a></li>
+    <li><a href="/about" id="nav_about">من نحن</a></li>
+    <li><a href="/contact" id="nav_contact">اتصل بنا</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:.8rem">
     <div class="lang-switch">
       <button class="lang-btn active" id="langAr" onclick="changeLang('ar')">عربي</button>
       <button class="lang-btn" id="langEn" onclick="changeLang('en')">EN</button>
     </div>
-    <a href="index.html" class="nav-cart"><span id="nav_cart">🛒 السلة</span><span class="cart-count" id="cartCount">0</span></a>
+    <a href="/" class="nav-cart"><span id="nav_cart">🛒 السلة</span><span class="cart-count" id="cartCount">0</span></a>
     <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div class="mobile-drawer" id="mobileDrawer">
-  <a href="index.html" onclick="closeMenu()" id="m_home">🏠 الرئيسية</a>
-  <a href="products.html" onclick="closeMenu()" id="m_products">🛍️ المنتجات</a>
-  <a href="about.html" onclick="closeMenu()" id="m_about">ℹ️ من نحن</a>
-  <a href="contact.html" onclick="closeMenu()" id="m_contact">📞 اتصل بنا</a>
+  <a href="/" onclick="closeMenu()" id="m_home">🏠 الرئيسية</a>
+  <a href="/products" onclick="closeMenu()" id="m_products">🛍️ المنتجات</a>
+  <a href="/about" onclick="closeMenu()" id="m_about">ℹ️ من نحن</a>
+  <a href="/contact" onclick="closeMenu()" id="m_contact">📞 اتصل بنا</a>
 </div>
 
 <div class="page-hero">
@@ -217,9 +217,9 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-grid">
-      <div class="footer-col"><h4 id="fc1_title">NEO PULSE HUB</h4><a href="about.html" id="fc1_about">من نحن</a><a href="contact.html" id="fc1_contact">اتصل بنا</a><a href="products.html" id="fc1_products">المنتجات</a></div>
-      <div class="footer-col"><h4 id="fc2_title">السياسات</h4><a href="shipping.html" id="fc2_ship">الشحن عند البائع</a><a href="returns.html" id="fc2_return">الإرجاع عند البائع</a><a href="privacy.html" id="fc2_privacy">سياسة الخصوصية</a><a href="terms.html" id="fc2_terms">الشروط والأحكام</a></div>
-      <div class="footer-col"><h4 id="fc3_title">الدعم</h4><a href="https://t.me/NeoPulseBot" target="_blank">@NeoPulseBot</a><a href="mailto:Saidchaik@gmail.com">Saidchaik@gmail.com</a><a href="faq.html" id="fc3_faq">الأسئلة الشائعة</a></div>
+      <div class="footer-col"><h4 id="fc1_title">NEO PULSE HUB</h4><a href="/about" id="fc1_about">من نحن</a><a href="/contact" id="fc1_contact">اتصل بنا</a><a href="/products" id="fc1_products">المنتجات</a></div>
+      <div class="footer-col"><h4 id="fc2_title">السياسات</h4><a href="/shipping" id="fc2_ship">الشحن عند البائع</a><a href="/returns" id="fc2_return">الإرجاع عند البائع</a><a href="/privacy" id="fc2_privacy">سياسة الخصوصية</a><a href="/terms" id="fc2_terms">الشروط والأحكام</a></div>
+      <div class="footer-col"><h4 id="fc3_title">الدعم</h4><a href="https://t.me/NeoPulseBot" target="_blank">@NeoPulseBot</a><a href="mailto:Saidchaik@gmail.com">Saidchaik@gmail.com</a><a href="/faq" id="fc3_faq">الأسئلة الشائعة</a></div>
     </div>
     <div class="footer-bottom" id="footer_copy">© 2026 NEO PULSE HUB — جميع الحقوق محفوظة | neo-pulse-hub.it.com</div>
   </div>
@@ -394,7 +394,7 @@ function closeMenu(){document.getElementById('mobileDrawer').classList.remove('o
 document.addEventListener('DOMContentLoaded',()=>applyLang(lang));
 </script>
 <script src="scripts/affiliate-tracker.js" defer></script>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 <script defer src="scripts/consent.js"></script>
 </body>
 </html>
