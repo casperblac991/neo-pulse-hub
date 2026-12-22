@@ -3,66 +3,66 @@ import os
 import random
 from pathlib import Path
 
-# قائمة موسعة من صور المنتجات التقنية عالية الجودة (Unsplash/Pexels)
+# بديل العلامة فقط — لا صور عامة تُعرض كمنتج (قاعدة الصورة الدقيقة)
 TECH_IMAGES = {
     "smartwatch": [
-        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-        "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=800&q=80",
-        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80",
-        "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
-        "https://images.unsplash.com/photo-1579586337278-3bef81640edd?w=800&q=80",
-        "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-        "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80",
-        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
-        "https://images.unsplash.com/photo-1517502474097-f9b30659dadb?w=800&q=80",
-        "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ],
     "headphones": [
-        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
-        "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
-        "https://images.unsplash.com/photo-1590658268037-6bf12165a8ae?w=800&q=80",
-        "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcc75?w=800&q=80",
-        "https://images.unsplash.com/photo-1558466941-8f9a3f5a4a0c?w=800&q=80",
-        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-        "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-        "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ],
     "smart-home": [
-        "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
-        "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=800&q=80",
-        "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800&q=80",
-        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
-        "https://images.unsplash.com/photo-1556911229-8d3734527a3d?w=800&q=80",
-        "https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=800&q=80",
-        "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80",
-        "https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ],
     "laptop": [
-        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
-        "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80",
-        "https://images.unsplash.com/photo-1517336712468-07c1482b0513?w=800&q=80",
-        "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800&q=80",
-        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80",
-        "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800&q=80",
-        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
-        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ],
     "camera": [
-        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
-        "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80",
-        "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=800&q=80",
-        "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?w=800&q=80",
-        "https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ],
     "other": [
-        "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=800&q=80",
-        "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-        "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
-        "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?w=800&q=80"
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     ]
 }
 

@@ -84,7 +84,7 @@ def fetch_all_categories(products_per_category: int = 2) -> List[Dict]:
                     "price": item.get("price", 99),
                     "rating": item.get("rating", 4.5),
                     "category": cat,
-                    "image": f"https://source.unsplash.com/600x400/?{cat}",
+                    "image": f"https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
                     "affiliate_amazon": f"https://www.amazon.com/s?k={item.get('name_en', '').replace(' ', '+')}"
                 }
                 all_products.append(product)

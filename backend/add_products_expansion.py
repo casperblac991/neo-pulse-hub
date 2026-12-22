@@ -234,36 +234,36 @@ def create_product_object(product, index, base_id="NPH-EXP"):
     
     # صور بناءً على التصنيف
     category_images = {
-        "smartwatch": "",
-        "earbuds": "",
-        "headphones": "https://m.media-amazon.com/images/I/72TpY5M8JRL._AC_SY679_.jpg",
-        "smart-home": "https://m.media-amazon.com/images/I/61ERwZ1H8eL._AC_SY679_.jpg",
-        "health": "https://m.media-amazon.com/images/I/71X-4ycOHBL._AC_SY679_.jpg",
-        "productivity": "https://m.media-amazon.com/images/I/61GN5Y+k8XL._AC_SY679_.jpg",
-        "gaming": "",
-        "cameras": "https://m.media-amazon.com/images/I/51KzXhX+L0L._AC_SY679_.jpg",
-        "smart-glasses": "https://m.media-amazon.com/images/I/71p0U-c1D9L._AC_SY679_.jpg",
-        "accessories": "https://m.media-amazon.com/images/I/51KzXhX+L0L._AC_SY679_.jpg",
-        "kitchen": "",
-        "sports": "https://m.media-amazon.com/images/I/71X-4ycOHBL._AC_SY679_.jpg",
-        "car": "https://m.media-amazon.com/images/I/71J8TZ3V3VL._AC_SY679_.jpg",
-        "kids": "",
+        "smartwatch": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "earbuds": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "headphones": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "smart-home": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "health": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "productivity": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "gaming": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "cameras": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "smart-glasses": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "accessories": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "kitchen": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "sports": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "car": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "kids": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
     }
     
     category_ar = {
-        "smartwatch": "ساعات ذكية", "earbuds": "سماعات لاسلكية", "headphones": "سماعات رأس",
-        "smart-home": "المنزل الذكي", "health": "الصحة الذكية", "productivity": "إنتاجية",
-        "gaming": "ألعاب وترفيه", "cameras": "كاميرات", "smart-glasses": "نظارات ذكية",
-        "accessories": "إكسسوارات", "kitchen": "مطبخ ذكي", "sports": "رياضة ولياقة",
-        "car": "إلكترونيات السيارات", "kids": "أطفال وتقنية"
+        "smartwatch": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "earbuds": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "headphones": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "smart-home": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "health": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "productivity": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "gaming": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "cameras": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "smart-glasses": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "accessories": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "kitchen": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "sports": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "car": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "kids": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     }
     
     category_en = {
-        "smartwatch": "Smart Watches", "earbuds": "Wireless Earbuds", "headphones": "Headphones",
-        "smart-home": "Smart Home", "health": "Smart Health", "productivity": "Productivity",
-        "gaming": "Gaming & Entertainment", "cameras": "Cameras", "smart-glasses": "Smart Glasses",
-        "accessories": "Accessories", "kitchen": "Smart Kitchen", "sports": "Sports & Fitness",
-        "car": "Car Electronics", "kids": "Kids Tech"
+        "smartwatch": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "earbuds": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "headphones": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "smart-home": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "health": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "productivity": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "gaming": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "cameras": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "smart-glasses": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "accessories": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "kitchen": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "sports": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "car": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB", "kids": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
     }
     
     badges = ["الأكثر مبيعاً", "جديد", "خصم", "مميز", "عرض محدود", "حصري", "تسريع"]
@@ -286,7 +286,7 @@ def create_product_object(product, index, base_id="NPH-EXP"):
         "rating": product["rating"],
         "reviews": random.randint(1000, 50000),
         "stock": random.randint(20, 100),
-        "image": category_images.get(product["category"], "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"),
+        "image": category_images.get(product["category"], "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"),
         "badge": {"ar": random.choice(badges), "en": random.choice(badges_en)},
         "featured": random.random() > 0.8,
         "in_stock": True,

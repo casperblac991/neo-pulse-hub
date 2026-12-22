@@ -199,7 +199,7 @@ footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;font-
 
     grid.innerHTML = deals.map(function (p) {
       var cmp = cmpMap[p.id];
-      var img = (p.gallery && p.gallery[0]) || p.image || "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80";
+      var img = (p.gallery && p.gallery[0]) || p.image || "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB";
       var name = (p.name && (p.name.ar || p.name.en)) || "منتج تقني";
       var stars = "★★★★★".slice(0, Math.round(p.rating || 0)) + "☆☆☆☆☆".slice(Math.round(p.rating || 0));
       var amazon = p.affiliate_amazon || ("https://www.amazon.com/s?k=" + encodeURIComponent(name) + "&tag=neopulsehub09-20");

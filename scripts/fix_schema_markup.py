@@ -111,7 +111,12 @@ def enrich_product(node: dict, product: dict | None, changed: list) -> dict:
     """Fill merchant-critical fields on a Product JSON-LD node."""
     if product:
         image = str(product.get("image", "")).strip()
-        if image and not node.get("image"):
+        # Exact-photo rule: only a documented exact catalog photo may be
+        # published as the product image; strip generic/stock URLs.
+        if "unsplash" in str(node.get("image", "")).lower():
+            node.pop("image", None)
+            changed.append("image-generic-removed")
+        if image and product.get("image_exact") is True and "unsplash" not in image.lower() and not node.get("image"):
             node["image"] = image
             changed.append("image")
         if not node.get("url"):

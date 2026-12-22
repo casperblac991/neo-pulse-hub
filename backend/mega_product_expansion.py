@@ -352,20 +352,20 @@ def create_product_entry(product, index):
     product_id = f"NPH-{index:04d}"
     
     category_images = {
-        "smartwatch": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
-        "earbuds": "https://images.unsplash.com/photo-1590658268037-6bf12165a8ae?w=600&q=80",
-        "headphones": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
-        "smart-home": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-        "health": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80",
-        "productivity": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
-        "gaming": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&q=80",
-        "cameras": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80",
-        "accessories": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80",
-        "kitchen": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
-        "sports": "https://images.unsplash.com/photo-1517836357463-d25dfeac3408?w=600&q=80",
-        "car": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600&q=80",
-        "office": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
-        "kids": "https://images.unsplash.com/photo-1558060370-d64edd50ad47?w=600&q=80",
+        "smartwatch": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "earbuds": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "headphones": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "smart-home": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "health": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "productivity": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "gaming": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "cameras": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "accessories": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "kitchen": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "sports": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "car": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "office": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+        "kids": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
     }
     
     category_names = {
@@ -403,7 +403,7 @@ def create_product_entry(product, index):
         "rating": product["rating"],
         "reviews": random.randint(100, 50000),
         "stock": random.randint(10, 150),
-        "image": category_images.get(product["category"], "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"),
+        "image": category_images.get(product["category"], "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"),
         "badge": {"ar": random.choice(badges_ar), "en": random.choice(badges_en)},
         "featured": random.random() > 0.85,
         "in_stock": True,

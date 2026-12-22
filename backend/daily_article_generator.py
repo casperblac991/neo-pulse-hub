@@ -21,6 +21,17 @@ def _now():
 from pathlib import Path
 from urllib.parse import quote
 
+BRAND_PLACEHOLDER = "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB"
+
+def exact_product_image(product):
+    """Exact-photo rule: return the catalog photo only when documented exact
+    for this product; otherwise the branded placeholder (never a generic
+    stock photo presented as the product)."""
+    image = str(product.get('image', '') or '')
+    if product.get('image_exact') is True and image and 'unsplash' not in image.lower():
+        return image, True
+    return BRAND_PLACEHOLDER, False
+
 class DailyArticleGenerator:
     def __init__(self):
         self.blog_dir_ar = Path("blog/ar")
@@ -121,7 +132,7 @@ category: "{category}"
 
 # {name_ar}
 
-![{name_ar}]({product.get('image', '')})
+![{name_ar if exact_product_image(product)[1] else 'NEO PULSE HUB'}]({exact_product_image(product)[0]})
 
 ## مراجعة شاملة
 
@@ -199,7 +210,7 @@ category: "{category}"
         original_price = ''
         rating = None
         reviews = None
-        image = product.get('image', '')
+        image, image_is_exact = exact_product_image(product)
         affiliate = product.get('affiliate_amazon', '')
         discount = 0
         
@@ -272,6 +283,7 @@ category: "{category}"
             cat_label = category_en
             name_label = name_en
 
+        image_alt = name_label if image_is_exact else "NEO PULSE HUB"
         filename = f"{slug}-review.html"
         # Real AR/EN pair: both versions are generated for the same product,
         # so emit reciprocal hreflang. Final URLs are extensionless
@@ -514,7 +526,7 @@ category: "{category}"
                 </div>
             </header>
             
-            <img src="{image}" alt="{name_label}" class="article-image">
+            <img src="{image}" alt="{image_alt}" class="article-image">
             
             <div class="price-box">
                 <div class="price-label">{current_price_label}</div>
