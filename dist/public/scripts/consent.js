@@ -29,7 +29,7 @@
     document.head.appendChild(ga);
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date()); window.gtag('config', GA_ID);
+    window.gtag('js', new Date()); window.gtag('config', GA_ID, window.wnwGaConfig ? window.wnwGaConfig({}) : {});
     const cf = document.createElement('script');
     cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
     cf.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
@@ -94,4 +94,75 @@
   window.NeoConsent = { openSettings, choice, refresh };
   /* No MutationObserver: language switches call NeoConsent.refresh() / reload link text. */
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addLink); else addLink();
+})();
+
+/* GA measurement standard 2026-12-22: one qualified lead event.
+   qualify_lead fires ONLY after a consented email signup is stored
+   successfully by the server (subscribe_to_newsletter or /api/subscribe).
+   It never fires on click/submit attempt. Fable additionally requires the
+   parents-only checkbox in its form before that request is sent.
+   Internal QA: open any page once with ?ga_internal=1 (and ?ga_internal=0
+   to clear); GA config then carries traffic_type=internal for the GA4
+   Internal Traffic data filter. UTM values are captured for the session
+   and attached to the lead event without any email/PII. */
+(function () {
+  var PLATFORM = 'neo';
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('ga_internal') === '1') localStorage.setItem('wnw_internal_traffic', '1');
+    if (q.get('ga_internal') === '0') localStorage.removeItem('wnw_internal_traffic');
+    var utm = {};
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function (k) {
+      var v = q.get(k); if (v) utm[k] = String(v).toLowerCase().slice(0, 100);
+    });
+    if (Object.keys(utm).length) sessionStorage.setItem('wnw_utm', JSON.stringify(utm));
+  } catch (e) {}
+  window.wnwInternalTraffic = function () {
+    try { return localStorage.getItem('wnw_internal_traffic') === '1' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }
+    catch (e) { return false; }
+  };
+  window.wnwGaConfig = function (extra) {
+    var cfg = extra || {};
+    if (window.wnwInternalTraffic()) cfg.traffic_type = 'internal';
+    try { if (new URLSearchParams(location.search).get('ga_debug') === '1') cfg.debug_mode = true; } catch (e) {}
+    return cfg;
+  };
+  var lastLeadAt = 0;
+  window.wnwQualifyLead = function (leadType, qualification) {
+    var now = Date.now();
+    if (now - lastLeadAt < 30000) return false;
+    if (typeof window.gtag !== 'function') return false;
+    var consent = null;
+    try { consent = localStorage.getItem('analytics_consent_' + location.hostname) || localStorage.getItem('neo_measurement_consent') || localStorage.getItem('fable_ga_consent'); } catch (e) {}
+    if (consent !== 'granted' && !window.__analyticsLoaded) return false;
+    lastLeadAt = now;
+    var utm = {};
+    try { utm = JSON.parse(sessionStorage.getItem('wnw_utm') || '{}'); } catch (e) {}
+    var params = Object.assign({}, utm, {
+      platform: PLATFORM,
+      lead_type: leadType || 'email_signup',
+      qualification: qualification || 'successful_consented_signup',
+      page_path: location.pathname,
+      transport_type: 'beacon'
+    });
+    if (window.wnwInternalTraffic()) params.traffic_type = 'internal';
+    window.gtag('event', 'generate_lead', params);
+    window.gtag('event', 'qualify_lead', params);
+    return true;
+  };
+  if (!window.__wnwLeadFetchWrapped && typeof window.fetch === 'function') {
+    window.__wnwLeadFetchWrapped = true;
+    var originalFetch = window.fetch.bind(window);
+    window.fetch = function (input, init) {
+      var url = '';
+      try { url = typeof input === 'string' ? input : (input && input.url) || ''; } catch (e) {}
+      var isLead = /subscribe_to_newsletter|\/api\/subscribe(?:\?|$)/.test(url);
+      return originalFetch(input, init).then(function (response) {
+        if (isLead && response && response.ok) {
+          window.wnwQualifyLead('email_signup', PLATFORM === 'fable' ? 'parent_confirmed_consented_signup' : 'successful_consented_signup');
+        }
+        return response;
+      });
+    };
+  }
 })();
