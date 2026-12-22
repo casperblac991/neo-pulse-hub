@@ -63,7 +63,6 @@ button{font-family:'Cairo',sans-serif;cursor:pointer}
     <strong>مهم:</strong> هذه اللوحة تُظهر النقرات المسجلة في <u>هذا المتصفح فقط</u> (localStorage) — النقرات الحقيقية لكل زوار موقعك تظهر مباشرة في حساباتك الرسمية: <strong>Amazon Associates Reports</strong> و<strong>AliExpress Portal</strong>. لوحة الموقع هنا للاختبار والفحص الذاتي فقط، وليست مصدر الحساب المالي.
   </div>
 </div>
-<script src="scripts/affiliate-tracker.js" defer></script>
 <script>
 function render() {
   var stats = window.NPH_AFFILIATE_STATS ? window.NPH_AFFILIATE_STATS() : null;
@@ -92,5 +91,6 @@ function render() {
 window.addEventListener("load", function () { setTimeout(render, 300); });
 </script>
 <script defer src="scripts/consent.js"></script>
+<script src="scripts/affiliate-tracker.js" defer></script>
 </body>
 </html>
