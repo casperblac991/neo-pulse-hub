@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قائمة الشراء المجانية قبل شراء أي منتج تقني | Free Tech Buying Checklist — NEO PULSE HUB</title>
+<meta name="description" content="Free bilingual tech buying checklist: total cost, compatibility, warranty, returns and price-history checks before you buy — no email required. قائمة تحقق مجانية بالعربية والإنجليزية قبل شراء أي منتج تقني، بلا بريد إلكتروني.">
+<link rel="canonical" href="https://neo-pulse-hub.it.com/buying-checklist">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Tech Buying Checklist — NEO PULSE HUB">
+<meta property="og:description" content="15 checks before you buy any gadget: total cost, compatibility, warranty, returns, real discount. Free, no email required.">
+<meta property="og:url" content="https://neo-pulse-hub.it.com/buying-checklist">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030715;--card:#101c32;--line:rgba(116,205,255,.18);--cyan:#5ddcff;--text:#ecf7ff;--muted:#9ab2c7;--warn:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,rgba(37,134,192,.22),transparent 28rem),var(--bg);color:var(--text);font-family:Cairo,Poppins,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 1rem 4rem}a{color:var(--cyan)}
+.top{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line)}
+.brand{font:700 1rem Orbitron,sans-serif;color:var(--cyan);text-decoration:none}
+.top nav{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.85rem}.top nav a{color:var(--muted);text-decoration:none}
+#langBtn{padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--cyan);cursor:pointer;font-family:inherit}
+.disclosure{margin:1.2rem 0 0;padding:1rem 1.2rem;border:1px solid rgba(255,209,102,.45);border-radius:14px;background:rgba(255,209,102,.07);font-size:.9rem;line-height:1.8}
+.hero{padding:2.6rem 0 1.4rem;max-width:760px}.hero b{font-size:.75rem;letter-spacing:.13em;color:var(--cyan)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.2;margin:.6rem 0 1rem}.hero p{color:var(--muted);line-height:1.9}
+.progress{position:sticky;top:0;z-index:5;background:rgba(3,7,21,.94);padding:.8rem 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;border-radius:99px;background:#16263f;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2dd4bf,var(--cyan));transition:width .3s}
+.progress p{margin:.45rem 0 0;font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.card{padding:1.25rem;border:1px solid var(--line);border-radius:16px;background:rgba(16,28,50,.88)}
+.card h2{font-size:1.05rem;margin:0 0 .8rem}
+.card label{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem 0;border-top:1px dashed rgba(116,205,255,.14);cursor:pointer;line-height:1.7;font-size:.92rem}
+.card input[type=checkbox]{width:20px;height:20px;flex:0 0 auto;margin-top:.2rem;accent-color:#2dd4bf}
+.actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{padding:.8rem 1.3rem;border-radius:999px;border:1px solid var(--line);background:rgba(93,220,255,.1);color:var(--text);cursor:pointer;font-family:inherit;font-weight:700;text-decoration:none;display:inline-block}
+.btn.primary{background:linear-gradient(90deg,#2563eb,#0891b2);color:#fff;border:0}
+section.block{margin-top:2.6rem}section.block>h2{font-size:1.5rem;margin:0 0 .5rem}section.block>p{color:var(--muted);line-height:1.9}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.product{border:1px solid var(--line);border-radius:16px;background:rgba(16,28,50,.88);overflow:hidden;display:flex;flex-direction:column}
+.product img{width:100%;height:190px;object-fit:contain;background:#fff}
+.product .body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.product h3{margin:0;font-size:1rem}.product .cat{font-size:.75rem;color:var(--cyan);letter-spacing:.06em}
+.product p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.7;flex:1}
+.product .credit{font-size:.68rem;color:#6f8aa5}
+.product a.buy{text-align:center;padding:.75rem;border-radius:10px;background:linear-gradient(90deg,#2563eb,#0891b2);color:#fff;text-decoration:none;font-weight:700;font-size:.9rem}
+.email{margin-top:2.6rem;padding:1.6rem;border:1px solid var(--line);border-radius:16px;background:rgba(93,220,255,.06)}
+.email h2{margin:0 0 .5rem;font-size:1.25rem}.email p{color:var(--muted);line-height:1.85}
+.email form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.email input[type=email]{flex:1;min-width:220px;padding:.85rem 1rem;border-radius:999px;border:1px solid var(--line);background:#0a1526;color:var(--text);font-family:inherit}
+.consent{display:flex;gap:.55rem;align-items:flex-start;margin-top:.9rem;font-size:.85rem;color:var(--muted);line-height:1.7;cursor:pointer}
+.consent input{width:19px;height:19px;flex:0 0 auto;accent-color:#2dd4bf}
+#emailMsg{margin-top:.8rem;font-size:.9rem;min-height:1.4em}
+.links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;line-height:2}
+[hidden]{display:none!important}
+@media(max-width:760px){.grid,.products{grid-template-columns:1fr}.hero{padding-top:1.8rem}}
+@media print{.top,#langBtn,.actions,.email,.links,footer .no-print{display:none!important}body{background:#fff;color:#111}.card,.product{border-color:#ccc;background:#fff}.hero p,.card label{color:#222}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Tech Buying Checklist — NEO PULSE HUB","url":"https://neo-pulse-hub.it.com/buying-checklist","inLanguage":["ar","en"],"isPartOf":{"@type":"WebSite","name":"NEO PULSE HUB","url":"https://neo-pulse-hub.it.com/"}}</script>
+</head>
+<body>
+<main class="wrap">
+<header class="top">
+  <a class="brand" href="/">NEO PULSE HUB</a>
+  <nav>
+    <a href="/products" data-ar="المنتجات" data-en="Products">المنتجات</a>
+    <a href="/guides" data-ar="أدلة الشراء" data-en="Buying guides">أدلة الشراء</a>
+    <a href="/price-drop-checker" data-ar="فاحص انخفاض السعر" data-en="Price-drop checker">فاحص انخفاض السعر</a>
+    <button id="langBtn" type="button">EN</button>
+  </nav>
+</header>
+
+<!-- Affiliate disclosure: shown BEFORE any affiliate link on this page -->
+<div class="disclosure" role="note">
+  <span data-lang="ar"><strong>إفصاح قبل أي رابط شراء:</strong> تحتوي هذه الصفحة على روابط تسويق بالعمولة (أفيليت) إلى Amazon. إذا اشتريت عبرها فقد نربح عمولة دون أي تكلفة إضافية عليك. القائمة نفسها مجانية بالكامل ولا تتطلب بريداً إلكترونياً، والأسعار والتوفر يتغيران — تحقق دائماً من السعر الحالي في صفحة البائع قبل الشراء. <a href="/affiliate-disclosure">الإفصاح الكامل</a></span>
+  <span data-lang="en" hidden><strong>Disclosure before any buying link:</strong> This page contains affiliate links to Amazon. If you buy through them we may earn a commission at no extra cost to you. The checklist itself is completely free and needs no email address. Prices and availability change — always check the current price on the seller's page before buying. <a href="/affiliate-disclosure">Full disclosure</a></span>
+</div>
+
+<section class="hero">
+  <b>FREE CHECKLIST / قائمة مجانية</b>
+  <div data-lang="ar">
+    <h1>قبل أن تشتري أي منتج تقني: 15 فحصاً في 3 دقائق</h1>
+    <p>علّم على كل بند تنجزه. هذه القائمة تمنع أكثر أخطاء الشراء شيوعاً: التكلفة الخفية، عدم التوافق، ضمان لا يعمل في بلدك، و«خصم» ليس خصماً حقيقياً. مجانية، بلا حساب وبلا بريد إلكتروني — اطبعها أو انسخها وخذها معك.</p>
+  </div>
+  <div data-lang="en" hidden>
+    <h1>Before you buy any gadget: 15 checks in 3 minutes</h1>
+    <p>Tick each item as you verify it. This checklist prevents the most common buying mistakes: hidden total cost, incompatibility, a warranty that does not work in your country, and a “discount” that is not real. Free, no account, no email — print it or copy it and take it with you.</p>
+  </div>
+</section>
+
+<div class="progress">
+  <div class="bar"><i id="barFill"></i></div>
+  <p id="progressText">0 / 15</p>
+</div>
+
+<div class="grid" id="checklist">
+  <article class="card">
+    <h2 data-ar="1) التكلفة الحقيقية الكاملة" data-en="1) True total cost">1) التكلفة الحقيقية الكاملة</h2>
+    <label><input type="checkbox" class="chk"><span data-ar="حسبت السعر النهائي شاملاً الشحن والضرائب والرسوم الجمركية إن وجدت." data-en="I calculated the final price including shipping, taxes and any customs fees.">حسبت السعر النهائي شاملاً الشحن والضرائب والرسوم الجمركية إن وجدت.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="أضفت تكلفة الإكسسوارات الضرورية (شاحن، كابل، حافظة، اشتراك) إن لم تكن داخل العلبة." data-en="I added the cost of essential accessories (charger, cable, case, subscription) if they are not in the box.">أضفت تكلفة الإكسسوارات الضرورية (شاحن، كابل، حافظة، اشتراك) إن لم تكن داخل العلبة.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="حددت سقف ميزانية واضحاً قبل رؤية العروض، ولن أتجاوزه بسبب «خصم اليوم فقط»." data-en="I set a clear budget ceiling before looking at offers, and will not break it for a “today only” discount.">حددت سقف ميزانية واضحاً قبل رؤية العروض، ولن أتجاوزه بسبب «خصم اليوم فقط».</span></label>
+  </article>
+  <article class="card">
+    <h2 data-ar="2) التوافق مع أجهزتك وبلدك" data-en="2) Compatibility with your devices & country">2) التوافق مع أجهزتك وبلدك</h2>
+    <label><input type="checkbox" class="chk"><span data-ar="تأكدت أن المنتج متوافق مع هاتفي/نظامي (iOS أو Android أو Windows) ومع التطبيق الرسمي في بلدي." data-en="I confirmed the product works with my phone/system (iOS, Android or Windows) and its official app is available in my country.">تأكدت أن المنتج متوافق مع هاتفي/نظامي (iOS أو Android أو Windows) ومع التطبيق الرسمي في بلدي.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="تحققت من نوع القابس والجهد الكهربائي، ومن دعم الشبكات/الترددات المحلية إن كان فيه اتصال." data-en="I checked plug type and voltage, and local network/band support if it has connectivity.">تحققت من نوع القابس والجهد الكهربائي، ومن دعم الشبكات/الترددات المحلية إن كان فيه اتصال.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="تحققت أن لغة الواجهة والدعم التي أحتاجها متاحة فعلاً في هذا الإصدار." data-en="I verified the interface and support language I need is actually available on this version.">تحققت أن لغة الواجهة والدعم التي أحتاجها متاحة فعلاً في هذا الإصدار.</span></label>
+  </article>
+  <article class="card">
+    <h2 data-ar="3) المواصفات التي تهمك فعلاً" data-en="3) Specs that actually matter to you">3) المواصفات التي تهمك فعلاً</h2>
+    <label><input type="checkbox" class="chk"><span data-ar="كتبت أهم 3 استخدامات يومية لي، وتأكدت أن المنتج يخدمها — لا مجرد أرقام تسويقية." data-en="I listed my top 3 daily uses and confirmed the product serves them — not just marketing numbers.">كتبت أهم 3 استخدامات يومية لي، وتأكدت أن المنتج يخدمها — لا مجرد أرقام تسويقية.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="راجعت عمر البطارية الواقعي ووقت الشحن، لا الرقم الأقصى في الإعلان فقط." data-en="I reviewed realistic battery life and charging time, not only the maximum advertised figure.">راجعت عمر البطارية الواقعي ووقت الشحن، لا الرقم الأقصى في الإعلان فقط.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="قارنت مع بديل واحد على الأقل في نفس الفئة قبل الحسم." data-en="I compared at least one alternative in the same category before deciding.">قارنت مع بديل واحد على الأقل في نفس الفئة قبل الحسم.</span></label>
+  </article>
+  <article class="card">
+    <h2 data-ar="4) البائع والضمان والإرجاع" data-en="4) Seller, warranty & returns">4) البائع والضمان والإرجاع</h2>
+    <label><input type="checkbox" class="chk"><span data-ar="البائع موثوق وتقييماته حديثة، والمنتج أصلي وليس نسخة مقلدة أو «متوافقاً»." data-en="The seller is reputable with recent ratings, and the product is genuine — not a copy or “compatible” version.">البائع موثوق وتقييماته حديثة، والمنتج أصلي وليس نسخة مقلدة أو «متوافقاً».</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="الضمان ساري في بلدي ومدته وشروطه واضحة (من يصلح؟ أين؟ من يدفع الشحن؟)." data-en="The warranty is valid in my country, with clear duration and terms (who repairs, where, who pays shipping).">الضمان ساري في بلدي ومدته وشروطه واضحة (من يصلح؟ أين؟ من يدفع الشحن؟).</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="سياسة الإرجاع واضحة: المدة، حالة المنتج المطلوبة، ومن يتحمل تكلفة الإرجاع." data-en="The return policy is clear: window, required condition, and who pays return shipping.">سياسة الإرجاع واضحة: المدة، حالة المنتج المطلوبة، ومن يتحمل تكلفة الإرجاع.</span></label>
+  </article>
+  <article class="card">
+    <h2 data-ar="5) هل الخصم حقيقي؟" data-en="5) Is the discount real?">5) هل الخصم حقيقي؟</h2>
+    <label><input type="checkbox" class="chk"><span data-ar="قارنت السعر الحالي بالسعر المعتاد خلال الأسابيع الماضية، لا بالسعر المشطوب فقط." data-en="I compared the current price with the usual price over recent weeks, not only the crossed-out price.">قارنت السعر الحالي بالسعر المعتاد خلال الأسابيع الماضية، لا بالسعر المشطوب فقط.</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="حسبت نسبة الخصم الحقيقية بعد الشحن (استخدم فاحص انخفاض السعر عندنا)." data-en="I calculated the true discount percentage after shipping (use our price-drop checker).">حسبت نسبة الخصم الحقيقية بعد الشحن (استخدم فاحص انخفاض السعر عندنا).</span></label>
+    <label><input type="checkbox" class="chk"><span data-ar="سأنتظر 24 ساعة قبل الشراء إن لم يكن عاجلاً — أغلب «العروض» تبقى أو تعود." data-en="I will wait 24 hours before buying if it is not urgent — most “deals” stay or return.">سأنتظر 24 ساعة قبل الشراء إن لم يكن عاجلاً — أغلب «العروض» تبقى أو تعود.</span></label>
+  </article>
+  <article class="card">
+    <h2 data-ar="نتيجتك" data-en="Your result">نتيجتك</h2>
+    <p id="verdict" style="color:var(--muted);line-height:1.9;margin:0"></p>
+    <div class="actions">
+      <button class="btn primary" id="printBtn" type="button" data-ar="اطبع / احفظ PDF" data-en="Print / Save PDF">اطبع / احفظ PDF</button>
+      <button class="btn" id="copyBtn" type="button" data-ar="انسخ القائمة" data-en="Copy checklist">انسخ القائمة</button>
+      <button class="btn" id="shareBtn" type="button" data-ar="انسخ رابط المشاركة" data-en="Copy share link">انسخ رابط المشاركة</button>
+    </div>
+    <p id="actionMsg" style="font-size:.88rem;color:var(--cyan);min-height:1.3em"></p>
+  </article>
+</div>
+
+<section class="block">
+  <h2 data-ar="طبّق القائمة على منتجات حقيقية" data-en="Apply the checklist to real products">طبّق القائمة على منتجات حقيقية</h2>
+  <p data-ar="ستة منتجات من كتالوجنا بصور منتج موثقة مطابقة للمنتج المسمى (لا صور عامة). لا نعرض أسعاراً ثابتة هنا لأنها تتغير — اضغط للتحقق من السعر الحالي عند البائع، ثم مرّر المنتج على بنود القائمة الخمسة عشر." data-en="Six products from our catalog with verified exact product photos matching the named product (no generic images). We show no fixed prices here because they change — tap to check the current price at the seller, then run the product through the 15 checks.">ستة منتجات من كتالوجنا بصور منتج موثقة مطابقة للمنتج المسمى (لا صور عامة). لا نعرض أسعاراً ثابتة هنا لأنها تتغير — اضغط للتحقق من السعر الحالي عند البائع، ثم مرّر المنتج على بنود القائمة الخمسة عشر.</p>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="email">
+  <h2 data-ar="اختياري: أرسل لي أدلة شراء وعروضاً" data-en="Optional: send me buying guides & deals">اختياري: أرسل لي أدلة شراء وعروضاً</h2>
+  <p data-ar="القائمة أعلاه مجانية وكاملة بدون بريد. إذا أردت فقط، اترك بريدك لتصلك أدلة شراء وتنبيهات عروض. بلا حساب، ويمكنك إلغاء الاشتراك في أي وقت." data-en="The checklist above is free and complete without an email. Only if you want, leave your email for buying guides and deal alerts. No account, unsubscribe anytime.">القائمة أعلاه مجانية وكاملة بدون بريد. إذا أردت فقط، اترك بريدك لتصلك أدلة شراء وتنبيهات عروض. بلا حساب، ويمكنك إلغاء الاشتراك في أي وقت.</p>
+  <form id="emailForm" novalidate>
+    <input type="email" id="emailInput" autocomplete="email" placeholder="name@example.com" aria-label="Email">
+    <button class="btn primary" type="submit" data-ar="اشترك (اختياري)" data-en="Subscribe (optional)">اشترك (اختياري)</button>
+  </form>
+  <label class="consent"><input type="checkbox" id="consentBox"><span data-ar="أوافق على استقبال رسائل بريدية من NEO PULSE HUB (أدلة وعروض)، ويمكنني إلغاء الاشتراك في أي وقت." data-en="I agree to receive emails from NEO PULSE HUB (guides and deals), and I can unsubscribe at any time.">أوافق على استقبال رسائل بريدية من NEO PULSE HUB (أدلة وعروض)، ويمكنني إلغاء الاشتراك في أي وقت.</span></label>
+  <p id="emailMsg" role="status"></p>
+</section>
+
+<section class="block">
+  <h2 data-ar="أدوات مجانية أخرى قبل الشراء" data-en="More free pre-buying tools">أدوات مجانية أخرى قبل الشراء</h2>
+  <div class="links">
+    <a class="btn" href="/price-drop-checker?utm_source=internal&utm_medium=buying_checklist&utm_campaign=buying_checklist_2026" data-ar="فاحص انخفاض السعر الحقيقي" data-en="Real price-drop checker">فاحص انخفاض السعر الحقيقي</a>
+    <a class="btn" href="/guides?utm_source=internal&utm_medium=buying_checklist&utm_campaign=buying_checklist_2026" data-ar="أدلة الشراء" data-en="Buying guides">أدلة الشراء</a>
+    <a class="btn" href="/product-battle?utm_source=internal&utm_medium=buying_checklist&utm_campaign=buying_checklist_2026" data-ar="قارن منتجين" data-en="Compare two products">قارن منتجين</a>
+    <a class="btn" href="/products?utm_source=internal&utm_medium=buying_checklist&utm_campaign=buying_checklist_2026" data-ar="تصفح الكتالوج" data-en="Browse the catalog">تصفح الكتالوج</a>
+  </div>
+</section>
+
+<footer>
+  <div>NEO PULSE HUB · <a href="/affiliate-disclosure" data-ar="إفصاح الأفيليت" data-en="Affiliate disclosure">إفصاح الأفيليت</a> · <a href="/privacy" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a> · <a href="/site-index" data-ar="فهرس الصفحات" data-en="Site index">فهرس الصفحات</a></div>
+  <div data-ar="صور المنتجات موثقة كمطابقة للمنتج المسمى، مع ذكر مصدر كل صورة تحتها. الأسعار والتوفر عند البائع وقت الشراء." data-en="Product photos are verified exact matches for the named product, with each photo source credited below it. Prices and availability are as shown by the seller at purchase time.">صور المنتجات موثقة كمطابقة للمنتج المسمى، مع ذكر مصدر كل صورة تحتها. الأسعار والتوفر عند البائع وقت الشراء.</div>
+</footer>
+</main>
+
+<script>
+var PRODUCTS=[
+ {name:"Apple Watch Series 9",cat_ar:"ساعة ذكية",cat_en:"Smartwatch",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",credit:"Photo: F ASTILY · Wikimedia Commons",url:"https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",q_ar:"فحص القائمة: هل هاتفك iPhone؟ بدونها تفقد أغلب المزايا.",q_en:"Checklist check: is your phone an iPhone? Without one you lose most features."},
+ {name:"Garmin Fenix 7X Pro",cat_ar:"ساعة ذكية رياضية",cat_en:"Sports smartwatch",img:"https://res.garmin.com/en/products/010-02778-01/g/cf-lg.jpg",credit:"Photo: Garmin (manufacturer)",url:"https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل تحتاج فعلاً تتبع رياضة متقدماً أم تكفيك ساعة أبسط؟",q_en:"Checklist check: do you really need advanced sports tracking, or would a simpler watch do?"},
+ {name:"Sony WF-1000XM5",cat_ar:"سماعات أذن",cat_en:"Earbuds",img:"https://cdn.shopify.com/s/files/1/0256/3401/3218/files/WF-1000XM5_Packshot.png?v=1792071901",credit:"Photo: Sony (manufacturer)",url:"https://www.amazon.com/s?k=Sony+WF-1000XM5&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل مقاس الأذن مريح لك؟ سياسة الإرجاع أهم من أي مواصفة.",q_en:"Checklist check: will the fit suit your ears? The return policy matters more than any spec."},
+ {name:"Sony WH-1000XM5",cat_ar:"سماعات رأس",cat_en:"Headphones",img:"https://cdn.shopify.com/s/files/1/0397/7166/8635/files/Picture1_1024x1024.jpg?v=1655689799",credit:"Photo: Sony (manufacturer)",url:"https://www.amazon.com/s?k=Sony+WH-1000XM5&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل ستسافر بها؟ تحقق من حقيبة الحمل داخل العلبة.",q_en:"Checklist check: will you travel with them? Confirm the carry case is in the box."},
+ {name:"Amazon Echo Dot (5th Gen)",cat_ar:"منزل ذكي",cat_en:"Smart home",img:"https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg",credit:"Photo: Amazon (manufacturer)",url:"https://www.amazon.com/s?k=Amazon+Echo+Dot+%285th+Gen%29&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل لغة المساعد الصوتي مدعومة في بلدك وحسابك؟",q_en:"Checklist check: is the voice assistant language supported in your country and account?"},
+ {name:"Anker 525 Power Bank (PowerCore 20K) A1287",cat_ar:"إكسسوارات / طاقة",cat_en:"Accessories / Power",img:"https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096",credit:"Photo: Anker (manufacturer)",url:"https://www.amazon.com/s?k=Anker+525+Power+Bank+%28PowerCore+20K%29+A1287&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل منافذه وقدرته تناسب أجهزتك، وهل مسموح به في الطائرة؟",q_en:"Checklist check: do its ports and capacity suit your devices, and is it allowed on your flight?"}
+];
+var lang=(new URLSearchParams(location.search).get('lang')==='en'||localStorage.getItem('nph-lang')==='en')?'en':'ar';
+function renderProducts(){
+  document.getElementById('products').innerHTML=PRODUCTS.map(function(p){
+    return '<article class="product"><img src="'+p.img+'" alt="'+p.name+'" loading="lazy"><div class="body">'
+      +'<span class="cat">'+(lang==='ar'?p.cat_ar:p.cat_en)+' · '+(lang==='ar'?'صورة منتج موثقة':'Verified exact photo')+'</span>'
+      +'<h3>'+p.name+'</h3><p>'+(lang==='ar'?p.q_ar:p.q_en)+'</p>'
+      +'<span class="credit">'+p.credit+'</span>'
+      +'<a class="buy" href="'+p.url+'" target="_blank" rel="sponsored nofollow noopener" data-affiliate="amazon" data-product="'+p.name+'">'
+      +(lang==='ar'?'تحقق من السعر الحالي على Amazon':'Check current price on Amazon')+'</a></div></article>';
+  }).join('');
+}
+function verdict(done,total){
+  if(lang==='ar'){
+    if(done===0)return 'ابدأ بتعليم البنود التي تحققت منها. لا تضغط «اشترِ» قبل إكمال بنود التوافق والضمان والإرجاع على الأقل.';
+    if(done<total)return 'أنجزت '+done+' من '+total+'. أكمل الباقي — خصوصاً الضمان والإرجاع وحقيقة الخصم — قبل الشراء.';
+    return 'أكملت الفحوص الخمسة عشر. إذا كان السعر النهائي داخل ميزانيتك، فقرارك الآن مبني على تحقق لا على إعلان.';
+  }
+  if(done===0)return 'Start ticking the items you have verified. Do not press “buy” before at least the compatibility, warranty and returns checks.';
+  if(done<total)return 'You completed '+done+' of '+total+'. Finish the rest — especially warranty, returns and whether the discount is real — before buying.';
+  return 'All 15 checks done. If the final price is inside your budget, your decision is now based on verification, not advertising.';
+}
+function updateProgress(){
+  var boxes=[].slice.call(document.querySelectorAll('.chk'));
+  var done=boxes.filter(function(b){return b.checked}).length;
+  document.getElementById('barFill').style.width=(done/boxes.length*100)+'%';
+  document.getElementById('progressText').textContent=done+' / '+boxes.length+(lang==='ar'?' فحص منجز':' checks done');
+  document.getElementById('verdict').textContent=verdict(done,boxes.length);
+}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
+  document.getElementById('langBtn').textContent=(lang==='ar'?'EN':'عربي');
+  document.querySelectorAll('[data-lang]').forEach(function(el){el.hidden=(el.getAttribute('data-lang')!==lang)});
+  document.querySelectorAll('[data-ar]').forEach(function(el){el.textContent=el.getAttribute(lang==='ar'?'data-ar':'data-en')});
+  renderProducts();updateProgress();
+}
+document.getElementById('langBtn').addEventListener('click',function(){
+  lang=(lang==='ar'?'en':'ar');localStorage.setItem('nph-lang',lang);applyLang();
+});
+document.querySelectorAll('.chk').forEach(function(b){b.addEventListener('change',updateProgress)});
+document.getElementById('printBtn').addEventListener('click',function(){window.print()});
+function copyText(t,msg){
+  var done=function(){document.getElementById('actionMsg').textContent=msg};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(done)}
+  else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done()}
+}
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var lines=[lang==='ar'?'قائمة الشراء المجانية — NEO PULSE HUB':'Free Tech Buying Checklist — NEO PULSE HUB'];
+  document.querySelectorAll('.chk').forEach(function(b){
+    lines.push((b.checked?'[x] ':'[ ] ')+b.parentElement.querySelector('span').textContent);
+  });
+  lines.push('https://neo-pulse-hub.it.com/buying-checklist?utm_source=share&utm_medium=checklist_copy&utm_campaign=buying_checklist_2026');
+  copyText(lines.join('\n'),lang==='ar'?'تم نسخ القائمة ✓':'Checklist copied ✓');
+});
+document.getElementById('shareBtn').addEventListener('click',function(){
+  copyText('https://neo-pulse-hub.it.com/buying-checklist?utm_source=share&utm_medium=checklist&utm_campaign=buying_checklist_2026',
+    lang==='ar'?'تم نسخ رابط المشاركة ✓':'Share link copied ✓');
+});
+document.getElementById('emailForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var email=document.getElementById('emailInput').value.trim();
+  var msg=document.getElementById('emailMsg');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){msg.textContent=lang==='ar'?'يرجى إدخال بريد إلكتروني صحيح.':'Please enter a valid email address.';return}
+  if(!document.getElementById('consentBox').checked){msg.textContent=lang==='ar'?'يرجى وضع علامة على خانة الموافقة أولاً — الاشتراك اختياري بالكامل.':'Please tick the consent box first — subscribing is completely optional.';document.getElementById('consentBox').focus();return}
+  msg.textContent=lang==='ar'?'جارٍ الاشتراك…':'Subscribing…';
+  fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({email:email,source:'buying-checklist',marketingConsent:true})})
+    .then(function(r){if(!r.ok)throw new Error('failed');return r.json().catch(function(){return{}})})
+    .then(function(){msg.textContent=lang==='ar'?'تم الاشتراك ✓ يمكنك إلغاء الاشتراك في أي وقت.':'Subscribed ✓ You can unsubscribe at any time.';document.getElementById('emailInput').value='';document.getElementById('consentBox').checked=false})
+    .catch(function(){msg.textContent=lang==='ar'?'تعذر الاشتراك الآن — القائمة أعلاه ما تزال مجانية وكاملة. حاول لاحقاً.':'Subscription failed right now — the checklist above is still free and complete. Try again later.'});
+});
+applyLang();
+</script>
+<script src="scripts/affiliate-tracker.js" defer></script>
+<script defer src="scripts/consent.js"></script>
+</body>
+</html>
