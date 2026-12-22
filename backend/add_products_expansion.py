@@ -294,12 +294,12 @@ def create_product_object(product, index, base_id="NPH-EXP"):
         "asin": "", # Placeholder for ASIN if available
         "affiliate_aliexpress": "",
         "description": {
-            "ar": f"{product['name_ar']} - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-            "en": f"{product['name_en']} - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+            "ar": f"{product['name_ar']} - دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+            "en": f"{product['name_en']} - affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
         },
         "features": {
-            "ar": ["ضمان سنتين", "توصيل مجاني", "دعم فني", "جودة عالية"],
-            "en": ["2 Year Warranty", "Free Shipping", "Technical Support", "High Quality"]
+            "ar": ["جودة عالية"],
+            "en": ["High Quality"]
         },
         "added_at": datetime.now().isoformat(),
         "added_by": "expansion_v1"

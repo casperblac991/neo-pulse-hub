@@ -410,12 +410,12 @@ def create_product_entry(product, index):
         "affiliate_amazon": f"https://www.amazon.com/s?k={name_for_url}&tag=neopulsehub09-20",
         "affiliate_aliexpress": "",
         "description": {
-            "ar": f"{product['name_en']} - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل. مصمم لتجربة مستخدم ممتازة.",
-            "en": f"{product['name_en']} - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days. Designed for an excellent user experience."
+            "ar": f"{product['name_en']} - دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+            "en": f"{product['name_en']} - affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
         },
         "features": {
-            "ar": ["ضمان سنتين", "توصيل مجاني", "دعم فني", "جودة عالية", "سهل الاستخدام", "تصميم عصري"],
-            "en": ["2 Year Warranty", "Free Shipping", "Technical Support", "High Quality", "Easy to Use", "Modern Design"]
+            "ar": ["جودة عالية", "سهل الاستخدام", "تصميم عصري"],
+            "en": ["High Quality", "Easy to Use", "Modern Design"]
         },
         "added_at": datetime.now().isoformat(),
         "added_by": "mega_expansion_v2"
