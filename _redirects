@@ -1,1 +1,19 @@
 /favicon.ico /favicon.svg 200
+# Indexing consolidation 2026-12-22: dead/duplicate GSC URLs -> canonical.
+# (Cloudflare Pages: rules for paths with a static file may be shadowed by
+# the file, whose canonical already points at the same target; rules for
+# dead paths - privacy-policy, market-intelligence - always apply.)
+/privacy-policy /privacy 301
+/privacy-policy.html /privacy 301
+/blog/ar/market-intelligence/* /blog 301
+/blog_index_ar /blog 301
+/blog_index_ar.html /blog 301
+/blog_index_en /blog/en/ 301
+/blog_index_en.html /blog/en/ 301
+/blog/ar /blog 301
+/blog/ar/ /blog 301
+/blog/ar/index.html /blog 301
+/store /products 301
+/store.html /products 301
+/affiliate-products /products 301
+/affiliate-products.html /products 301

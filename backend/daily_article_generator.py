@@ -212,7 +212,7 @@ category: "{category}"
             dir_attr = 'rtl'
             lang_attr = 'ar'
             back_text = "← العودة للمدونة"
-            back_link = "../../blog_index_ar.html"
+            back_link = "/blog"
             current_price_label = "السعر"
             buy_now_text = "🛒 اشتري من أمازون - تحقق من السعر عند البائع"
             review_title = "📝 مراجعة شاملة"
@@ -245,7 +245,7 @@ category: "{category}"
             dir_attr = 'ltr'
             lang_attr = 'en'
             back_text = "← Back to Blog"
-            back_link = "../../blog_index_en.html"
+            back_link = "/blog/en/"
             current_price_label = "Price"
             buy_now_text = "🛒 Buy on Amazon - check price at seller"
             review_title = "📝 Comprehensive Review"

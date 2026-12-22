@@ -33,8 +33,9 @@ EXCLUDE = {
     # Duplicate or generic shells: blog.html and blog/ar|en/ are canonical
     # indexes; product-detail needs a query/id; review/site-index are thin
     # duplicate utility pages that compete with real guides.
+    # site-index.html is the indexable hub linking key pages (2026-12-22).
     "blog_index_ar.html", "blog_index_en.html", "product-detail.html",
-    "review.html", "site-index.html",
+    "review.html",
     # Duplicate of the Arabic blog index (/blog); canonicalises there.
     "blog/ar/index.html",
 }

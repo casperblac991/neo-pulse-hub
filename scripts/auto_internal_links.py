@@ -92,11 +92,26 @@ def guess_category(title: str, filename: str) -> str:
 
 
 def related_articles(current: dict[str, Any], all_articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    same_lang = [a for a in all_articles if a["lang"] == current["lang"] and a["path"] != current["path"]]
-    same_cat = [a for a in same_lang if a["category"] == current["category"]]
-    pool = same_cat if len(same_cat) >= 3 else same_cat + [a for a in same_lang if a["category"] != current["category"]]
-    # Prefer same category, then other articles in the same language.
-    return pool[:3]
+    # Balanced ring (2026-12-22 indexing fix): the old pool[:3] gave every
+    # article the same first three targets, so 101/133 blog URLs received
+    # zero related-article inlinks and sat in Discovered/Crawled-not-indexed.
+    # Order by (category, filename) so ring neighbours are usually the same
+    # category, then pick at fixed strides: every article receives exactly
+    # three related inlinks from its own language section.
+    ordered = sorted(
+        [a for a in all_articles if a["lang"] == current["lang"]],
+        key=lambda a: (a["category"], a["path"].name),
+    )
+    n = len(ordered)
+    if n <= 4:
+        return [a for a in ordered if a["path"] != current["path"]][:3]
+    i = next(idx for idx, a in enumerate(ordered) if a["path"] == current["path"])
+    picks = [ordered[(i + 1) % n], ordered[(i + 1 + n // 3) % n], ordered[(i + 1 + 2 * n // 3) % n]]
+    seen: list[dict[str, Any]] = []
+    for a in picks:
+        if a["path"] != current["path"] and a not in seen:
+            seen.append(a)
+    return seen[:3]
 
 
 def find_product_for(title: str, catalog: list[dict[str, Any]]) -> dict[str, Any] | None:

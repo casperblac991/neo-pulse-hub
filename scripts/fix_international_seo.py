@@ -109,7 +109,7 @@ EXCLUDE = {
     "affiliate-products.html", "products_rebuilt.html", "store.html",
     "thanks.html", "track.html",
     "blog_index_ar.html", "blog_index_en.html", "product-detail.html",
-    "review.html", "site-index.html",
+    "review.html",
     # Duplicate of the Arabic blog index; canonicalises to /blog.
     "blog/ar/index.html",
 }
