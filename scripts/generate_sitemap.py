@@ -13,6 +13,7 @@ alternates (ar / en / x-default=en); unpaired pages carry none.
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -40,7 +41,8 @@ EXCLUDE = {
     "blog/ar/index.html",
 }
 CHANGEFREQ = {"index.html": "daily", "deals-of-the-hour.html": "hourly", "black-friday.html": "daily"}
-PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog.html": "0.8", "blog/en/index.html": "0.8"}
+PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog.html": "0.8", "blog/en/index.html": "0.8",
+            "buying-checklist.html": "0.9", "travel-kit.html": "0.9", "price-drop-checker.html": "0.9", "guides.html": "0.8"}
 
 
 def git_lastmod(path: Path) -> str | None:
@@ -66,7 +68,8 @@ def file_lastmod(path: Path) -> str:
 
 def is_noindex(path: Path) -> bool:
     try:
-        return "noindex" in path.read_text(encoding="utf-8", errors="ignore").lower()
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        return bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', text, re.I))
     except OSError:
         return False
 

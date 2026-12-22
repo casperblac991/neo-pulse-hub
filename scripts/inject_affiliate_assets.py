@@ -30,7 +30,7 @@ def disclosure_snippet(lang: str) -> str:
         'z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);'
         'border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;'
         'font-size:.72rem;line-height:1.5;">'
-        '<a href="/affiliate-disclosure.html" style="color:#60a5fa;text-decoration:underline;">'
+        '<a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">'
         "{text}</a>"
         "</div>"
     )
@@ -47,8 +47,8 @@ SKIP_FILES = {
 # Directories to process, with their depth relative to repo root.
 PAGE_DIRS = [
     (ROOT, 0),
-    (ROOT / "blog" / "ar", 1),
-    (ROOT / "blog" / "en", 1),
+    (ROOT / "blog" / "ar", 2),
+    (ROOT / "blog" / "en", 2),
 ]
 
 
@@ -79,25 +79,21 @@ def process_html(path: Path, depth: int) -> bool:
         html = html.replace("</body>", tracker + "\n</body>", 1)
         changed = True
 
-    if "nph-affiliate-disclosure" in html:
-        migrated = html.replace(
-            'id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
-            'id="nph-affiliate-disclosure" style="position:static;z-index:auto;',
-        )
-        if migrated != html:
-            html = migrated
-            changed = True
-    if "nph-affiliate-disclosure" in html:
-        migrated = html.replace(
-            'id="nph-affiliate-disclosure" style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
-            'id="nph-affiliate-disclosure" style="position:static;z-index:auto;',
-        )
-        if migrated != html:
-            html = migrated
-            changed = True
-    if "nph-affiliate-disclosure" not in html:
+    # Disclosure must precede the first affiliate link (FTC / Amazon ToS):
+    # relocate any existing banner to right after <body>, else insert there.
+    match = re.search(r'<div id="nph-affiliate-disclosure".*?</div>\s*', html, re.S)
+    if match:
+        snippet = match.group(0).strip()
+        snippet = snippet.replace(
+            'style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
+            'style="position:static;z-index:auto;',
+        ).replace('href="/affiliate-disclosure.html"', 'href="/affiliate-disclosure"')
+        html = html[:match.start()] + html[match.end():]
+    else:
         snippet = disclosure_snippet(page_language(html))
-        html = html.replace("</body>", snippet + "\n</body>", 1)
+    relocated = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + "\n" + snippet + "\n", html, count=1)
+    if relocated != original:
+        html = relocated
         changed = True
 
     if changed:
@@ -122,7 +118,11 @@ def main() -> int:
                 html = path.read_text(encoding="utf-8")
             except (OSError, UnicodeDecodeError):
                 continue
-            has_assets = ("affiliate-tracker.js" in html and "nph-affiliate-disclosure" in html)
+            disc = html.find("nph-affiliate-disclosure")
+            aff = re.search(r'href=["\'][^"\']*(?:amazon\.|aliexpress\.)', html, re.I)
+            first_aff = aff.start() if aff else -1
+            has_assets = ("affiliate-tracker.js" in html and disc >= 0
+                          and (first_aff < 0 or disc < first_aff))
             if check_mode and not has_assets:
                 missing.append(str(path.relative_to(ROOT)))
             if not check_mode and process_html(path, depth):
