@@ -1,798 +1,822 @@
 {
- "ar": [
-  {
-   "title": "شاحن سيارة ESR HaloLock مع CryoBoost",
-   "date": "2026-12-21",
-   "file": "شاحن-سيارة-ESR-HaloLock-مع-CryoBoost-review.html",
-   "path": "blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review.html"
-  },
-  {
-   "title": "شنطة رياضة Under Armour",
-   "date": "2026-12-19",
-   "file": "شنطة-رياضة-Under-Armour-review.html",
-   "path": "blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review.html"
-  },
-  {
-   "title": "إضاءة فيليبس هيو",
-   "date": "2026-12-18",
-   "file": "إضاءة-فيليبس-هيو-review.html",
-   "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review.html"
-  },
-  {
-   "title": "ساعة سامسونج جالكسي واتش 5",
-   "date": "2026-12-17",
-   "file": "ساعة-سامسونج-جالكسي-واتش-5-review.html",
-   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review.html"
-  },
-  {
-   "title": "سماعات HyperX Cloud III",
-   "date": "2026-12-16",
-   "file": "سماعات-HyperX-Cloud-III-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review.html"
-  },
-  {
-   "title": "سماعة جاك Lightning",
-   "date": "2026-12-15",
-   "file": "سماعة-جاك-Lightning-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review.html"
-  },
-  {
-   "title": "ساعة Fossil Gen 6",
-   "date": "2026-12-13",
-   "file": "ساعة-Fossil-Gen-6-review.html",
-   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review.html"
-  },
-  {
-   "title": "راديو اندرويد Joying",
-   "date": "2026-12-12",
-   "file": "راديو-اندرويد-Joying-review.html",
-   "path": "blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review.html"
-  },
-  {
-   "title": "جراب AirPods برو",
-   "date": "2026-12-11",
-   "file": "جراب-AirPods-برو-review.html",
-   "path": "blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review.html"
-  },
-  {
-   "title": "شاشة تلفزيون سامسونج ذكي 55",
-   "date": "2026-12-09",
-   "file": "شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
-   "path": "blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review.html"
-  },
-  {
-   "title": "دراجة كهربائية للأطفال",
-   "date": "2026-12-08",
-   "file": "دراجة-كهربائية-للأطفال-review.html",
-   "path": "blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
-  },
-  {
-   "title": "جهاز air doctor",
-   "date": "2026-12-07",
-   "file": "جهاز-air-doctor-review.html",
-   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review.html"
-  },
-  {
-   "title": "طاولة لعب Steam Deck",
-   "date": "2026-12-06",
-   "file": "طاولة-لعب-Steam-Deck-review.html",
-   "path": "blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review.html"
-  },
-  {
-   "title": "ميزان ذكي Withings",
-   "date": "2026-12-05",
-   "file": "ميزان-ذكي-Withings-review.html",
-   "path": "blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review.html"
-  },
-  {
-   "title": "سماعات Bose QuietComfort Ultra",
-   "date": "2026-12-04",
-   "file": "سماعات-Bose-QuietComfort-Ultra-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review.html"
-  },
-  {
-   "title": "إضاءة LED سيارة",
-   "date": "2026-12-03",
-   "file": "إضاءة-LED-سيارة-review.html",
-   "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review.html"
-  },
-  {
-   "title": "مرتبة CPAP ResMed",
-   "date": "2026-12-02",
-   "file": "مرتبة-CPAP-ResMed-review.html",
-   "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review.html"
-  },
-  {
-   "title": "كاميرا insta360 X4",
-   "date": "2026-11-30",
-   "file": "كاميرا-insta360-X4-review.html",
-   "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review.html"
-  },
-  {
-   "title": "حامل هاتف كويل",
-   "date": "2026-11-29",
-   "file": "حامل-هاتف-كويل-review.html",
-   "path": "blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review.html"
-  },
-  {
-   "title": "ساعة Garmin Fenix 7X برو",
-   "date": "2026-11-28",
-   "file": "ساعة-Garmin-Fenix-7X-برو-review.html",
-   "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review.html"
-  },
-  {
-   "title": "قهوة Barista Express",
-   "date": "2026-11-27",
-   "file": "قهوة-Barista-Express-review.html",
-   "path": "blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review.html"
-  },
-  {
-   "title": "قفل August Smart Lock Pro",
-   "date": "2026-11-26",
-   "file": "قفل-August-Smart-Lock-Pro-review.html",
-   "path": "blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review.html"
-  },
-  {
-   "title": "مسجل بيانات OBD2",
-   "date": "2026-11-25",
-   "file": "مسجل-بيانات-OBD2-review.html",
-   "path": "blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review.html"
-  },
-  {
-   "title": "سماعات أبل إيربودز برو",
-   "date": "2026-11-24",
-   "file": "سماعات-أبل-إيربودز-برو-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review.html"
-  },
-  {
-   "title": "جهاز بلاي ستيشن 5",
-   "date": "2026-11-23",
-   "file": "جهاز-بلاي-ستيشن-5-review.html",
-   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review.html"
-  },
-  {
-   "title": "سماعات SteelSeries Arctis Nova Pro",
-   "date": "2026-11-22",
-   "file": "سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review.html"
-  },
-  {
-   "title": "سماعات Beats Studio 3",
-   "date": "2026-11-21",
-   "file": "سماعات-Beats-Studio-3-review.html",
-   "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review.html"
-  },
-  {
-   "title": "فرشاة أسنان ألكسا",
-   "date": "2026-11-20",
-   "file": "فرشاة-أسنان-ألكسا-review.html",
-   "path": "blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review.html"
-  },
-  {
-   "title": "جهاز ماساج Theragun",
-   "date": "2026-11-19",
-   "file": "جهاز-ماساج-Theragun-review.html",
-   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review.html"
-  },
-  {
-   "title": "مرتبة يوغا Gaiam",
-   "date": "2026-11-18",
-   "file": "مرتبة-يوغا-Gaiam-review.html",
-   "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review.html"
-  },
-  {
-   "title": "ماوس جيمينج لوجيتك G Pro",
-   "date": "2026-11-17",
-   "file": "ماوس-جيمينج-لوجيتك-G-Pro-review.html",
-   "path": "blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review.html"
-  },
-  {
-   "title": "آيباد أبل اير 10.9",
-   "date": "2026-11-16",
-   "file": "آيباد-أبل-اير-10.9-review.html",
-   "path": "blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review.html"
-  },
-  {
-   "title": "كاميرا ويب لوجيتك Brio 4K",
-   "date": "2026-11-15",
-   "file": "كاميرا-ويب-لوجيتك-Brio-4K-review.html",
-   "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review.html"
-  },
-  {
-   "title": "لعبة ليغو Spike",
-   "date": "2026-11-14",
-   "file": "لعبة-ليغو-Spike-review.html",
-   "path": "blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review.html"
-  },
-  {
-   "title": "جهاز تدليك الرقبة",
-   "date": "2026-11-13",
-   "file": "جهاز-تدليك-الرقبة-review.html",
-   "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review.html"
-  },
-  {
-   "title": "قلم أبل بنسل برو",
-   "date": "2026-11-12",
-   "file": "قلم-أبل-بنسل-برو-review.html",
-   "path": "blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review.html"
-  },
-  {
-   "title": "مقلاة هوائية Cosori",
-   "date": "2026-11-11",
-   "file": "مقلاة-هوائية-Cosori-review.html",
-   "path": "blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review.html"
-  },
-  {
-   "title": "ثلاجة ذكية Samsung",
-   "date": "2026-08-12",
-   "file": "ثلاجة-ذكية-Samsung-review.html",
-   "path": "blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review.html"
-  },
-  {
-   "title": "Label Maker - أدوات مكتبية ذكية",
-   "date": "2026-06-08",
-   "file": "2026-06-08-label-maker.html",
-   "path": "blog/ar/2026-06-08-label-maker.html"
-  },
-  {
-   "title": "ساعة Fossil Gen 6",
-   "date": "2026-06-07",
-   "file": "2026-06-07-fossil-gen-6-smartwatch.html",
-   "path": "blog/ar/2026-06-07-fossil-gen-6-smartwatch.html"
-  },
-  {
-   "title": "Drone Kids - تقنية أطفال",
-   "date": "2026-06-04",
-   "file": "Drone-Kids---تقنية-أطفال-review.html",
-   "path": "blog/ar/Drone-Kids---%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
-  },
-  {
-   "title": "Android Auto - إلكترونيات سيارات",
-   "date": "2026-06-01",
-   "file": "Android-Auto---إلكترونيات-سيارات-review.html",
-   "path": "blog/ar/Android-Auto---%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-review.html"
-  },
-  {
-   "title": "🎧 أفضل سماعات لاسلكية 2026",
-   "date": "2026-06",
-   "file": "best-earbuds-2026-guide.html",
-   "path": "blog/ar/best-earbuds-2026-guide.html"
-  },
-  {
-   "title": "⌚ أفضل ساعات ذكية 2026",
-   "date": "2026-06",
-   "file": "best-smartwatches-2026-guide.html",
-   "path": "blog/ar/best-smartwatches-2026-guide.html"
-  },
-  {
-   "title": "Amazfit GTR 4 - ساعة ذكية",
-   "date": "2026-04-29",
-   "file": "amazfit-gtr-4---ساعة-ذكية-review.html",
-   "path": "blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review.html"
-  },
-  {
-   "title": "Tile Mate 4-Pack - متتبع بلوتوث",
-   "date": "2026-04-29",
-   "file": "tile-mate-4-pack---متتبع-بلوتوث-review.html",
-   "path": "blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review.html"
-  },
-  {
-   "title": "TP-Link Kasa - مقبس ذكي 4 قطع",
-   "date": "2026-04-29",
-   "file": "tp-link-kasa---مقبس-ذكي-4-قطع-review.html",
-   "path": "blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review.html"
-  },
-  {
-   "title": "نظارات Ray-Ban Meta الذكية",
-   "date": "2026-04-29",
-   "file": "نظارات-ray-ban-meta-الذكية-review.html",
-   "path": "blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review.html"
-  },
-  {
-   "title": "📺 Amazon Fire TV Stick 4K Max",
-   "date": "2026-04-02",
-   "file": "amazon-fire-tv-stick-4k-max-review.html",
-   "path": "blog/ar/amazon-fire-tv-stick-4k-max-review.html"
-  },
-  {
-   "title": "🎧 Anker Soundcore Liberty 4 NC",
-   "date": "2026-04-02",
-   "file": "anker-soundcore-liberty-4-nc-review.html",
-   "path": "blog/ar/anker-soundcore-liberty-4-nc-review.html"
-  },
-  {
-   "title": "⌚ Google Pixel Watch 2: ساعة أندرويد المثالية",
-   "date": "2026-04-02",
-   "file": "google-pixel-watch-2-review.html",
-   "path": "blog/ar/google-pixel-watch-2-review.html"
-  },
-  {
-   "title": "أفضل 5 سماعات لاسلكية 2026: دليل المقارنة والاختيار",
-   "date": "2026-04-02",
-   "file": "top-5-wireless-earbuds-2026.html",
-   "path": "blog/ar/top-5-wireless-earbuds-2026.html"
-  },
-  {
-   "title": "⚖️ Withings Body Scan",
-   "date": "2026-04-02",
-   "file": "withings-body-scan-review.html",
-   "path": "blog/ar/withings-body-scan-review.html"
-  },
-  {
-   "title": "⌚ Fitbit Charge 6: أفضل متتبع لياقة ذكي",
-   "date": "2026-04-01",
-   "file": "fitbit-charge-6-review.html",
-   "path": "blog/ar/fitbit-charge-6-review.html"
-  },
-  {
-   "title": "🖱️ مراجعة Logitech MX Master 3S",
-   "date": "2026-04-01",
-   "file": "logitech-mx-master-3s-review.html",
-   "path": "blog/ar/logitech-mx-master-3s-review.html"
-  },
-  {
-   "title": "⌚ مراجعة ساعة أبل Watch Series 9",
-   "date": "2026-03-29",
-   "file": "review-apple2-watch.html",
-   "path": "blog/ar/review-apple2-watch.html"
-  },
-  {
-   "title": "🏠 دليل المنزل الذكي 2026: أفضل 5 أجهزة لتجربة منزل متكامل",
-   "date": "2026-03-29",
-   "file": "smart-home-guide.html",
-   "path": "blog/ar/smart-home-guide.html"
-  },
-  {
-   "title": "📰 أحدث اتجاهات التقنية في 2026",
-   "date": "2026-03-29",
-   "file": "tech-trends-2026.html",
-   "path": "blog/ar/tech-trends-2026.html"
-  },
-  {
-   "title": "⌚ مراجعة ساعة أبل Watch Series 9",
-   "date": "2026-03-28",
-   "file": "review-apple-watch.html",
-   "path": "blog/ar/review-apple-watch.html"
-  },
-  {
-   "title": "🎧 أفضل 5 سماعات لاسلكية لعام 2026",
-   "date": "2026-03-25",
-   "file": "review-earbuds.html",
-   "path": "blog/ar/review-earbuds.html"
-  },
-  {
-   "title": "🥽 Meta Quest 3 vs Apple Vision Pro: أيهما المستقبل؟",
-   "date": "2026-03-20",
-   "file": "review-glasses.html",
-   "path": "blog/ar/review-glasses.html"
-  },
-  {
-   "title": "دليل المنزل الذكي الشامل 2025: كيف تبدأ خطوة بخطوة؟",
-   "date": "2025-04-22",
-   "file": "smart-home-complete-guide-2025.html",
-   "path": "blog/ar/smart-home-complete-guide-2025.html"
-  },
-  {
-   "title": "Garmin Venu 3: الساعة الذكية للرياضيين الجادين",
-   "date": "2025-04-19",
-   "file": "garmin-venu-3-review.html",
-   "path": "blog/ar/garmin-venu-3-review.html"
-  },
-  {
-   "title": "Samsung Galaxy Buds2 Pro: أفضل سماعات لمستخدمي أندرويد",
-   "date": "2025-04-16",
-   "file": "samsung-galaxy-buds2-pro-review.html",
-   "path": "blog/ar/samsung-galaxy-buds2-pro-review.html"
-  },
-  {
-   "title": "Philips Hue Starter Kit: هل يستحق السعر عند البائع لتحويل منزلك؟",
-   "date": "2025-04-13",
-   "file": "philips-hue-starter-kit-review.html",
-   "path": "blog/ar/philips-hue-starter-kit-review.html"
-  },
-  {
-   "title": "Xiaomi Mi Band 8 Pro: أفضل متتبع لياقة خطوة بخطوة",
-   "date": "2025-04-10",
-   "file": "xiaomi-mi-band-8-pro.html",
-   "path": "blog/ar/xiaomi-mi-band-8-pro.html"
-  },
-  {
-   "title": "مراجعة Oura Ring Gen 3: هل يستحق خاتم السعر عند البائع؟",
-   "date": "2025-04-04",
-   "file": "oura-ring-gen3-review.html",
-   "path": "blog/ar/oura-ring-gen3-review.html"
-  },
-  {
-   "title": "Google Nest Thermostat: كيف يوفر لك المال تلقائياً؟",
-   "date": "2025-04-01",
-   "file": "google-nest-thermostat-review.html",
-   "path": "blog/ar/google-nest-thermostat-review.html"
-  },
-  {
-   "title": "Sony WH-1000XM5: ملك إلغاء الضوضاء منذ 3 أجيال",
-   "date": "2025-03-28",
-   "file": "sony-wh-1000XM5-review.html",
-   "path": "blog/ar/sony-wh-1000XM5-review.html"
-  },
-  {
-   "title": "Samsung Galaxy Watch 6 Classic: أفضل ساعة أندرويد في 2025",
-   "date": "2025-03-25",
-   "file": "samsung-galaxy-watch-6-Classic-review.html",
-   "path": "blog/ar/samsung-galaxy-watch-6-Classic-review.html"
-  },
-  {
-   "title": "Amazon Echo Show 10: الشاشة الذكية التي تتابعك أينما ذهبت",
-   "date": "2025-03-22",
-   "file": "amazon-Echo-Show-10-review.html",
-   "path": "blog/ar/amazon-Echo-Show-10-review.html"
-  },
-  {
-   "title": "AirPods Pro الجيل الثاني: لماذا تسيطر على سوق السماعات؟",
-   "date": "2025-03-16",
-   "file": "airpode-pro-2-review.html",
-   "path": "blog/ar/airpode-pro-2-review.html"
-  },
-  {
-   "title": "مراجعة نظارات Meta Ray-Ban الذكية Gen 2 — الأفضل في السوق؟",
-   "date": "2025-03-13",
-   "file": "meta-rayban-smart-glasses-review.html",
-   "path": "blog/ar/meta-rayban-smart-glasses-review.html"
-  },
-  {
-   "title": "مراجعة شاملة: ساعة Apple Watch Series 9 — هل تستحق السعر؟",
-   "date": "2025-03-10",
-   "file": "apple-watch-series-9-review.html",
-   "path": "blog/ar/apple-watch-series-9-review.html"
-  },
-  {
-   "title": "كيف تختار شاحن GaN سريعاً مناسباً لأجهزتك؟ دليل شراء عملي",
-   "date": "",
-   "file": "gan-fast-charger-buying-guide.html",
-   "path": "blog/ar/gan-fast-charger-buying-guide.html"
-  },
-  {
-   "title": "💡 Nanoleaf Shapes: مراجعة ألواح الإضاءة الذكية",
-   "date": "",
-   "file": "nanoleaf-shapes-review.html",
-   "path": "blog/ar/nanoleaf-shapes-review.html"
-  },
-  {
-   "title": "كيف تختار مكنسة روبوت مناسبة لبيتك؟ دليل شراء عملي",
-   "date": "",
-   "file": "robot-vacuum-buying-guide.html",
-   "path": "blog/ar/robot-vacuum-buying-guide.html"
-  },
-  {
-   "title": "Xiaomi Mi Band 8 Pro - سوار ذكي",
-   "date": "",
-   "file": "xiaomi-mi-band-8-pro---سوار-ذكي-review.html",
-   "path": "blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review.html"
-  }
- ],
- "en": [
-  {
-   "title": "ESR HaloLock Wireless Car Charger with CryoBoost",
-   "date": "2026-12-21",
-   "file": "ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html",
-   "path": "blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html"
-  },
-  {
-   "title": "Under Armour Storm Bag",
-   "date": "2026-12-19",
-   "file": "Under-Armour-Storm-Bag-review.html",
-   "path": "blog/en/Under-Armour-Storm-Bag-review.html"
-  },
-  {
-   "title": "Philips Hue Starter Kit",
-   "date": "2026-12-18",
-   "file": "Philips-Hue-Starter-Kit-review.html",
-   "path": "blog/en/Philips-Hue-Starter-Kit-review.html"
-  },
-  {
-   "title": "Samsung Galaxy Watch 5",
-   "date": "2026-12-17",
-   "file": "Samsung-Galaxy-Watch-5-review.html",
-   "path": "blog/en/Samsung-Galaxy-Watch-5-review.html"
-  },
-  {
-   "title": "Best GaN Chargers in 2026: A Global Buying Guide",
-   "date": "2026-12-17",
-   "file": "best-gan-chargers-2026-global-guide.html",
-   "path": "blog/en/best-gan-chargers-2026-global-guide.html"
-  },
-  {
-   "title": "Best Power Bank for Travel in 2026: Global Buying Guide",
-   "date": "2026-12-17",
-   "file": "best-power-bank-for-travel-2026-global-guide.html",
-   "path": "blog/en/best-power-bank-for-travel-2026-global-guide.html"
-  },
-  {
-   "title": "Best Smartwatches in 2026: A Global Buying Guide",
-   "date": "2026-12-17",
-   "file": "best-smartwatches-2026-global-guide.html",
-   "path": "blog/en/best-smartwatches-2026-global-guide.html"
-  },
-  {
-   "title": "Best Wireless Earbuds in 2026: A Global Buying Guide",
-   "date": "2026-12-17",
-   "file": "best-wireless-earbuds-2026-global-guide.html",
-   "path": "blog/en/best-wireless-earbuds-2026-global-guide.html"
-  },
-  {
-   "title": "HyperX Cloud III",
-   "date": "2026-12-16",
-   "file": "HyperX-Cloud-III-review.html",
-   "path": "blog/en/HyperX-Cloud-III-review.html"
-  },
-  {
-   "title": "Apple EarPods Lightning",
-   "date": "2026-12-15",
-   "file": "Apple-EarPods-Lightning-review.html",
-   "path": "blog/en/Apple-EarPods-Lightning-review.html"
-  },
-  {
-   "title": "Fossil Gen 6 Smartwatch",
-   "date": "2026-12-13",
-   "file": "Fossil-Gen-6-Smartwatch-review.html",
-   "path": "blog/en/Fossil-Gen-6-Smartwatch-review.html"
-  },
-  {
-   "title": "Joying Android Car Radio",
-   "date": "2026-12-12",
-   "file": "Joying-Android-Car-Radio-review.html",
-   "path": "blog/en/Joying-Android-Car-Radio-review.html"
-  },
-  {
-   "title": "AirPods Pro Case",
-   "date": "2026-12-11",
-   "file": "AirPods-Pro-Case-review.html",
-   "path": "blog/en/AirPods-Pro-Case-review.html"
-  },
-  {
-   "title": "Samsung Smart TV 55 inch",
-   "date": "2026-12-09",
-   "file": "Samsung-Smart-TV-55-inch-review.html",
-   "path": "blog/en/Samsung-Smart-TV-55-inch-review.html"
-  },
-  {
-   "title": "Razor Power Core E100",
-   "date": "2026-12-08",
-   "file": "Razor-Power-Core-E100-review.html",
-   "path": "blog/en/Razor-Power-Core-E100-review.html"
-  },
-  {
-   "title": "Air Doctor Pro Air Purifier",
-   "date": "2026-12-07",
-   "file": "Air-Doctor-Pro-Air-Purifier-review.html",
-   "path": "blog/en/Air-Doctor-Pro-Air-Purifier-review.html"
-  },
-  {
-   "title": "Steam Deck OLED",
-   "date": "2026-12-06",
-   "file": "Steam-Deck-OLED-review.html",
-   "path": "blog/en/Steam-Deck-OLED-review.html"
-  },
-  {
-   "title": "Withings Body Smart Scale",
-   "date": "2026-12-05",
-   "file": "Withings-Body-Smart-Scale-review.html",
-   "path": "blog/en/Withings-Body-Smart-Scale-review.html"
-  },
-  {
-   "title": "Bose QuietComfort Ultra Earbuds",
-   "date": "2026-12-04",
-   "file": "Bose-QuietComfort-Ultra-Earbuds-review.html",
-   "path": "blog/en/Bose-QuietComfort-Ultra-Earbuds-review.html"
-  },
-  {
-   "title": "Car LED Interior Lights",
-   "date": "2026-12-03",
-   "file": "Car-LED-Interior-Lights-review.html",
-   "path": "blog/en/Car-LED-Interior-Lights-review.html"
-  },
-  {
-   "title": "ResMed AirMini CPAP",
-   "date": "2026-12-02",
-   "file": "ResMed-AirMini-CPAP-review.html",
-   "path": "blog/en/ResMed-AirMini-CPAP-review.html"
-  },
-  {
-   "title": "Insta360 X4",
-   "date": "2026-11-30",
-   "file": "Insta360-X4-review.html",
-   "path": "blog/en/Insta360-X4-review.html"
-  },
-  {
-   "title": "Coil Phone Stand",
-   "date": "2026-11-29",
-   "file": "Coil-Phone-Stand-review.html",
-   "path": "blog/en/Coil-Phone-Stand-review.html"
-  },
-  {
-   "title": "Garmin Fenix 7X Pro",
-   "date": "2026-11-28",
-   "file": "Garmin-Fenix-7X-Pro-review.html",
-   "path": "blog/en/Garmin-Fenix-7X-Pro-review.html"
-  },
-  {
-   "title": "Breville Barista Express",
-   "date": "2026-11-27",
-   "file": "Breville-Barista-Express-review.html",
-   "path": "blog/en/Breville-Barista-Express-review.html"
-  },
-  {
-   "title": "August Smart Lock Pro",
-   "date": "2026-11-26",
-   "file": "August-Smart-Lock-Pro-review.html",
-   "path": "blog/en/August-Smart-Lock-Pro-review.html"
-  },
-  {
-   "title": "OBD2 Bluetooth Scanner",
-   "date": "2026-11-25",
-   "file": "OBD2-Bluetooth-Scanner-review.html",
-   "path": "blog/en/OBD2-Bluetooth-Scanner-review.html"
-  },
-  {
-   "title": "Apple AirPods Pro",
-   "date": "2026-11-24",
-   "file": "Apple-AirPods-Pro-review.html",
-   "path": "blog/en/Apple-AirPods-Pro-review.html"
-  },
-  {
-   "title": "PlayStation 5",
-   "date": "2026-11-23",
-   "file": "PlayStation-5-review.html",
-   "path": "blog/en/PlayStation-5-review.html"
-  },
-  {
-   "title": "SteelSeries Arctis Nova Pro",
-   "date": "2026-11-22",
-   "file": "SteelSeries-Arctis-Nova-Pro-review.html",
-   "path": "blog/en/SteelSeries-Arctis-Nova-Pro-review.html"
-  },
-  {
-   "title": "Beats Studio3 Wireless",
-   "date": "2026-11-21",
-   "file": "Beats-Studio3-Wireless-review.html",
-   "path": "blog/en/Beats-Studio3-Wireless-review.html"
-  },
-  {
-   "title": "Oral-B iO Series 9",
-   "date": "2026-11-20",
-   "file": "Oral-B-iO-Series-9-review.html",
-   "path": "blog/en/Oral-B-iO-Series-9-review.html"
-  },
-  {
-   "title": "Theragun Prime",
-   "date": "2026-11-19",
-   "file": "Theragun-Prime-review.html",
-   "path": "blog/en/Theragun-Prime-review.html"
-  },
-  {
-   "title": "Gaiam Premium Yoga Mat",
-   "date": "2026-11-18",
-   "file": "Gaiam-Premium-Yoga-Mat-review.html",
-   "path": "blog/en/Gaiam-Premium-Yoga-Mat-review.html"
-  },
-  {
-   "title": "Logitech G Pro X Superlight 2",
-   "date": "2026-11-17",
-   "file": "Logitech-G-Pro-X-Superlight-2-review.html",
-   "path": "blog/en/Logitech-G-Pro-X-Superlight-2-review.html"
-  },
-  {
-   "title": "Apple iPad Air 10.9 inch",
-   "date": "2026-11-16",
-   "file": "Apple-iPad-Air-10.9-inch-review.html",
-   "path": "blog/en/Apple-iPad-Air-10.9-inch-review.html"
-  },
-  {
-   "title": "Logitech Brio 4K Webcam",
-   "date": "2026-11-15",
-   "file": "Logitech-Brio-4K-Webcam-review.html",
-   "path": "blog/en/Logitech-Brio-4K-Webcam-review.html"
-  },
-  {
-   "title": "LEGO Education Spike",
-   "date": "2026-11-14",
-   "file": "LEGO-Education-Spike-review.html",
-   "path": "blog/en/LEGO-Education-Spike-review.html"
-  },
-  {
-   "title": "Neck Massager with Heat",
-   "date": "2026-11-13",
-   "file": "Neck-Massager-with-Heat-review.html",
-   "path": "blog/en/Neck-Massager-with-Heat-review.html"
-  },
-  {
-   "title": "Apple Pencil Pro",
-   "date": "2026-11-12",
-   "file": "Apple-Pencil-Pro-review.html",
-   "path": "blog/en/Apple-Pencil-Pro-review.html"
-  },
-  {
-   "title": "Cosori Air Fryer 5.8qt",
-   "date": "2026-11-11",
-   "file": "Cosori-Air-Fryer-5.8qt-review.html",
-   "path": "blog/en/Cosori-Air-Fryer-5.8qt-review.html"
-  },
-  {
-   "title": "Samsung Smart Fridge",
-   "date": "2026-08-12",
-   "file": "Samsung-Smart-Fridge-review.html",
-   "path": "blog/en/Samsung-Smart-Fridge-review.html"
-  },
-  {
-   "title": "Label Maker",
-   "date": "2026-06-08",
-   "file": "2026-06-08-label-maker.html",
-   "path": "blog/en/2026-06-08-label-maker.html"
-  },
-  {
-   "title": "Fossil Gen 6 Smartwatch",
-   "date": "2026-06-07",
-   "file": "2026-06-07-fossil-gen-6-smartwatch.html",
-   "path": "blog/en/2026-06-07-fossil-gen-6-smartwatch.html"
-  },
-  {
-   "title": "Amazfit GTR 4 Smartwatch GPS",
-   "date": "2026-04-29",
-   "file": "amazfit-gtr-4-smartwatch-gps-review.html",
-   "path": "blog/en/amazfit-gtr-4-smartwatch-gps-review.html"
-  },
-  {
-   "title": "Ray-Ban Meta Smart Glasses Gen 2",
-   "date": "2026-04-29",
-   "file": "ray-ban-meta-smart-glasses-gen-2-review.html",
-   "path": "blog/en/ray-ban-meta-smart-glasses-gen-2-review.html"
-  },
-  {
-   "title": "Tile Mate Bluetooth Tracker 4-Pack",
-   "date": "2026-04-29",
-   "file": "tile-mate-bluetooth-tracker-4-pack-review.html",
-   "path": "blog/en/tile-mate-bluetooth-tracker-4-pack-review.html"
-  },
-  {
-   "title": "TP-Link Kasa Smart Plug 4-Pack",
-   "date": "2026-04-29",
-   "file": "tp-link-kasa-smart-plug-4-pack-review.html",
-   "path": "blog/en/tp-link-kasa-smart-plug-4-pack-review.html"
-  },
-  {
-   "title": "⌚ Apple Watch Series 9 Review",
-   "date": "2026-03-28",
-   "file": "review-apple-watch.html",
-   "path": "blog/en/review-apple-watch.html"
-  },
-  {
-   "title": "🎧 Top 5 Wireless Earbuds 2026",
-   "date": "2026-03-25",
-   "file": "review-earbuds.html",
-   "path": "blog/en/review-earbuds.html"
-  },
-  {
-   "title": "🥽 Meta Quest 3 vs Apple Vision Pro: Which is the Future?",
-   "date": "2026-03-20",
-   "file": "review-glasses.html",
-   "path": "blog/en/review-glasses.html"
-  },
-  {
-   "title": "How to Choose the Right GaN Fast Charger: A Practical Buying Guide",
-   "date": "",
-   "file": "gan-fast-charger-buying-guide.html",
-   "path": "blog/en/gan-fast-charger-buying-guide.html"
-  },
-  {
-   "title": "How to Choose a Robot Vacuum for Your Home: A Practical Buying Guide",
-   "date": "",
-   "file": "robot-vacuum-buying-guide.html",
-   "path": "blog/en/robot-vacuum-buying-guide.html"
-  },
-  {
-   "title": "Xiaomi Smart Band 8 Pro",
-   "date": "",
-   "file": "xiaomi-smart-band-8-pro-review.html",
-   "path": "blog/en/xiaomi-smart-band-8-pro-review.html"
-  }
- ]
+  "ar": [
+    {
+      "title": "شاحن سيارة ESR HaloLock مع CryoBoost",
+      "date": "2026-12-21",
+      "file": "شاحن-سيارة-ESR-HaloLock-مع-CryoBoost-review.html",
+      "path": "blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review.html"
+    },
+    {
+      "title": "شنطة رياضة Under Armour",
+      "date": "2026-12-19",
+      "file": "شنطة-رياضة-Under-Armour-review.html",
+      "path": "blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review.html"
+    },
+    {
+      "title": "إضاءة فيليبس هيو",
+      "date": "2026-12-18",
+      "file": "إضاءة-فيليبس-هيو-review.html",
+      "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review.html"
+    },
+    {
+      "title": "ساعة سامسونج جالكسي واتش 5",
+      "date": "2026-12-17",
+      "file": "ساعة-سامسونج-جالكسي-واتش-5-review.html",
+      "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review.html"
+    },
+    {
+      "title": "سماعات HyperX Cloud III",
+      "date": "2026-12-16",
+      "file": "سماعات-HyperX-Cloud-III-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review.html"
+    },
+    {
+      "title": "سماعة جاك Lightning",
+      "date": "2026-12-15",
+      "file": "سماعة-جاك-Lightning-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review.html"
+    },
+    {
+      "title": "ساعة Fossil Gen 6",
+      "date": "2026-12-13",
+      "file": "ساعة-Fossil-Gen-6-review.html",
+      "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review.html"
+    },
+    {
+      "title": "راديو اندرويد Joying",
+      "date": "2026-12-12",
+      "file": "راديو-اندرويد-Joying-review.html",
+      "path": "blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review.html"
+    },
+    {
+      "title": "جراب AirPods برو",
+      "date": "2026-12-11",
+      "file": "جراب-AirPods-برو-review.html",
+      "path": "blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review.html"
+    },
+    {
+      "title": "شاشة تلفزيون سامسونج ذكي 55",
+      "date": "2026-12-09",
+      "file": "شاشة-تلفزيون-سامسونج-ذكي-55-review.html",
+      "path": "blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review.html"
+    },
+    {
+      "title": "دراجة كهربائية للأطفال",
+      "date": "2026-12-08",
+      "file": "دراجة-كهربائية-للأطفال-review.html",
+      "path": "blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
+    },
+    {
+      "title": "جهاز air doctor",
+      "date": "2026-12-07",
+      "file": "جهاز-air-doctor-review.html",
+      "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review.html"
+    },
+    {
+      "title": "طاولة لعب Steam Deck",
+      "date": "2026-12-06",
+      "file": "طاولة-لعب-Steam-Deck-review.html",
+      "path": "blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review.html"
+    },
+    {
+      "title": "ميزان ذكي Withings",
+      "date": "2026-12-05",
+      "file": "ميزان-ذكي-Withings-review.html",
+      "path": "blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review.html"
+    },
+    {
+      "title": "سماعات Bose QuietComfort Ultra",
+      "date": "2026-12-04",
+      "file": "سماعات-Bose-QuietComfort-Ultra-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review.html"
+    },
+    {
+      "title": "إضاءة LED سيارة",
+      "date": "2026-12-03",
+      "file": "إضاءة-LED-سيارة-review.html",
+      "path": "blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review.html"
+    },
+    {
+      "title": "مرتبة CPAP ResMed",
+      "date": "2026-12-02",
+      "file": "مرتبة-CPAP-ResMed-review.html",
+      "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review.html"
+    },
+    {
+      "title": "كاميرا insta360 X4",
+      "date": "2026-11-30",
+      "file": "كاميرا-insta360-X4-review.html",
+      "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review.html"
+    },
+    {
+      "title": "حامل هاتف كويل",
+      "date": "2026-11-29",
+      "file": "حامل-هاتف-كويل-review.html",
+      "path": "blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review.html"
+    },
+    {
+      "title": "ساعة Garmin Fenix 7X برو",
+      "date": "2026-11-28",
+      "file": "ساعة-Garmin-Fenix-7X-برو-review.html",
+      "path": "blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review.html"
+    },
+    {
+      "title": "قهوة Barista Express",
+      "date": "2026-11-27",
+      "file": "قهوة-Barista-Express-review.html",
+      "path": "blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review.html"
+    },
+    {
+      "title": "قفل August Smart Lock Pro",
+      "date": "2026-11-26",
+      "file": "قفل-August-Smart-Lock-Pro-review.html",
+      "path": "blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review.html"
+    },
+    {
+      "title": "مسجل بيانات OBD2",
+      "date": "2026-11-25",
+      "file": "مسجل-بيانات-OBD2-review.html",
+      "path": "blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review.html"
+    },
+    {
+      "title": "سماعات أبل إيربودز برو",
+      "date": "2026-11-24",
+      "file": "سماعات-أبل-إيربودز-برو-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review.html"
+    },
+    {
+      "title": "جهاز بلاي ستيشن 5",
+      "date": "2026-11-23",
+      "file": "جهاز-بلاي-ستيشن-5-review.html",
+      "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review.html"
+    },
+    {
+      "title": "سماعات SteelSeries Arctis Nova Pro",
+      "date": "2026-11-22",
+      "file": "سماعات-SteelSeries-Arctis-Nova-Pro-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review.html"
+    },
+    {
+      "title": "سماعات Beats Studio 3",
+      "date": "2026-11-21",
+      "file": "سماعات-Beats-Studio-3-review.html",
+      "path": "blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review.html"
+    },
+    {
+      "title": "فرشاة أسنان ألكسا",
+      "date": "2026-11-20",
+      "file": "فرشاة-أسنان-ألكسا-review.html",
+      "path": "blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review.html"
+    },
+    {
+      "title": "جهاز ماساج Theragun",
+      "date": "2026-11-19",
+      "file": "جهاز-ماساج-Theragun-review.html",
+      "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review.html"
+    },
+    {
+      "title": "مرتبة يوغا Gaiam",
+      "date": "2026-11-18",
+      "file": "مرتبة-يوغا-Gaiam-review.html",
+      "path": "blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review.html"
+    },
+    {
+      "title": "ماوس جيمينج لوجيتك G Pro",
+      "date": "2026-11-17",
+      "file": "ماوس-جيمينج-لوجيتك-G-Pro-review.html",
+      "path": "blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review.html"
+    },
+    {
+      "title": "آيباد أبل اير 10.9",
+      "date": "2026-11-16",
+      "file": "آيباد-أبل-اير-10.9-review.html",
+      "path": "blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review.html"
+    },
+    {
+      "title": "كاميرا ويب لوجيتك Brio 4K",
+      "date": "2026-11-15",
+      "file": "كاميرا-ويب-لوجيتك-Brio-4K-review.html",
+      "path": "blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review.html"
+    },
+    {
+      "title": "لعبة ليغو Spike",
+      "date": "2026-11-14",
+      "file": "لعبة-ليغو-Spike-review.html",
+      "path": "blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review.html"
+    },
+    {
+      "title": "جهاز تدليك الرقبة",
+      "date": "2026-11-13",
+      "file": "جهاز-تدليك-الرقبة-review.html",
+      "path": "blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review.html"
+    },
+    {
+      "title": "قلم أبل بنسل برو",
+      "date": "2026-11-12",
+      "file": "قلم-أبل-بنسل-برو-review.html",
+      "path": "blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review.html"
+    },
+    {
+      "title": "مقلاة هوائية Cosori",
+      "date": "2026-11-11",
+      "file": "مقلاة-هوائية-Cosori-review.html",
+      "path": "blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review.html"
+    },
+    {
+      "title": "ثلاجة ذكية Samsung",
+      "date": "2026-08-12",
+      "file": "ثلاجة-ذكية-Samsung-review.html",
+      "path": "blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review.html"
+    },
+    {
+      "title": "Label Maker - أدوات مكتبية ذكية",
+      "date": "2026-06-08",
+      "file": "2026-06-08-label-maker.html",
+      "path": "blog/ar/2026-06-08-label-maker.html"
+    },
+    {
+      "title": "ساعة Fossil Gen 6",
+      "date": "2026-06-07",
+      "file": "2026-06-07-fossil-gen-6-smartwatch.html",
+      "path": "blog/ar/2026-06-07-fossil-gen-6-smartwatch.html"
+    },
+    {
+      "title": "Drone Kids - تقنية أطفال",
+      "date": "2026-06-04",
+      "file": "Drone-Kids---تقنية-أطفال-review.html",
+      "path": "blog/ar/Drone-Kids---%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html"
+    },
+    {
+      "title": "Android Auto - إلكترونيات سيارات",
+      "date": "2026-06-01",
+      "file": "Android-Auto---إلكترونيات-سيارات-review.html",
+      "path": "blog/ar/Android-Auto---%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-review.html"
+    },
+    {
+      "title": "🎧 أفضل سماعات لاسلكية 2026",
+      "date": "2026-06",
+      "file": "best-earbuds-2026-guide.html",
+      "path": "blog/ar/best-earbuds-2026-guide.html"
+    },
+    {
+      "title": "⌚ أفضل ساعات ذكية 2026",
+      "date": "2026-06",
+      "file": "best-smartwatches-2026-guide.html",
+      "path": "blog/ar/best-smartwatches-2026-guide.html"
+    },
+    {
+      "title": "Amazfit GTR 4 - ساعة ذكية",
+      "date": "2026-04-29",
+      "file": "amazfit-gtr-4---ساعة-ذكية-review.html",
+      "path": "blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review.html"
+    },
+    {
+      "title": "Tile Mate 4-Pack - متتبع بلوتوث",
+      "date": "2026-04-29",
+      "file": "tile-mate-4-pack---متتبع-بلوتوث-review.html",
+      "path": "blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review.html"
+    },
+    {
+      "title": "TP-Link Kasa - مقبس ذكي 4 قطع",
+      "date": "2026-04-29",
+      "file": "tp-link-kasa---مقبس-ذكي-4-قطع-review.html",
+      "path": "blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review.html"
+    },
+    {
+      "title": "نظارات Ray-Ban Meta الذكية",
+      "date": "2026-04-29",
+      "file": "نظارات-ray-ban-meta-الذكية-review.html",
+      "path": "blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review.html"
+    },
+    {
+      "title": "📺 Amazon Fire TV Stick 4K Max",
+      "date": "2026-04-02",
+      "file": "amazon-fire-tv-stick-4k-max-review.html",
+      "path": "blog/ar/amazon-fire-tv-stick-4k-max-review.html"
+    },
+    {
+      "title": "🎧 Anker Soundcore Liberty 4 NC",
+      "date": "2026-04-02",
+      "file": "anker-soundcore-liberty-4-nc-review.html",
+      "path": "blog/ar/anker-soundcore-liberty-4-nc-review.html"
+    },
+    {
+      "title": "⌚ Google Pixel Watch 2: ساعة أندرويد المثالية",
+      "date": "2026-04-02",
+      "file": "google-pixel-watch-2-review.html",
+      "path": "blog/ar/google-pixel-watch-2-review.html"
+    },
+    {
+      "title": "أفضل 5 سماعات لاسلكية 2026: دليل المقارنة والاختيار",
+      "date": "2026-04-02",
+      "file": "top-5-wireless-earbuds-2026.html",
+      "path": "blog/ar/top-5-wireless-earbuds-2026.html"
+    },
+    {
+      "title": "⚖️ Withings Body Scan",
+      "date": "2026-04-02",
+      "file": "withings-body-scan-review.html",
+      "path": "blog/ar/withings-body-scan-review.html"
+    },
+    {
+      "title": "⌚ Fitbit Charge 6: أفضل متتبع لياقة ذكي",
+      "date": "2026-04-01",
+      "file": "fitbit-charge-6-review.html",
+      "path": "blog/ar/fitbit-charge-6-review.html"
+    },
+    {
+      "title": "🖱️ مراجعة Logitech MX Master 3S",
+      "date": "2026-04-01",
+      "file": "logitech-mx-master-3s-review.html",
+      "path": "blog/ar/logitech-mx-master-3s-review.html"
+    },
+    {
+      "title": "⌚ مراجعة ساعة أبل Watch Series 9",
+      "date": "2026-03-29",
+      "file": "review-apple2-watch.html",
+      "path": "blog/ar/review-apple2-watch.html"
+    },
+    {
+      "title": "🏠 دليل المنزل الذكي 2026: أفضل 5 أجهزة لتجربة منزل متكامل",
+      "date": "2026-03-29",
+      "file": "smart-home-guide.html",
+      "path": "blog/ar/smart-home-guide.html"
+    },
+    {
+      "title": "📰 أحدث اتجاهات التقنية في 2026",
+      "date": "2026-03-29",
+      "file": "tech-trends-2026.html",
+      "path": "blog/ar/tech-trends-2026.html"
+    },
+    {
+      "title": "⌚ مراجعة ساعة أبل Watch Series 9",
+      "date": "2026-03-28",
+      "file": "review-apple-watch.html",
+      "path": "blog/ar/review-apple-watch.html"
+    },
+    {
+      "title": "🎧 أفضل 5 سماعات لاسلكية لعام 2026",
+      "date": "2026-03-25",
+      "file": "review-earbuds.html",
+      "path": "blog/ar/review-earbuds.html"
+    },
+    {
+      "title": "🥽 Meta Quest 3 vs Apple Vision Pro: أيهما المستقبل؟",
+      "date": "2026-03-20",
+      "file": "review-glasses.html",
+      "path": "blog/ar/review-glasses.html"
+    },
+    {
+      "title": "دليل المنزل الذكي الشامل 2025: كيف تبدأ خطوة بخطوة؟",
+      "date": "2025-04-22",
+      "file": "smart-home-complete-guide-2025.html",
+      "path": "blog/ar/smart-home-complete-guide-2025.html"
+    },
+    {
+      "title": "Garmin Venu 3: الساعة الذكية للرياضيين الجادين",
+      "date": "2025-04-19",
+      "file": "garmin-venu-3-review.html",
+      "path": "blog/ar/garmin-venu-3-review.html"
+    },
+    {
+      "title": "Samsung Galaxy Buds2 Pro: أفضل سماعات لمستخدمي أندرويد",
+      "date": "2025-04-16",
+      "file": "samsung-galaxy-buds2-pro-review.html",
+      "path": "blog/ar/samsung-galaxy-buds2-pro-review.html"
+    },
+    {
+      "title": "Philips Hue Starter Kit: هل يستحق السعر عند البائع لتحويل منزلك؟",
+      "date": "2025-04-13",
+      "file": "philips-hue-starter-kit-review.html",
+      "path": "blog/ar/philips-hue-starter-kit-review.html"
+    },
+    {
+      "title": "Xiaomi Mi Band 8 Pro: أفضل متتبع لياقة خطوة بخطوة",
+      "date": "2025-04-10",
+      "file": "xiaomi-mi-band-8-pro.html",
+      "path": "blog/ar/xiaomi-mi-band-8-pro.html"
+    },
+    {
+      "title": "مراجعة Oura Ring Gen 3: هل يستحق خاتم السعر عند البائع؟",
+      "date": "2025-04-04",
+      "file": "oura-ring-gen3-review.html",
+      "path": "blog/ar/oura-ring-gen3-review.html"
+    },
+    {
+      "title": "Google Nest Thermostat: كيف يوفر لك المال تلقائياً؟",
+      "date": "2025-04-01",
+      "file": "google-nest-thermostat-review.html",
+      "path": "blog/ar/google-nest-thermostat-review.html"
+    },
+    {
+      "title": "Sony WH-1000XM5: ملك إلغاء الضوضاء منذ 3 أجيال",
+      "date": "2025-03-28",
+      "file": "sony-wh-1000XM5-review.html",
+      "path": "blog/ar/sony-wh-1000XM5-review.html"
+    },
+    {
+      "title": "Samsung Galaxy Watch 6 Classic: أفضل ساعة أندرويد في 2025",
+      "date": "2025-03-25",
+      "file": "samsung-galaxy-watch-6-Classic-review.html",
+      "path": "blog/ar/samsung-galaxy-watch-6-Classic-review.html"
+    },
+    {
+      "title": "Amazon Echo Show 10: الشاشة الذكية التي تتابعك أينما ذهبت",
+      "date": "2025-03-22",
+      "file": "amazon-Echo-Show-10-review.html",
+      "path": "blog/ar/amazon-Echo-Show-10-review.html"
+    },
+    {
+      "title": "AirPods Pro الجيل الثاني: لماذا تسيطر على سوق السماعات؟",
+      "date": "2025-03-16",
+      "file": "airpode-pro-2-review.html",
+      "path": "blog/ar/airpode-pro-2-review.html"
+    },
+    {
+      "title": "مراجعة نظارات Meta Ray-Ban الذكية Gen 2 — الأفضل في السوق؟",
+      "date": "2025-03-13",
+      "file": "meta-rayban-smart-glasses-review.html",
+      "path": "blog/ar/meta-rayban-smart-glasses-review.html"
+    },
+    {
+      "title": "مراجعة شاملة: ساعة Apple Watch Series 9 — هل تستحق السعر؟",
+      "date": "2025-03-10",
+      "file": "apple-watch-series-9-review.html",
+      "path": "blog/ar/apple-watch-series-9-review.html"
+    },
+    {
+      "title": "كيف تختار شاحن GaN سريعاً مناسباً لأجهزتك؟ دليل شراء عملي",
+      "date": "",
+      "file": "gan-fast-charger-buying-guide.html",
+      "path": "blog/ar/gan-fast-charger-buying-guide.html"
+    },
+    {
+      "title": "💡 Nanoleaf Shapes: مراجعة ألواح الإضاءة الذكية",
+      "date": "",
+      "file": "nanoleaf-shapes-review.html",
+      "path": "blog/ar/nanoleaf-shapes-review.html"
+    },
+    {
+      "title": "كيف تختار مكنسة روبوت مناسبة لبيتك؟ دليل شراء عملي",
+      "date": "",
+      "file": "robot-vacuum-buying-guide.html",
+      "path": "blog/ar/robot-vacuum-buying-guide.html"
+    },
+    {
+      "title": "Xiaomi Mi Band 8 Pro - سوار ذكي",
+      "date": "",
+      "file": "xiaomi-mi-band-8-pro---سوار-ذكي-review.html",
+      "path": "blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review.html"
+    },
+    {
+      "title": " اكتشف سماعات سامسونج جالكسي بودز 2 برو - مراجعة صادقة ومفصلة",
+      "file": "سماعات-سامسونج-جالكسي-بودز-2-برو-review.html",
+      "path": "blog/ar/سماعات-سامسونج-جالكسي-بودز-2-برو-review.html",
+      "product_id": "NPH-EXP-0016",
+      "product_name": "سماعات سامسونج جالكسي بودز 2 برو",
+      "category": "earbuds",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22T15:38:18.452545",
+      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Galaxy+Buds2+Pro&tag=neopulsehub09-20&ref=nosim",
+      "rating": null
+    }
+  ],
+  "en": [
+    {
+      "title": "ESR HaloLock Wireless Car Charger with CryoBoost",
+      "date": "2026-12-21",
+      "file": "ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html",
+      "path": "blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html"
+    },
+    {
+      "title": "Under Armour Storm Bag",
+      "date": "2026-12-19",
+      "file": "Under-Armour-Storm-Bag-review.html",
+      "path": "blog/en/Under-Armour-Storm-Bag-review.html"
+    },
+    {
+      "title": "Philips Hue Starter Kit",
+      "date": "2026-12-18",
+      "file": "Philips-Hue-Starter-Kit-review.html",
+      "path": "blog/en/Philips-Hue-Starter-Kit-review.html"
+    },
+    {
+      "title": "Samsung Galaxy Watch 5",
+      "date": "2026-12-17",
+      "file": "Samsung-Galaxy-Watch-5-review.html",
+      "path": "blog/en/Samsung-Galaxy-Watch-5-review.html"
+    },
+    {
+      "title": "Best GaN Chargers in 2026: A Global Buying Guide",
+      "date": "2026-12-17",
+      "file": "best-gan-chargers-2026-global-guide.html",
+      "path": "blog/en/best-gan-chargers-2026-global-guide.html"
+    },
+    {
+      "title": "Best Power Bank for Travel in 2026: Global Buying Guide",
+      "date": "2026-12-17",
+      "file": "best-power-bank-for-travel-2026-global-guide.html",
+      "path": "blog/en/best-power-bank-for-travel-2026-global-guide.html"
+    },
+    {
+      "title": "Best Smartwatches in 2026: A Global Buying Guide",
+      "date": "2026-12-17",
+      "file": "best-smartwatches-2026-global-guide.html",
+      "path": "blog/en/best-smartwatches-2026-global-guide.html"
+    },
+    {
+      "title": "Best Wireless Earbuds in 2026: A Global Buying Guide",
+      "date": "2026-12-17",
+      "file": "best-wireless-earbuds-2026-global-guide.html",
+      "path": "blog/en/best-wireless-earbuds-2026-global-guide.html"
+    },
+    {
+      "title": "HyperX Cloud III",
+      "date": "2026-12-16",
+      "file": "HyperX-Cloud-III-review.html",
+      "path": "blog/en/HyperX-Cloud-III-review.html"
+    },
+    {
+      "title": "Apple EarPods Lightning",
+      "date": "2026-12-15",
+      "file": "Apple-EarPods-Lightning-review.html",
+      "path": "blog/en/Apple-EarPods-Lightning-review.html"
+    },
+    {
+      "title": "Fossil Gen 6 Smartwatch",
+      "date": "2026-12-13",
+      "file": "Fossil-Gen-6-Smartwatch-review.html",
+      "path": "blog/en/Fossil-Gen-6-Smartwatch-review.html"
+    },
+    {
+      "title": "Joying Android Car Radio",
+      "date": "2026-12-12",
+      "file": "Joying-Android-Car-Radio-review.html",
+      "path": "blog/en/Joying-Android-Car-Radio-review.html"
+    },
+    {
+      "title": "AirPods Pro Case",
+      "date": "2026-12-11",
+      "file": "AirPods-Pro-Case-review.html",
+      "path": "blog/en/AirPods-Pro-Case-review.html"
+    },
+    {
+      "title": "Samsung Smart TV 55 inch",
+      "date": "2026-12-09",
+      "file": "Samsung-Smart-TV-55-inch-review.html",
+      "path": "blog/en/Samsung-Smart-TV-55-inch-review.html"
+    },
+    {
+      "title": "Razor Power Core E100",
+      "date": "2026-12-08",
+      "file": "Razor-Power-Core-E100-review.html",
+      "path": "blog/en/Razor-Power-Core-E100-review.html"
+    },
+    {
+      "title": "Air Doctor Pro Air Purifier",
+      "date": "2026-12-07",
+      "file": "Air-Doctor-Pro-Air-Purifier-review.html",
+      "path": "blog/en/Air-Doctor-Pro-Air-Purifier-review.html"
+    },
+    {
+      "title": "Steam Deck OLED",
+      "date": "2026-12-06",
+      "file": "Steam-Deck-OLED-review.html",
+      "path": "blog/en/Steam-Deck-OLED-review.html"
+    },
+    {
+      "title": "Withings Body Smart Scale",
+      "date": "2026-12-05",
+      "file": "Withings-Body-Smart-Scale-review.html",
+      "path": "blog/en/Withings-Body-Smart-Scale-review.html"
+    },
+    {
+      "title": "Bose QuietComfort Ultra Earbuds",
+      "date": "2026-12-04",
+      "file": "Bose-QuietComfort-Ultra-Earbuds-review.html",
+      "path": "blog/en/Bose-QuietComfort-Ultra-Earbuds-review.html"
+    },
+    {
+      "title": "Car LED Interior Lights",
+      "date": "2026-12-03",
+      "file": "Car-LED-Interior-Lights-review.html",
+      "path": "blog/en/Car-LED-Interior-Lights-review.html"
+    },
+    {
+      "title": "ResMed AirMini CPAP",
+      "date": "2026-12-02",
+      "file": "ResMed-AirMini-CPAP-review.html",
+      "path": "blog/en/ResMed-AirMini-CPAP-review.html"
+    },
+    {
+      "title": "Insta360 X4",
+      "date": "2026-11-30",
+      "file": "Insta360-X4-review.html",
+      "path": "blog/en/Insta360-X4-review.html"
+    },
+    {
+      "title": "Coil Phone Stand",
+      "date": "2026-11-29",
+      "file": "Coil-Phone-Stand-review.html",
+      "path": "blog/en/Coil-Phone-Stand-review.html"
+    },
+    {
+      "title": "Garmin Fenix 7X Pro",
+      "date": "2026-11-28",
+      "file": "Garmin-Fenix-7X-Pro-review.html",
+      "path": "blog/en/Garmin-Fenix-7X-Pro-review.html"
+    },
+    {
+      "title": "Breville Barista Express",
+      "date": "2026-11-27",
+      "file": "Breville-Barista-Express-review.html",
+      "path": "blog/en/Breville-Barista-Express-review.html"
+    },
+    {
+      "title": "August Smart Lock Pro",
+      "date": "2026-11-26",
+      "file": "August-Smart-Lock-Pro-review.html",
+      "path": "blog/en/August-Smart-Lock-Pro-review.html"
+    },
+    {
+      "title": "OBD2 Bluetooth Scanner",
+      "date": "2026-11-25",
+      "file": "OBD2-Bluetooth-Scanner-review.html",
+      "path": "blog/en/OBD2-Bluetooth-Scanner-review.html"
+    },
+    {
+      "title": "Apple AirPods Pro",
+      "date": "2026-11-24",
+      "file": "Apple-AirPods-Pro-review.html",
+      "path": "blog/en/Apple-AirPods-Pro-review.html"
+    },
+    {
+      "title": "PlayStation 5",
+      "date": "2026-11-23",
+      "file": "PlayStation-5-review.html",
+      "path": "blog/en/PlayStation-5-review.html"
+    },
+    {
+      "title": "SteelSeries Arctis Nova Pro",
+      "date": "2026-11-22",
+      "file": "SteelSeries-Arctis-Nova-Pro-review.html",
+      "path": "blog/en/SteelSeries-Arctis-Nova-Pro-review.html"
+    },
+    {
+      "title": "Beats Studio3 Wireless",
+      "date": "2026-11-21",
+      "file": "Beats-Studio3-Wireless-review.html",
+      "path": "blog/en/Beats-Studio3-Wireless-review.html"
+    },
+    {
+      "title": "Oral-B iO Series 9",
+      "date": "2026-11-20",
+      "file": "Oral-B-iO-Series-9-review.html",
+      "path": "blog/en/Oral-B-iO-Series-9-review.html"
+    },
+    {
+      "title": "Theragun Prime",
+      "date": "2026-11-19",
+      "file": "Theragun-Prime-review.html",
+      "path": "blog/en/Theragun-Prime-review.html"
+    },
+    {
+      "title": "Gaiam Premium Yoga Mat",
+      "date": "2026-11-18",
+      "file": "Gaiam-Premium-Yoga-Mat-review.html",
+      "path": "blog/en/Gaiam-Premium-Yoga-Mat-review.html"
+    },
+    {
+      "title": "Logitech G Pro X Superlight 2",
+      "date": "2026-11-17",
+      "file": "Logitech-G-Pro-X-Superlight-2-review.html",
+      "path": "blog/en/Logitech-G-Pro-X-Superlight-2-review.html"
+    },
+    {
+      "title": "Apple iPad Air 10.9 inch",
+      "date": "2026-11-16",
+      "file": "Apple-iPad-Air-10.9-inch-review.html",
+      "path": "blog/en/Apple-iPad-Air-10.9-inch-review.html"
+    },
+    {
+      "title": "Logitech Brio 4K Webcam",
+      "date": "2026-11-15",
+      "file": "Logitech-Brio-4K-Webcam-review.html",
+      "path": "blog/en/Logitech-Brio-4K-Webcam-review.html"
+    },
+    {
+      "title": "LEGO Education Spike",
+      "date": "2026-11-14",
+      "file": "LEGO-Education-Spike-review.html",
+      "path": "blog/en/LEGO-Education-Spike-review.html"
+    },
+    {
+      "title": "Neck Massager with Heat",
+      "date": "2026-11-13",
+      "file": "Neck-Massager-with-Heat-review.html",
+      "path": "blog/en/Neck-Massager-with-Heat-review.html"
+    },
+    {
+      "title": "Apple Pencil Pro",
+      "date": "2026-11-12",
+      "file": "Apple-Pencil-Pro-review.html",
+      "path": "blog/en/Apple-Pencil-Pro-review.html"
+    },
+    {
+      "title": "Cosori Air Fryer 5.8qt",
+      "date": "2026-11-11",
+      "file": "Cosori-Air-Fryer-5.8qt-review.html",
+      "path": "blog/en/Cosori-Air-Fryer-5.8qt-review.html"
+    },
+    {
+      "title": "Samsung Smart Fridge",
+      "date": "2026-08-12",
+      "file": "Samsung-Smart-Fridge-review.html",
+      "path": "blog/en/Samsung-Smart-Fridge-review.html"
+    },
+    {
+      "title": "Label Maker",
+      "date": "2026-06-08",
+      "file": "2026-06-08-label-maker.html",
+      "path": "blog/en/2026-06-08-label-maker.html"
+    },
+    {
+      "title": "Fossil Gen 6 Smartwatch",
+      "date": "2026-06-07",
+      "file": "2026-06-07-fossil-gen-6-smartwatch.html",
+      "path": "blog/en/2026-06-07-fossil-gen-6-smartwatch.html"
+    },
+    {
+      "title": "Amazfit GTR 4 Smartwatch GPS",
+      "date": "2026-04-29",
+      "file": "amazfit-gtr-4-smartwatch-gps-review.html",
+      "path": "blog/en/amazfit-gtr-4-smartwatch-gps-review.html"
+    },
+    {
+      "title": "Ray-Ban Meta Smart Glasses Gen 2",
+      "date": "2026-04-29",
+      "file": "ray-ban-meta-smart-glasses-gen-2-review.html",
+      "path": "blog/en/ray-ban-meta-smart-glasses-gen-2-review.html"
+    },
+    {
+      "title": "Tile Mate Bluetooth Tracker 4-Pack",
+      "date": "2026-04-29",
+      "file": "tile-mate-bluetooth-tracker-4-pack-review.html",
+      "path": "blog/en/tile-mate-bluetooth-tracker-4-pack-review.html"
+    },
+    {
+      "title": "TP-Link Kasa Smart Plug 4-Pack",
+      "date": "2026-04-29",
+      "file": "tp-link-kasa-smart-plug-4-pack-review.html",
+      "path": "blog/en/tp-link-kasa-smart-plug-4-pack-review.html"
+    },
+    {
+      "title": "⌚ Apple Watch Series 9 Review",
+      "date": "2026-03-28",
+      "file": "review-apple-watch.html",
+      "path": "blog/en/review-apple-watch.html"
+    },
+    {
+      "title": "🎧 Top 5 Wireless Earbuds 2026",
+      "date": "2026-03-25",
+      "file": "review-earbuds.html",
+      "path": "blog/en/review-earbuds.html"
+    },
+    {
+      "title": "🥽 Meta Quest 3 vs Apple Vision Pro: Which is the Future?",
+      "date": "2026-03-20",
+      "file": "review-glasses.html",
+      "path": "blog/en/review-glasses.html"
+    },
+    {
+      "title": "How to Choose the Right GaN Fast Charger: A Practical Buying Guide",
+      "date": "",
+      "file": "gan-fast-charger-buying-guide.html",
+      "path": "blog/en/gan-fast-charger-buying-guide.html"
+    },
+    {
+      "title": "How to Choose a Robot Vacuum for Your Home: A Practical Buying Guide",
+      "date": "",
+      "file": "robot-vacuum-buying-guide.html",
+      "path": "blog/en/robot-vacuum-buying-guide.html"
+    },
+    {
+      "title": "Xiaomi Smart Band 8 Pro",
+      "date": "",
+      "file": "xiaomi-smart-band-8-pro-review.html",
+      "path": "blog/en/xiaomi-smart-band-8-pro-review.html"
+    },
+    {
+      "title": "Discover Samsung Galaxy Buds2 Pro - Honest and detailed review",
+      "file": "Samsung-Galaxy-Buds2-Pro-review.html",
+      "path": "blog/en/Samsung-Galaxy-Buds2-Pro-review.html",
+      "product_id": "NPH-EXP-0016",
+      "product_name": "Samsung Galaxy Buds2 Pro",
+      "category": "earbuds",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22T15:38:18.452645",
+      "affiliate_link": "https://www.amazon.com/s?k=Samsung+Galaxy+Buds2+Pro&tag=neopulsehub09-20&ref=nosim",
+      "rating": null
+    }
+  ]
 }
