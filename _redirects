@@ -17,3 +17,8 @@
 /store.html /products 301
 /affiliate-products /products 301
 /affiliate-products.html /products 301
+/blog/ar/index /blog 301
+/blog/en/index /blog/en/ 301
+/blog/en/index.html /blog/en/ 301
+/blog/en/sony-wh-1000xm5-vs-bose-qc-ultra.html /blog/en/ 301
+/blog/en/sony-wh-1000xm5-vs-bose-qc-ultra /blog/en/ 301
