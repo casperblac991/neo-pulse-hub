@@ -243,44 +243,25 @@
     "category": "smartwatch",
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
-    "original_price": 999,
-    "discount": 10,
-    "stock": 63,
-    "image": "images/products/TvEXUBnP9BjG.jpg",
-    "badge": {
-      "ar": "الأكثر مبيعاً",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://res.garmin.com/en/products/010-02778-01/g/cf-lg.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520Fenix%25207X%2520Pro",
     "description": {
-      "ar": "ساعة Garmin Fenix 7X برو - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Garmin Fenix 7X Pro - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ساعة Garmin Fenix 7X برو — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Garmin Fenix 7X Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.238930",
     "added_by": "expansion_v1",
     "gallery": [
-      "images/products/TvEXUBnP9BjG.jpg",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
-      "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80"
+      "https://res.garmin.com/en/products/010-02778-01/g/cf-lg.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -289,7 +270,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.garmin.com/en-US/p/865945",
+    "image_credit": "Garmin",
+    "image_license": "Manufacturer official product image (Garmin)"
   },
   {
     "id": "NPH-EXP-0008",
@@ -795,44 +780,25 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "original_price": 349,
-    "discount": 14,
-    "stock": 26,
-    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-    "badge": {
-      "ar": "الأكثر مبيعاً",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.shopify.com/s/files/1/0256/3401/3218/files/WF-1000XM5_Packshot.png?v=1792071901",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WF-1000XM5&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM5",
     "description": {
-      "ar": "سماعات Sony WF-1000XM5 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Sony WF-1000XM5 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Sony WF-1000XM5 — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Sony WF-1000XM5 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239046",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0256/3401/3218/files/WF-1000XM5_Packshot.png?v=1792071901"
     ],
     "specifications": {
       "ar": {},
@@ -841,7 +807,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://electronics.sony.com/audio/headphones/truly-wireless-earbuds/p/wf1000xm5-b",
+    "image_credit": "Sony",
+    "image_license": "Manufacturer official product image (Sony)"
   },
   {
     "id": "NPH-EXP-0018",
@@ -910,44 +880,25 @@
     "category": "earbuds",
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
-    "original_price": 229,
-    "discount": 21,
-    "stock": 51,
-    "image": "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Best Seller"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://assets2.jabra.com/f/f/c/5/ffc5f9c258d0534ef9962c8b8c5ab043da4c93b4_Jabra_elite85t_black_02.png",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Jabra+Elite+85t&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJabra%2520Elite%252085t",
     "description": {
-      "ar": "سماعات Jabra Elite 85t - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Jabra Elite 85t - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Jabra Elite 85t — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Jabra Elite 85t — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239074",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+      "https://assets2.jabra.com/f/f/c/5/ffc5f9c258d0534ef9962c8b8c5ab043da4c93b4_Jabra_elite85t_black_02.png"
     ],
     "specifications": {
       "ar": {},
@@ -956,7 +907,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.jabra.com/en-ca/supportpages/jabra-elite-85t/100-99190001-60/get-started",
+    "image_credit": "Jabra",
+    "image_license": "Manufacturer official product image (Jabra)"
   },
   {
     "id": "NPH-EXP-0020",
@@ -1302,44 +1257,25 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "original_price": 479,
-    "discount": 10,
-    "stock": 96,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    "badge": {
-      "ar": "الأكثر مبيعاً",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://assets.bosecreative.com/transform/5859e809-52cc-4762-8f30-ec3b2ac582be/QCUH_SF_PDP_Gallery_Black_x2_4?quality=90&io=width:816,height:667,transform:fit&io=width:816,height:667,transform:fit",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Headphones&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBose%2520QuietComfort%2520Ultra%2520Headphones",
     "description": {
-      "ar": "سماعات Bose QuietComfort Ultra - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Bose QuietComfort Ultra Headphones - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Bose QuietComfort Ultra — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Bose QuietComfort Ultra Headphones — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239207",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://assets.bosecreative.com/transform/5859e809-52cc-4762-8f30-ec3b2ac582be/QCUH_SF_PDP_Gallery_Black_x2_4?quality=90&io=width:816,height:667,transform:fit&io=width:816,height:667,transform:fit"
     ],
     "specifications": {
       "ar": {},
@@ -1348,7 +1284,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html",
+    "image_credit": "Bose",
+    "image_license": "Manufacturer official product image (Bose)"
   },
   {
     "id": "NPH-EXP-0027",
@@ -1475,44 +1415,25 @@
     "category": "headphones",
     "category_ar": "سماعات رأس",
     "category_en": "Headphones",
-    "original_price": 179,
-    "discount": 16,
-    "stock": 28,
-    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.audio-technica.co.jp/upload/contents/product/ATH-M50x/branch_2805_image_1.jpg?1630659185",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Audio-Technica+ATH-M50x&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAudio-Technica%2520ATH-M50x",
     "description": {
-      "ar": "سماعات Audio-Technica ATH-M50x - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Audio-Technica ATH-M50x - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "سماعات Audio-Technica ATH-M50x — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Audio-Technica ATH-M50x — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239237",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
-      "https://images.unsplash.com/photo-1516280440614-379a5dc9db41?w=800&q=80"
+      "https://www.audio-technica.co.jp/upload/contents/product/ATH-M50x/branch_2805_image_1.jpg?1630659185"
     ],
     "specifications": {
       "ar": {},
@@ -1521,7 +1442,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.audio-technica.co.jp/product/ATH-M50x/",
+    "image_credit": "Audio-Technica",
+    "image_license": "Manufacturer official product image (Audio-Technica)"
   },
   {
     "id": "NPH-EXP-0030",
@@ -2309,44 +2234,25 @@
     "category": "health",
     "category_ar": "الصحة الذكية",
     "category_en": "Smart Health",
-    "original_price": 159,
-    "discount": 18,
-    "stock": 74,
-    "image": "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?w=800&q=80",
-    "badge": {
-      "ar": "حصري",
-      "en": "Limited"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://cdn.omronhealthcare.la/Product_Detail_Page_EVOLV_front_view_21323fa435.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Omron+Evolv+Blood+Pressure+Monitor&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOmron%2520Evolv%2520Blood%2520Pressure%2520Monitor",
     "description": {
-      "ar": "ميزان أومرون الذكي - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Omron Evolv Blood Pressure Monitor - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "ميزان أومرون الذكي — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Omron Evolv Blood Pressure Monitor — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239350",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://cdn.omronhealthcare.la/Product_Detail_Page_EVOLV_front_view_21323fa435.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -2355,7 +2261,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://omronhealthcare.com/products/evolv-wireless-upper-arm-blood-pressure-monitor-bp7000",
+    "image_credit": "Omron Healthcare",
+    "image_license": "Manufacturer official product image (Omron Healthcare)"
   },
   {
     "id": "NPH-EXP-0046",
@@ -4203,44 +4113,25 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "original_price": 449,
-    "discount": 11,
-    "stock": 97,
-    "image": "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?w=800&q=80",
-    "badge": {
-      "ar": "عرض محدود",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://static.gopro.com/assets/blta2b8522e5372af40/blt1d2192998726c92c/64d0e285cfbe640dc79ddcd0/02-pdp-h12b-gallery-1024.png?width=1280&quality=80&auto=webp&disable=upscale",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=GoPro+HERO12+Black&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoPro%2520HERO12%2520Black",
     "description": {
-      "ar": "كاميرا GoPro Hero 12 - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "GoPro HERO12 Black - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كاميرا GoPro Hero 12 — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "GoPro HERO12 Black — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239728",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?w=800&q=80",
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://static.gopro.com/assets/blta2b8522e5372af40/blt1d2192998726c92c/64d0e285cfbe640dc79ddcd0/02-pdp-h12b-gallery-1024.png?width=1280&quality=80&auto=webp&disable=upscale"
     ],
     "specifications": {
       "ar": {},
@@ -4249,7 +4140,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://gopro.com/en/cy/shop/cameras/hero12-black/CHDHX-121-master.html",
+    "image_credit": "GoPro",
+    "image_license": "Manufacturer official product image (GoPro)"
   },
   {
     "id": "NPH-EXP-0080",
@@ -4466,44 +4361,25 @@
     "category": "cameras",
     "category_ar": "كاميرات",
     "category_en": "Cameras",
-    "original_price": 229,
-    "discount": 21,
-    "stock": 53,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "مميز",
-      "en": "Featured"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://www.arlo.com/content/dam/arlo/products/cameras/arlo-essential-spotlight/renders/white/Essential_White_Front%20Down.png",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Arlo+Essential+Spotlight&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DArlo%2520Essential%2520Spotlight",
     "description": {
-      "ar": "كاميرا ArloEssential - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Arlo Essential Spotlight - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "كاميرا ArloEssential — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Arlo Essential Spotlight — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.239785",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80"
+      "https://www.arlo.com/content/dam/arlo/products/cameras/arlo-essential-spotlight/renders/white/Essential_White_Front%20Down.png"
     ],
     "specifications": {
       "ar": {},
@@ -4512,7 +4388,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.arlo.com/en_ch/cameras/arlo-essential",
+    "image_credit": "Arlo",
+    "image_license": "Manufacturer official product image (Arlo)"
   },
   {
     "id": "NPH-EXP-0085",
@@ -6111,44 +5991,25 @@
     "category": "car",
     "category_ar": "إلكترونيات السيارات",
     "category_en": "Car Electronics",
-    "original_price": 249,
-    "discount": 20,
-    "stock": 92,
-    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-    "badge": {
-      "ar": "جديد",
-      "en": "Hot"
-    },
+    "original_price": null,
+    "discount": null,
+    "stock": null,
+    "image": "https://res.garmin.com/en/products/010-02036-10/g/cf-lg-a18b6578-05cc-4b87-a356-70dabca19a89.jpg",
+    "badge": null,
     "featured": false,
-    "in_stock": true,
+    "in_stock": null,
     "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Drive+52&tag=neopulsehub09-20&ref=nosim",
     "asin": "",
     "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520Drive%252052",
     "description": {
-      "ar": "GPS Garmin Drive - منتج عالي الجودة مع ضمان سنتين وخدمة عملاء 24/7. التوصيل خلال 3-7 أيام عمل.",
-      "en": "Garmin Drive 52 - High quality product with 2-year warranty and 24/7 customer service. Delivery in 3-7 business days."
+      "ar": "GPS Garmin Drive — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
+      "en": "Garmin Drive 52 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
     },
-    "features": {
-      "ar": [
-        "ضمان سنتين",
-        "توصيل مجاني",
-        "دعم فني",
-        "جودة عالية"
-      ],
-      "en": [
-        "2 Year Warranty",
-        "Free Shipping",
-        "Technical Support",
-        "High Quality"
-      ]
-    },
+    "features": null,
     "added_at": "2026-07-03T09:18:55.240160",
     "added_by": "expansion_v1",
     "gallery": [
-      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&q=80",
-      "https://images.unsplash.com/photo-1572569517542-6c2ad68f7854?w=800&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c5b4a4d0b4ef?w=800&q=80",
-      "https://images.unsplash.com/photo-1625139201317-0a4b0e1f4b41?w=800&q=80"
+      "https://res.garmin.com/en/products/010-02036-10/g/cf-lg-a18b6578-05cc-4b87-a356-70dabca19a89.jpg"
     ],
     "specifications": {
       "ar": {},
@@ -6157,7 +6018,11 @@
     "updated_at": "",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "image_exact": true,
+    "image_source": "https://www.garmin.com/en-AU/p/669168/",
+    "image_credit": "Garmin",
+    "image_license": "Manufacturer official product image (Garmin)"
   },
   {
     "id": "NPH-EXP-0117",

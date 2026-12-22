@@ -67,3 +67,20 @@ Catalog fields set per verified product: `image`, `gallery=[image]`,
 - Newly visible entries: price/rating/reviews/original_price/discount/stock
   nulled, templated warranty/shipping description replaced with honest
   affiliate wording.
+
+## Round 3 — 2026-12-22
+- Attempted 11 hidden specific models on official manufacturer pages/CDNs;
+  added 9 manufacturer official exact images, each visually verified on a
+  contact sheet and hotlink-checked with a cross-origin referer:
+  Bose QuietComfort Ultra Headphones (QCUH, 1st gen — not QCUH2),
+  Garmin fenix 7X Pro (part 010-02778-01), GoPro HERO12 Black,
+  Sony WF-1000XM5, Audio-Technica ATH-M50x, Jabra Elite 85t,
+  Arlo Essential Spotlight, Garmin Drive 52 (part 010-02036-10),
+  Omron Evolv (BP7000).
+- Rejected/still hidden: Amazfit GTR 4 (no manufacturer image verifiable as
+  GTR 4 vs GTS 4), Ring Video Doorbell 4 (no manufacturer image URL exposed),
+  plus all vague/no-model entries. Never retailer/Amazon images.
+- Result: 107 -> 116/134 exact visible, 18 hidden. Newly visible entries:
+  price/rating/reviews/original_price/discount/stock/badge/features nulled,
+  templated warranty/shipping description replaced with honest affiliate
+  wording; static counts updated (index/products).
