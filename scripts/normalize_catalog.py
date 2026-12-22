@@ -288,17 +288,32 @@ def commit_generated_changes_in_ci() -> bool:
         print(commit.stderr.strip(), file=sys.stderr)
         return False
 
-    push = git("push", "origin", "HEAD:main")
-    if push.returncode != 0:
-        # Remote moved while we ran (another workflow pushed first):
-        # rebase our commit on top and retry once.
-        git("pull", "--rebase", "origin", "main")
-        retry = git("push", "origin", "HEAD:main")
-        if retry.returncode != 0:
-            print(retry.stderr.strip(), file=sys.stderr)
-            return False
-    print("Committed and pushed generated changes (catalog + blog + sitemap).")
-    return True
+    # Remote may move while we run (the deploy workflow commits build
+    # artifacts to main on the same push, with no shared concurrency group).
+    # That race failed catalog-sync on 2026-12-21 15:53Z: the rebase hit a
+    # conflict, the retry push was rejected, and the workflow's own commit
+    # step then failed on the conflicted tree. Retry with rebase, and if
+    # the generated commit still cannot land, drop it and reset to
+    # origin/main so the tree is clean and the next scheduled sync
+    # regenerates it — a deferred sync, not a failed workflow.
+    for _attempt in range(3):
+        push = git("push", "origin", "HEAD:main")
+        if push.returncode == 0:
+            print("Committed and pushed generated changes (catalog + blog + sitemap).")
+            return True
+        git("fetch", "origin", "main")
+        rebase = git("rebase", "-X", "theirs", "origin/main")
+        if rebase.returncode != 0:
+            git("rebase", "--abort")
+            break
+    print(
+        "Generated catalog commit could not be pushed (remote kept moving); "
+        "deferring to the next scheduled sync.",
+        file=sys.stderr,
+    )
+    git("fetch", "origin", "main")
+    git("reset", "--hard", "origin/main")
+    return False
 
 
 def main() -> int:
