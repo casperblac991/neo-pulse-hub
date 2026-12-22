@@ -3,8 +3,12 @@
 
 Scans indexable pages and regenerates sitemap.xml. Canonical rules:
 root index is listed as /, directory indexes as their directory URL,
-and duplicate/generic utility pages are excluded so Search Console does
-not receive alternate-canonical or duplicate URLs from the sitemap.
+every other page in its final extensionless form (Cloudflare Pages
+308-redirects *.html to the extensionless URL), and duplicate/generic
+utility pages are excluded so Search Console does not receive
+alternate-canonical or duplicate URLs from the sitemap. Real AR/EN
+pairs (see fix_international_seo.PAIRS) carry xhtml:link hreflang
+alternates (ar / en / x-default=en); unpaired pages carry none.
 """
 from __future__ import annotations
 
@@ -14,7 +18,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
-from urllib.parse import quote
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fix_international_seo import final_url, pair_map  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_PATH = ROOT / "sitemap.xml"
@@ -30,9 +35,11 @@ EXCLUDE = {
     # duplicate utility pages that compete with real guides.
     "blog_index_ar.html", "blog_index_en.html", "product-detail.html",
     "review.html", "site-index.html",
+    # Duplicate of the Arabic blog index (/blog); canonicalises there.
+    "blog/ar/index.html",
 }
 CHANGEFREQ = {"index.html": "daily", "deals-of-the-hour.html": "hourly", "black-friday.html": "daily"}
-PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog/ar/index.html": "0.8"}
+PRIORITY = {"index.html": "1.0", "products.html": "0.9", "black-friday.html": "0.9", "blog.html": "0.8", "blog/en/index.html": "0.8"}
 
 
 def git_lastmod(path: Path) -> str | None:
@@ -72,42 +79,75 @@ def iter_pages() -> list[Path]:
     for blog_dir in (ROOT / "blog" / "ar", ROOT / "blog" / "en"):
         if blog_dir.is_dir():
             for path in sorted(blog_dir.glob("*.html")):
-                if not is_noindex(path):
+                rel = path.relative_to(ROOT).as_posix()
+                if rel not in EXCLUDE and not is_noindex(path):
                     pages.append(path)
     return pages
 
 
 def canonical_loc(rel: str) -> str:
-    if rel == "index.html":
-        return f"{BASE_URL}/"
-    if rel.endswith("/index.html"):
-        return f"{BASE_URL}/{quote(rel[:-len('index.html')])}"
-    return f"{BASE_URL}/{quote(rel)}"
+    # Final extensionless URL (see fix_international_seo.final_url).
+    return final_url(rel)
+
+
+def dirty_paths() -> set[str]:
+    """Repo-relative paths modified in the working tree (not yet committed)."""
+    try:
+        result = subprocess.run(
+            ["git", "status", "--porcelain"],
+            cwd=ROOT, capture_output=True, text=True, timeout=10,
+        )
+    except (subprocess.SubprocessError, OSError):
+        return set()
+    paths = set()
+    for line in result.stdout.splitlines():
+        entry = line[3:].strip().strip('"')
+        if " -> " in entry:
+            entry = entry.split(" -> ")[-1]
+        if entry:
+            paths.add(entry)
+    return paths
 
 
 def build_sitemap() -> str:
     urls: list[str] = []
     seen: set[str] = set()
+    pairs = pair_map()
+    dirty = dirty_paths()
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     for path in iter_pages():
         rel = path.relative_to(ROOT).as_posix()
         loc = canonical_loc(rel)
         if loc in seen:
             continue
         seen.add(loc)
-        lastmod = git_lastmod(path) or file_lastmod(path)
+        # A page edited in this working tree changed today, even though
+        # its last commit is older.
+        lastmod = today if rel in dirty else (git_lastmod(path) or file_lastmod(path))
         changefreq = CHANGEFREQ.get(path.name, "weekly")
         priority = PRIORITY.get(rel, "0.7")
+        alternates = ""
+        pair = pairs.get(rel)
+        if pair:
+            ar_rel, en_rel = pair
+            for hreflang, target in (("ar", ar_rel), ("en", en_rel), ("x-default", en_rel)):
+                alternates += (
+                    f'    <xhtml:link rel="alternate" hreflang="{hreflang}" '
+                    f'href="{escape(final_url(target))}"/>\n'
+                )
         urls.append(
             "  <url>\n"
             f"    <loc>{escape(loc)}</loc>\n"
-            f"    <lastmod>{lastmod}</lastmod>\n"
+            + alternates
+            + f"    <lastmod>{lastmod}</lastmod>\n"
             f"    <changefreq>{changefreq}</changefreq>\n"
             f"    <priority>{priority}</priority>\n"
             "  </url>"
         )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
         + "\n".join(urls)
         + "\n</urlset>\n"
     )

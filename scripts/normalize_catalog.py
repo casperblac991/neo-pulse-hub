@@ -236,6 +236,14 @@ def run_internal_links() -> int:
     return run_flag_script("auto_internal_links.py")
 
 
+def run_international_seo() -> int:
+    """Final-URL canonicals, reciprocal hreflang for real AR/EN pairs,
+    inLanguage in structured data. Idempotent; runs after the FAQ/internal
+    -links injector so regenerated blocks are normalised too, and before
+    the sitemap so alternates match the pages."""
+    return run_flag_script("fix_international_seo.py")
+
+
 def run_sitemap_generator() -> int:
     """Regenerate sitemap.xml from the repository's actual pages — runs LAST
     so it captures every change made earlier in the pipeline."""
@@ -331,6 +339,9 @@ def main() -> int:
     # Deploy-time SEO + engagement: related-articles blocks + FAQ schema
     # across the blog (idempotent, replaces previous blocks).
     run_internal_links()
+
+    # Deploy-time international SEO: canonical/hreflang/inLanguage.
+    run_international_seo()
 
     products, stats = load_normalized()
     output = json.dumps(products, ensure_ascii=False, indent=2) + "\n"

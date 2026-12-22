@@ -1,79 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://neo-pulse-hub.it.com/about.html</loc>
+    <loc>https://neo-pulse-hub.it.com/about</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/affiliate-disclosure.html</loc>
+    <loc>https://neo-pulse-hub.it.com/affiliate-disclosure</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/best-smartwatches-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/best-smartwatches-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/compare-stores</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/compare-stores.html</loc>
+    <loc>https://neo-pulse-hub.it.com/contact</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/contact.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/deals-of-the-hour.html</loc>
+    <loc>https://neo-pulse-hub.it.com/deals-of-the-hour</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/explore.html</loc>
+    <loc>https://neo-pulse-hub.it.com/explore</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/faq.html</loc>
+    <loc>https://neo-pulse-hub.it.com/faq</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/gift-finder.html</loc>
+    <loc>https://neo-pulse-hub.it.com/gift-finder</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/guides.html</loc>
+    <loc>https://neo-pulse-hub.it.com/guides</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/how-to-choose-smartwatch-2026.html</loc>
+    <loc>https://neo-pulse-hub.it.com/how-to-choose-smartwatch-2026</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/how-we-test.html</loc>
+    <loc>https://neo-pulse-hub.it.com/how-we-test</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -85,865 +88,1162 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/latest-technologies.html</loc>
+    <loc>https://neo-pulse-hub.it.com/latest-technologies</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/price-comparison.html</loc>
+    <loc>https://neo-pulse-hub.it.com/price-comparison</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/price-drop-checker.html</loc>
+    <loc>https://neo-pulse-hub.it.com/price-drop-checker</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/privacy.html</loc>
+    <loc>https://neo-pulse-hub.it.com/privacy</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/product-battle.html</loc>
+    <loc>https://neo-pulse-hub.it.com/product-battle</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/products.html</loc>
+    <loc>https://neo-pulse-hub.it.com/products</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/returns.html</loc>
+    <loc>https://neo-pulse-hub.it.com/returns</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/shipping.html</loc>
+    <loc>https://neo-pulse-hub.it.com/shipping</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/smartwatch-buying-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/smartwatch-buying-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/terms.html</loc>
+    <loc>https://neo-pulse-hub.it.com/terms</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/2026-06-07-fossil-gen-6-smartwatch.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/2026-06-07-fossil-gen-6-smartwatch</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/2026-06-07-fossil-gen-6-smartwatch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/2026-06-08-label-maker.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/2026-06-08-label-maker</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/2026-06-08-label-maker"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/Android-Auto---%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/Android-Auto---%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/Drone-Kids---%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/Drone-Kids---%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/airpode-pro-2-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/airpode-pro-2-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/amazon-Echo-Show-10-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/amazon-Echo-Show-10-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/amazon-fire-tv-stick-4k-max-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/amazon-fire-tv-stick-4k-max-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/anker-soundcore-liberty-4-nc-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/anker-soundcore-liberty-4-nc-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/apple-watch-series-9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/apple-watch-series-9-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/best-earbuds-2026-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/best-earbuds-2026-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/best-smartwatches-2026-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/best-smartwatches-2026-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/fitbit-charge-6-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/fitbit-charge-6-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/gan-fast-charger-buying-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/gan-fast-charger-buying-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/gan-fast-charger-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/garmin-venu-3-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/garmin-venu-3-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/google-nest-thermostat-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/google-nest-thermostat-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/google-pixel-watch-2-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/google-pixel-watch-2-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/logitech-mx-master-3s-review</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/logitech-mx-master-3s-review.html</loc>
-    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/meta-rayban-smart-glasses-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/meta-rayban-smart-glasses-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/nanoleaf-shapes-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/nanoleaf-shapes-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/oura-ring-gen3-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/oura-ring-gen3-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/philips-hue-starter-kit-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/philips-hue-starter-kit-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/review-apple-watch.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/review-apple-watch</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-apple-watch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-apple-watch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-apple-watch"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/review-apple2-watch.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/review-apple2-watch</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/review-earbuds.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/review-earbuds</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-earbuds"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-earbuds"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-earbuds"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/review-glasses.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/review-glasses</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-glasses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-glasses"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-glasses"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/robot-vacuum-buying-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/robot-vacuum-buying-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/robot-vacuum-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/samsung-galaxy-buds2-pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/samsung-galaxy-buds2-pro-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/samsung-galaxy-watch-6-Classic-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/samsung-galaxy-watch-6-Classic-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-home-complete-guide-2025.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-home-complete-guide-2025</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-home-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-home-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/sony-wh-1000XM5-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/sony-wh-1000XM5-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/tech-trends-2026.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/tech-trends-2026</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/top-5-wireless-earbuds-2026.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/top-5-wireless-earbuds-2026</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/withings-body-scan-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/withings-body-scan-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/2026-06-07-fossil-gen-6-smartwatch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/2026-06-07-fossil-gen-6-smartwatch"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/2026-06-08-label-maker"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/2026-06-08-label-maker"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-air-doctor-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Air-Doctor-Pro-Air-Purifier-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D8%B1%D8%A7%D8%A8-AirPods-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/AirPods-Pro-Case-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%84-%D8%A5%D9%8A%D8%B1%D8%A8%D9%88%D8%AF%D8%B2-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-AirPods-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%AC%D8%A7%D9%83-Lightning-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-EarPods-Lightning-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%84%D9%85-%D8%A3%D8%A8%D9%84-%D8%A8%D9%86%D8%B3%D9%84-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-Pencil-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A2%D9%8A%D8%A8%D8%A7%D8%AF-%D8%A3%D8%A8%D9%84-%D8%A7%D9%8A%D8%B1-10.9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Apple-iPad-Air-10.9-inch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%81%D9%84-August-Smart-Lock-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/August-Smart-Lock-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Beats-Studio-3-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Beats-Studio3-Wireless-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-Bose-QuietComfort-Ultra-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Bose-QuietComfort-Ultra-Earbuds-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%82%D9%87%D9%88%D8%A9-Barista-Express-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Breville-Barista-Express-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Car-LED-Interior-Lights-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AD%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D8%AA%D9%81-%D9%83%D9%88%D9%8A%D9%84-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Coil-Phone-Stand-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%82%D9%84%D8%A7%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-Cosori-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Cosori-Air-Fryer-5.8qt-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%AD%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-ESR-HaloLock-%D9%85%D8%B9-CryoBoost-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ESR-HaloLock-Wireless-Car-Charger-with-CryoBoost-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Fossil-Gen-6-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Fossil-Gen-6-Smartwatch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D9%8A%D9%88%D8%BA%D8%A7-Gaiam-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Gaiam-Premium-Yoga-Mat-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-Garmin-Fenix-7X-%D8%A8%D8%B1%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Garmin-Fenix-7X-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-HyperX-Cloud-III-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/HyperX-Cloud-III-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-insta360-X4-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Insta360-X4-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-Joying-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Joying-Android-Car-Radio-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%84%D8%B9%D8%A8%D8%A9-%D9%84%D9%8A%D8%BA%D9%88-Spike-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/LEGO-Education-Spike-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D9%88%D9%8A%D8%A8-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-Brio-4K-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Logitech-Brio-4K-Webcam-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%A7%D9%88%D8%B3-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%AC-%D9%84%D9%88%D8%AC%D9%8A%D8%AA%D9%83-G-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Logitech-G-Pro-X-Superlight-2-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Neck-Massager-with-Heat-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B3%D8%AC%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-OBD2-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/OBD2-Bluetooth-Scanner-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%A3%D9%84%D9%83%D8%B3%D8%A7-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Oral-B-iO-Series-9-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3-%D9%87%D9%8A%D9%88-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Philips-Hue-Starter-Kit-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-5-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/PlayStation-5-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Razor-Power-Core-E100-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-CPAP-ResMed-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ResMed-AirMini-CPAP-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D9%88%D8%A7%D8%AA%D8%B4-5-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Galaxy-Watch-5-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-Samsung-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-Fridge-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%B0%D9%83%D9%8A-55-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Samsung-Smart-TV-55-inch-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%84%D8%B9%D8%A8-Steam-Deck-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Steam-Deck-OLED-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B3%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-SteelSeries-Arctis-Nova-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/SteelSeries-Arctis-Nova-Pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%D8%A7%D8%AC-Theragun-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Theragun-Prime-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D8%B4%D9%86%D8%B7%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-Under-Armour-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Under-Armour-Storm-Bag-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%B0%D9%83%D9%8A-Withings-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/Withings-Body-Smart-Scale-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/amazfit-gtr-4---%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/amazfit-gtr-4-smartwatch-gps-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-gan-chargers-2026-global-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-gan-chargers-2026-global-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-power-bank-for-travel-2026-global-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-power-bank-for-travel-2026-global-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-smartwatches-2026-global-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-smartwatches-2026-global-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/best-wireless-earbuds-2026-global-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/best-wireless-earbuds-2026-global-guide</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/gan-fast-charger-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/gan-fast-charger-buying-guide"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/review-apple-watch.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/review-apple-watch</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-apple-watch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-apple-watch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-apple-watch"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/review-earbuds.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/review-earbuds</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-earbuds"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-earbuds"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-earbuds"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/review-glasses.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/review-glasses</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/review-glasses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/review-glasses"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/review-glasses"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/robot-vacuum-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/robot-vacuum-buying-guide"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/tp-link-kasa---%D9%85%D9%82%D8%A8%D8%B3-%D8%B0%D9%83%D9%8A-4-%D9%82%D8%B7%D8%B9-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/tp-link-kasa-smart-plug-4-pack-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review.html</loc>
+    <loc>https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/xiaomi-mi-band-8-pro---%D8%B3%D9%88%D8%A7%D8%B1-%D8%B0%D9%83%D9%8A-review"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

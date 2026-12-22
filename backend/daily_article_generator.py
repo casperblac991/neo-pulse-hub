@@ -19,6 +19,7 @@ except Exception:
 def _now():
     return datetime.now(_TZ) if _TZ else datetime.now()
 from pathlib import Path
+from urllib.parse import quote
 
 class DailyArticleGenerator:
     def __init__(self):
@@ -272,6 +273,25 @@ category: "{category}"
             name_label = name_en
 
         filename = f"{slug}-review.html"
+        # Real AR/EN pair: both versions are generated for the same product,
+        # so emit reciprocal hreflang. Final URLs are extensionless
+        # (Cloudflare Pages 308-redirects *.html).
+        def _slug(name):
+            return name.replace(' ', '-').replace('/', '-').replace(':', '').replace('"', '')[:50]
+        ar_url = "https://neo-pulse-hub.it.com/blog/ar/" + quote(f"{_slug(name_ar)}-review")
+        en_url = "https://neo-pulse-hub.it.com/blog/en/" + quote(f"{_slug(name_en)}-review")
+        canonical_url = ar_url if lang == 'ar' else en_url
+        article_ld = json.dumps({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": title_tag,
+            "description": desc_tag,
+            "url": canonical_url,
+            "inLanguage": lang_attr,
+            "datePublished": _now().strftime('%Y-%m-%d'),
+            "publisher": {"@type": "Organization", "name": "NEO PULSE HUB",
+                          "url": "https://neo-pulse-hub.it.com/"},
+        }, ensure_ascii=False)
         
         html = f"""<!DOCTYPE html>
 <html lang="{lang_attr}" dir="{dir_attr}">
@@ -280,7 +300,11 @@ category: "{category}"
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{title_tag}</title>
     <meta name="description" content="{desc_tag}">
-    <link rel="canonical" href="https://neo-pulse-hub.it.com/blog/{lang}/{filename}">
+    <link rel="canonical" href="{canonical_url}">
+    <link rel="alternate" hreflang="ar" href="{ar_url}">
+    <link rel="alternate" hreflang="en" href="{en_url}">
+    <link rel="alternate" hreflang="x-default" href="{en_url}">
+    <script type="application/ld+json">{article_ld}</script>
     <meta property="article:published_time" content="{_now().isoformat(timespec='minutes')}">
     <link rel="stylesheet" href="../../scripts/article-template.css">
     

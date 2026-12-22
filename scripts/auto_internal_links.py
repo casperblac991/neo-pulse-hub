@@ -23,6 +23,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,7 +58,7 @@ def load_articles() -> list[dict[str, Any]]:
         if not blog_dir.is_dir():
             continue
         lang = "ar" if blog_dir.name == "ar" else "en"
-        for path in blog_dir.glob("*.html"):
+        for path in sorted(blog_dir.glob("*.html")):  # deterministic related picks
             if path.name == "index.html":
                 continue
             try:
@@ -116,8 +117,15 @@ def find_product_for(title: str, catalog: list[dict[str, Any]]) -> dict[str, Any
 
 def build_related_block(current: dict[str, Any], related: list[dict[str, Any]], lang: str) -> str:
     heading = "🔗 مقالات ذات صلة" if lang == "ar" else "🔗 Related articles"
+    def final_href(article: dict[str, Any]) -> str:
+        # Cloudflare Pages final URLs are extensionless.
+        rel = article["path"].relative_to(ROOT).as_posix()
+        if rel.endswith(".html"):
+            rel = rel[: -len(".html")]
+        return f"{BASE_URL}/{quote(rel)}"
+
     links = "".join(
-        f'<li><a href="{BASE_URL}/{a["path"].relative_to(ROOT).as_posix()}">{a["title"]}</a></li>'
+        f'<li><a href="{final_href(a)}">{a["title"]}</a></li>'
         for a in related
     )
     return (
@@ -160,6 +168,7 @@ def build_faq_block(product: dict[str, Any] | None, lang: str) -> str:
     faq_json = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        "inLanguage": lang,
         "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
             for q, a in qa
