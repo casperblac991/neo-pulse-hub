@@ -364,6 +364,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-speaker-buying-checklist</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/ar/sony-wh-1000XM5-review</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1228,6 +1234,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/smart-speaker-buying-checklist</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/tile-mate-4-pack---%D9%85%D8%AA%D8%AA%D8%A8%D8%B9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-review"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/tile-mate-bluetooth-tracker-4-pack-review"/>
@@ -1253,17 +1265,5 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/smart-speaker-buying-checklist</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/smart-speaker-buying-checklist</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

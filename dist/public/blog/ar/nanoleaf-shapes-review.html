@@ -157,7 +157,7 @@
 <body>
 
 <div class="container">
-    <div class="date">📅 <span id="current-date"></span> | ⏱️ وقت القراءة: 4 دقائق</div>
+    <div class="date">📅 التاريخ غير مسجل | ⏱️ وقت القراءة: 4 دقائق</div>
 
     <div class="lang-toggle">
         <button class="lang-btn active" onclick="switchLang('ar')">العربية</button>
@@ -260,7 +260,6 @@
 <script>
     // 1. إضافة التاريخ الحالي تلقائياً
     const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
-    document.getElementById('current-date').textContent = new Date().toLocaleDateString('ar-SA', dateOptions);
 
     // 2. دالة تبديل اللغة محسنة
     function switchLang(lang){
