@@ -68,15 +68,22 @@ def process_html(path: Path, depth: int) -> bool:
     changed = False
     tracker = tracker_snippet_for(depth)
 
-    if "affiliate-tracker.js" not in html:
-        # strip any broken-depth tracker reference first (e.g. plain
-        # scripts/... inside blog pages) to avoid duplicates
-        html = re.sub(
-            r'<script src="(?:\.\./)*scripts/affiliate-tracker\.js"[^>]*></script>\s*',
-            "",
-            html,
-        )
-        html = html.replace("</body>", tracker + "\n</body>", 1)
+    # Normalise tracker to the depth-correct path (blog pages need
+    # ../../scripts/...; a wrong-depth src silently breaks affiliate_click).
+    stripped = re.sub(
+        r'<script[^>]+src="(?:\.\./|/)*scripts/affiliate-tracker\.js"[^>]*></script>\s*',
+        "",
+        html,
+    )
+    if stripped != html or "affiliate-tracker.js" not in html:
+        html = stripped.replace("</body>", tracker + "\n</body>", 1)
+        changed = True
+    # GA consent loader on every page (qualify_lead/affiliate_click live in
+    # consent.js + tracker); add depth-correct copy where missing.
+    if "consent.js" not in html:
+        prefix = "../" * depth
+        consent = f'<script defer src="{prefix}scripts/consent.js"></script>'
+        html = html.replace("</body>", consent + "\n</body>", 1)
         changed = True
 
     # Disclosure must precede the first affiliate link (FTC / Amazon ToS):
@@ -121,7 +128,7 @@ def main() -> int:
             disc = html.find("nph-affiliate-disclosure")
             aff = re.search(r'href=["\'][^"\']*(?:amazon\.|aliexpress\.)', html, re.I)
             first_aff = aff.start() if aff else -1
-            has_assets = ("affiliate-tracker.js" in html and disc >= 0
+            has_assets = ("affiliate-tracker.js" in html and "consent.js" in html and disc >= 0
                           and (first_aff < 0 or disc < first_aff))
             if check_mode and not has_assets:
                 missing.append(str(path.relative_to(ROOT)))
