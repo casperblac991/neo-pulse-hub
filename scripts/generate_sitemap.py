@@ -93,17 +93,24 @@ def canonical_loc(rel: str) -> str:
 def dirty_paths() -> set[str]:
     """Repo-relative paths modified in the working tree (not yet committed)."""
     try:
+        # -z: NUL-delimited, paths unquoted (Arabic filenames stay intact).
         result = subprocess.run(
-            ["git", "status", "--porcelain"],
+            ["git", "status", "--porcelain", "-z"],
             cwd=ROOT, capture_output=True, text=True, timeout=10,
         )
     except (subprocess.SubprocessError, OSError):
         return set()
     paths = set()
-    for line in result.stdout.splitlines():
-        entry = line[3:].strip().strip('"')
-        if " -> " in entry:
-            entry = entry.split(" -> ")[-1]
+    entries = result.stdout.split("\0")
+    index = 0
+    while index < len(entries):
+        line = entries[index]
+        index += 1
+        if len(line) < 4:
+            continue
+        status, entry = line[:2], line[3:]
+        if "R" in status or "C" in status:
+            index += 1  # rename/copy source path follows as its own field
         if entry:
             paths.add(entry)
     return paths
