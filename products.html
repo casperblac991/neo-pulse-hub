@@ -288,6 +288,6 @@ window.NeoStore={_q:[],_catalog:null,setCatalog:function(c){this._catalog=c},ren
 /* neo-products-inline-fix-20261221-inline1: EN title/privacy even if consent.js is cached */
 (function(){function en(){return window.__neoProductsLang==='en'||document.documentElement.lang==='en'||new URLSearchParams(location.search).get('lang')==='en'}function fix(){if(!en())return;if(document.documentElement.lang!=='en')document.documentElement.lang='en';if(document.documentElement.dir!=='ltr')document.documentElement.dir='ltr';document.title='Global Products | NEO PULSE HUB';var a=document.getElementById('neo-privacy-settings');if(a&&a.textContent!=='Privacy & measurement settings')a.textContent='Privacy & measurement settings';var d=document.querySelector('#nph-affiliate-disclosure a');if(d&&d.getAttribute('data-en'))d.textContent=d.getAttribute('data-en');}fix();/* no MutationObserver: fix() sets html[lang], observing it looped forever in EN mode */document.addEventListener('DOMContentLoaded',fix);window.addEventListener('load',fix);})();
 </script>
-<script defer src="scripts/consent.js?v=20261223-audit1"></script>
+<script defer src="scripts/consent.js?v=20261224-consent2"></script>
 </body>
 </html>
