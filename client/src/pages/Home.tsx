@@ -1,4 +1,5 @@
 import { trpc } from "@/lib/trpc";
+import { sellerUrl } from "@/lib/seller-links";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -19,7 +20,7 @@ export default function Home() {
   const stats = useMemo(() => {
     const totalProducts = products.length;
     const categories = new Set(products.map(p => p.category).filter(Boolean)).size;
-    const withUrls = products.filter(p => p.url).length;
+    const withUrls = products.filter(p => sellerUrl(p.url)).length;
     const avgRating = products.reduce((s, p) => s + Number(p.rating || 0), 0) / (totalProducts || 1);
     return { totalProducts, categories, withUrls, avgRating: avgRating.toFixed(1) };
   }, [products]);
@@ -206,8 +207,8 @@ export default function Home() {
                         {p.rating && <span className="text-xs text-yellow-400">⭐ {p.rating}</span>}
                       </div>
                     </div>
-                    {p.url && (
-                      <a href={p.url} target="_blank" rel="noreferrer noopener sponsored" className="text-muted-foreground hover:text-primary transition-colors shrink-0">
+                    {sellerUrl(p.url) && (
+                      <a href={sellerUrl(p.url) ?? undefined} target="_blank" rel="noreferrer noopener sponsored" className="text-muted-foreground hover:text-primary transition-colors shrink-0">
                         <ExternalLink className="h-4 w-4" />
                       </a>
                     )}

@@ -458,14 +458,16 @@
             if (filteredProducts.length === 0) {
                 resultsGrid.innerHTML = '<p style="color: var(--text-muted);">عذراً، لم نجد هدايا مطابقة لمعاييرك. حاول البحث بكلمات مفتاحية مختلفة أو ميزانية أوسع.</p>';
             } else {
+                const AL = window.NeoAffiliateLinks || { sellerUrl: () => null, escapeHtml: (v) => String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;') };
                 filteredProducts.forEach(product => {
+                    const seller = AL.sellerUrl(product.amazon_link, 'amazon') || '';
                     const productCard = `
                         <div class="product-card">
-                            ${product.image ? `<img src="${product.image}" alt="${product.name}">` : ''}
-                            <h3>${product.name}</h3>
-                            <p>${product.description}</p>
+                            ${product.image ? `<img src="${AL.escapeHtml(product.image)}" alt="${AL.escapeHtml(product.name)}">` : ''}
+                            <h3>${AL.escapeHtml(product.name)}</h3>
+                            <p>${AL.escapeHtml(product.description)}</p>
                             <div class="price">تحقق من السعر عند البائع</div>
-                            <a href="${product.amazon_link}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon" data-placement="gift-finder" data-product-id="${product.id || ''}" data-link-type="${/\/s\?/.test(product.amazon_link) ? 'search' : 'direct'}">${/\/s\?/.test(product.amazon_link) ? 'ابحث عند البائع (أمازون)' : 'تحقق من السعر عند البائع'}</a>
+                            ${seller ? `<a href="${AL.escapeHtml(seller)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon" data-placement="gift-finder" data-product-id="${AL.escapeHtml(product.id || '')}" data-link-type="${/\/s\?/.test(seller) ? 'search' : 'direct'}">${/\/s\?/.test(seller) ? 'ابحث عند البائع (أمازون)' : 'تحقق من السعر عند البائع'}</a>` : ''}
                         </div>
                     `;
                     resultsGrid.innerHTML += productCard;

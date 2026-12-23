@@ -6,6 +6,7 @@ import {
   Star, TrendingUp, Users, ShoppingCart, Zap, Globe,
 } from "lucide-react";
 import { useEffect, useState } from "react";
+import { sellerUrl } from "@/lib/seller-links";
 
 const destinations = [
   { href: "/products",           title: "المنتجات الذكية",    text: "كتالوج موحد بروابط Amazon و AliExpress و eBay الحقيقية.",           icon: Store },
@@ -186,9 +187,9 @@ export default function Landing() {
                           </span>
                         )}
                       </div>
-                      {p.affiliate_url && (
+                      {sellerUrl(p.affiliate_url) && (
                         <Button asChild size="sm" className="mt-3 w-full" variant="outline">
-                          <a href={p.affiliate_url} target="_blank" rel="noreferrer noopener sponsored">
+                          <a href={sellerUrl(p.affiliate_url) ?? undefined} target="_blank" rel="noreferrer noopener sponsored">
                             عرض على المتجر
                           </a>
                         </Button>

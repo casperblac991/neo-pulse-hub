@@ -15,6 +15,21 @@ const blogRoot = fs.existsSync(path.join(projectRoot, "blog"))
   ? path.join(projectRoot, "blog")
   : path.join(projectRoot, "dist", "public", "legacy-blog");
 
+function strictSellerUrl(value: unknown): string | null {
+  try {
+    const url = new URL(String(value ?? ""));
+    if (url.protocol !== "https:") return null;
+    const host = url.hostname.toLowerCase();
+    if (host !== "www.amazon.com" && host !== "s.click.aliexpress.com") return null;
+    if (host === "www.amazon.com" && !url.searchParams.get("tag")) {
+      url.searchParams.set("tag", "neopulsehub09-20");
+    }
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
 function readLegacyProducts() {
   try {
     const source = JSON.parse(fs.readFileSync(path.join(assetRoot, "products.json"), "utf8"));
@@ -30,7 +45,7 @@ function readLegacyProducts() {
       gallery: item.gallery ? JSON.stringify(item.gallery) : null,
       specifications: item.specifications ? JSON.stringify(item.specifications) : null,
       globalPrices: item.global_prices ? JSON.stringify(item.global_prices) : null,
-      url: item.affiliate_amazon || item.url || null,
+      url: strictSellerUrl(item.affiliate_amazon) || strictSellerUrl(item.url),
       features: item.features ? JSON.stringify(item.features) : null,
       descriptions: item.descriptions ? JSON.stringify(item.descriptions) : null,
       createdAt: item.updated_at ? new Date(item.updated_at) : new Date(0),

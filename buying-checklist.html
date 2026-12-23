@@ -171,7 +171,9 @@ footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);color
 </footer>
 </main>
 
+<script src="scripts/affiliate-links.js?v=20261223-validator2"></script>
 <script>
+var AL = window.NeoAffiliateLinks || { sellerUrl: function () { return null; }, escapeHtml: function (v) { return String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); } };
 var PRODUCTS=[
  {name:"Apple Watch Series 9",cat_ar:"ساعة ذكية",cat_en:"Smartwatch",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",credit:"Photo: F ASTILY · Wikimedia Commons",url:"https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",q_ar:"فحص القائمة: هل هاتفك iPhone؟ بدونها تفقد أغلب المزايا.",q_en:"Checklist check: is your phone an iPhone? Without one you lose most features."},
  {name:"Garmin Fenix 7X Pro",cat_ar:"ساعة ذكية رياضية",cat_en:"Sports smartwatch",img:"https://res.garmin.com/en/products/010-02778-01/g/cf-lg.jpg",credit:"Photo: Garmin (manufacturer)",url:"https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",q_ar:"فحص القائمة: هل تحتاج فعلاً تتبع رياضة متقدماً أم تكفيك ساعة أبسط؟",q_en:"Checklist check: do you really need advanced sports tracking, or would a simpler watch do?"},
@@ -183,12 +185,13 @@ var PRODUCTS=[
 var lang=(new URLSearchParams(location.search).get('lang')==='en'||localStorage.getItem('nph-lang')==='en')?'en':'ar';
 function renderProducts(){
   document.getElementById('products').innerHTML=PRODUCTS.map(function(p){
-    return '<article class="product"><img src="'+p.img+'" alt="'+p.name+'" loading="lazy"><div class="body">'
-      +'<span class="cat">'+(lang==='ar'?p.cat_ar:p.cat_en)+' · '+(lang==='ar'?'صورة منتج موثقة':'Verified exact photo')+'</span>'
-      +'<h3>'+p.name+'</h3><p>'+(lang==='ar'?p.q_ar:p.q_en)+'</p>'
-      +'<span class="credit">'+p.credit+'</span>'
-      +'<a class="buy" href="'+p.url+'" target="_blank" rel="sponsored nofollow noopener" data-affiliate="amazon" data-placement="buying-checklist" data-product="'+p.name+'" data-link-type="'+(/\/s\?/.test(p.url)?'search':'direct')+'">'
-      +(/\/s\?/.test(p.url)?(lang==='ar'?'ابحث عند البائع (أمازون)':'Search at seller (Amazon)'):(lang==='ar'?'تحقق من السعر عند البائع':'Check price at seller'))+'</a></div></article>';
+    var seller = AL.sellerUrl(p.url, 'amazon') || '';
+    return '<article class="product"><img src="'+AL.escapeHtml(p.img)+'" alt="'+AL.escapeHtml(p.name)+'" loading="lazy"><div class="body">'
+      +'<span class="cat">'+AL.escapeHtml(lang==='ar'?p.cat_ar:p.cat_en)+' · '+(lang==='ar'?'صورة منتج موثقة':'Verified exact photo')+'</span>'
+      +'<h3>'+AL.escapeHtml(p.name)+'</h3><p>'+AL.escapeHtml(lang==='ar'?p.q_ar:p.q_en)+'</p>'
+      +'<span class="credit">'+AL.escapeHtml(p.credit)+'</span>'
+      +(seller ? '<a class="buy" href="'+AL.escapeHtml(seller)+'" target="_blank" rel="sponsored nofollow noopener" data-affiliate="amazon" data-placement="buying-checklist" data-product="'+AL.escapeHtml(p.name)+'" data-link-type="'+(/\/s\?/.test(seller)?'search':'direct')+'">'
+      +(/\/s\?/.test(seller)?(lang==='ar'?'ابحث عند البائع (أمازون)':'Search at seller (Amazon)'):(lang==='ar'?'تحقق من السعر عند البائع':'Check price at seller'))+'</a>' : '')+'</div></article>';
   }).join('');
 }
 function verdict(done,total){

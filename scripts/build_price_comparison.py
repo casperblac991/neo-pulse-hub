@@ -20,6 +20,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "products.json"
@@ -36,12 +37,30 @@ def number(value: Any) -> float | None:
         return None
 
 
+SELLER_HOSTS = {"amazon": "www.amazon.com", "aliexpress": "s.click.aliexpress.com"}
+
+
+def seller_url(value: Any, network: str) -> str | None:
+    """Strict seller link: https + exact host only; Amazon tag enforced."""
+    try:
+        parsed = urlparse(str(value or "").strip())
+    except ValueError:
+        return None
+    if parsed.scheme != "https" or (parsed.hostname or "").lower() != SELLER_HOSTS[network]:
+        return None
+    if network == "amazon":
+        query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+        query.setdefault("tag", "neopulsehub09-20")
+        parsed = parsed._replace(query=urlencode(query))
+    return urlunparse(parsed)
+
+
 def build_comparison_entry(product: dict[str, Any]) -> dict[str, Any] | None:
     pid = str(product.get("id", "")).strip()
     if not pid:
         return None
-    amazon = str(product.get("affiliate_amazon", "") or "").strip()
-    aliexpress = str(product.get("affiliate_aliexpress", "") or "").strip()
+    amazon = seller_url(product.get("affiliate_amazon"), "amazon")
+    aliexpress = seller_url(product.get("affiliate_aliexpress"), "aliexpress")
     if not amazon or not aliexpress:
         # Comparison requires both stores to be meaningful.
         return None

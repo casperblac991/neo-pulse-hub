@@ -1,4 +1,5 @@
 import { trpc } from "@/lib/trpc";
+import { sellerUrl } from "@/lib/seller-links";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -230,9 +231,9 @@ export default function Products() {
                       <h2 className="line-clamp-2 font-semibold text-sm leading-snug">{product.title}</h2>
                       <p className="text-sm font-bold text-primary">تحقق من السعر عند البائع</p>
                       <p className="text-xs text-muted-foreground">صورة المنتج قيد التحقق — تحقق من الشكل والسعر والتوفر عند البائع قبل الشراء.</p>
-                      {product.url && (
+                      {sellerUrl(product.url, "amazon") && (
                         <Button size="sm" className="w-full gap-2" asChild>
-                          <a href={product.url} target="_blank" rel="noopener noreferrer sponsored">
+                          <a href={sellerUrl(product.url, "amazon") ?? undefined} target="_blank" rel="noopener noreferrer sponsored">
                             اشترِ من أمازون <ExternalLink className="h-3 w-3" />
                           </a>
                         </Button>

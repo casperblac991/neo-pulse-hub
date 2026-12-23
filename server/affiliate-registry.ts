@@ -152,8 +152,13 @@ export function buildAffiliateLink(network: string, destination: string): string
   const credential = process.env[environmentKeys[program.id]];
   if (!credential) return null;
 
+  // Strict seller destinations: exact hosts only, never an arbitrary
+  // https URL dressed up with an affiliate credential.
+  const host = url.hostname.toLowerCase();
+
   // ── Amazon Associates ──────────────────────────────────
   if (network === "amazon-associates") {
+    if (host !== "www.amazon.com") return null;
     url.searchParams.set("tag", credential);
     url.searchParams.set("linkCode", "ogi");
     return url.toString();
@@ -161,26 +166,14 @@ export function buildAffiliateLink(network: string, destination: string): string
 
   // ── AliExpress Portals ─────────────────────────────────
   if (network === "aliexpress") {
-    return `https://s.click.aliexpress.com/e/_affiliateLink?pid=${credential}&url=${encodeURIComponent(destination)}`;
+    if (host === "s.click.aliexpress.com") return url.toString();
+    if (host !== "www.aliexpress.com") return null;
+    return `https://s.click.aliexpress.com/e/_affiliateLink?pid=${encodeURIComponent(credential)}&url=${encodeURIComponent(url.toString())}`;
   }
 
-  // ── eBay Partner Network ───────────────────────────────
-  if (network === "ebay-partner-network") {
-    return `https://rover.ebay.com/rover/1/${credential}/1/?ff3=4&toolid=10001&campid=${credential}&customid=&lgeo=1&vectorid=229466&item=${encodeURIComponent(destination)}`;
-  }
-
-  // ── Awin deep-link ─────────────────────────────────────
-  if (network === "awin") {
-    return `https://www.awin1.com/cread.php?awinmid=&awinaffid=${credential}&linkid=&p=${encodeURIComponent(destination)}`;
-  }
-
-  // ── CJ Affiliate ──────────────────────────────────────
-  if (network === "cj-affiliate") {
-    return `https://www.tkqlhce.com/click-${credential}-0?url=${encodeURIComponent(destination)}`;
-  }
-
-  // Other networks: return destination unchanged until integrated
-  return destination;
+  // Other networks are not registered/active for NEO: fail closed instead
+  // of returning the destination unchanged.
+  return null;
 }
 
 export const affiliateDisclosure =

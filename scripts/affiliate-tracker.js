@@ -65,7 +65,7 @@
     var now = Date.now();
     if (window.__nphAffLast && window.__nphAffLast.key === dedupeKey && now - window.__nphAffLast.ts < 1000) return;
     window.__nphAffLast = { key: dedupeKey, ts: now };
-    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, placement: placement, product_id: String(productId).slice(0, 80), category: category, link_type: linkType, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
+    if (hasConsent() && typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, placement: placement, product_id: String(productId).slice(0, 80), category: category, link_type: linkType, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
     if (!hasConsent()) return; // no local click log without consent
     var log = readLog();
     log.clicks.push({
@@ -92,7 +92,7 @@
 
   // Conversion events beyond affiliate: Gumroad purchase + PayPal/checkout.
   document.addEventListener('click', function (ev) {
-    if (typeof window.gtag !== 'function') return;
+    if (!hasConsent() || typeof window.gtag !== 'function') return;
     var el = ev.target && ev.target.closest ? ev.target.closest('a[href],button') : null;
     if (!el) return;
     var href = el.getAttribute('href') || '';
