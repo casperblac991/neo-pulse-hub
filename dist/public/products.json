@@ -7,8 +7,8 @@
     },
     "category": "smartwatch",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800",
-    "affiliate_amazon": "https://www.amazon.com/dp/B0CHKV4YVM?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-    "asin": "B0CHKV4YVM",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CHX13ZGM?tag=neopulsehub09-20",
+    "asin": "B0CHX13ZGM",
     "gallery": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800"
     ],
@@ -16,8 +16,8 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Series%25209",
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
     "featured": true,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_9_(cropped).jpg",
@@ -27,7 +27,11 @@
     "category_en": "Smart Watches",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/Apple-Watch-Midnight-Aluminum-Sport/dp/B0CHX13ZGM/ref=sr_1_1?tag=georiot-us-default-20&ascsubtag=trd-us-1159167257295979406-20&geniuslink=true"
   },
   {
     "id": "AI-1777896006-328",
@@ -37,8 +41,8 @@
     },
     "category": "smartwatch",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SAMSUNG%20Galaxy%20Watch%205%20%28cropped%29.jpg?width=800",
-    "affiliate_amazon": "https://www.amazon.com/dp/B0B5W8V2L3?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-    "asin": "B0B5W8V2L3",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B2J4W5TT?tag=neopulsehub09-20",
+    "asin": "B0B2J4W5TT",
     "gallery": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/SAMSUNG%20Galaxy%20Watch%205%20%28cropped%29.jpg?width=800"
     ],
@@ -46,9 +50,9 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25205",
-    "featured": true,
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
+    "featured": false,
     "category_ar": "ساعات ذكية",
     "category_en": "Smart Watches",
     "image_exact": true,
@@ -57,7 +61,11 @@
     "image_credit": "Wikimedia Commons",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B2J4W5TT/ref=tsm_1_fb_lk"
   },
   {
     "id": "AI-1777896009-367",
@@ -67,8 +75,8 @@
     },
     "category": "earbuds",
     "image": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
-    "affiliate_amazon": "https://www.amazon.com/dp/B0BDN8TDMQ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
-    "asin": "B0BDN8TDMQ",
+    "affiliate_amazon": "",
+    "asin": "",
     "gallery": [
       "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
       "images/products/kgRdLhjYdmul.jpg"
@@ -77,14 +85,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro",
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
     "featured": false,
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "AI-1777896009-508",
@@ -94,7 +105,7 @@
     },
     "category": "earbuds",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_WF-1000XM4.jpg/960px-Sony_WF-1000XM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "affiliate_amazon": "https://www.amazon.com/dp/B094C4VDJZ?tag=neopulsehub09-20&linkCode=ogi&th=1&psc=1",
+    "affiliate_amazon": "https://www.amazon.com/dp/B094C4VDJZ?tag=neopulsehub09-20",
     "asin": "B094C4VDJZ",
     "gallery": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_WF-1000XM4.jpg/960px-Sony_WF-1000XM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -103,8 +114,8 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM4",
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
     "featured": false,
     "category_ar": "سماعات لاسلكية",
     "category_en": "Wireless Earbuds",
@@ -114,7 +125,11 @@
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ASony_WF-1000XM4.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "KKPCW（Kyu3）"
+    "image_credit": "KKPCW（Kyu3）",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B094C4VDJZ/ref=cm_sw_r_cso_cp_apin_dp_NA6GGTXEEXZRW35P018H"
   },
   {
     "id": "NPH-EXP-0005",
@@ -135,9 +150,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+Watch+Ultra+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520Ultra%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CSTGJVKF?tag=neopulsehub09-20",
+    "asin": "B0CSTGJVKF",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة أبل واتش ألترا 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple Watch Ultra 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -159,14 +174,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_Watch_Ultra_2.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Pangalau"
+    "image_credit": "Pangalau",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/gp/product/B0CSTGJVKF?ascsubtag=no_refer&tag=dealmoon-20&th=1"
   },
   {
     "id": "NPH-EXP-0006",
@@ -185,11 +204,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Watch+7&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25207",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0D1YQKDML?tag=neopulsehub09-20",
+    "asin": "B0D1YQKDML",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة سامسونج جالكسي ووتش 7 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Samsung Galaxy Watch 7 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -211,14 +230,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://news.samsung.com/br/",
     "image_license": "Manufacturer official product image (Samsung Newsroom)",
-    "image_credit": "Samsung Newsroom"
+    "image_credit": "Samsung Newsroom",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0D1YQKDML"
   },
   {
     "id": "NPH-EXP-0007",
@@ -234,11 +257,11 @@
     "stock": null,
     "image": "https://res.garmin.com/en/products/010-02778-01/g/cf-lg.jpg",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520Fenix%25207X%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BYFC6GBQ?tag=neopulsehub09-20",
+    "asin": "B0BYFC6GBQ",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Garmin Fenix 7X برو — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Garmin Fenix 7X Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -253,14 +276,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.garmin.com/en-US/p/865945",
     "image_credit": "Garmin",
-    "image_license": "Manufacturer official product image (Garmin)"
+    "image_license": "Manufacturer official product image (Garmin)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0BYFC6GBQ/ref=cm_sw_r_as_gl_api_gl_i_41NSPCN2YWNRCBPFDQ4X"
   },
   {
     "id": "NPH-EXP-0008",
@@ -278,9 +305,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Fitbit+Sense+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFitbit%20Sense%202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B4N2T7GL?tag=neopulsehub09-20",
+    "asin": "B0B4N2T7GL",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Fitbit Sense 2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Fitbit Sense 2 — check price, availability and shipping at the seller. Affiliate link."
@@ -298,14 +325,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://blog.google/products-and-platforms/devices/fitbit/versa-4-sense-2/",
     "image_license": "Manufacturer official product image (Fitbit / Google)",
-    "image_credit": "Fitbit / Google"
+    "image_credit": "Fitbit / Google",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/Fitbit-Advanced-Smartwatch-Graphite-Included/dp/B0B4N2T7GL"
   },
   {
     "id": "NPH-EXP-0009",
@@ -326,9 +357,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazfit+GTR+4&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazfit%2520GTR%25204",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Amazfit GTR 4 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Amazfit GTR 4 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -351,10 +382,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0010",
@@ -372,9 +406,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Fossil+Gen+6+Smartwatch&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFossil%20Gen%206%20Smartwatch",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09F65TGC4?tag=neopulsehub09-20",
+    "asin": "B09F65TGC4",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Fossil Gen 6 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Fossil Gen 6 Smartwatch — check price, availability and shipping at the seller. Affiliate link."
@@ -392,14 +426,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.fossilgroup.com/fossil-announces-next-generation-of-wearables/",
     "image_license": "Manufacturer official product image (Fossil Group)",
-    "image_credit": "Fossil Group"
+    "image_credit": "Fossil Group",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://watchhouse.london/best-looking-mens-smart-watches/"
   },
   {
     "id": "NPH-EXP-0011",
@@ -420,9 +458,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Huawei+Watch+GT+4&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHuawei%2520Watch%2520GT%25204",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Huawei Watch GT 4 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Huawei Watch GT 4 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -444,14 +482,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://consumer.huawei.com/uk/community/",
     "image_license": "Manufacturer official product image (Huawei)",
-    "image_credit": "Huawei"
+    "image_credit": "Huawei",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0012",
@@ -470,11 +511,11 @@
       "ar": "جديد",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=TicWatch+Pro+5&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTicWatch%2520Pro%25205",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0F946LV63?tag=neopulsehub09-20",
+    "asin": "B0F946LV63",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة TicWatch Pro 5 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "TicWatch Pro 5 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -496,14 +537,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Mobvoi_Ticwatch_Pro_5,_Sandstone.png",
     "image_license": "Wikimedia Commons (see file page)",
     "image_credit": "Wikimedia Commons",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0F946LV63"
   },
   {
     "id": "NPH-EXP-0013",
@@ -524,9 +569,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Watch+6&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Watch%25206",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C792QRW6?tag=neopulsehub09-20",
+    "asin": "B0C792QRW6",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Galaxy Watch 6 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Samsung Galaxy Watch 6 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -548,14 +593,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ASamsung_Galaxy_Watch_6.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Ganesh Mohan T"
+    "image_credit": "Ganesh Mohan T",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C792QRW6/ref=tsm_1_fb_lk"
   },
   {
     "id": "NPH-EXP-0014",
@@ -576,9 +625,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+Watch+SE+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Watch%2520SE%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CHX94TKQ?tag=neopulsehub09-20",
+    "asin": "B0CHX94TKQ",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة Apple Watch SE 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple Watch SE 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -600,14 +649,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_Watch_SE_2_%28GPS_%2B_Cellular%2C_40mm%2C_Midnight%29_with_Anchor_Blue_Sport_Loop.jpg",
     "image_license": "CC0",
-    "image_credit": "AzureSaturn"
+    "image_credit": "AzureSaturn",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CHX94TKQ/ref=tsm_1_fb_lk"
   },
   {
     "id": "NPH-EXP-0015",
@@ -628,9 +681,9 @@
     },
     "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+AirPods+Pro+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Pro%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CHWRXH8B?tag=neopulsehub09-20",
+    "asin": "B0CHWRXH8B",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Apple AirPods Pro 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple AirPods Pro 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -652,14 +705,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg",
     "image_license": "Wikimedia Commons (see file page)",
     "image_credit": "Hajoon0102",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CHWRXH8B"
   },
   {
     "id": "NPH-EXP-0016",
@@ -680,9 +737,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Buds2+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Buds2%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B2SFVRC2?tag=neopulsehub09-20",
+    "asin": "B0B2SFVRC2",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات سامسونج جالكسي بودز 2 برو — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Samsung Galaxy Buds2 Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -704,14 +761,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ASamsung_Galaxy_Buds2_Pro.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Vis M"
+    "image_credit": "Vis M",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B2SFVRC2"
   },
   {
     "id": "NPH-EXP-0017",
@@ -727,11 +788,11 @@
     "stock": null,
     "image": "https://cdn.shopify.com/s/files/1/0256/3401/3218/files/WF-1000XM5_Packshot.png?v=1792071901",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WF-1000XM5&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520WF-1000XM5",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C33XXS56?tag=neopulsehub09-20",
+    "asin": "B0C33XXS56",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Sony WF-1000XM5 — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Sony WF-1000XM5 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -746,14 +807,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://electronics.sony.com/audio/headphones/truly-wireless-earbuds/p/wf1000xm5-b",
     "image_credit": "Sony",
-    "image_license": "Manufacturer official product image (Sony)"
+    "image_license": "Manufacturer official product image (Sony)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C33XXS56/ref=cm_sw_r_cso_cp_apin_dp_K4D5FNEQB8TPXMNVTGNS_1"
   },
   {
     "id": "NPH-EXP-0018",
@@ -774,9 +839,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Earbuds&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBose%2520QuietComfort%2520Ultra%2520Earbuds",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CD2F4B1G?tag=neopulsehub09-20",
+    "asin": "B0CD2F4B1G",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Bose QuietComfort Ultra — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Bose QuietComfort Ultra Earbuds — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -798,14 +863,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.bose.co.uk/p/service/bose-quietcomfort-ultra-earbuds/QCUE-HEADPHONEIN-D60E-WW.html",
     "image_license": "Manufacturer official product image (Bose)",
-    "image_credit": "Bose"
+    "image_credit": "Bose",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CD2F4B1G"
   },
   {
     "id": "NPH-EXP-0019",
@@ -823,9 +892,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Jabra+Elite+85t&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJabra%2520Elite%252085t",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08HR78C46?tag=neopulsehub09-20",
+    "asin": "B08HR78C46",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Jabra Elite 85t — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Jabra Elite 85t — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -840,14 +909,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.jabra.com/en-ca/supportpages/jabra-elite-85t/100-99190001-60/get-started",
     "image_credit": "Jabra",
-    "image_license": "Manufacturer official product image (Jabra)"
+    "image_license": "Manufacturer official product image (Jabra)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://camelcamelcamel.com/product/B08HR78C46?cpf=new"
   },
   {
     "id": "NPH-EXP-0020",
@@ -868,9 +941,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+Soundcore+Space+A40&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%2520Soundcore%2520Space%2520A40",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B1LPNDGF?tag=neopulsehub09-20",
+    "asin": "B0B1LPNDGF",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Anker Soundcore Space A40 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Anker Soundcore Space A40 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -892,14 +965,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.soundcore.com/products/space-a40-a3936011",
     "image_license": "Manufacturer official product image (soundcore (Anker))",
-    "image_credit": "soundcore (Anker)"
+    "image_credit": "soundcore (Anker)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B1LPNDGF/ref=tsm_1_fb_lk"
   },
   {
     "id": "NPH-EXP-0021",
@@ -920,9 +997,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sennheiser+Momentum+4+Wireless&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSennheiser%2520Momentum%25204%2520Wireless",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Sennheiser Momentum 4 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Sennheiser Momentum 4 Wireless — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -945,7 +1022,7 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
@@ -953,7 +1030,10 @@
     "image_source": "https://newsroom.sennheiser.com/first-class-and-nonstop-e1xn64",
     "image_license": "Manufacturer official product image (Sennheiser)",
     "image_credit": "Sennheiser",
-    "image_note": "Duplicate listing of NPH-EXP-0028 (Sennheiser Momentum 4, headphones) with the same photo and wrong earbuds category; hidden 2026-12-22 QA."
+    "image_note": "Duplicate listing of NPH-EXP-0028 (Sennheiser Momentum 4, headphones) with the same photo and wrong earbuds category; hidden 2026-12-22 QA.",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0022",
@@ -974,9 +1054,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Beats+Studio+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBeats%2520Studio%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C8PR4W22?tag=neopulsehub09-20",
+    "asin": "B0C8PR4W22",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Beats Studio Pro — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Beats Studio Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -998,14 +1078,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.beatsbydre.com/headphones/studio-pro-wireless/MQTR3/sandstone",
     "image_license": "Manufacturer official product image (Beats)",
-    "image_credit": "Beats"
+    "image_credit": "Beats",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C8PR4W22/ref=cm_sw_r_cp_ud_dp_GG80YSY5T0Y4AZZHQG22_1"
   },
   {
     "id": "NPH-EXP-0023",
@@ -1026,9 +1110,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Google+Pixel+Buds+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoogle%2520Pixel%2520Buds%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B1NGPY94?tag=neopulsehub09-20",
+    "asin": "B0B1NGPY94",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Google Pixel Buds Pro — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Google Pixel Buds Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1050,14 +1134,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://blog.google/products-and-platforms/devices/pixel/pixel-buds-pro-io-2022/",
     "image_license": "Manufacturer official product image (Google)",
-    "image_credit": "Google"
+    "image_credit": "Google",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B1NGPY94/ref=tsm_1_fb_lk"
   },
   {
     "id": "NPH-EXP-0024",
@@ -1078,9 +1166,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=OnePlus+Buds+Pro+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOnePlus%2520Buds%2520Pro%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BQ92FDB8?tag=neopulsehub09-20",
+    "asin": "B0BQ92FDB8",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات OnePlus Buds Pro 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "OnePlus Buds Pro 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1102,14 +1190,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.oneplus.com/ua/oneplus-buds-pro-2",
     "image_license": "Manufacturer official product image (OnePlus)",
-    "image_credit": "OnePlus"
+    "image_credit": "OnePlus",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://camelcamelcamel.com/product/B0BQ92FDB8?tp=all"
   },
   {
     "id": "NPH-EXP-0025",
@@ -1125,11 +1217,11 @@
     "stock": null,
     "image": "https://cdn.shopify.com/s/files/1/0397/7166/8635/files/Picture1_1024x1024.jpg?v=1655689799",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sony+WH-1000XM5&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%20WH-1000XM5",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09XS7JWHH?tag=neopulsehub09-20",
+    "asin": "B09XS7JWHH",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Sony WH-1000XM5 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Sony WH-1000XM5 — check price, availability and shipping at the seller. Affiliate link."
@@ -1147,14 +1239,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://store.sony.com.sg/blogs/buying-guides/the-best-headphones-based-on-your-lifestyle",
     "image_license": "Manufacturer official product image (Sony)",
-    "image_credit": "Sony"
+    "image_credit": "Sony",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09XS7JWHH/ref=cm_sw_r_as_gl_api_gl_i_16KGRAC97FJ38ZGR5G9Y"
   },
   {
     "id": "NPH-EXP-0026",
@@ -1172,9 +1268,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Headphones&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBose%2520QuietComfort%2520Ultra%2520Headphones",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CCZ1L489?tag=neopulsehub09-20",
+    "asin": "B0CCZ1L489",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Bose QuietComfort Ultra — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Bose QuietComfort Ultra Headphones — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1189,14 +1285,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html",
     "image_credit": "Bose",
-    "image_license": "Manufacturer official product image (Bose)"
+    "image_license": "Manufacturer official product image (Bose)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CCZ1L489/ref=cm_sw_r_as_gl_api_gl_i_dl_94D4ANMYDJJWKTQRF9FR"
   },
   {
     "id": "NPH-EXP-0027",
@@ -1217,9 +1317,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+AirPods+Max&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520AirPods%2520Max",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08PZHYWJS?tag=neopulsehub09-20",
+    "asin": "B08PZHYWJS",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Apple AirPods Max — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple AirPods Max — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1241,14 +1341,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_AirPods_Max.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "SimonWaldherr"
+    "image_credit": "SimonWaldherr",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B08PZHYWJS"
   },
   {
     "id": "NPH-EXP-0028",
@@ -1269,9 +1373,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sennheiser+Momentum+4&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSennheiser%2520Momentum%25204",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B6GHW1SX?tag=neopulsehub09-20",
+    "asin": "B0B6GHW1SX",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Sennheiser Momentum 4 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Sennheiser Momentum 4 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1293,14 +1397,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://newsroom.sennheiser.com/first-class-and-nonstop-e1xn64",
     "image_license": "Manufacturer official product image (Sennheiser)",
-    "image_credit": "Sennheiser"
+    "image_credit": "Sennheiser",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B6GHW1SX/ref=sr_1_3_sspa"
   },
   {
     "id": "NPH-EXP-0029",
@@ -1318,9 +1426,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Audio-Technica+ATH-M50x&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAudio-Technica%2520ATH-M50x",
+    "affiliate_amazon": "https://www.amazon.com/dp/B00HVLUR86?tag=neopulsehub09-20",
+    "asin": "B00HVLUR86",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Audio-Technica ATH-M50x — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Audio-Technica ATH-M50x — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1335,14 +1443,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.audio-technica.co.jp/product/ATH-M50x/",
     "image_credit": "Audio-Technica",
-    "image_license": "Manufacturer official product image (Audio-Technica)"
+    "image_license": "Manufacturer official product image (Audio-Technica)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B00HVLUR86/ref=pfb_NUL_1_2_1433457493383Nn"
   },
   {
     "id": "NPH-EXP-0030",
@@ -1363,9 +1475,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Tour+One+M2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%2520Tour%2520One%2520M2",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C4JBTM5B?tag=neopulsehub09-20",
+    "asin": "B0C4JBTM5B",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات JBL Tour One M2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "JBL Tour One M2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1387,14 +1499,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://global.jbl.com/over-ear-headphones/TOUR-ONE-M2.html",
     "image_license": "Manufacturer official product image (JBL)",
-    "image_credit": "JBL"
+    "image_credit": "JBL",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C4JBTM5B/ref=as_li_ss_tl"
   },
   {
     "id": "NPH-EXP-0031",
@@ -1412,9 +1528,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Beats+Studio3+Wireless&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBeats%20Studio3%20Wireless",
+    "affiliate_amazon": "https://www.amazon.com/dp/B085296FLT?tag=neopulsehub09-20",
+    "asin": "B085296FLT",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Beats Studio 3 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Beats Studio3 Wireless — check price, availability and shipping at the seller. Affiliate link."
@@ -1432,14 +1548,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.beatsbydre.com/support/headphones/studio-wireless",
     "image_license": "Manufacturer official product image (Beats)",
-    "image_credit": "Beats"
+    "image_credit": "Beats",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/Beats-Studio3-Wireless-Over%E2%80%91Ear-Headphones/dp/B085296FLT"
   },
   {
     "id": "NPH-EXP-0032",
@@ -1460,9 +1580,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=SteelSeries+Arctis+Nova+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSteelSeries%2520Arctis%2520Nova%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09ZLS8LB3?tag=neopulsehub09-20",
+    "asin": "B09ZLS8LB3",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات SteelSeries Arctis Nova Pro — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "SteelSeries Arctis Nova Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1484,14 +1604,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://steelseries.com/gaming-headsets/arctis-nova-pro",
     "image_license": "Manufacturer official product image (SteelSeries)",
-    "image_credit": "SteelSeries"
+    "image_credit": "SteelSeries",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09ZLS8LB3"
   },
   {
     "id": "NPH-EXP-0033",
@@ -1512,9 +1636,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=HyperX+Cloud+III&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHyperX%2520Cloud%2520III",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C3BV19Q3?tag=neopulsehub09-20",
+    "asin": "B0C3BV19Q3",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات HyperX Cloud III — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "HyperX Cloud III — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1536,14 +1660,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
     "image_license": "Manufacturer official product image (HyperX)",
-    "image_credit": "HyperX"
+    "image_credit": "HyperX",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C3BV19Q3/ref=cm_sw_r_cso_fm_apin_dp_XNQGGH6E39CYHPR4S2KE"
   },
   {
     "id": "NPH-EXP-0034",
@@ -1564,9 +1692,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Razer+BlackShark+V2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRazer%2520BlackShark%2520V2",
+    "affiliate_amazon": "https://www.amazon.com/dp/B086PKMZ1Q?tag=neopulsehub09-20",
+    "asin": "B086PKMZ1Q",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات Razer BlackShark V2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Razer BlackShark V2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1588,14 +1716,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.razer.com/gb-en/gaming-headsets/razer-blackshark-v2",
     "image_license": "Manufacturer official product image (Razer)",
-    "image_credit": "Razer"
+    "image_credit": "Razer",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://camelcamelcamel.com/product/B086PKMZ1Q?tp=1y&cpf=amazon"
   },
   {
     "id": "NPH-EXP-0035",
@@ -1611,11 +1743,11 @@
     "stock": null,
     "image": "https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+%285th+Gen%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%20Echo%20Dot%20%285th%20Gen%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09B8V1LZ3?tag=neopulsehub09-20",
+    "asin": "B09B8V1LZ3",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مساعد أمازون إيكو دوت 5 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Amazon Echo Dot (5th Gen) — check price, availability and shipping at the seller. Affiliate link."
@@ -1633,14 +1765,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://press.aboutamazon.com/in/2023/3/amazon-launches-its-best-sounding-echo-dot-5th-gen-at-an-introductory-price-of-inr-4-999",
     "image_license": "Manufacturer official product image (Amazon)",
-    "image_credit": "Amazon"
+    "image_credit": "Amazon",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09B8V1LZ3/ref=cm_sw_r_cp_ud_dp_AFB0NW756VPJ2R8PEP1K"
   },
   {
     "id": "NPH-EXP-0036",
@@ -1658,9 +1794,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Google+Nest+Hub+%282nd+Gen%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoogle%20Nest%20Hub%20%282nd%20Gen%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CLBN88HN?tag=neopulsehub09-20",
+    "asin": "B0CLBN88HN",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مساعد جوجل نست هب 2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Google Nest Hub (2nd Gen) — check price, availability and shipping at the seller. Affiliate link."
@@ -1678,14 +1814,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://blog.google/products-and-platforms/devices/google-nest/new-nest-hub-soli/",
     "image_license": "Manufacturer official product image (Google)",
-    "image_credit": "Google"
+    "image_credit": "Google",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CLBN88HN"
   },
   {
     "id": "NPH-EXP-0037",
@@ -1703,9 +1843,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Arlo+Ultra+2+Wireless+4K+Security+Camera+%283-Camera+Kit%29+VMS5340&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DArlo%20Ultra%202%20Wireless%204K%20Security%20Camera%20%283-Camera%20Kit%29%20VMS5340",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرات Arlo Ultra 2 بدقة 4K طقم 3 كاميرات — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Arlo Ultra 2 Wireless 4K Security Camera (3-Camera Kit) VMS5340 — check price, availability and shipping at the seller. Affiliate link."
@@ -1723,14 +1863,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://au.arlo.com/products/arlo-ultra-2",
     "image_license": "Manufacturer official product image (Arlo)",
-    "image_credit": "Arlo"
+    "image_credit": "Arlo",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0038",
@@ -1751,9 +1894,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ring+Video+Doorbell+4&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRing%2520Video%2520Doorbell%25204",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جرس باب رينج فيديو 4 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Ring Video Doorbell 4 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1775,10 +1918,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0039",
@@ -1799,9 +1945,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=TP-Link+Kasa+Smart+Plugs&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTP-Link%2520Kasa%2520Smart%2520Plugs",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مقابس TP-Link كاسا الذكية — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "TP-Link Kasa Smart Plugs — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1823,10 +1969,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0040",
@@ -1844,9 +1993,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Philips+Hue+White+and+Color+Ambiance+Starter+Kit+%282+A19+Bulbs+%2B+Bridge%29+562918&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPhilips%20Hue%20White%20and%20Color%20Ambiance%20Starter%20Kit%20%282%20A19%20Bulbs%20%2B%20Bridge%29%20562918",
+    "affiliate_amazon": "https://www.amazon.com/dp/B096YFWVVS?tag=neopulsehub09-20",
+    "asin": "B096YFWVVS",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "طقم Philips Hue Starter Kit مصباحان مع Bridge — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Philips Hue White and Color Ambiance Starter Kit (2 A19 Bulbs + Bridge) 562918 — check price, availability and shipping at the seller. Affiliate link."
@@ -1864,14 +2013,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.philips-hue.com/content/hue/us/en/products/smart-light-starter-kits.html",
     "image_license": "Manufacturer official product image (Philips Hue / Signify)",
-    "image_credit": "Philips Hue / Signify"
+    "image_credit": "Philips Hue / Signify",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B096YFWVVS/ref=cm_sw_r_as_gl_api_gl_i_P71WAAWK10E340ARE8R3"
   },
   {
     "id": "NPH-EXP-0041",
@@ -1889,9 +2042,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=ecobee+Smart+Thermostat+Premium&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3Decobee%20Smart%20Thermostat%20Premium",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09XXS48P8?tag=neopulsehub09-20",
+    "asin": "B09XXS48P8",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ثرموستات ecobee Smart Thermostat Premium — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "ecobee Smart Thermostat Premium — check price, availability and shipping at the seller. Affiliate link."
@@ -1909,14 +2062,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.ecobee.com/en-us/smart-thermostats/",
     "image_license": "Manufacturer official product image (ecobee)",
-    "image_credit": "ecobee"
+    "image_credit": "ecobee",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09XXS48P8/ref=cm_sw_r_cso_cp_apin_dp_FYG3CGWE7BZP7SZ5BWHY"
   },
   {
     "id": "NPH-EXP-0042",
@@ -1937,9 +2094,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=August+Smart+Lock+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAugust%2520Smart%2520Lock%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0765LFNM7?tag=neopulsehub09-20",
+    "asin": "B0765LFNM7",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "قفل August Smart Lock Pro — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "August Smart Lock Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -1961,14 +2118,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://august.com/pages/renters",
     "image_license": "Manufacturer official product image (August)",
-    "image_credit": "August"
+    "image_credit": "August",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0765LFNM7/ref=cm_sw_r_cso_cp_apin_dp_R2JMDF4XR2P02SKS6H1E"
   },
   {
     "id": "NPH-EXP-0043",
@@ -1989,9 +2150,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Google+Nest+Temperature+Sensor&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoogle%2520Nest%2520Temperature%2520Sensor",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مقياس حرارة Nest — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Google Nest Temperature Sensor — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2013,14 +2174,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://support.google.com/googlenest/answer/9248154",
     "image_license": "Manufacturer official product image (Google Nest Help)",
-    "image_credit": "Google Nest Help"
+    "image_credit": "Google Nest Help",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0044",
@@ -2038,9 +2202,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+55+inch+Class+Crystal+UHD+U8000F+4K+Smart+TV+UN55U8000FFXZA&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2055%20inch%20Class%20Crystal%20UHD%20U8000F%204K%20Smart%20TV%20UN55U8000FFXZA",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0DXMW74JZ?tag=neopulsehub09-20",
+    "asin": "B0DXMW74JZ",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "تلفاز Samsung Crystal UHD U8000F مقاس 55 بوصة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Samsung 55 inch Class Crystal UHD U8000F 4K Smart TV UN55U8000FFXZA — check price, availability and shipping at the seller. Affiliate link."
@@ -2058,14 +2222,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.samsung.com/us/business/tvs/uhd-4k-tv/55-inch-class-crystal-uhd-u8000f-4k-smart-tv-sku-un55u8000ffxza/",
     "image_license": "Manufacturer official product image (Samsung)",
-    "image_credit": "Samsung"
+    "image_credit": "Samsung",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0DXMW74JZ/ref=cm_sw_r_cso_fm_apin_dp_RREXEDWSNRSE4MW56917"
   },
   {
     "id": "NPH-EXP-0045",
@@ -2083,9 +2251,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Omron+Evolv+Blood+Pressure+Monitor&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOmron%2520Evolv%2520Blood%2520Pressure%2520Monitor",
+    "affiliate_amazon": "https://www.amazon.com/dp/B01MRL790Q?tag=neopulsehub09-20",
+    "asin": "B01MRL790Q",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ميزان أومرون الذكي — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Omron Evolv Blood Pressure Monitor — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2100,14 +2268,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://omronhealthcare.com/products/evolv-wireless-upper-arm-blood-pressure-monitor-bp7000",
     "image_credit": "Omron Healthcare",
-    "image_license": "Manufacturer official product image (Omron Healthcare)"
+    "image_license": "Manufacturer official product image (Omron Healthcare)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B01MRL790Q/ref=as_li_ss_tl"
   },
   {
     "id": "NPH-EXP-0046",
@@ -2128,9 +2300,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ava+Fertility+Tracker+Bracelet&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAva%2520Fertility%2520Tracker%2520Bracelet",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز تتبع الخصوبة ava — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Ava Fertility Tracker Bracelet — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2152,10 +2324,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0047",
@@ -2176,9 +2351,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=FreeStyle+Libre+CGM&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFreeStyle%2520Libre%2520CGM",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مقياس سكر فريستايل ليبر — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "FreeStyle Libre CGM — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2200,10 +2375,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0048",
@@ -2224,9 +2402,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Air+Doctor+Pro+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAir%2520Doctor%2520Pro%2520Air%2520Purifier",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز air doctor — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Air Doctor Pro Air Purifier — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2248,10 +2426,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0049",
@@ -2272,9 +2453,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Oral-B+iO+Series+9&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOral-B%2520iO%2520Series%25209",
+    "affiliate_amazon": "https://www.amazon.com/dp/B088CK6XJ4?tag=neopulsehub09-20",
+    "asin": "B088CK6XJ4",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "فرشاة أسنان ألكسا — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Oral-B iO Series 9 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2296,14 +2477,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://oralb.com/en-us/products/io-series-9-genius-rechargeable-electric-toothbrush-black-onyx-dd/",
     "image_license": "Manufacturer official product image (Oral-B)",
-    "image_credit": "Oral-B"
+    "image_credit": "Oral-B",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B088CK6XJ4"
   },
   {
     "id": "NPH-EXP-0050",
@@ -2324,9 +2509,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Theragun+Prime&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTheragun%2520Prime",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز ماساج Theragun — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Theragun Prime — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2348,7 +2533,7 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.therabody.com/products/theragun-prime-gen-6-massage-gun",
     "image_license": "Manufacturer official product image (Therabody)",
@@ -2357,7 +2542,10 @@
     "image_badge_en": "Theragun series photo — does not prove the Prime model",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0051",
@@ -2375,9 +2563,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+U-Neck+2+Neck+and+Shoulder+Massager+with+Heat&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20U-Neck%202%20Neck%20and%20Shoulder%20Massager%20with%20Heat",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08737HD3S?tag=neopulsehub09-20",
+    "asin": "B08737HD3S",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز تدليك الرقبة RENPHO U-Neck 2 بالحرارة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "RENPHO U-Neck 2 Neck and Shoulder Massager with Heat — check price, availability and shipping at the seller. Affiliate link."
@@ -2395,14 +2583,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://renpho.com/blogs/wellness-fitness-blog/renpho-s-top-prime-day-picks-for-every-wellness-lover",
     "image_license": "Manufacturer official product image (RENPHO)",
-    "image_credit": "RENPHO"
+    "image_credit": "RENPHO",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.frowse.co/au/product/renpho-shiatsu-neck-and-shoulder-massager-with-heat/"
   },
   {
     "id": "NPH-EXP-0052",
@@ -2421,11 +2613,11 @@
       "ar": "مميز",
       "en": "New"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=ResMed+AirMini+CPAP&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DResMed%2520AirMini%2520CPAP",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز ResMed AirMini لعلاج انقطاع النفس أثناء النوم (CPAP) — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "ResMed AirMini CPAP — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2447,14 +2639,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.resmed.com/en-us/health-professionals/products/cpap/machines/airmini/",
     "image_license": "Manufacturer official product image (ResMed)",
     "image_credit": "ResMed",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0053",
@@ -2472,9 +2667,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Withings+Body+Smart+Scale+%28Black%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DWithings%20Body%20Smart%20Scale%20%28Black%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C3JNJPZ7?tag=neopulsehub09-20",
+    "asin": "B0C3JNJPZ7",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ميزان ذكي Withings — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Withings Body Smart Scale (Black) — check price, availability and shipping at the seller. Affiliate link."
@@ -2492,14 +2687,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.withings.com/en-eu/products/body-smart-black",
     "image_license": "Manufacturer official product image (Withings)",
-    "image_credit": "Withings"
+    "image_credit": "Withings",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C3JNJPZ7/ref=cm_sw_r_cso_cp_apin_dp_ZV5W74AGGTHAD3GD3XRK"
   },
   {
     "id": "NPH-EXP-0054",
@@ -2517,9 +2716,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Zacurate+Pro+Series+500DL+Fingertip+Pulse+Oximeter+%28Black%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DZacurate%20Pro%20Series%20500DL%20Fingertip%20Pulse%20Oximeter%20%28Black%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B07PQ8WTC4?tag=neopulsehub09-20",
+    "asin": "B07PQ8WTC4",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مقياس أكسجين Zacurate Pro Series 500DL — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Zacurate Pro Series 500DL Fingertip Pulse Oximeter (Black) — check price, availability and shipping at the seller. Affiliate link."
@@ -2537,14 +2736,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://zacurate.com/products/500dl-fingertip-pulse-oximeter-black",
     "image_license": "Manufacturer official product image (Zacurate)",
-    "image_credit": "Zacurate"
+    "image_credit": "Zacurate",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/Zacurate-Fingertip-Oximeter-Saturation-Batteries/dp/B07PQ8WTC4"
   },
   {
     "id": "NPH-EXP-0055",
@@ -2565,9 +2768,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=MacBook+Air+M3&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMacBook%2520Air%2520M3",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لابتوب ماك بوك اير M3 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "MacBook Air M3 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2589,14 +2792,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.apple.com/newsroom/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/",
     "image_license": "Manufacturer official product image (Apple Newsroom)",
-    "image_credit": "Apple Newsroom"
+    "image_credit": "Apple Newsroom",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0056",
@@ -2615,11 +2821,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Dell+XPS+13+Plus+9320&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DDell%2520XPS%252013%2520Plus",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لابتوب Dell XPS 13 Plus 9320 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Dell XPS 13 Plus 9320 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2641,14 +2847,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.dell.com/csbapi/contentwebparts/nz/en/bsd/nzbsd1/xps-13-9320-laptop",
     "image_license": "Manufacturer official product image (Dell)",
     "image_credit": "Dell",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0057",
@@ -2669,9 +2878,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=HP+Spectre+x360&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHP%2520Spectre%2520x360",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لابتوب HP Spectre x360 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "HP Spectre x360 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2693,14 +2902,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AHp_Spectre_x360.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Lokeish"
+    "image_credit": "Lokeish",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0058",
@@ -2721,9 +2933,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Lenovo+ThinkPad+X1+Carbon&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLenovo%2520ThinkPad%2520X1%2520Carbon",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لابتوب Lenovo ThinkPad X1 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Lenovo ThinkPad X1 Carbon — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2745,14 +2957,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ALenovo_ThinkPad_X1_Carbon_Ultrabook.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Elroygoh"
+    "image_credit": "Elroygoh",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0059",
@@ -2770,9 +2985,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=ASUS+Zenbook+14+OLED+%28UX3405%29&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DASUS%20Zenbook%2014%20OLED%20%28UX3405%29",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لابتوب ASUS Zenbook 14 OLED UX3405 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "ASUS Zenbook 14 OLED (UX3405) — check price, availability and shipping at the seller. Affiliate link."
@@ -2790,14 +3005,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-14-oled-ux3405/",
     "image_license": "Manufacturer official product image (ASUS)",
-    "image_credit": "ASUS"
+    "image_credit": "ASUS",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0060",
@@ -2818,9 +3036,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+iPad+Pro+11+inch&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520iPad%2520Pro%252011%2520inch",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "آيباد أبل برو 11 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple iPad Pro 11 inch — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2842,14 +3060,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AApple_iPad_Pro_11-inch_2026-08-09_M5-powered_01.jpg",
     "image_license": "CC BY 4.0",
-    "image_credit": "P1898"
+    "image_credit": "P1898",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0061",
@@ -2867,9 +3088,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+iPad+Air+11-inch+%28M2%29&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%20iPad%20Air%2011-inch%20%28M2%29",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "آيباد Apple iPad Air مقاس 11 بوصة M2 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Apple iPad Air 11-inch (M2) — check price, availability and shipping at the seller. Affiliate link."
@@ -2887,14 +3108,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.apple.com/newsroom/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2",
     "image_license": "Manufacturer official product image (Apple)",
-    "image_credit": "Apple"
+    "image_credit": "Apple",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0062",
@@ -2913,11 +3137,11 @@
       "ar": "جديد",
       "en": "Featured"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Galaxy+Tab+S9&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2520Galaxy%2520Tab%2520S9",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "الجهاز اللوحي Samsung Galaxy Tab S9 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Samsung Galaxy Tab S9 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2939,14 +3163,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg",
     "image_license": "CC BY-SA 3.0",
     "image_credit": "Striker9498",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0063",
@@ -2967,9 +3194,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+Pencil+Pro&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520Pencil%2520Pro",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0D3J71RM7?tag=neopulsehub09-20",
+    "asin": "B0D3J71RM7",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "قلم أبل بنسل برو — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple Pencil Pro — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -2991,14 +3218,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/",
     "image_license": "Manufacturer official product image (Apple Newsroom)",
-    "image_credit": "Apple Newsroom"
+    "image_credit": "Apple Newsroom",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0D3J71RM7/ref=cm_sw_r_cso_fm_mwn_ct_MT6TDPEY1QNP9643TB34_1"
   },
   {
     "id": "NPH-EXP-0064",
@@ -3017,11 +3248,11 @@
       "ar": "مميز",
       "en": "Featured"
     },
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Logitech+MX+Master+3S&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLogitech%2520MX%2520Master%25203S",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09HM94VDS?tag=neopulsehub09-20",
+    "asin": "B09HM94VDS",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كيبورد لوجيتك MX ماستر — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Logitech MX Master 3S — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3043,14 +3274,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS03.jpg",
     "image_license": "CC BY 4.0",
-    "image_credit": "Hayden Schiff"
+    "image_credit": "Hayden Schiff",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09HM94VDS/ref=cm_sw_r_as_gl_api_gl_i_GAKKWKRF9H29VDSMXVHC"
   },
   {
     "id": "NPH-EXP-0065",
@@ -3071,9 +3306,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=PlayStation+5&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPlayStation%25205",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز بلاي ستيشن 5 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "PlayStation 5 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3095,14 +3330,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
     "image_license": "CC0",
-    "image_credit": "Howardcorn33"
+    "image_credit": "Howardcorn33",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0066",
@@ -3121,11 +3359,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Xbox+Series+X&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DXbox%2520Series%2520X",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08H75RTZ8?tag=neopulsehub09-20",
+    "asin": "B08H75RTZ8",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز Xbox Series X — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Xbox Series X — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3147,14 +3385,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AXbox_Series_%28X%29.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Der. Bellemer"
+    "image_credit": "Der. Bellemer",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B08H75RTZ8/ref=cm_sw_r_cso_fm_apin_dp_22NJHP92RMGW1H2F3SJ6"
   },
   {
     "id": "NPH-EXP-0067",
@@ -3175,9 +3417,9 @@
     },
     "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Nintendo+Switch+OLED&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DNintendo%2520Switch%2520OLED",
+    "affiliate_amazon": "https://www.amazon.com/dp/B098RKWHHZ?tag=neopulsehub09-20",
+    "asin": "B098RKWHHZ",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز الألعاب Nintendo Switch OLED — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Nintendo Switch OLED — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3199,14 +3441,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED.jpg",
     "image_license": "Wikimedia Commons (see file page)",
     "image_credit": "KK IN HK",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B098RKWHHZ/ref=tsm_1_fb_lk"
   },
   {
     "id": "NPH-EXP-0068",
@@ -3227,9 +3473,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Meta+Quest+3+VR+Headset&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMeta%2520Quest%25203%2520VR%2520Headset",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "نظارات Meta Quest 3 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Meta Quest 3 VR Headset — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3251,14 +3497,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AVisitor_using_a_Meta_Quest_3_VR_headset_at_IPP_Greifswald_2025.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Siarhei Besarab"
+    "image_credit": "Siarhei Besarab",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0069",
@@ -3277,11 +3526,11 @@
       "ar": "مميز",
       "en": "Sale"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Steam+Deck+OLED&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSteam%2520Deck%2520OLED",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جهاز الألعاب المحمول Steam Deck OLED — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Steam Deck OLED — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3303,14 +3552,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
     "image_license": "CC BY-SA 4.0",
     "image_credit": "SparklesTrainNerd",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0070",
@@ -3331,9 +3583,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Razer+Iskur+V2+Gaming+Chair&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRazer%2520Iskur%2520V2%2520Gaming%2520Chair",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كرسي ألعاب ريزر — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Razer Iskur V2 Gaming Chair — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3355,14 +3607,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.razer.com/ca-en/gaming-chairs/razer-iskur-v2",
     "image_license": "Manufacturer official product image (Razer)",
-    "image_credit": "Razer"
+    "image_credit": "Razer",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0071",
@@ -3380,9 +3635,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+40+inch+Odyssey+G7+G75F+WUHD+Curved+Gaming+Monitor&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2040%20inch%20Odyssey%20G7%20G75F%20WUHD%20Curved%20Gaming%20Monitor",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0FJYNVR3R?tag=neopulsehub09-20",
+    "asin": "B0FJYNVR3R",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "شاشة Samsung Odyssey G7 G75F مقاس 40 بوصة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Samsung 40 inch Odyssey G7 G75F WUHD Curved Gaming Monitor — check price, availability and shipping at the seller. Affiliate link."
@@ -3400,7 +3655,7 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.samsung.com/us/business/monitors/gaming/40-inch-odyssey-g7-g75f-wuhd-curved-gaming-monitor-sku-ls40fg75denxza/",
     "image_license": "Manufacturer official product image (Samsung)",
@@ -3409,7 +3664,11 @@
     "image_badge_en": "Odyssey G7 series photo",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0FJYNVR3R/ref=as_li_ss_tl"
   },
   {
     "id": "NPH-EXP-0072",
@@ -3430,9 +3689,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Astro+A50+Gaming+Headset&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAstro%2520A50%2520Gaming%2520Headset",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات جيمينج Astro A50 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Astro A50 Gaming Headset — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3454,14 +3713,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.logitechg.com/en-us/shop/p/a50-gen-4",
     "image_license": "Manufacturer official product image (Logitech G / Astro)",
-    "image_credit": "Logitech G / Astro"
+    "image_credit": "Logitech G / Astro",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0073",
@@ -3482,9 +3744,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Logitech+G+Pro+X+Superlight+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLogitech%2520G%2520Pro%2520X%2520Superlight%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09NBWL8J5?tag=neopulsehub09-20",
+    "asin": "B09NBWL8J5",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ماوس جيمينج لوجيتك G Pro — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Logitech G Pro X Superlight 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3506,14 +3768,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ALogitech_Pro_X_Superlight_2_sample_20231216.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Solomon203"
+    "image_credit": "Solomon203",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09NBWL8J5/ref=sr_1_8"
   },
   {
     "id": "NPH-EXP-0074",
@@ -3534,9 +3800,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Corsair+K70+Pro+Mechanical&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCorsair%2520K70%2520Pro%2520Mechanical",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كيبورد ميكانيكي Corsair — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Corsair K70 Pro Mechanical — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3558,14 +3824,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.corsair.com/ww/en/p/accessories/ch-910941a-na/k70-pro-rgb-optical-mechanical-gaming-keyboard-with-pbt-double-shot-pro-keycaps-ch-910941a-na",
     "image_license": "Manufacturer official product image (Corsair)",
-    "image_credit": "Corsair"
+    "image_credit": "Corsair",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0075",
@@ -3586,9 +3855,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Sony+Alpha+A7+IV&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSony%2520Alpha%2520A7%2520IV",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09JZT6YK5?tag=neopulsehub09-20",
+    "asin": "B09JZT6YK5",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا سوني A7 IV — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Sony Alpha A7 IV — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3610,14 +3879,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ASony_Alpha_7_Mark_IV.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Macflies"
+    "image_credit": "Macflies",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09JZT6YK5/ref=cm_sw_r_as_gl_api_gl_i_dl_535DNKZGQBH4WA5S0JF0"
   },
   {
     "id": "NPH-EXP-0076",
@@ -3636,11 +3909,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Canon+EOS+R6+Mark+II&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCanon%2520EOS%2520R6%2520Mark%2520II",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BL7ZVY78?tag=neopulsehub09-20",
+    "asin": "B0BL7ZVY78",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا كانون R6 مارك 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Canon EOS R6 Mark II — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3662,14 +3935,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023c.jpg",
     "image_license": "CC BY-SA 4.0",
     "image_credit": "Wikimedia Commons contributor",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0BL7ZVY78/ref=aip_sf_list_spv_ons_m_asin"
   },
   {
     "id": "NPH-EXP-0077",
@@ -3688,11 +3965,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Fujifilm+X-T5&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DFujifilm%2520X-T5",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا فوجي X-T5 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Fujifilm X-T5 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3714,14 +3991,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg",
     "image_license": "CC BY-SA 4.0",
     "image_credit": "Wikimedia Commons contributor",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0078",
@@ -3742,9 +4022,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Nikon+Z8&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DNikon%2520Z8",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C4Q71JBY?tag=neopulsehub09-20",
+    "asin": "B0C4Q71JBY",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا Nikon Z8 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Nikon Z8 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3766,14 +4046,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Nikon_Z_8_27_may_2023c.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "昼落ち"
+    "image_credit": "昼落ち",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C4Q71JBY/ref=cm_sw_r_cso_fm_mwn_dp_M6C6AP1SRRNPRD3HK7J4"
   },
   {
     "id": "NPH-EXP-0079",
@@ -3791,9 +4075,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=GoPro+HERO12+Black&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGoPro%2520HERO12%2520Black",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CDDY8F9L?tag=neopulsehub09-20",
+    "asin": "B0CDDY8F9L",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا GoPro Hero 12 — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "GoPro HERO12 Black — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3808,14 +4092,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://gopro.com/en/cy/shop/cameras/hero12-black/CHDHX-121-master.html",
     "image_credit": "GoPro",
-    "image_license": "Manufacturer official product image (GoPro)"
+    "image_license": "Manufacturer official product image (GoPro)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CDDY8F9L/ref=Oct_d_otopr_d_7161074011_0"
   },
   {
     "id": "NPH-EXP-0080",
@@ -3834,11 +4122,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+3&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DDJI%2520Osmo%2520Pocket%25203",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CG19QXWD?tag=neopulsehub09-20",
+    "asin": "B0CG19QXWD",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا DJI Osmo Pocket 3 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "DJI Osmo Pocket 3 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3860,14 +4148,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3ADJI_Osmo_Pocket_3_-_1.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "Kyu3a"
+    "image_credit": "Kyu3a",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0CG19QXWD/ref=aipsfphoto_asin"
   },
   {
     "id": "NPH-EXP-0081",
@@ -3883,11 +4175,11 @@
     "stock": null,
     "image": "https://res.insta360.com/static/36f3824cfdce114e06c7874750c2e837/pc%E9%9D%99%E6%80%81%E8%90%BD%E7%89%88%20(2).jpg",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Insta360+X4&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DInsta360%20X4",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0DBQBMQH2?tag=neopulsehub09-20",
+    "asin": "B0DBQBMQH2",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا insta360 X4 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Insta360 X4 — check price, availability and shipping at the seller. Affiliate link."
@@ -3905,14 +4197,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.insta360.com/product/insta360-x4",
     "image_license": "Manufacturer official product image (Insta360)",
-    "image_credit": "Insta360"
+    "image_credit": "Insta360",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0DBQBMQH2/ref=cm_sw_r_fa_ud_dp_5107Y3J2ZGHNZ44QJNE9"
   },
   {
     "id": "NPH-EXP-0082",
@@ -3931,11 +4227,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Logitech+Brio+4K+Webcam&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLogitech%2520Brio%25204K%2520Webcam",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09NBWWP79?tag=neopulsehub09-20",
+    "asin": "B09NBWWP79",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا ويب لوجيتك Brio 4K — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Logitech Brio 4K Webcam — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -3957,14 +4253,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.logitech.com/en-ph/products/webcams/brio-4k-hdr-webcam.html",
     "image_license": "Manufacturer official product image (Logitech)",
     "image_credit": "Logitech",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09NBWWP79/ref=cm_sw_r_cso_fm_mwn_dp_YN7KG4VA7EHS6KY2YA3B"
   },
   {
     "id": "NPH-EXP-0083",
@@ -3982,9 +4282,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ring+Indoor+Cam+%282nd+Generation%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRing%20Indoor%20Cam%20%282nd%20Generation%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B6GLQJMV?tag=neopulsehub09-20",
+    "asin": "B0B6GLQJMV",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا Ring Indoor Cam الجيل الثاني — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Ring Indoor Cam (2nd Generation) — check price, availability and shipping at the seller. Affiliate link."
@@ -4002,14 +4302,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://ring.com/products/mini-indoor-security-camera-plug-in",
     "image_license": "Manufacturer official product image (Ring)",
-    "image_credit": "Ring"
+    "image_credit": "Ring",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0B6GLQJMV?tag=renupanghate-20&linkCode=osi&th=1&psc=1&keywords=ring%20doorbell%20battery"
   },
   {
     "id": "NPH-EXP-0084",
@@ -4027,9 +4331,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Arlo+Essential+Spotlight&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DArlo%2520Essential%2520Spotlight",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0875FRJPT?tag=neopulsehub09-20",
+    "asin": "B0875FRJPT",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا ArloEssential — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Arlo Essential Spotlight — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4044,14 +4348,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.arlo.com/en_ch/cameras/arlo-essential",
     "image_credit": "Arlo",
-    "image_license": "Manufacturer official product image (Arlo)"
+    "image_license": "Manufacturer official product image (Arlo)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0875FRJPT/ref=s9_acss_bw_cg_SHnav2_2c1_w"
   },
   {
     "id": "NPH-EXP-0085",
@@ -4070,11 +4378,11 @@
       "ar": "مميز",
       "en": "Hot"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ray-Ban+Meta+Gen+1+Smart+Glasses&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRay-Ban%2520Meta%2520Smart%2520Glasses",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "نظارات Ray-Ban Meta Gen 1 الذكية — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Ray-Ban Meta Gen 1 Smart Glasses — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4096,14 +4404,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
     "image_license": "CC BY 4.0",
     "image_credit": "CCadio",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0086",
@@ -4122,11 +4433,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Targus+Newport+Convertible+2-in-1+TSB965&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTargus%2520Newport%2520Convertible",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حقيبة Targus Newport Convertible TSB965 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Targus Newport Convertible 2-in-1 TSB965 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4148,14 +4459,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.targus.com/ap/targus-newport-convertible-2-in-1-messenger-backpack-black",
     "image_license": "Manufacturer official product image (Targus)",
     "image_credit": "Targus",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0087",
@@ -4176,9 +4490,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+MagSafe+Charger&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520MagSafe%2520Charger",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "شاحن MagSafe أبل — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple MagSafe Charger — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4200,10 +4514,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0088",
@@ -4219,11 +4536,11 @@
     "stock": null,
     "image": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+525+Power+Bank+%28PowerCore+20K%29+A1287&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%20525%20Power%20Bank%20%28PowerCore%2020K%29%20A1287",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08LG2X98F?tag=neopulsehub09-20",
+    "asin": "B08LG2X98F",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "باور بانك Anker 525 بسعة 20000 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Anker 525 Power Bank (PowerCore 20K) A1287 — check price, availability and shipping at the seller. Affiliate link."
@@ -4241,14 +4558,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.anker.com/nz/products/a1287",
     "image_license": "Manufacturer official product image (Anker)",
-    "image_credit": "Anker"
+    "image_credit": "Anker",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://joincheckmate.com/products/amazon.com/anker-portable-charger-20000-m-ah-usbc-power-bank-with-20-w-power-delivery-525-power-bank-power-core-essential-20-k-pd-for-i-phone-1414-pro-samsung-i-pad-pro-and-more/01g4s5cnbzp85hwwxqgrky3cr7/97ef84e6fd63ede2ca9fbe4a434bad3e"
   },
   {
     "id": "NPH-EXP-0089",
@@ -4266,9 +4587,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=UGREEN+Qi2.2+25W+2-in-1+Magnetic+Wireless+Charging+Stand+85400&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DUGREEN%20Qi2.2%2025W%202-in-1%20Magnetic%20Wireless%20Charging%20Stand%2085400",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حامل وشاحن UGREEN المغناطيسي 25W — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Stand 85400 — check price, availability and shipping at the seller. Affiliate link."
@@ -4286,14 +4607,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://us.ugreen.com/products/85400?variant=43191422255166",
     "image_license": "Manufacturer official product image (UGREEN)",
-    "image_credit": "UGREEN"
+    "image_credit": "UGREEN",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0090",
@@ -4314,9 +4638,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Apple+EarPods+Lightning&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2520EarPods%2520Lightning",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0D7FVQ1ZB?tag=neopulsehub09-20",
+    "asin": "B0D7FVQ1ZB",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعة جاك Lightning — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Apple EarPods Lightning — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4338,14 +4662,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.apple.com/shop/product/MMTN2AM/A/earpods-with-lightning-connector",
     "image_license": "Manufacturer official product image (Apple)",
-    "image_credit": "Apple"
+    "image_credit": "Apple",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0D7FVQ1ZB/ref=cm_sw_r_cso_fm_apin_dp_FCRT7WG01Q5SW9EX3075_1"
   },
   {
     "id": "NPH-EXP-0091",
@@ -4363,9 +4691,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anker+333+USB-C+to+USB-C+Cable+%286ft+Nylon%2C+2-Pack%29+A8757&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnker%20333%20USB-C%20to%20USB-C%20Cable%20%286ft%20Nylon%2C%202-Pack%29%20A8757",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09LCJPZ1P?tag=neopulsehub09-20",
+    "asin": "B09LCJPZ1P",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كابل Anker 333 USB-C بطول 6 أقدام (عبوة 2) — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Anker 333 USB-C to USB-C Cable (6ft Nylon, 2-Pack) A8757 — check price, availability and shipping at the seller. Affiliate link."
@@ -4383,14 +4711,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.anker.com/ca/products/b8757-sh",
     "image_license": "Manufacturer official product image (Anker)",
-    "image_credit": "Anker"
+    "image_credit": "Anker",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09LCJPZ1P"
   },
   {
     "id": "NPH-EXP-0092",
@@ -4411,9 +4743,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=MacMate+Watch+Stand&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMacMate%2520Watch%2520Stand",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حامل ساعة ماك — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "MacMate Watch Stand — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4435,10 +4767,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0093",
@@ -4459,9 +4794,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=AirPods+Pro+Case&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAirPods%2520Pro%2520Case",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "جراب AirPods برو — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "AirPods Pro Case — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4483,14 +4818,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File%3AAirPods_Pro_case.jpg",
     "image_license": "CC BY-SA 4.0",
-    "image_credit": "— aconcagua  (  talk  )"
+    "image_credit": "— aconcagua  (  talk  )",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0094",
@@ -4508,9 +4846,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Spigen+GLAS.tR+EZ+Fit+Privacy+Screen+Protector+for+iPhone+15+Pro&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSpigen%20GLAS.tR%20EZ%20Fit%20Privacy%20Screen%20Protector%20for%20iPhone%2015%20Pro",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "واقي شاشة Spigen للخصوصية لآيفون 15 Pro — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Spigen GLAS.tR EZ Fit Privacy Screen Protector for iPhone 15 Pro — check price, availability and shipping at the seller. Affiliate link."
@@ -4528,14 +4866,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.spigen.com/products/iphone-15-series-glas-tr-ez-fit-privacy",
     "image_license": "Manufacturer official product image (Spigen)",
-    "image_credit": "Spigen"
+    "image_credit": "Spigen",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0095",
@@ -4556,9 +4897,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ninja+Foodi+Power+Pitcher&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DNinja%2520Foodi%2520Power%2520Pitcher",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "خلاط Ninja Foodi — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Ninja Foodi Power Pitcher — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4580,10 +4921,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0096",
@@ -4599,11 +4943,11 @@
     "stock": null,
     "image": "https://breville-production-aem-assets.s3.us-west-2.amazonaws.com/BES870/BES870US_DNA2.jpg",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Breville+the+Barista+Express+BES870&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBreville%20the%20Barista%20Express%20BES870",
+    "affiliate_amazon": "https://www.amazon.com/dp/B00CH9QWOU?tag=neopulsehub09-20",
+    "asin": "B00CH9QWOU",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ماكينة إسبريسو Breville Barista Express BES870 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Breville the Barista Express BES870 — check price, availability and shipping at the seller. Affiliate link."
@@ -4621,14 +4965,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.breville.com/en-us/onramp/retail/bes870",
     "image_license": "Manufacturer official product image (Breville)",
-    "image_credit": "Breville"
+    "image_credit": "Breville",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B00CH9QWOU/ref=cm_sw_r_as_gl_api_gl_i_dl_AHK4AQ5Y401K2AFARGBH"
   },
   {
     "id": "NPH-EXP-0097",
@@ -4646,9 +4994,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=George+Foreman+Beyond+Grill+7-in-1+Electric+Indoor+Grill+MCAFD800D&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGeorge%20Foreman%20Beyond%20Grill%207-in-1%20Electric%20Indoor%20Grill%20MCAFD800D",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BP9BVJTY?tag=neopulsehub09-20",
+    "asin": "B0BP9BVJTY",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "شواية George Foreman Beyond Grill 7 في 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "George Foreman Beyond Grill 7-in-1 Electric Indoor Grill MCAFD800D — check price, availability and shipping at the seller. Affiliate link."
@@ -4666,14 +5014,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.georgeforemancooking.com/products/george-foreman-beyond-grill-7-in-1-electric-indoor-grill-with-air-fry-technology/",
     "image_license": "Manufacturer official product image (George Foreman)",
-    "image_credit": "George Foreman"
+    "image_credit": "George Foreman",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0BP9BVJTY/ref=cm_sw_r_cso_cp_apan_dp_RA50JGMWVY7KAYJ1ZEVF?badgeInsights=insights"
   },
   {
     "id": "NPH-EXP-0098",
@@ -4689,11 +5041,11 @@
     "stock": null,
     "image": "https://cosori.com/cdn/shop/files/CGTM_2303_CAF-DC601-KUS_WA1_01_Front_v2_1_43fa6802-67e3-4603-9ad1-54c54f2e5a8a.png?v=1762457880&width=800",
     "badge": null,
-    "featured": false,
+    "featured": true,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=COSORI+TurboBlaze+6.0-Quart+Air+Fryer+CAF-DC601-KUS&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCOSORI%20TurboBlaze%206.0-Quart%20Air%20Fryer%20CAF-DC601-KUS",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C33CHG99?tag=neopulsehub09-20",
+    "asin": "B0C33CHG99",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "قلاية COSORI TurboBlaze بسعة 6 كوارت — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "COSORI TurboBlaze 6.0-Quart Air Fryer CAF-DC601-KUS — check price, availability and shipping at the seller. Affiliate link."
@@ -4711,14 +5063,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://cosori.com/products/turboblaze-air-fryer?view=amp",
     "image_license": "Manufacturer official product image (COSORI)",
-    "image_credit": "COSORI"
+    "image_credit": "COSORI",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C33CHG99/ref=cm_sw_r_as_gl_api_gl_i_dl_X4YPSFS64SRTXB3JGD4H"
   },
   {
     "id": "NPH-EXP-0099",
@@ -4739,9 +5095,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Cuisinart+TOAST-PIX&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCuisinart%2520TOAST-PIX",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "محمصة توست البيتزا — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Cuisinart TOAST-PIX — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4763,10 +5119,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0100",
@@ -4787,9 +5146,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Hamilton+Beach+Kettle&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHamilton%2520Beach%2520Kettle",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "غلاية كهربائية Hamilton — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Hamilton Beach Kettle — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4811,10 +5170,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0101",
@@ -4835,9 +5197,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Cuisinart+DBM-8+Supreme&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCuisinart%2520DBM-8%2520Supreme",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مطحنة قهوة Cuisinart — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Cuisinart DBM-8 Supreme — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -4860,14 +5222,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:Coffee_grinder_BW_2025-08-17_14-47-13.jpg",
     "image_license": "CC BY-SA 4.0",
     "image_credit": "Berthold Werner",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0102",
@@ -4885,9 +5250,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+Calibra+1+Smart+Nutrition+Scale+%28White%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20Calibra%201%20Smart%20Nutrition%20Scale%20%28White%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0817LMPDX?tag=neopulsehub09-20",
+    "asin": "B0817LMPDX",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ميزان طعام ذكي RENPHO Calibra 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "RENPHO Calibra 1 Smart Nutrition Scale (White) — check price, availability and shipping at the seller. Affiliate link."
@@ -4905,14 +5270,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://renpho.com/products/calibra-1-smart-nutrition-scale-white?variant=37783292149932",
     "image_license": "Manufacturer official product image (RENPHO)",
-    "image_credit": "RENPHO"
+    "image_credit": "RENPHO",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0817LMPDX/ref=cm_sw_r_as_gl_api_gl_i_SRBEANM2XX8JHJAJWMFD"
   },
   {
     "id": "NPH-EXP-0103",
@@ -4930,9 +5299,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Twelve+South+HoverBar+Duo+iPad+Stand+%28Black%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DTwelve%20South%20HoverBar%20Duo%20iPad%20Stand%20%28Black%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0B6QD3NZV?tag=neopulsehub09-20",
+    "asin": "B0B6QD3NZV",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حامل آيباد Twelve South HoverBar Duo — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Twelve South HoverBar Duo iPad Stand (Black) — check price, availability and shipping at the seller. Affiliate link."
@@ -4950,14 +5319,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.twelvesouth.com/products/hoverbar-duo",
     "image_license": "Manufacturer official product image (Twelve South)",
-    "image_credit": "Twelve South"
+    "image_credit": "Twelve South",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.desertcart.com.sa/products/466066619-twelve-south-hoverbar-duo-ipad-stand-adjustable-tablet-stand-black"
   },
   {
     "id": "NPH-EXP-0104",
@@ -4975,9 +5348,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Samsung+Bespoke+AI+4-Door+Flex+Family+Hub+29+cu.+ft.+RF29DB990012AA&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%20Bespoke%20AI%204-Door%20Flex%20Family%20Hub%2029%20cu.%20ft.%20RF29DB990012AA",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ثلاجة Samsung Bespoke Family Hub سعة 29 قدم — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Samsung Bespoke AI 4-Door Flex Family Hub 29 cu. ft. RF29DB990012AA — check price, availability and shipping at the seller. Affiliate link."
@@ -4995,14 +5368,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.samsung.com/us/refrigerators/french-door/bespoke-4-door-flex-refrigerator-29-cu-ft-with-family-hub-32-and-ai-vision-in-white-glass-sku-rf29db990012aa/",
     "image_license": "Manufacturer official product image (Samsung)",
-    "image_credit": "Samsung"
+    "image_credit": "Samsung",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0105",
@@ -5023,9 +5399,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=BowFlex+Results+Series+552+SelectTech+Dumbbells&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DBowflex%2520SelectTech%2520552",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0FRNG2N5H?tag=neopulsehub09-20",
+    "asin": "B0FRNG2N5H",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "دمبل BowFlex Results Series 552 SelectTech — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "BowFlex Results Series 552 SelectTech Dumbbells — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5047,14 +5423,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.bowflex.com/products/bowflex-results-series-552-selecttech-dumbbells?cgidmaster=selecttech-weights-comparison",
     "image_credit": "BowFlex",
     "image_license": "Manufacturer official product image (BowFlex)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0FRNG2N5H/ref=sr_1_4"
   },
   {
     "id": "NPH-EXP-0106",
@@ -5075,9 +5455,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Hyperice+Hypervolt+Go+2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHypervolt%2520GO%25202",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09W737GFR?tag=neopulsehub09-20",
+    "asin": "B09W737GFR",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مسدس تدليك Hyperice Hypervolt Go 2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Hyperice Hypervolt Go 2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5099,14 +5479,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://hyperice.com/products/hypervolt-go-2-black",
     "image_credit": "Hyperice",
     "image_license": "Manufacturer official product image (Hyperice)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B09W737GFR/ref=as_li_ss_tl"
   },
   {
     "id": "NPH-EXP-0107",
@@ -5127,9 +5511,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Ninebot+MAX+G2&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DNinebot%2520MAX%2520G2",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C65CMKTK?tag=neopulsehub09-20",
+    "asin": "B0C65CMKTK",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سكوتر Ninebot — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Ninebot MAX G2 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5151,14 +5535,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://th.segway.com/en/products/ninebot-kickscooter-max-g2",
     "image_license": "Manufacturer official product image (Segway-Ninebot)",
-    "image_credit": "Segway-Ninebot"
+    "image_credit": "Segway-Ninebot",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0C65CMKTK/ref=cm_sw_r_cso_cp_apin_dp_H9WHCK6TW1Y4K7FV590J"
   },
   {
     "id": "NPH-EXP-0108",
@@ -5176,9 +5564,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Peloton+Bike%2B+%28Original%29&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPeloton%20Bike%2B%20%28Original%29",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "دراجة Peloton — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Peloton Bike+ (Original) — check price, availability and shipping at the seller. Affiliate link."
@@ -5196,14 +5584,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.onepeloton.com/shop/opc/bike-plus?product-interest=refurbished",
     "image_license": "Manufacturer official product image (Peloton)",
-    "image_credit": "Peloton"
+    "image_credit": "Peloton",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0109",
@@ -5221,9 +5612,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Forerunner+965&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%20Forerunner%20965",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BS1XZY7T?tag=neopulsehub09-20",
+    "asin": "B0BS1XZY7T",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة garmin forerunner — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Garmin Forerunner 965 — check price, availability and shipping at the seller. Affiliate link."
@@ -5241,14 +5632,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-adds-amoled-displays-to-its-next-gen-forerunner-265-and-forerunner-965-gps-running-watches/",
     "image_license": "Manufacturer official product image (Garmin)",
-    "image_credit": "Garmin"
+    "image_credit": "Garmin",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0BS1XZY7T/ref=sr_1_9"
   },
   {
     "id": "NPH-EXP-0110",
@@ -5266,9 +5661,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=RENPHO+Smart+Jump+Rope+1&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRENPHO%20Smart%20Jump%20Rope%201",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08N696C5V?tag=neopulsehub09-20",
+    "asin": "B08N696C5V",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حبل قفز ذكي RENPHO Smart Jump Rope 1 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "RENPHO Smart Jump Rope 1 — check price, availability and shipping at the seller. Affiliate link."
@@ -5286,14 +5681,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://renpho.com/blogs/wellness-fitness-blog/5-renpho-gifts-for-your-friends-this-new-year-2024",
     "image_license": "Manufacturer official product image (RENPHO)",
-    "image_credit": "RENPHO"
+    "image_credit": "RENPHO",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B08N696C5V/ref=cm_sw_r_cso_cp_mwn_dp_BDBP5KG99K03138DANMN"
   },
   {
     "id": "NPH-EXP-0111",
@@ -5312,11 +5711,11 @@
       "ar": "مميز",
       "en": "New"
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Gaiam+Premium+Celestial+Blue+Yoga+Mat+6mm&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGaiam%2520Premium%2520Yoga%2520Mat",
+    "affiliate_amazon": "https://www.amazon.com/dp/B093JKXR2L?tag=neopulsehub09-20",
+    "asin": "B093JKXR2L",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سجادة يوغا Gaiam Premium Celestial Blue بسماكة 6 مم — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Gaiam Premium Celestial Blue Yoga Mat 6mm — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5338,14 +5737,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.gaiam.com/products/premium-celestial-blue-yoga-mat-6mm",
     "image_license": "Manufacturer official product image (Gaiam)",
     "image_credit": "Gaiam",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.desertcart.com.sa/products/321335747-gaiam-yoga-mat-premium-6mm-print-extra-thick-non-slip"
   },
   {
     "id": "NPH-EXP-0112",
@@ -5363,9 +5766,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Yonex+NANOFLARE+NEXTAGE+Badminton+Racquet&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DYonex%20NANOFLARE%20NEXTAGE%20Badminton%20Racquet",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مضرب ريشة Yonex NANOFLARE NEXTAGE — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Yonex NANOFLARE NEXTAGE Badminton Racquet — check price, availability and shipping at the seller. Affiliate link."
@@ -5383,14 +5786,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.yonex.com/blogs/badminton/nanoflare-nextage-exhilarating-feel",
     "image_license": "Manufacturer official product image (Yonex)",
-    "image_credit": "Yonex"
+    "image_credit": "Yonex",
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0113",
@@ -5408,9 +5814,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Under+Armour+UA+Undeniable+5.0+Medium+Duffle+Bag&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DUnder%20Armour%20UA%20Undeniable%205.0%20Medium%20Duffle%20Bag",
+    "affiliate_amazon": "https://www.amazon.com/dp/B093LRQHP9?tag=neopulsehub09-20",
+    "asin": "B093LRQHP9",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حقيبة Under Armour Undeniable 5.0 متوسطة — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Under Armour UA Undeniable 5.0 Medium Duffle Bag — check price, availability and shipping at the seller. Affiliate link."
@@ -5428,14 +5834,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://about.underarmour.com/en/stories/2022/09/gifts-for-the-athlete-no-one-saw-coming.html",
     "image_license": "Manufacturer official product image (Under Armour)",
-    "image_credit": "Under Armour"
+    "image_credit": "Under Armour",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B093LRQHP9/ref=cm_sw_r_as_gl_apa_gl_i_9GH9AW36W8TFHJFDMV9J"
   },
   {
     "id": "NPH-EXP-0114",
@@ -5453,9 +5863,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Speedo+Biofuse+2.0+Women%27s+Swim+Goggles+8-00377616736&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSpeedo%20Biofuse%202.0%20Women%27s%20Swim%20Goggles%208-00377616736",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0CLNJF5T5?tag=neopulsehub09-20",
+    "asin": "B0CLNJF5T5",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "نظارات سباحة Speedo Biofuse 2.0 للنساء — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Speedo Biofuse 2.0 Women's Swim Goggles 8-00377616736 — check price, availability and shipping at the seller. Affiliate link."
@@ -5473,14 +5883,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://speedomalaysia.com/products/speedo-biofuse-2-0-womens-goggle-2",
     "image_license": "Manufacturer official product image (Speedo Malaysia)",
-    "image_credit": "Speedo Malaysia"
+    "image_credit": "Speedo Malaysia",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.desertcart.co.za/products/603158381-speedo-womens-swim-goggle-biofuse-2-0"
   },
   {
     "id": "NPH-EXP-0115",
@@ -5501,9 +5915,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=ESR+HaloLock+Wireless+Car+Charger+with+CryoBoost&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMagSafe%2520Car%2520Charger",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0BHVGTX44?tag=neopulsehub09-20",
+    "asin": "B0BHVGTX44",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "شاحن سيارة ESR HaloLock مع CryoBoost — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "ESR HaloLock Wireless Car Charger with CryoBoost — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5525,14 +5939,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://eu.esrtech.com/products/halolock-wireless-car-charger-with-cryoboost",
     "image_credit": "ESR",
     "image_license": "Manufacturer official product image (ESR)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0BHVGTX44/ref=cm_sw_r_cso_cp_apin_dp_TEQ4B4H9ZHT9Y31VVSRA"
   },
   {
     "id": "NPH-EXP-0116",
@@ -5550,9 +5968,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+Drive+52&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520Drive%252052",
+    "affiliate_amazon": "https://www.amazon.com/dp/B07MMZNLHG?tag=neopulsehub09-20",
+    "asin": "B07MMZNLHG",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "GPS Garmin Drive — دليل شراء عبر روابط أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Garmin Drive 52 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5567,14 +5985,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.garmin.com/en-AU/p/669168/",
     "image_credit": "Garmin",
-    "image_license": "Manufacturer official product image (Garmin)"
+    "image_license": "Manufacturer official product image (Garmin)",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B07MMZNLHG/ref=as_li_ss_tl"
   },
   {
     "id": "NPH-EXP-0117",
@@ -5595,9 +6017,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Rexing+V1-4K+Dash+Cam&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRexing%2520V1%2520Dash%2520Cam",
+    "affiliate_amazon": "https://www.amazon.com/dp/B00X528FNE?tag=neopulsehub09-20",
+    "asin": "B00X528FNE",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا سيارة Rexing V1-4K — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Rexing V1-4K Dash Cam — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5619,14 +6041,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.rexingusa.com/rexing-v1-4k-product-page/",
     "image_credit": "Rexing",
     "image_license": "Manufacturer official product image (Rexing USA)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B00X528FNE/ref=sr_1_1_sspa"
   },
   {
     "id": "NPH-EXP-0118",
@@ -5647,9 +6073,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Joying+Android+Car+Radio&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJoying%2520Android%2520Car%2520Radio",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "راديو اندرويد Joying — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Joying Android Car Radio — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5672,14 +6098,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": false,
     "image_source": "https://commons.wikimedia.org/wiki/File:OSMAnd_map_on_the_screen_of_the_infotainment_system_of_an_Opel_car-110954367.jpg",
     "image_license": "Public domain",
     "image_credit": "Raimond Spekking",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0119",
@@ -5697,9 +6126,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Stage3+627F+6-1%2F2+inch+2-Way+Coaxial+Car+Speaker&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%20Stage3%20627F%206-1%2F2%20inch%202-Way%20Coaxial%20Car%20Speaker",
+    "affiliate_amazon": "https://www.amazon.com/dp/B07P67S44R?tag=neopulsehub09-20",
+    "asin": "B07P67S44R",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعة سيارة JBL Stage3 627F — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "JBL Stage3 627F 6-1/2 inch 2-Way Coaxial Car Speaker — check price, availability and shipping at the seller. Affiliate link."
@@ -5717,14 +6146,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://global.jbl.com/car-speakers/STAGE3+627F.html",
     "image_license": "Manufacturer official product image (JBL / Harman)",
-    "image_credit": "JBL / Harman"
+    "image_credit": "JBL / Harman",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.ca/dp/B07P67S44R/ref=cm_sw_r_ud_ct_EMDN1165DATEDBBJ1RJJ"
   },
   {
     "id": "NPH-EXP-0120",
@@ -5742,9 +6175,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Philips+GoPure+GP5212+Automotive+Air+Purifier&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DPhilips%20GoPure%20GP5212%20Automotive%20Air%20Purifier",
+    "affiliate_amazon": "https://www.amazon.com/dp/B099HL5SV2?tag=neopulsehub09-20",
+    "asin": "B099HL5SV2",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "منقي هواء السيارة Philips GoPure GP5212 — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Philips GoPure GP5212 Automotive Air Purifier — check price, availability and shipping at the seller. Affiliate link."
@@ -5762,14 +6195,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://lumileds.com/philips-gopure-gp5212-automotive-air-purifier-removes-up-to-90-of-airborne-pollen-inside-vehicles/",
     "image_license": "Manufacturer official product image (Lumileds / Philips)",
-    "image_credit": "Lumileds / Philips"
+    "image_credit": "Lumileds / Philips",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.desertcart.ph/products/366366697-philips-gopure-gp5212-automotive-air-purifier-compact-car-air-cleaner"
   },
   {
     "id": "NPH-EXP-0121",
@@ -5790,9 +6227,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Magnetic+Car+Phone+Mount&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DMagnetic%2520Car%2520Phone%2520Mount",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "حامل هاتف سيارة — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Magnetic Car Phone Mount — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5814,10 +6251,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0122",
@@ -5838,9 +6278,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=OBDLink+MX%2B+Bluetooth+OBD2+Scanner&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOBD2%2520Bluetooth%2520Scanner",
+    "affiliate_amazon": "https://www.amazon.com/dp/B07JFRFJG6?tag=neopulsehub09-20",
+    "asin": "B07JFRFJG6",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ماسح OBDLink MX+ بلوتوث OBD2 — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "OBDLink MX+ Bluetooth OBD2 Scanner — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5862,14 +6302,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://www.obdlink.com/lp/mxp-1a/",
     "image_credit": "OBDLink",
     "image_license": "Manufacturer official product image (OBDLink)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B07JFRFJG6/ref=cm_sw_r_cso_cp_apan_dp_FJSFQ73DQP5E5YVDFMES_1?badgeInsights=insights"
   },
   {
     "id": "NPH-EXP-0123",
@@ -5890,9 +6334,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Car+LED+Interior+Lights&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DCar%2520LED%2520Interior%2520Lights",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "إضاءة LED سيارة — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Car LED Interior Lights — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5914,10 +6358,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0124",
@@ -5938,9 +6385,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Rear+View+Backup+Camera&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRear%2520View%2520Backup%2520Camera",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا رجوع سيارة — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Rear View Backup Camera — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -5962,10 +6409,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0125",
@@ -5986,9 +6436,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Garmin+v%C3%ADvofit+jr.+3&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2520v%25C3%25ADvofit%2520jr.%25203",
+    "affiliate_amazon": "https://www.amazon.com/dp/B08JX22N4G?tag=neopulsehub09-20",
+    "asin": "B08JX22N4G",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "ساعة أطفال Garmin — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Garmin vívofit jr. 3 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6010,14 +6460,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.garmin.com/en-US/p/707332/pn/010-02441-22",
     "image_license": "Manufacturer official product image (Garmin)",
-    "image_credit": "Garmin"
+    "image_credit": "Garmin",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B08JX22N4G/ref=cm_sw_r_cso_cp_apin_dp_RBYEDSCABJT3ZT5X62JD"
   },
   {
     "id": "NPH-EXP-0126",
@@ -6038,9 +6492,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Fire+7+Kids+Edition+Tablet&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%2520Fire%2520Kids%2520Tablet",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "تابلت Amazon Fire 7 Kids Edition للأطفال — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Amazon Fire 7 Kids Edition Tablet — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6062,14 +6516,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Fire_7_Kids_Edition.jpg",
     "image_credit": "KKPCW",
     "image_license": "Wikimedia Commons (see file page)",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0127",
@@ -6090,9 +6547,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Anki+Cozmo+Robot&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAnki%2520Cozmo%2520Robot",
+    "affiliate_amazon": "https://www.amazon.com/dp/B074WC4NHW?tag=neopulsehub09-20",
+    "asin": "B074WC4NHW",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "روبوت Anki Cozmo — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Anki Cozmo Robot — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6114,14 +6571,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Anki_Cozmo.png",
     "image_credit": "DecafPotato",
     "image_license": "CC BY-SA 4.0",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://sellout.woot.com/offers/anki-cozmo-a-fun-educational-toy-robot-1?ref=w_cnt_odet_pic_1"
   },
   {
     "id": "NPH-EXP-0128",
@@ -6139,9 +6600,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Amazon+Echo+Dot+Kids+%285th+Generation%2C+2022%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazon%20Echo%20Dot%20Kids%20%285th%20Generation%2C%202022%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B09B9CD1YB?tag=neopulsehub09-20",
+    "asin": "B09B9CD1YB",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعة Amazon Echo Dot Kids الجيل الخامس — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Amazon Echo Dot Kids (5th Generation, 2022) — check price, availability and shipping at the seller. Affiliate link."
@@ -6159,14 +6620,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://www.aboutamazon.com/news/devices/amazon-kids-devices-buying-guide",
     "image_license": "Manufacturer official product image (Amazon)",
-    "image_credit": "Amazon"
+    "image_credit": "Amazon",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.kohls.com/product/prd-5988967/amazon-echo-dot-5th-gen-kids-smart-speaker-with-parental-controls.jsp?skuid=45955900"
   },
   {
     "id": "NPH-EXP-0129",
@@ -6187,9 +6652,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=LEGO+Education+Spike&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLEGO%2520Education%2520Spike",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "لعبة ليغو Spike — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "LEGO Education Spike — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6211,10 +6676,13 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0130",
@@ -6235,9 +6703,9 @@
     },
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Razor+Power+Core+E100&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DRazor%2520Power%2520Core%2520E100",
+    "affiliate_amazon": "https://www.amazon.com/dp/B002LZ7YAG?tag=neopulsehub09-20",
+    "asin": "B002LZ7YAG",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "دراجة كهربائية للأطفال — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "Razor Power Core E100 — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6259,14 +6727,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://razor.com/product/power-core-e100/",
     "image_license": "Manufacturer official product image (Razor)",
-    "image_credit": "Razor"
+    "image_credit": "Razor",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B002LZ7YAG/ref=pfb_NUL_1_2_1457750824163h7"
   },
   {
     "id": "NPH-EXP-0131",
@@ -6285,11 +6757,11 @@
       "ar": "",
       "en": ""
     },
-    "featured": true,
+    "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=VTech+KidiZoom+Duo+Camera&tag=neopulsehub09-20&ref=nosim",
+    "affiliate_amazon": "",
     "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DVTech%2520Kidizoom%2520Camera",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "كاميرا VTech KidiZoom Duo للأطفال — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء.",
       "en": "VTech KidiZoom Duo Camera — affiliate buying guide; check price, availability, shipping and warranty at the seller before buying."
@@ -6311,14 +6783,17 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "image_exact": true,
     "image_source": "https://commons.wikimedia.org/wiki/File:Vtech_kidizoom_duo_digital_camera_4x_zoom_(54554016079).jpg",
     "image_license": "CC BY (see file page)",
     "image_credit": "Wikimedia Commons contributor",
     "price": null,
     "rating": null,
-    "reviews": null
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified"
   },
   {
     "id": "NPH-EXP-0132",
@@ -6336,9 +6811,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=JBL+Junior+320BT+Wireless+Kids+Headphones+%28Blue%29&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DJBL%20Junior%20320BT%20Wireless%20Kids%20Headphones%20%28Blue%29",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0DW96ZPS8?tag=neopulsehub09-20",
+    "asin": "B0DW96ZPS8",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "سماعات أطفال JBL Junior 320BT زرقاء — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "JBL Junior 320BT Wireless Kids Headphones (Blue) — check price, availability and shipping at the seller. Affiliate link."
@@ -6356,14 +6831,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://ca.jbl.com/default/kids-headphones/",
     "image_license": "Manufacturer official product image (JBL / Harman)",
-    "image_credit": "JBL / Harman"
+    "image_credit": "JBL / Harman",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.u-buy.co.nz/product/Q57SE81CS-jbl-junior-320bt-wireless-on-ear-kids-headphones-safe-sound"
   },
   {
     "id": "NPH-EXP-0133",
@@ -6381,9 +6860,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=LeapFrog+LeapPad+Academy+Learning+Tablet+80-602210&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLeapFrog%20LeapPad%20Academy%20Learning%20Tablet%2080-602210",
+    "affiliate_amazon": "https://www.amazon.com/dp/B07PLG93NS?tag=neopulsehub09-20",
+    "asin": "B07PLG93NS",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "تابلت LeapFrog LeapPad Academy التعليمي — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "LeapFrog LeapPad Academy Learning Tablet 80-602210 — check price, availability and shipping at the seller. Affiliate link."
@@ -6401,14 +6880,18 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://store.leapfrog.com/en-au/store/p/leappad-academy/_/A-prod80-602210",
     "image_license": "Manufacturer official product image (LeapFrog)",
-    "image_credit": "LeapFrog"
+    "image_credit": "LeapFrog",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B07PLG93NS/ref=cm_sw_r_as_gl_api_gl_i_KNEG75J32GY2AY9JD1T2"
   },
   {
     "id": "NPH-EXP-0134",
@@ -6426,9 +6909,9 @@
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/s?k=Owlet+Dream+Sight+Smart+2K+HD+Video+Baby+Monitor&tag=neopulsehub09-20&ref=nosim",
-    "asin": "",
-    "affiliate_aliexpress": "https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOwlet%20Dream%20Sight%20Smart%202K%20HD%20Video%20Baby%20Monitor",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0FDSC6XL6?tag=neopulsehub09-20",
+    "asin": "B0FDSC6XL6",
+    "affiliate_aliexpress": "",
     "description": {
       "ar": "مراقب أطفال Owlet Dream Sight بدقة 2K — تحقق من السعر والتوفر والشحن عند البائع. رابط أفلييت.",
       "en": "Owlet Dream Sight Smart 2K HD Video Baby Monitor — check price, availability and shipping at the seller. Affiliate link."
@@ -6446,13 +6929,59 @@
       "ar": {},
       "en": {}
     },
-    "updated_at": "",
+    "updated_at": "2026-12-23",
     "price": null,
     "rating": null,
     "reviews": null,
     "image_exact": true,
     "image_source": "https://owletcare.com/products/dream-sight",
     "image_license": "Manufacturer official product image (Owlet)",
-    "image_credit": "Owlet"
+    "image_credit": "Owlet",
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.amazon.com/dp/B0FDSC6XL6/ref=cm_sw_r_cso_cp_apin_dp_WXJJX351D99RMJZK1F2R"
+  },
+  {
+    "id": "NPH-Q20I-2026",
+    "name": {
+      "ar": "سماعات Soundcore Q20i الأسود",
+      "en": "Soundcore Q20i Black (A3004)"
+    },
+    "category": "headphones",
+    "image": "https://cdn.shopify.com/s/files/1/0603/4296/0348/products/A3004Z11_TD01_V1_3840x.jpg?v=1689210655",
+    "affiliate_amazon": "https://www.amazon.com/dp/B0C3HCD34R?tag=neopulsehub09-20",
+    "asin": "B0C3HCD34R",
+    "gallery": [
+      "https://cdn.shopify.com/s/files/1/0603/4296/0348/products/A3004Z11_TD01_V1_3840x.jpg?v=1689210655"
+    ],
+    "specifications": {
+      "ar": {
+        "العزل": "ANC هجين",
+        "البطارية": "40 ساعة مع ANC",
+        "الاتصال": "Bluetooth 5.0 - جهازان"
+      },
+      "en": {
+        "Noise cancelling": "Hybrid ANC",
+        "Battery": "40H with ANC on",
+        "Connection": "Bluetooth 5.0 dual-device"
+      }
+    },
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
+    "featured": true,
+    "image_exact": true,
+    "image_source": "https://www.soundcore.com/au/products/q20i-a3004z11",
+    "image_license": "Manufacturer product photo",
+    "image_credit": "Soundcore",
+    "category_ar": "سماعات رأس",
+    "category_en": "Headphones",
+    "price": null,
+    "rating": null,
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://www.soundcore.com/products/q20i-a3004z31"
   }
 ]

@@ -353,7 +353,8 @@ function showToast(icon, msg) {
 function el(id) { return document.getElementById(id); }
 
 function hasExactPhoto(p) {
-  return p && p.image_exact === true && Boolean(p.image_source) &&
+  return p && p.catalog_visible === true && p.affiliate_verified === true && p.image_exact === true && Boolean(p.image_source) &&
+    String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') &&
     /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
 }
 
@@ -420,8 +421,8 @@ function renderProduct() {
   galleryHtml += '</div>';
 
   var noticeHtml = exact
-    ? '<div style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(34,211,238,.3);border-radius:10px;background:rgba(34,211,238,.07);color:#c7f4fb;font-size:.82rem">' + (lang === 'en' ? '✓ Exact product photo — verified. Affiliate link: check price, availability and shipping at the seller.' : '✓ صورة المنتج نفسه — موثقة. رابط أفلييت: تحقق من السعر والتوفر والشحن عند البائع.') + '</div>'
-    : '<div role="status" style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(251,191,36,.4);border-radius:10px;background:rgba(251,191,36,.08);color:#fde68a;font-size:.82rem">' + (lang === 'en' ? 'This product is hidden from the catalog until a verified exact photo is available, so no placeholder image is shown as the product. The affiliate link still works; check price, availability and shipping at the seller.' : 'هذا المنتج مخفي من الكتالوج حتى تتوفر له صورة دقيقة موثقة، فلا نعرض صورة عامة على أنها المنتج. رابط الأفلييت يعمل؛ تحقق من السعر والتوفر والشحن عند البائع.') + '</div>';
+    ? '<div style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(34,211,238,.3);border-radius:10px;background:rgba(34,211,238,.07);color:#c7f4fb;font-size:.82rem">' + (lang === 'en' ? '✓ Exact product photo and direct Amazon link — verified. Affiliate link: check price, availability and shipping at the seller.' : '✓ صورة المنتج نفسه ورابط Amazon المباشر — موثقان. رابط أفلييت: تحقق من السعر والتوفر والشحن عند البائع.') + '</div>'
+    : '<div role="status" style="margin-bottom:1rem;padding:.7rem .9rem;border:1px solid rgba(251,191,36,.4);border-radius:10px;background:rgba(251,191,36,.08);color:#fde68a;font-size:.82rem">' + (lang === 'en' ? 'This product is hidden from the catalog until a verified exact photo and direct product link are both available, so no placeholder image or search link is shown as the product.' : 'هذا المنتج مخفي من الكتالوج حتى تتوفر له صورة دقيقة موثقة ورابط منتج مباشر معاً، فلا نعرض صورة عامة أو رابط بحث على أنه المنتج.') + '</div>';
   var html = galleryHtml
     + '<div class="product-info">'
     + noticeHtml
@@ -434,8 +435,8 @@ function renderProduct() {
     + '<span class="stock-dot"></span>' + stockHtml
     + '</div>'
     + '<div class="action-row">'
-    + (window.NeoAffiliateLinks && NeoAffiliateLinks.sellerUrl(product.affiliate_amazon,'amazon') ? '<a href="' + NeoAffiliateLinks.escapeHtml(NeoAffiliateLinks.sellerUrl(product.affiliate_amazon,'amazon')) + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon" data-placement="product-detail" data-product-id="' + NeoAffiliateLinks.escapeHtml(product.id) + '" data-category="' + NeoAffiliateLinks.escapeHtml(product.category || '') + '" data-link-type="' + (/\/s\?/.test(product.affiliate_amazon) ? 'search' : 'direct') + '">\u{1F6D2} '  + (/\/s\?/.test(product.affiliate_amazon) ? t.search_amazon : t.buy_amazon) + '</a>' : '')
-    + (window.NeoAffiliateLinks && NeoAffiliateLinks.sellerUrl(product.affiliate_aliexpress,'aliexpress') ? '<a href="' + NeoAffiliateLinks.escapeHtml(NeoAffiliateLinks.sellerUrl(product.affiliate_aliexpress,'aliexpress')) + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress" data-placement="product-detail" data-product-id="' + NeoAffiliateLinks.escapeHtml(product.id) + '" data-category="' + NeoAffiliateLinks.escapeHtml(product.category || '') + '" data-link-type="' + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? 'search' : 'direct') + '">\u{1F6D2} '  + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? t.search_aliexpress : t.buy_aliexpress) + '</a>' : '')
+    + (exact && window.NeoAffiliateLinks && NeoAffiliateLinks.sellerUrl(product.affiliate_amazon,'amazon') ? '<a href="' + NeoAffiliateLinks.escapeHtml(NeoAffiliateLinks.sellerUrl(product.affiliate_amazon,'amazon')) + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon" data-placement="product-detail" data-product-id="' + NeoAffiliateLinks.escapeHtml(product.id) + '" data-category="' + NeoAffiliateLinks.escapeHtml(product.category || '') + '" data-link-type="direct">\u{1F6D2} ' + t.buy_amazon + '</a>' : '')
+    + (exact && /\/item\//.test(String(product.affiliate_aliexpress||'')) && window.NeoAffiliateLinks && NeoAffiliateLinks.sellerUrl(product.affiliate_aliexpress,'aliexpress') ? '<a href="' + NeoAffiliateLinks.escapeHtml(NeoAffiliateLinks.sellerUrl(product.affiliate_aliexpress,'aliexpress')) + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress" data-placement="product-detail" data-product-id="' + NeoAffiliateLinks.escapeHtml(product.id) + '" data-category="' + NeoAffiliateLinks.escapeHtml(product.category || '') + '" data-link-type="direct">\u{1F6D2} ' + t.buy_aliexpress + '</a>' : '')
     + '<button class="btn btn-outline" data-compare-id="' + product.id + '" aria-pressed="false" onclick="window.NeoStore && window.NeoStore.toggleCompare(\'' + product.id + '\')">' + (lang === 'en' ? '⚖️ Compare' : '⚖️ قارن') + '</button>'
     + '</div>'
     + featHtml
