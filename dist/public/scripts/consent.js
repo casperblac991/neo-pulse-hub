@@ -57,7 +57,7 @@
       dlg = document.createElement('div');
       dlg.id = 'neo-consent-dialog';
       dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true');
-      dlg.style.cssText = 'position:fixed;inset:auto 12px 12px 12px;max-width:520px;margin:auto;z-index:99999;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:16px;padding:18px;font-family:system-ui,sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.5)';
+      dlg.style.cssText = 'position:fixed;inset:auto 12px calc(96px + env(safe-area-inset-bottom,0px)) 12px;max-width:520px;margin:auto;z-index:99999;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:16px;padding:18px;font-family:system-ui,sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.5)';
       document.body.appendChild(dlg);
     }
     const current = choice() === 'granted' ? t.statusOn : t.statusOff;

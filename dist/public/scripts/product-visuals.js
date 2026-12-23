@@ -35,7 +35,7 @@
   /* MD5 (RFC 1321) — needed to derive Wikimedia thumbnail paths locally.
      commons.wikimedia.org/wiki/Special:FilePath/... hotlinks are rate-limited
      (HTTP 429) and render as blank cards; the same exact photo served from
-     thumb.wikimedia.org/.../640px-<file> loads reliably. Catalog data is
+     thumb.wikimedia.org/.../500px-<file> loads reliably. Catalog data is
      untouched: only the display URL is rewritten to the identical image. */
   function md5hex(input) {
     const bytes = new TextEncoder().encode(input);
@@ -74,7 +74,7 @@
     if (!/\.(?:jpe?g|png|webp|gif)$/i.test(file)) return url;
     const h = md5hex(file);
     const enc = encodeURIComponent(file);
-    return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.slice(0, 2)}/${enc}/640px-${enc}`;
+    return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.slice(0, 2)}/${enc}/500px-${enc}`;
   }
 
   function get(product, lang = document.documentElement.lang || 'ar') {
