@@ -249,7 +249,7 @@ var T = {
     fc3_title: 'الدعم',
     fc3_faq: 'الأسئلة الشائعة',
     footer_copy: 'جميع الحقوق محفوظة 2026',
-    buy_amazon: 'اشترِ من أمازون',
+    buy_amazon: 'اشترِ من أمازون', search_amazon: 'ابحث عنه في أمازون', search_aliexpress: 'ابحث عنه في AliExpress',
     buy_aliexpress: 'اشترِ من AliExpress'
   },
   en: {
@@ -279,7 +279,7 @@ var T = {
     fc3_title: 'Support',
     fc3_faq: 'FAQ',
     footer_copy: 'All Rights Reserved 2026',
-    buy_amazon: 'Buy on Amazon',
+    buy_amazon: 'Buy on Amazon', search_amazon: 'Search on Amazon', search_aliexpress: 'Search on AliExpress',
     buy_aliexpress: 'Buy from AliExpress'
   }
 };
@@ -433,8 +433,8 @@ function renderProduct() {
     + '<span class="stock-dot"></span>' + stockHtml
     + '</div>'
     + '<div class="action-row">'
-    + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} ' + t.buy_amazon + '</a>' : '')
-    + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress">\u{1F6D2} ' + t.buy_aliexpress + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} '  + (/\/s\?/.test(product.affiliate_amazon) ? t.search_amazon : t.buy_amazon) + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress">\u{1F6D2} '  + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? t.search_aliexpress : t.buy_aliexpress) + '</a>' : '')
     + '<button class="btn btn-outline" data-compare-id="' + product.id + '" aria-pressed="false" onclick="window.NeoStore && window.NeoStore.toggleCompare(\'' + product.id + '\')">' + (lang === 'en' ? '⚖️ Compare' : '⚖️ قارن') + '</button>'
     + '</div>'
     + featHtml
