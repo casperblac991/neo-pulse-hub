@@ -9,5 +9,11 @@ export async function onRequestPost({ request }) {
   if (body.marketingConsent !== true && body.consent !== true) return Response.json({ok:false,error:'consent_required'},{status:400});
   const r = await fetch(SUPABASE_URL + '/rest/v1/rpc/subscribe_to_newsletter', { method:'POST', headers:{apikey:SUPABASE_ANON_KEY, Authorization:'Bearer '+SUPABASE_ANON_KEY, 'Content-Type':'application/json'}, body: JSON.stringify({p_email:email, p_source:'neo-'+String(body.source||'website').replace(/[^a-z0-9_-]/gi,'_').slice(0,60), p_consent:true}) });
   if (!r.ok) return Response.json({ok:false,error:'storage_failed'},{status:502});
-  return Response.json({ok:true});
+  let confirmationSent = false;
+  try {
+    const cr = await fetch(SUPABASE_URL + '/functions/v1/request-confirmation', { method:'POST', headers:{apikey:SUPABASE_ANON_KEY, Authorization:'Bearer '+SUPABASE_ANON_KEY, 'Content-Type':'application/json'}, body: JSON.stringify({email, lang: body.lang === 'en' ? 'en' : 'ar'}) });
+    const cj = await cr.json().catch(() => ({}));
+    confirmationSent = cj.sent === true;
+  } catch (_) { confirmationSent = false; }
+  return Response.json({ok:true, confirmationSent});
 }

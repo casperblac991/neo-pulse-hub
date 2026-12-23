@@ -377,11 +377,17 @@
                         name: name,
                         email: email,
                         interests: interests,
+                        source: 'email-collector',
+                        marketingConsent: document.getElementById('agreeTerms')?.checked === true,
+                        lang: 'ar',
                         timestamp: new Date().toISOString()
                     })
                 });
 
                 if (response.ok) {
+                    const data = await response.json().catch(() => ({}));
+                    const small = successMessage?.querySelector('small');
+                    if (small) small.textContent = data.confirmationSent ? 'تحقق من بريدك واضغط رابط التأكيد لتفعيل الاشتراك (صالح 48 ساعة).' : 'تم حفظ بريدك كاشتراك معلّق، لكن تعذر إرسال بريد التأكيد الآن. حاول الاشتراك مرة أخرى بعد قليل لإعادة إرساله.';
                     // Show success message
                     emailForm.style.display = 'none';
                     successMessage.classList.add('active');

@@ -300,9 +300,9 @@ document.getElementById('emailForm').addEventListener('submit',function(ev){
   if(!document.getElementById('consentBox').checked){msg.textContent=lang==='ar'?'يرجى وضع علامة على خانة الموافقة أولاً — الاشتراك اختياري بالكامل.':'Please tick the consent box first — subscribing is completely optional.';document.getElementById('consentBox').focus();return}
   msg.textContent=lang==='ar'?'جارٍ الاشتراك…':'Subscribing…';
   fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({email:email,source:'travel-kit',marketingConsent:true})})
+    body:JSON.stringify({email:email,source:'travel-kit',marketingConsent:true,lang:lang})})
     .then(function(r){if(!r.ok)throw new Error('failed');return r.json().catch(function(){return{}})})
-    .then(function(){msg.textContent=lang==='ar'?'تم الاشتراك ✓ يمكنك إلغاء الاشتراك في أي وقت.':'Subscribed ✓ You can unsubscribe at any time.';document.getElementById('emailInput').value='';document.getElementById('consentBox').checked=false})
+    .then(function(d){msg.textContent=d&&d.confirmationSent?(lang==='ar'?'✅ تم حفظ بريدك. تحقق من بريدك واضغط رابط التأكيد لتفعيل الاشتراك (صالح 48 ساعة).':'✅ Your email is saved. Check your inbox and click the confirmation link to activate your subscription (valid 48 hours).'):(lang==='ar'?'✅ تم حفظ بريدك كاشتراك معلّق، لكن تعذر إرسال بريد التأكيد الآن. حاول الاشتراك مرة أخرى بعد قليل لإعادة إرساله.':'✅ Your email is saved as pending, but the confirmation email could not be sent now. Please subscribe again shortly to resend it.');document.getElementById('emailInput').value='';document.getElementById('consentBox').checked=false})
     .catch(function(){msg.textContent=lang==='ar'?'تعذر الاشتراك الآن — العدّة أعلاه ما تزال مجانية وكاملة. حاول لاحقاً.':'Subscription failed right now — the kit above is still free and complete. Try again later.'});
 });
 (function(){
