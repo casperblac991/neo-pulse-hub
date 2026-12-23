@@ -70,24 +70,39 @@ def ddg_image_search(query: str) -> list:
     return []
 
 
+def image_ext(data: bytes) -> str | None:
+    """امتداد الصورة من magic bytes فقط؛ HTML المتنكر كـ.png يُرفض."""
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "png"
+    if data.startswith(b"\xff\xd8\xff"):
+        return "jpg"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    if data.startswith((b"GIF87a", b"GIF89a")):
+        return "gif"
+    return None
+
+
 def try_download(url: str) -> bytes | None:
-    """يحمّل الصورة"""
+    """يحمّل الصورة ويتحقق أنها صورة فعلية لا صفحة HTML."""
     try:
         r = requests.get(
             url,
             headers={
                 "User-Agent": "Mozilla/5.0",
-                "Accept": "image/*,*/*",
+                "Accept": "image/*",
                 "Referer": "https://duckduckgo.com/",
             },
             timeout=15,
             allow_redirects=True
         )
         if r.status_code == 200:
-            ctype = r.headers.get("content-type", "")
+            ctype = r.headers.get("content-type", "").lower()
             data = r.content
-            if len(data) > 5000 and ("image" in ctype or url.lower().endswith((".jpg",".jpeg",".png",".webp"))):
+            # لا نثق بامتداد الرابط: خوادم كثيرة ترجع HTML لروابط .png
+            if len(data) > 5000 and ctype.startswith("image/") and image_ext(data):
                 return data
+            log.debug(f"rejected non-image download: {url[:80]} ctype={ctype}")
     except Exception as e:
         log.debug(f"download error: {e}")
     return None
@@ -138,8 +153,9 @@ def get_image_for_product(name_en: str, pid: str, category: str) -> str:
     # تحقق إذا موجودة مسبقاً
     for ext in ["jpg", "png", "webp"]:
         try:
-            r = requests.head(f"{RAW_BASE}/images/{pid}.{ext}", timeout=5)
-            if r.status_code == 200:
+            r = requests.get(f"{RAW_BASE}/images/{pid}.{ext}",
+                             headers={"Range": "bytes=0-15"}, timeout=5)
+            if r.status_code in (200, 206) and image_ext(r.content):
                 log.info(f"✅ Cached: {pid}")
                 return f"{RAW_BASE}/images/{pid}.{ext}"
         except:
@@ -161,7 +177,7 @@ def get_image_for_product(name_en: str, pid: str, category: str) -> str:
 
             data = try_download(url)
             if data:
-                ext = "png" if ".png" in url.lower() else "jpg"
+                ext = image_ext(data) or "jpg"
                 github_url = upload_to_github(data, f"{pid}.{ext}")
                 if github_url:
                     log.info(f"✅ {pid}: {name_en[:35]} → {url[:50]}")
