@@ -13,9 +13,9 @@
   }
   function sellerLink(url, network) {
     if (global.NeoAffiliateLinks && global.NeoAffiliateLinks.sellerUrl) return global.NeoAffiliateLinks.sellerUrl(url, network) || '';
-    try { var u = new URL(String(url || '')); var host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
-      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
-      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+    try { var u = new URL(String(url || '')); var hosts = network === 'amazon' ? ['www.amazon.com','link.amazon'] : ['s.click.aliexpress.com'];
+      if (u.protocol !== 'https:' || hosts.indexOf(u.hostname.toLowerCase()) === -1) return '';
+      if (network === 'amazon' && u.hostname.toLowerCase() === 'www.amazon.com' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
       return u.toString(); } catch (e) { return ''; }
   }
   function esc(v) {
@@ -187,8 +187,8 @@
     // verified here, so a budget cannot be used to filter honestly.
     list = list.filter(function (p) {
       return p && p.catalog_visible === true && p.affiliate_verified === true && p.image_exact === true && Boolean(p.image_source) &&
-        String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') &&
-        /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
+        ((String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p.affiliate_amazon || '').startsWith('https://link.amazon/')) || String(p.affiliate_amazon || '').startsWith('https://link.amazon/')) &&
+        /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(p.image || ''));
     });
     var category = null;
     CATEGORY_KEYWORDS.forEach(function (pair) {

@@ -34,9 +34,9 @@
 
   const sellerLink = (url, network) => {
     if (window.NeoAffiliateLinks?.sellerUrl) return window.NeoAffiliateLinks.sellerUrl(url, network) || '';
-    try { const u = new URL(String(url || '')); const host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
-      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
-      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+    try { const u = new URL(String(url || '')); const hosts = network === 'amazon' ? ['www.amazon.com','link.amazon'] : ['s.click.aliexpress.com'];
+      if (u.protocol !== 'https:' || !hosts.includes(u.hostname.toLowerCase())) return '';
+      if (network === 'amazon' && u.hostname.toLowerCase() === 'www.amazon.com' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
       return u.toString(); } catch (e) { return ''; }
   };
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
@@ -44,7 +44,7 @@
     if (value && typeof value === 'object' && !Array.isArray(value)) return value[lang] || value.ar || value.en || '';
     return value || '';
   };
-  const hasExactPhoto = (product) => product?.catalog_visible === true && product?.affiliate_verified === true && product?.image_exact === true && Boolean(product?.image_source) && String(product?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
+  const hasExactPhoto = (product) => product?.catalog_visible === true && product?.affiliate_verified === true && product?.image_exact === true && Boolean(product?.image_source) && ((String(product?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(product?.affiliate_amazon || '').startsWith('https://link.amazon/')) || String(product?.affiliate_amazon || '').startsWith('https://link.amazon/')) && /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(product?.image || ''));
   const normalize = (product) => ({
     ...product,
     id: product.id || '',

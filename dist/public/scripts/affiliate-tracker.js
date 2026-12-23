@@ -7,7 +7,7 @@
 (function () {
   'use strict';
   var STORAGE_KEY = 'nph_affiliate_log_v1';
-  var HOSTS = { amazon: ['www.amazon.com'], aliexpress: ['s.click.aliexpress.com'] };
+  var HOSTS = { amazon: ['www.amazon.com', 'link.amazon'], aliexpress: ['s.click.aliexpress.com'] };
   function detectNetwork(url) {
     if (window.NeoAffiliateLinks) return window.NeoAffiliateLinks.networkFor(url) || 'other';
     try { var u = new URL(String(url||'')); if (u.protocol !== 'https:' || u.username || u.password || u.port) return 'other';

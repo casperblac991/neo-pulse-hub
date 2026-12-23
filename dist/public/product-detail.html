@@ -354,8 +354,8 @@ function el(id) { return document.getElementById(id); }
 
 function hasExactPhoto(p) {
   return p && p.catalog_visible === true && p.affiliate_verified === true && p.image_exact === true && Boolean(p.image_source) &&
-    String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') &&
-    /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
+    (String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p.affiliate_amazon || '').startsWith('https://link.amazon/')) &&
+    /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(p.image || ''));
 }
 
 function renderProduct() {
