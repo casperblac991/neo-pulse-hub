@@ -181,14 +181,14 @@ async def handle_message(update, ctx):
     await safe_reply(update.message, answer)
 
 PAGES = {
-    "track": ("📦 *تتبع طلبك*\n\nأرسل رقم طلبك أو تتبع من الموقع مباشرة:",
-               "track.html", "🔍 تتبع الطلب"),
-    "shipping": ("🚚 *الشحن والدفع*\n\n• الشحن: 3-7 أيام عمل\n• مجاني فوق $200\n• الدفع: PayPal آمن 100%",
+    "track": ("🛍️ *دليل المنتجات*\n\nNEO دليل مقارنة أفلييت — لا نبيع ولا نشحن، والشراء عند البائع:",
+               "products.html", "🛍️ المنتجات"),
+    "shipping": ("🚚 *الشحن والدفع*\n\n• الشحن والدفع عند البائع (Amazon/AliExpress) حسب بلدك",
                  "shipping.html", "📄 سياسة الشحن"),
     "returns": ("🔄 *سياسة الإرجاع*\n\n• إرجاع مجاني خلال 30 يوم\n• استرداد كامل خلال 3-5 أيام",
                  "returns.html", "📄 سياسة الإرجاع"),
-    "contact": ("📞 *تواصل معنا*\n\n• تيليجرام: @NeoPulseSupport\n• إيميل: Saidchaik@gmail.com",
-                 None, "✈️ تواصل عبر تيليجرام"),
+    "contact": ("📞 *تواصل معنا*\n\n• إيميل: hello@mindweave.store",
+                 None, "📧 راسلنا بالبريد"),
 }
 
 async def handle_callback(update, ctx):
@@ -197,7 +197,7 @@ async def handle_callback(update, ctx):
     d = q.data
     if d in PAGES:
         msg, path, label = PAGES[d]
-        url = ("https://t.me/NeoPulseSupport" if d == "contact"
+        url = ("mailto:hello@mindweave.store" if d == "contact"
                else SITE_URL + "/" + path)
         await q.edit_message_text(msg, parse_mode=ParseMode.MARKDOWN,
             reply_markup=InlineKeyboardMarkup([

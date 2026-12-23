@@ -11,7 +11,7 @@
   let currentCategory = 'all';
   let searchTerm = '';
   let sortMode = 'featured';
-  const PAGE_SIZE = 24; /* perf 2026-12-21: never render 107 cards at once */
+  const PAGE_SIZE = 24; /* perf 2026-12-21: never render all 115 visible cards at once */
   let shownCount = PAGE_SIZE;
   let lastFiltered = [];
     let currentLang = (() => { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') return q; return localStorage.getItem('nph_lang') || 'ar'; })(); /* neo-products-inline-fix-20261221-inline1 */
