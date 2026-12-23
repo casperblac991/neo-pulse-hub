@@ -1,48 +1,5 @@
 [
   {
-    "id": "NPH-ACER-OHR815-2026",
-    "name": {
-      "ar": "سماعات Acer OHR815 Cat Ear LED وردي/بنفسجي",
-      "en": "Acer OHR815 Cat Ear LED Headphones Pink Purple"
-    },
-    "category": "headphones",
-    "image": "images/products/acer-ohr815.svg",
-    "affiliate_amazon": "https://link.amazon/B08N2uamP",
-    "asin": "",
-    "gallery": [
-      "images/products/acer-ohr815.svg"
-    ],
-    "specifications": {
-      "ar": {
-        "التصميم": "أذنا قطة LED",
-        "اللون": "وردي/بنفسجي",
-        "الاستعمال": "أطفال وهدايا"
-      },
-      "en": {
-        "Design": "LED cat ears",
-        "Colour": "Pink / Purple",
-        "Use": "Kids and gifts"
-      }
-    },
-    "updated_at": "2026-12-23",
-    "affiliate_aliexpress": "",
-    "featured": true,
-    "image_exact": true,
-    "image_source": "Amazon Creator Connections campaign photo (Acer OHR815 Pink Purple)",
-    "image_license": "Campaign product photo",
-    "image_credit": "Acer / Amazon Creator Connections",
-    "category_ar": "سماعات رأس",
-    "category_en": "Headphones",
-    "price": null,
-    "rating": null,
-    "reviews": null,
-    "affiliate_verified": true,
-    "catalog_visible": true,
-    "link_type": "direct",
-    "asin_evidence": "https://link.amazon/B08N2uamP",
-    "campaign": "Amazon Creator Connections 2026-12-07 to 2027-01-06"
-  },
-  {
     "id": "AI-1777896006-109",
     "name": {
       "ar": "ساعة Apple Watch Series 9",
@@ -173,6 +130,49 @@
     "catalog_visible": true,
     "link_type": "direct",
     "asin_evidence": "https://www.amazon.com/dp/B094C4VDJZ/ref=cm_sw_r_cso_cp_apin_dp_NA6GGTXEEXZRW35P018H"
+  },
+  {
+    "id": "NPH-ACER-OHR815-2026",
+    "name": {
+      "ar": "سماعات Acer OHR815 Cat Ear LED وردي/بنفسجي",
+      "en": "Acer OHR815 Cat Ear LED Headphones Pink Purple"
+    },
+    "category": "headphones",
+    "image": "images/products/acer-ohr815.svg",
+    "affiliate_amazon": "",
+    "asin": "",
+    "gallery": [
+      "images/products/acer-ohr815.svg"
+    ],
+    "specifications": {
+      "ar": {
+        "التصميم": "أذنا قطة LED",
+        "اللون": "وردي/بنفسجي",
+        "الاستعمال": "أطفال وهدايا"
+      },
+      "en": {
+        "Design": "LED cat ears",
+        "Colour": "Pink / Purple",
+        "Use": "Kids and gifts"
+      }
+    },
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
+    "featured": false,
+    "image_exact": true,
+    "image_source": "Amazon Creator Connections campaign photo (Acer OHR815 Pink Purple)",
+    "image_license": "Campaign product photo",
+    "image_credit": "Acer / Amazon Creator Connections",
+    "category_ar": "سماعات رأس",
+    "category_en": "Headphones",
+    "price": null,
+    "rating": null,
+    "reviews": null,
+    "affiliate_verified": false,
+    "catalog_visible": false,
+    "link_type": "hidden-unverified",
+    "asin_evidence": "https://link.amazon/B08N2uamP",
+    "campaign": "Amazon Creator Connections 2026-12-07 to 2027-01-06"
   },
   {
     "id": "NPH-ACER-OHW355-2026",
