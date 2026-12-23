@@ -59,6 +59,8 @@ footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);color
 <link rel="canonical" href="https://neo-pulse-hub.it.com/buying-checklist">
 </head>
 <body>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+
 <main class="wrap">
 <header class="top">
   <a class="brand" href="/">NEO PULSE HUB</a>
@@ -185,8 +187,8 @@ function renderProducts(){
       +'<span class="cat">'+(lang==='ar'?p.cat_ar:p.cat_en)+' · '+(lang==='ar'?'صورة منتج موثقة':'Verified exact photo')+'</span>'
       +'<h3>'+p.name+'</h3><p>'+(lang==='ar'?p.q_ar:p.q_en)+'</p>'
       +'<span class="credit">'+p.credit+'</span>'
-      +'<a class="buy" href="'+p.url+'" target="_blank" rel="sponsored nofollow noopener" data-affiliate="amazon" data-product="'+p.name+'">'
-      +(lang==='ar'?'تحقق من السعر الحالي على Amazon':'Check current price on Amazon')+'</a></div></article>';
+      +'<a class="buy" href="'+p.url+'" target="_blank" rel="sponsored nofollow noopener" data-affiliate="amazon" data-placement="buying-checklist" data-product="'+p.name+'" data-link-type="'+(/\/s\?/.test(p.url)?'search':'direct')+'">'
+      +(/\/s\?/.test(p.url)?(lang==='ar'?'ابحث عند البائع (أمازون)':'Search at seller (Amazon)'):(lang==='ar'?'تحقق من السعر عند البائع':'Check price at seller'))+'</a></div></article>';
   }).join('');
 }
 function verdict(done,total){
@@ -251,7 +253,7 @@ document.getElementById('emailForm').addEventListener('submit',function(ev){
 });
 applyLang();
 </script>
-<script defer src="scripts/consent.js"></script>
-<script src="scripts/affiliate-tracker.js" defer></script>
+<script defer src="scripts/consent.js?v=20261223-audit1"></script>
+<script src="scripts/affiliate-tracker.js?v=20261223-audit1" defer></script>
 </body>
 </html>

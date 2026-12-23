@@ -275,6 +275,8 @@
 <link rel="canonical" href="https://neo-pulse-hub.it.com/gift-finder">
 </head>
 <body>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+
 <header>
         <div class="container">
             <a href="/" class="logo">NEO PULSE HUB</a>
@@ -463,7 +465,7 @@
                             <h3>${product.name}</h3>
                             <p>${product.description}</p>
                             <div class="price">تحقق من السعر عند البائع</div>
-                            <a href="${product.amazon_link}" target="_blank" class="btn-amazon">شراء من أمازون</a>
+                            <a href="${product.amazon_link}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon" data-placement="gift-finder" data-product-id="${product.id || ''}" data-link-type="${/\/s\?/.test(product.amazon_link) ? 'search' : 'direct'}">${/\/s\?/.test(product.amazon_link) ? 'ابحث عند البائع (أمازون)' : 'تحقق من السعر عند البائع'}</a>
                         </div>
                     `;
                     resultsGrid.innerHTML += productCard;
@@ -474,7 +476,7 @@
     </script>
     <script src="scripts/product-visuals.js"></script>
     <script src="scripts/gift-recommender.js"></script>
-<script defer src="scripts/consent.js"></script>
-<script src="scripts/affiliate-tracker.js" defer></script>
+<script defer src="scripts/consent.js?v=20261223-audit1"></script>
+<script src="scripts/affiliate-tracker.js?v=20261223-audit1" defer></script>
 </body>
 </html>

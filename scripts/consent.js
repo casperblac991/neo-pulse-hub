@@ -1,12 +1,14 @@
-/* NEO PULSE HUB — privacy consent (2026-12-21)
-   No cookie popup. Google Analytics and AdSense stay OFF by default:
-   nothing is loaded and no measurement cookie is set until the visitor
-   explicitly accepts from the small footer settings link.
-   Refusing is one click and never blocks content. */
+/* NEO PULSE HUB — privacy consent (2026-12-21, CF split 2026-12-23)
+   No cookie popup. Cloudflare Web Analytics is cookieless (no cookies,
+   no fingerprinting, aggregate counts only) and loads by default so
+   visit counts are not consent-skewed. Google Analytics and AdSense
+   stay OFF by default: nothing is loaded and no measurement cookie is
+   set until the visitor explicitly accepts from the small footer
+   settings link. Refusing is one click and never blocks content. */
 (() => {
   const GA_ID = 'G-JSJYQX8V65';
   const ADSENSE_CLIENT = 'ca-pub-5154456531537651';
-  const CF_BEACON_TOKEN = 'd969794039a64dc9ad1487624f0f6b61'; // public site token, loaded only after consent
+  const CF_BEACON_TOKEN = 'd969794039a64dc9ad1487624f0f6b61'; // public site token, public site token, cookieless beacon
   const KEY = 'neo_measurement_consent';
   const lang = () => {
     const q = new URLSearchParams(location.search).get('lang');
@@ -18,8 +20,8 @@
     if (a) a.textContent = T[lang()].link;
   }
   const T = {
-    ar: { link: 'إعدادات الخصوصية والقياس', title: 'إعدادات الخصوصية والقياس', body: 'القياس (Google Analytics) والإعلانات مطفأة افتراضياً ولا تُحمَّل إلا بموافقتك الصريحة. الرفض لا يحجب أي محتوى.', accept: 'أوافق على القياس', refuse: 'أرفض القياس', close: 'إغلاق', statusOn: 'القياس يعمل بموافقتك.', statusOff: 'القياس مطفأ.' },
-    en: { link: 'Privacy & measurement settings', title: 'Privacy & measurement settings', body: 'Measurement (Google Analytics) and ads are off by default and load only with your explicit consent. Refusing never blocks content.', accept: 'Accept measurement', refuse: 'Refuse measurement', close: 'Close', statusOn: 'Measurement is on with your consent.', statusOff: 'Measurement is off.' }
+    ar: { link: 'إعدادات الخصوصية والقياس', title: 'إعدادات الخصوصية والقياس', body: 'Google Analytics والإعلانات مطفأة افتراضياً ولا تُحمَّل إلا بموافقتك الصريحة. عدّاد Cloudflare Web Analytics يعمل بدون كوكيز وبدون تتبع فردي لأعداد مجمّعة فقط. الرفض لا يحجب أي محتوى.', accept: 'أوافق على القياس', refuse: 'أرفض القياس', close: 'إغلاق', statusOn: 'القياس يعمل بموافقتك.', statusOff: 'القياس مطفأ.' },
+    en: { link: 'Privacy & measurement settings', title: 'Privacy & measurement settings', body: 'Google Analytics and ads are off by default and load only with your explicit consent. Cloudflare Web Analytics counts aggregate visits cookielessly, with no individual tracking. Refusing never blocks content.', accept: 'Accept measurement', refuse: 'Refuse measurement', close: 'Close', statusOn: 'Measurement is on with your consent.', statusOff: 'Measurement is off.' }
   };
   let loaded = false;
   function loadMeasurement() {
@@ -30,10 +32,6 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date()); window.gtag('config', GA_ID, window.wnwGaConfig ? window.wnwGaConfig({}) : {});
-    const cf = document.createElement('script');
-    cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-    cf.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
-    document.head.appendChild(cf);
     if (document.querySelector('ins.adsbygoogle, [data-neo-adsense]')) {
       const ads = document.createElement('script');
       ads.async = true; ads.crossOrigin = 'anonymous';
@@ -41,6 +39,14 @@
       document.head.appendChild(ads);
     }
   }
+  function loadCookieless() {
+    if (document.querySelector('script[src*="cloudflareinsights.com/beacon"]')) return;
+    const cf = document.createElement('script');
+    cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    cf.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
+    document.head.appendChild(cf);
+  }
+  loadCookieless();
   function choice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   if (choice() === 'granted') loadMeasurement();
 

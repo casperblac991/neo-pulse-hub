@@ -50,9 +50,26 @@
       a.href = href + (href.indexOf('?') === -1 ? '?' : '&') + 'tag=neopulsehub09-20';
       href = a.href;
     }
-    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
+    // Placement tracking (2026-12-23): Amazon sub-tags need an approved
+    // sub-tag ID and AliExpress custom strings are unverified for the
+    // current s.click format, so outbound URLs are left untouched apart
+    // from the Associates tag repair above. Placement/product instead go
+    // to GA as affiliate_click params. gtag exists only after the visitor
+    // grants measurement consent in consent.js, so this stays consent-gated.
+    var placement = a.getAttribute('data-placement') || (a.closest('[data-placement]') || {}).dataset?.placement || page;
+    var productId = a.getAttribute('data-product-id') || a.getAttribute('data-product') || new URLSearchParams(location.search).get('id') || '';
+    var category = a.getAttribute('data-category') || '';
+    var linkType = a.getAttribute('data-link-type') || (/\/s\?|wholesale|SearchText/.test(href) ? 'search' : 'direct');
+    var dedupeKey = href + '|' + placement + '|' + productId;
+    var now = Date.now();
+    if (window.__nphAffLast && window.__nphAffLast.key === dedupeKey && now - window.__nphAffLast.ts < 1000) return;
+    window.__nphAffLast = { key: dedupeKey, ts: now };
+    if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, placement: placement, product_id: String(productId).slice(0, 80), category: category, link_type: linkType, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
     log.clicks.push({
       network: network,
+      placement: placement,
+      product_id: String(productId).slice(0, 80),
+      link_type: linkType,
       page: page,
       date: today,
       ts: Date.now()
