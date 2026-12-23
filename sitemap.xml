@@ -7,6 +7,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/acer-ohw355</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/affiliate-disclosure</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -1301,9 +1307,5 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/acer-ohw355</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
