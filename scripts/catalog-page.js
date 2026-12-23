@@ -44,7 +44,7 @@
     if (value && typeof value === 'object' && !Array.isArray(value)) return value[lang] || value.ar || value.en || '';
     return value || '';
   };
-  const hasExactPhoto = (product) => product?.catalog_visible === true && product?.affiliate_verified === true && product?.image_exact === true && Boolean(product?.image_source) && String(product?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
+  const hasExactPhoto = (product) => product?.catalog_visible === true && product?.affiliate_verified === true && product?.image_exact === true && Boolean(product?.image_source) && (String(product?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(product?.affiliate_amazon || '').startsWith('https://link.amazon/')) && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
   const normalize = (product) => ({
     ...product,
     id: product.id || '',

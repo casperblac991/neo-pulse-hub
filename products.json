@@ -1,5 +1,48 @@
 [
   {
+    "id": "NPH-ACER-OHW355-2026",
+    "name": {
+      "ar": "سماعات Acer OHW355 للأطفال أسود/أحمر",
+      "en": "Acer OHW355 Kids Headphones Black Red"
+    },
+    "category": "headphones",
+    "image": "images/products/acer-ohw355.svg",
+    "affiliate_amazon": "https://link.amazon/B02tZfLRw",
+    "asin": "",
+    "gallery": [
+      "images/products/acer-ohw355.svg"
+    ],
+    "specifications": {
+      "ar": {
+        "الاتصال": "بسلك",
+        "حد الصوت": "74dB / 85dB",
+        "الاستعمال": "مدرسة وسفر"
+      },
+      "en": {
+        "Connection": "Wired",
+        "Volume limit": "74dB / 85dB",
+        "Use": "School and travel"
+      }
+    },
+    "updated_at": "2026-12-23",
+    "affiliate_aliexpress": "",
+    "featured": true,
+    "image_exact": true,
+    "image_source": "Amazon Creator Connections campaign photo (Acer OHW355 Black Red)",
+    "image_license": "Campaign product photo",
+    "image_credit": "Acer / Amazon Creator Connections",
+    "category_ar": "سماعات رأس",
+    "category_en": "Headphones",
+    "price": null,
+    "rating": null,
+    "reviews": null,
+    "affiliate_verified": true,
+    "catalog_visible": true,
+    "link_type": "direct",
+    "asin_evidence": "https://link.amazon/B02tZfLRw",
+    "campaign": "Amazon Creator Connections 2027-01-01 to 2027-01-31"
+  },
+  {
     "id": "AI-1777896006-109",
     "name": {
       "ar": "ساعة Apple Watch Series 9",

@@ -2,7 +2,7 @@
 (function (root) {
   'use strict';
   var HOSTS = {
-    amazon: ['www.amazon.com'],
+    amazon: ['www.amazon.com', 'link.amazon'],
     aliexpress: ['s.click.aliexpress.com']
   };
   function networkFor(url) {
@@ -21,6 +21,7 @@
   function withAmazonTag(url) {
     if (networkFor(url) !== 'amazon') return null;
     var u = new URL(url);
+    if (u.hostname.toLowerCase() === 'link.amazon') return u.toString(); // Creator Connections exact link: preserve as issued
     u.searchParams.set('tag', 'neopulsehub09-20'); // force our tag, preserve UTM/other params
     return u.toString();
   }

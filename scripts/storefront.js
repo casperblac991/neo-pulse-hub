@@ -187,7 +187,7 @@
     // verified here, so a budget cannot be used to filter honestly.
     list = list.filter(function (p) {
       return p && p.catalog_visible === true && p.affiliate_verified === true && p.image_exact === true && Boolean(p.image_source) &&
-        String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') &&
+        (String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p.affiliate_amazon || '').startsWith('https://link.amazon/')) &&
         /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
     });
     var category = null;
