@@ -1,6 +1,13 @@
 /* NEO PULSE HUB — featured picks: ONLY verified exact-photo products from
    products.json. No static prices: check price at the seller. */
 (() => {
+  const sellerLink = (url, network) => {
+    if (window.NeoAffiliateLinks?.sellerUrl) return window.NeoAffiliateLinks.sellerUrl(url, network) || '';
+    try { const u = new URL(String(url || '')); const host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
+      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
+      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+      return u.toString(); } catch (e) { return ''; }
+  };
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
   const grid = document.getElementById('dealsGrid');
   if (!grid) return;
@@ -16,7 +23,7 @@
       grid.innerHTML = '<div class="deals-notice" role="status">● مختارات بصور دقيقة موثقة فقط؛ تحقق من السعر والتوفر عند البائع. روابط أفلييت.</div>' + items.map((p) => {
         const name = (p.name && (p.name.ar || p.name.en)) || p.name_ar || '';
         const desc = (p.description && (p.description.ar || p.description.en)) || p.category_ar || '';
-        const link = /^https:\/\//.test(p.affiliate_amazon || '') ? p.affiliate_amazon : `product-detail.html?id=${encodeURIComponent(p.id || '')}`;
+        const link = sellerLink(p.affiliate_amazon, 'amazon') || `product-detail.html?id=${encodeURIComponent(p.id || '')}`;
         return `<article class="deal-card"><img src="${escapeHTML(p.image)}" alt="${escapeHTML(name)}" loading="lazy"><small class="deal-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name)}</h3><p>${escapeHTML(desc)}</p><div><span class="price-new">تحقق من السعر عند البائع</span></div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-buy-deal" data-placement="deals" data-product-id="${escapeHTML(p.id || '')}" data-category="${escapeHTML(p.category || '')}" data-link-type="${/\/s\?/.test(link) ? 'search' : 'direct'}">${/\/s\?/.test(link) ? 'ابحث عند البائع (أمازون)' : 'تحقق من السعر عند البائع'}</a></article>`;
       }).join('');
     })

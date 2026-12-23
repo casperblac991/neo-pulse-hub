@@ -256,12 +256,13 @@
 
 <script>
 /* Compare (storefront.js) loads only on first Compare click — not on page load. */
-window.NeoStore={_q:[],_catalog:null,setCatalog:function(c){this._catalog=c},renderCompareBar:function(){},toggleCompare:function(id){var self=this;if(self._real){self._real.toggleCompare(id);return}var s=document.createElement('script');s.src='scripts/storefront.js?v=20261223-audit1';s.onload=function(){self._real=window.NeoStore;if(self._catalog)self._real.setCatalog(self._catalog);self._real.toggleCompare(id)};document.head.appendChild(s)}};
+window.NeoStore={_q:[],_catalog:null,setCatalog:function(c){this._catalog=c},renderCompareBar:function(){},toggleCompare:function(id){var self=this;if(self._real){self._real.toggleCompare(id);return}var s=document.createElement('script');s.src='scripts/storefront.js?v=20261223-consent1';s.onload=function(){self._real=window.NeoStore;if(self._catalog)self._real.setCatalog(self._catalog);self._real.toggleCompare(id)};document.head.appendChild(s)}};
 </script>
     <!-- Catalog logic: scripts/catalog-page.js (single source of truth) -->
     <script defer src="scripts/product-visuals.js?v=20261223-audit1"></script>
-    <script defer src="scripts/catalog-page.js?v=20261223-audit1"></script>
-<script src="scripts/affiliate-tracker.js?v=20261223-audit1" defer></script>
+    <script defer src="scripts/affiliate-links.js?v=20261223-consent1"></script>
+    <script defer src="scripts/catalog-page.js?v=20261223-consent1"></script>
+<script src="scripts/affiliate-tracker.js?v=20261223-consent1" defer></script>
 <noscript><p style="padding:1rem;text-align:center">هذه الصفحة تحتاج JavaScript لعرض الكتالوج. NEO PULSE HUB دليل بروابط أفلييت؛ السعر والتوفر والشحن والإرجاع عند البائع. <a href="/guides">الأدلة</a> · <a href="/affiliate-disclosure">إفصاح الأفلييت</a></p></noscript>
 <script>
 /* neo-products-inline-fix-20261221-inline1: EN title/privacy even if consent.js is cached */

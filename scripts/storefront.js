@@ -11,6 +11,13 @@
     try { return localStorage.getItem('nph_lang') || cfg().defaultLang || 'ar'; }
     catch (e) { return cfg().defaultLang || 'ar'; }
   }
+  function sellerLink(url, network) {
+    if (global.NeoAffiliateLinks && global.NeoAffiliateLinks.sellerUrl) return global.NeoAffiliateLinks.sellerUrl(url, network) || '';
+    try { var u = new URL(String(url || '')); var host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
+      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
+      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+      return u.toString(); } catch (e) { return ''; }
+  }
   function esc(v) {
     return String(v == null ? '' : v).replace(/[&<>'"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c];
@@ -137,8 +144,9 @@
         return row(k, function (p) { return esc(specRows(p, l)[k] || '—'); });
       }).join('') +
       row('', function (p) {
-        var buy = /^https:\/\//.test(p.affiliate_amazon || '')
-          ? ' · <a href="' + esc(p.affiliate_amazon) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(p.affiliate_amazon) ? 'search' : 'direct') + '">' + (/\/s\?/.test(p.affiliate_amazon) ? (l === 'en' ? 'Search at seller (Amazon)' : 'ابحث عند البائع (أمازون)') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
+        var amazonUrl = sellerLink(p.affiliate_amazon, 'amazon');
+        var buy = amazonUrl
+          ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(amazonUrl) ? 'search' : 'direct') + '">' + (/\/s\?/.test(amazonUrl) ? (l === 'en' ? 'Search at seller (Amazon)' : 'ابحث عند البائع (أمازون)') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
         return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +

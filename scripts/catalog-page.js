@@ -34,6 +34,13 @@
     notice: (shown, hidden) => `نعرض ${shown} ${shown === 1 ? 'منتج' : shown === 2 ? 'منتجين' : 'منتجاً'} بصور دقيقة موثقة فقط. ${hidden} ${hidden === 1 ? 'منتج آخر' : hidden === 2 ? 'منتجان آخران' : 'منتجاً آخر'} في الكتالوج ${hidden === 2 ? 'مخفيان' : 'مخفي'} حتى تتوفر له صورة دقيقة موثقة — بلا صور عامة وبلا أسعار أو تقييمات غير موثقة. الروابط أفلييت؛ قد نحصل على عمولة بدون تكلفة إضافية عليك. تحقق من السعر والتوفر والشحن عند البائع.`
   };
 
+  const sellerLink = (url, network) => {
+    if (window.NeoAffiliateLinks?.sellerUrl) return window.NeoAffiliateLinks.sellerUrl(url, network) || '';
+    try { const u = new URL(String(url || '')); const host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
+      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
+      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+      return u.toString(); } catch (e) { return ''; }
+  };
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
   const localize = (value, lang = currentLang) => {
     if (value && typeof value === 'object' && !Array.isArray(value)) return value[lang] || value.ar || value.en || '';
@@ -135,8 +142,8 @@
       const category = escapeHTML(currentLang === 'en' ? product.category_en : product.category_ar);
       const badge = product.featured ? lang.featured : '';
       const specs = Object.entries(localize(product.specifications) || localize(product.specs) || {}).slice(0, 3).map(([key, value]) => `<span>${escapeHTML(key)}: ${escapeHTML(localize(value))}</span>`).join('');
-      const amazon = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : '';
-      const aliexpress = /^https:\/\//.test(product.affiliate_aliexpress || '') ? product.affiliate_aliexpress : '';
+      const amazon = sellerLink(product.affiliate_amazon, 'amazon');
+      const aliexpress = sellerLink(product.affiliate_aliexpress, 'aliexpress');
       return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${!append && idx < 2 ? 'eager' : 'lazy'}" ${!append && idx < 2 ? 'fetchpriority="high"' : ''} width="640" height="480" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="${/\/s\?/.test(amazon) ? 'search' : 'direct'}">${escapeHTML(/\/s\?/.test(amazon) ? (currentLang==='en'?'Search at seller (Amazon)':'ابحث عند البائع (أمازون)') : lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="${/wholesale|SearchText/.test(aliexpress) ? 'search' : 'direct'}">${/wholesale|SearchText/.test(aliexpress) ? (currentLang==='en'?'Search at seller (AliExpress)':'ابحث عند البائع (AliExpress)') : (currentLang==='en'?'Check price at seller (AliExpress)':'تحقق من السعر عند البائع (AliExpress)')}</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
     }).join('');
     if (append && grid.querySelector('.product-card')) {

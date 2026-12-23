@@ -24,12 +24,18 @@
     if (!u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
     return u.toString();
   }
+  function sellerUrl(url, network) {
+    var found = networkFor(url);
+    if (!found || (network && found !== network)) return null;
+    if (found === 'amazon') return withAmazonTag(url); // preserves UTM, adds tag if missing
+    return new URL(url).toString();
+  }
   function escapeHtml(value) {
     return String(value == null ? '' : value)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
-  var api = { HOSTS: HOSTS, networkFor: networkFor, isValidAffiliateUrl: isValidAffiliateUrl, withAmazonTag: withAmazonTag, escapeHtml: escapeHtml };
+  var api = { HOSTS: HOSTS, networkFor: networkFor, isValidAffiliateUrl: isValidAffiliateUrl, withAmazonTag: withAmazonTag, sellerUrl: sellerUrl, escapeHtml: escapeHtml };
   root.NeoAffiliateLinks = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
