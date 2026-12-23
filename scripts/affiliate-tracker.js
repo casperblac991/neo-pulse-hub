@@ -7,19 +7,12 @@
 (function () {
   'use strict';
   var STORAGE_KEY = 'nph_affiliate_log_v1';
-  var NETWORKS = [
-    { id: 'amazon', match: 'amazon.com', tagParam: 'tag', tag: 'neopulsehub09-20' },
-    { id: 'aliexpress', match: 'aliexpress.com' },
-    { id: 'ebay', match: 'ebay.com' },
-    { id: 'walmart', match: 'walmart.com' },
-    { id: 'banggood', match: 'banggood.com' }
-  ];
-
+  var HOSTS = { amazon: ['amazon.com','www.amazon.com'], aliexpress: ['aliexpress.com','www.aliexpress.com','s.click.aliexpress.com'] };
   function detectNetwork(url) {
-    var lower = String(url || '').toLowerCase();
-    for (var i = 0; i < NETWORKS.length; i++) {
-      if (lower.indexOf(NETWORKS[i].match) !== -1) return NETWORKS[i].id;
-    }
+    if (window.NeoAffiliateLinks) return window.NeoAffiliateLinks.networkFor(url) || 'other';
+    try { var u = new URL(String(url||'')); if (u.protocol !== 'https:') return 'other';
+      for (var id in HOSTS) if (HOSTS[id].indexOf(u.hostname.toLowerCase()) !== -1) return id;
+    } catch (e) {}
     return 'other';
   }
 
@@ -46,9 +39,9 @@
 
     // Repair untagged Amazon links (e.g. dynamically rendered ones) so
     // the click still carries the Associates tag.
-    if (network === 'amazon' && href.indexOf('tag=') === -1) {
-      a.href = href + (href.indexOf('?') === -1 ? '?' : '&') + 'tag=neopulsehub09-20';
-      href = a.href;
+    if (network === 'amazon') {
+      var tagged = window.NeoAffiliateLinks ? window.NeoAffiliateLinks.withAmazonTag(href) : null;
+      if (tagged) { a.href = tagged; href = tagged; }
     }
     // Placement tracking (2026-12-23): Amazon sub-tags need an approved
     // sub-tag ID and AliExpress custom strings are unverified for the
