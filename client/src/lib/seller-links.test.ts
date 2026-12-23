@@ -23,6 +23,19 @@ describe("React sellerUrl", () => {
     expect(sellerUrl("https://s.click.aliexpress.com/e/_x", "amazon")).toBeNull();
   });
 
+  it("rejects credentials and non-standard ports, forces our tag", () => {
+    expect(sellerUrl("https://user:pass@www.amazon.com/s?k=x")).toBeNull();
+    expect(sellerUrl("https://www.amazon.com:8443/s?k=x")).toBeNull();
+    expect(sellerUrl("https://user@s.click.aliexpress.com/e/_x")).toBeNull();
+    expect(sellerUrl("https://s.click.aliexpress.com:8443/e/_x")).toBeNull();
+    const forced = sellerUrl(
+      "https://www.amazon.com/s?k=x&tag=foreign-20&utm_source=Neo",
+    );
+    expect(forced).toContain("tag=neopulsehub09-20");
+    expect(forced).not.toContain("foreign-20");
+    expect(forced).toContain("utm_source=Neo");
+  });
+
   it("neutralises HTML injection in the URL", () => {
     const out = sellerUrl('https://www.amazon.com/s?k="><script>alert(1)</script>');
     expect(out).not.toContain('"><script>');

@@ -16,12 +16,12 @@ export function sellerUrl(
   } catch {
     return null;
   }
-  if (url.protocol !== "https:") return null;
+  if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
   const host = url.hostname.toLowerCase();
   const found = Object.keys(HOSTS).find((id) => HOSTS[id] === host);
   if (!found || (network && found !== network)) return null;
-  if (found === "amazon" && !url.searchParams.get("tag")) {
-    url.searchParams.set("tag", "neopulsehub09-20");
+  if (found === "amazon") {
+    url.searchParams.set("tag", "neopulsehub09-20"); // force our tag, preserve UTM
   }
   return url.toString();
 }

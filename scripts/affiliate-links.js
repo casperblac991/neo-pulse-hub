@@ -8,7 +8,7 @@
   function networkFor(url) {
     try {
       var u = new URL(String(url || ''));
-      if (u.protocol !== 'https:') return null;
+      if (u.protocol !== 'https:' || u.username || u.password || u.port) return null; // no credentials, no non-standard port
       var host = u.hostname.toLowerCase();
       for (var id in HOSTS) if (HOSTS[id].indexOf(host) !== -1) return id;
       return null;
@@ -21,7 +21,7 @@
   function withAmazonTag(url) {
     if (networkFor(url) !== 'amazon') return null;
     var u = new URL(url);
-    if (!u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+    u.searchParams.set('tag', 'neopulsehub09-20'); // force our tag, preserve UTM/other params
     return u.toString();
   }
   function sellerUrl(url, network) {

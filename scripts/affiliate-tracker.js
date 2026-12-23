@@ -10,7 +10,7 @@
   var HOSTS = { amazon: ['www.amazon.com'], aliexpress: ['s.click.aliexpress.com'] };
   function detectNetwork(url) {
     if (window.NeoAffiliateLinks) return window.NeoAffiliateLinks.networkFor(url) || 'other';
-    try { var u = new URL(String(url||'')); if (u.protocol !== 'https:') return 'other';
+    try { var u = new URL(String(url||'')); if (u.protocol !== 'https:' || u.username || u.password || u.port) return 'other';
       for (var id in HOSTS) if (HOSTS[id].indexOf(u.hostname.toLowerCase()) !== -1) return id;
     } catch (e) {}
     return 'other';
@@ -23,7 +23,7 @@
   }
   // Privacy-safe prior handling: a log written before this gate (or after
   // consent was refused/withdrawn) is deleted, never kept or sent.
-  if (!hasConsent()) { try { localStorage.removeItem(STORAGE_KEY); } catch (e) {} }
+  if (!hasConsent()) { try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {} }
 
   function readLog() {
     try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"clicks":[],"daily":{}}'); }

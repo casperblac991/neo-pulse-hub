@@ -46,11 +46,17 @@ def seller_url(value: Any, network: str) -> str | None:
         parsed = urlparse(str(value or "").strip())
     except ValueError:
         return None
-    if parsed.scheme != "https" or (parsed.hostname or "").lower() != SELLER_HOSTS[network]:
+    try:
+        port = parsed.port
+    except ValueError:
+        return None
+    if (parsed.scheme != "https" or parsed.username or parsed.password
+            or (port is not None and port != 443)
+            or (parsed.hostname or "").lower() != SELLER_HOSTS[network]):
         return None
     if network == "amazon":
         query = dict(parse_qsl(parsed.query, keep_blank_values=True))
-        query.setdefault("tag", "neopulsehub09-20")
+        query["tag"] = "neopulsehub09-20"  # force our tag, preserve UTM
         parsed = parsed._replace(query=urlencode(query))
     return urlunparse(parsed)
 

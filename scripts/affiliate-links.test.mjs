@@ -96,6 +96,11 @@ assert mod.seller_url("https://s.click.aliexpress.com/e/_x", "aliexpress")
 assert mod.seller_url("https://www.amazon.com.evil.example/s?k=x", "amazon") is None
 assert mod.seller_url("https://www.aliexpress.com/wholesale", "aliexpress") is None
 assert mod.seller_url("javascript:alert(1)", "amazon") is None
+assert mod.seller_url("https://user:pass@www.amazon.com/s?k=x", "amazon") is None
+assert mod.seller_url("https://www.amazon.com:8443/s?k=x", "amazon") is None
+assert mod.seller_url("https://s.click.aliexpress.com:8443/e/_x", "aliexpress") is None
+forced_py = mod.seller_url("https://www.amazon.com/s?k=x&tag=foreign-20&utm_source=Neo", "amazon")
+assert "tag=neopulsehub09-20" in forced_py and "foreign-20" not in forced_py and "utm_source=Neo" in forced_py
 out = mod.seller_url('https://www.amazon.com/s?k="><script>alert(1)</script>', "amazon")
 assert '"><script>' not in out, out
 entry = mod.build_comparison_entry({"id": "x", "price": 10,
@@ -109,7 +114,7 @@ if (py.error && py.error.code === 'ENOENT') {
   match(read('scripts/build_price_comparison.py'), /SELLER_HOSTS/, 'python generator must pin seller hosts');
 } else {
   eq(py.status, 0, 'python seller_url tests: ' + (py.stderr || py.stdout));
-  assertions += 8;
+  assertions += 12;
 }
 
 /* ---- consent: refusal / no-choice writes NO click log, link still works ---- */
@@ -178,5 +183,76 @@ eq(granted.prevented, false, 'granted: navigation not blocked');
 ok(granted.store.has('nph_affiliate_log_v1'), 'granted: click log written');
 eq(JSON.parse(granted.store.get('nph_affiliate_log_v1')).clicks.length, 1, 'granted: exactly one click logged');
 eq(granted.gtagCalls.length, 1, 'granted: one affiliate_click event');
+
+
+/* ---- credentials / non-standard port rejected; foreign tag forced ---- */
+for (const bad of [
+  'https://user:pass@www.amazon.com/s?k=x',
+  'https://user@www.amazon.com/s?k=x',
+  'https://www.amazon.com:8443/s?k=x',
+  'https://user:pass@s.click.aliexpress.com/e/_x',
+  'https://s.click.aliexpress.com:8443/e/_x',
+]) {
+  eq(api.networkFor(bad), null, 'credentials/port must be rejected: ' + bad);
+  eq(api.sellerUrl(bad), null, 'sellerUrl must reject: ' + bad);
+  eq(api.withAmazonTag(bad), null, 'withAmazonTag must reject: ' + bad);
+}
+const forced = api.sellerUrl('https://www.amazon.com/s?k=x&tag=foreign-20&utm_source=Neo&utm_campaign=C', 'amazon');
+match(forced, /tag=neopulsehub09-20/, 'foreign tag must be forced to ours');
+noMatch(forced, /foreign-20/, 'foreign tag must not survive');
+match(forced, /utm_source=Neo/, 'UTM preserved when forcing tag');
+match(forced, /utm_campaign=C/, 'UTM campaign preserved when forcing tag');
+match(api.withAmazonTag('https://www.amazon.com/dp/B0?tag=other-20&utm_medium=m'), /tag=neopulsehub09-20/);
+noMatch(api.withAmazonTag('https://www.amazon.com/dp/B0?tag=other-20'), /other-20/);
+
+/* ---- index.html trackAffiliateClick: consent gate, legacy clear, no fetch ---- */
+{
+  const indexSrc = read('index.html');
+  const start = indexSrc.indexOf('function neoMeasurementGranted()');
+  const end = indexSrc.indexOf('// Filter products', start);
+  ok(start !== -1 && end > start, 'index.html must define consent-gated trackAffiliateClick');
+  const fn = [indexSrc.slice(start, end)];
+  const runIndex = (initial) => {
+    const store = new Map(Object.entries(initial));
+    const fetches = [];
+    const sandbox = {
+      console: { log() {} }, Date, JSON,
+      location: { hostname: 'neo-pulse-hub.it.com' },
+      localStorage: {
+        getItem: (k) => (store.has(k) ? store.get(k) : null),
+        setItem: (k, v) => store.set(k, String(v)),
+        removeItem: (k) => store.delete(k),
+      },
+      fetch: (...a) => { fetches.push(a); return Promise.resolve({}); },
+    };
+    sandbox.window = sandbox; sandbox.globalThis = sandbox;
+    vm.createContext(sandbox);
+    vm.runInContext(fn[0] + '\ntrackAffiliateClick("p1", "amazon");', sandbox);
+    return { store, fetches };
+  };
+  for (const [label, initial] of [
+    ['no-choice', { nph_affiliate_clicks: '{"old":1}' }],
+    ['refused', { neo_measurement_consent: 'denied', nph_affiliate_clicks: '{"old":1}' }],
+  ]) {
+    const r = runIndex(initial);
+    eq(r.store.has('nph_affiliate_clicks'), false, label + ': legacy nph_affiliate_clicks cleared');
+    eq(r.fetches.length, 0, label + ': no fetch without consent');
+  }
+  const g = runIndex({ neo_measurement_consent: 'granted' });
+  ok(g.store.has('nph_affiliate_clicks'), 'granted: click stored');
+  eq(g.fetches.length, 1, 'granted: exactly one tracking fetch');
+}
+
+/* ---- blog guide + client shell: no unconditional GA, consent/tracker only ---- */
+{
+  const blog = read('blog/en/best-power-bank-for-travel-2026-global-guide.html');
+  noMatch(blog, /gtag|googletagmanager/, 'blog guide must not load GA inline/unconditionally');
+  match(blog, /scripts\/consent\.js/, 'blog guide loads consent.js');
+  match(blog, /scripts\/affiliate-links\.js/, 'blog guide loads affiliate-links.js');
+  match(blog, /scripts\/affiliate-tracker\.js/, 'blog guide loads affiliate-tracker.js');
+  const shell = read('client/index.html');
+  noMatch(shell, /googletagmanager|gtag\(/, 'client shell must not load GA unconditionally');
+  match(shell, /\/scripts\/consent\.js/, 'client shell loads consent.js');
+}
 
 console.log(`affiliate-links: ${assertions} assertions passed (validator, ${generators.length} generators, python, consent no-choice/refused/granted)`);

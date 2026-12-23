@@ -1154,8 +1154,20 @@ function showToast(message, icon = '✅') {
   setTimeout(() => toast.classList.remove('show'), 3000);
 }
 
-// Track affiliate clicks
+// Track affiliate clicks — measurement consent only. Without explicit
+// 'granted' consent: no localStorage write, no fetch, and any legacy
+// nph_affiliate_clicks log from before this gate is deleted.
+function neoMeasurementGranted() {
+  try { return localStorage.getItem('neo_measurement_consent') === 'granted'
+    || localStorage.getItem('analytics_consent_' + location.hostname) === 'granted'; }
+  catch (e) { return false; }
+}
+if (!neoMeasurementGranted()) { try { localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {} }
 function trackAffiliateClick(productId, source) {
+  if (!neoMeasurementGranted()) {
+    try { localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {}
+    return; // no storage, no fetch without consent
+  }
   console.log('🛒 Affiliate Click:', { productId, source, timestamp: new Date().toISOString() });
   
   // Store in localStorage for analytics

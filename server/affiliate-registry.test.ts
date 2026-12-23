@@ -40,8 +40,9 @@ describe("affiliate registry", () => {
       const amz = buildAffiliateLink("amazon-associates", "https://www.amazon.com/s?k=x&utm_source=Neo");
       expect(amz).toContain("tag=neopulsehub09-20");
       expect(amz).toContain("utm_source=Neo");
+      // s.click input only: raw www.aliexpress.com is rejected, never wrapped.
       expect(buildAffiliateLink("aliexpress", "https://www.aliexpress.com/wholesale?SearchText=x"))
-        .toContain("https://s.click.aliexpress.com/");
+        .toBeNull();
       expect(buildAffiliateLink("aliexpress", "https://s.click.aliexpress.com/e/_x"))
         .toBe("https://s.click.aliexpress.com/e/_x");
     });
@@ -54,13 +55,27 @@ describe("affiliate registry", () => {
       expect(buildAffiliateLink("ebay-partner-network", "https://www.ebay.com/itm/1")).toBeNull();
     });
 
+    it("rejects credentials/ports and forces our Amazon tag", () => {
+      approve();
+      expect(buildAffiliateLink("amazon-associates", "https://user:pass@www.amazon.com/s?k=x")).toBeNull();
+      expect(buildAffiliateLink("amazon-associates", "https://www.amazon.com:8443/s?k=x")).toBeNull();
+      expect(buildAffiliateLink("aliexpress", "https://user@s.click.aliexpress.com/e/_x")).toBeNull();
+      expect(buildAffiliateLink("aliexpress", "https://s.click.aliexpress.com:8443/e/_x")).toBeNull();
+      const forced = buildAffiliateLink(
+        "amazon-associates",
+        "https://www.amazon.com/s?k=x&tag=foreign-20&utm_source=Neo",
+      );
+      expect(forced).toContain("tag=neopulsehub09-20");
+      expect(forced).not.toContain("foreign-20");
+      expect(forced).toContain("utm_source=Neo");
+    });
+
     it("neutralises HTML injection in destinations/credentials", () => {
       approve();
       const out = buildAffiliateLink("amazon-associates", 'https://www.amazon.com/s?k="><script>alert(1)</script>');
       expect(out).not.toContain('"><script>');
       process.env.ALIEXPRESS_PUBLISHER_ID = 'x"><script>';
-      const ali = buildAffiliateLink("aliexpress", "https://www.aliexpress.com/wholesale?SearchText=x");
-      expect(ali).not.toContain('"><script>');
+      expect(buildAffiliateLink("aliexpress", "https://www.aliexpress.com/wholesale?SearchText=x")).toBeNull();
     });
   });
 

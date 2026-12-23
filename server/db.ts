@@ -18,11 +18,11 @@ const blogRoot = fs.existsSync(path.join(projectRoot, "blog"))
 function strictSellerUrl(value: unknown): string | null {
   try {
     const url = new URL(String(value ?? ""));
-    if (url.protocol !== "https:") return null;
+    if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
     const host = url.hostname.toLowerCase();
     if (host !== "www.amazon.com" && host !== "s.click.aliexpress.com") return null;
-    if (host === "www.amazon.com" && !url.searchParams.get("tag")) {
-      url.searchParams.set("tag", "neopulsehub09-20");
+    if (host === "www.amazon.com") {
+      url.searchParams.set("tag", "neopulsehub09-20"); // force our tag, preserve UTM
     }
     return url.toString();
   } catch {

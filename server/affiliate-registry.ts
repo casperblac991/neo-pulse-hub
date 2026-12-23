@@ -147,7 +147,7 @@ export function buildAffiliateLink(network: string, destination: string): string
   } catch {
     return null;
   }
-  if (url.protocol !== "https:") return null;
+  if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
 
   const credential = process.env[environmentKeys[program.id]];
   if (!credential) return null;
@@ -159,16 +159,17 @@ export function buildAffiliateLink(network: string, destination: string): string
   // ── Amazon Associates ──────────────────────────────────
   if (network === "amazon-associates") {
     if (host !== "www.amazon.com") return null;
-    url.searchParams.set("tag", credential);
+    url.searchParams.set("tag", "neopulsehub09-20"); // force our tag, preserve UTM
     url.searchParams.set("linkCode", "ogi");
     return url.toString();
   }
 
   // ── AliExpress Portals ─────────────────────────────────
   if (network === "aliexpress") {
+    // s.click input only: a raw www.aliexpress.com destination is not an
+    // affiliate link and must never be dressed up as one.
     if (host === "s.click.aliexpress.com") return url.toString();
-    if (host !== "www.aliexpress.com") return null;
-    return `https://s.click.aliexpress.com/e/_affiliateLink?pid=${encodeURIComponent(credential)}&url=${encodeURIComponent(url.toString())}`;
+    return null;
   }
 
   // Other networks are not registered/active for NEO: fail closed instead
