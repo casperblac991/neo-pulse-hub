@@ -81,7 +81,7 @@
     .toast.show{transform:translateY(0);opacity:1}
     footer{background:var(--surface);border-top:1px solid var(--border);padding:1.5rem 2rem;text-align:center}
     .footer-copy{font-size:.78rem;color:rgba(226,232,240,.3)}
-    @media(max-width:768px){nav{padding:.9rem 1.2rem}.nav-links{display:none}.hamburger{display:flex}.contact-grid{grid-template-columns:1fr}}
+    @media (max-width:768px),(pointer:coarse) and (max-width:1200px){nav{padding:.9rem 1.2rem}.nav-links{display:none}.hamburger{display:flex}.contact-grid{grid-template-columns:1fr}}
   </style>
 <script type="application/ld+json" data-nph-seo="1">{"@context": "https://schema.org", "@type": "WebPage", "name": "اتصل بنا | NEO PULSE HUB", "url": "https://neo-pulse-hub.it.com/contact", "inLanguage": "ar", "isPartOf": {"@type": "WebSite", "name": "NEO PULSE HUB", "url": "https://neo-pulse-hub.it.com/", "inLanguage": "ar"}}</script>
 <link rel="canonical" href="https://neo-pulse-hub.it.com/contact">
@@ -159,26 +159,26 @@
       </div>
 
       <!-- FORM -->
-      <div class="form-card">
+      <form class="form-card" onsubmit="event.preventDefault();sendMessage()">
         <div class="form-title" id="form_title">أرسل لنا رسالة</div>
         <div class="form-group">
-          <label class="form-label" id="lbl_name">الاسم</label>
-          <input type="text" class="form-input" id="inp_name" placeholder="">
+          <label class="form-label" id="lbl_name" for="inp_name">الاسم</label>
+          <input type="text" class="form-input" id="inp_name" placeholder="اسمك الكريم">
         </div>
         <div class="form-group">
-          <label class="form-label" id="lbl_email">البريد الإلكتروني</label>
-          <input type="email" class="form-input" id="inp_email" placeholder="">
+          <label class="form-label" id="lbl_email" for="inp_email">البريد الإلكتروني</label>
+          <input type="email" class="form-input" id="inp_email" placeholder="example@email.com">
         </div>
         <div class="form-group">
-          <label class="form-label" id="lbl_subject">الموضوع</label>
-          <input type="text" class="form-input" id="inp_subject" placeholder="">
+          <label class="form-label" id="lbl_subject" for="inp_subject">الموضوع</label>
+          <input type="text" class="form-input" id="inp_subject" placeholder="موضوع الرسالة">
         </div>
         <div class="form-group">
-          <label class="form-label" id="lbl_message">الرسالة</label>
-          <textarea class="form-textarea" id="inp_message" placeholder=""></textarea>
+          <label class="form-label" id="lbl_message" for="inp_message">الرسالة</label>
+          <textarea class="form-textarea" id="inp_message" placeholder="اكتب رسالتك هنا..."></textarea>
         </div>
-        <button class="btn btn-primary" onclick="sendMessage()" id="btn_send">إرسال الرسالة ⚡</button>
-      </div>
+        <button type="submit" class="btn btn-primary" id="btn_send">إرسال الرسالة ⚡</button>
+      </form>
     </div>
   </div>
 </section>
