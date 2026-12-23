@@ -746,7 +746,7 @@ nav{min-height:64px;box-sizing:border-box}
 <section class="newsletter-section">
   <div class="newsletter-inner">
     <h2 class="newsletter-title" data-i18n="newsletter_title">انضم لمجتمع NEO PULSE</h2>
-    <p class="newsletter-sub" data-i18n="newsletter_sub">🎁 دليل مجاني: كيف تختار منتجاً تقنياً بلا ندم + تنبيهات العروض. اختياري، بلا حساب. الاشتراك يبدأ معلّقاً (pending): إرسال النشرة لم يُفعّل بعد، وعند التفعيل يصلك رابط تأكيد (mindweave.store/confirm) قبل أي نشرة.</p>
+    <p class="newsletter-sub" data-i18n="newsletter_sub">🎁 دليل مجاني: كيف تختار منتجاً تقنياً بلا ندم + تنبيهات العروض. اختياري، بلا حساب. الاشتراك يبدأ معلّقاً (pending): سيصلك رابط تأكيد بالبريد قبل أي نشرة، ولن تُرسل النشرة إلا بعد تأكيدك.</p>
 	    <div class="newsletter-form">
 	      <input class="newsletter-input" type="email" id="emailInput" placeholder="بريدك الإلكتروني...">
 	      <button class="btn btn-primary" onclick="subscribeEmail()"><span data-i18n="newsletter_btn">اشترك ⚡</span></button>
@@ -931,13 +931,13 @@ const T = {
     f4t:"شحن حسب البائع", f4d:"مدة الشحن والتتبع يحددهما البائع وبلد التسليم.",
     f5t:"محتوى تعليمي حصري", f5d:"مدونة متخصصة بمقالات عربية وإنجليزية عن أحدث منتجات التقنية.",
     f6t:"كتالوج محدث دورياً", f6d:"نراجع الكتالوج دورياً؛ التوفر والسعر يظهران عند البائع.",
-    newsletter_title:"انضم لمجتمع NEO PULSE", newsletter_sub:"🎁 دليل مجاني: كيف تختار منتجاً تقنياً بلا ندم + تنبيهات العروض. اختياري، بلا حساب. الاشتراك يبدأ معلّقاً (pending): إرسال النشرة لم يُفعّل بعد، وعند التفعيل يصلك رابط تأكيد (mindweave.store/confirm) قبل أي نشرة.", newsletter_btn:"اشترك ⚡",
+    newsletter_title:"انضم لمجتمع NEO PULSE", newsletter_sub:"🎁 دليل مجاني: كيف تختار منتجاً تقنياً بلا ندم + تنبيهات العروض. اختياري، بلا حساب. الاشتراك يبدأ معلّقاً (pending): سيصلك رابط تأكيد بالبريد قبل أي نشرة، ولن تُرسل النشرة إلا بعد تأكيدك.", newsletter_btn:"اشترك ⚡",
     footer_desc:"دليلك الموثوق لأفضل منتجات التقنية الذكية. نختار لك الأفضل من أمازون.", footer_email_label:"البريد الموحّد:",
     footer_store:"الفئات", footer_about:"من نحن", footer_contact:"اتصل بنا", footer_support:"قانوني", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة",
     chat_greeting:"👋 مرحباً! هل تحتاج مساعدة في اختيار منتج؟", chat_btn:"🤖 تحدث مع مساعد AI",
     buy_amazon:"🛒 أمازون", buy_ali:"🔥 AliExpress",
     affiliate_note:"⚠️ بعض الروابط روابط أفلييت — نحصل على عمولة صغيرة بدون تكلفة إضافية عليك",
-    subscribe_ok:"تم حفظ بريدك كاشتراك معلّق (pending) ✅ إرسال النشرة لم يُفعّل بعد، فلن يصلك بريد تأكيد الآن؛ عند التفعيل سنرسل رابط تأكيد (https://mindweave.store/confirm) قبل أي نشرة، ولن تُرسل النشرة إلا بعد تأكيدك.", subscribe_err:"يرجى إدخال بريد إلكتروني صحيح",
+    subscribe_ok:"✅ تم حفظ بريدك. تحقق من بريدك واضغط رابط التأكيد لتفعيل الاشتراك (صالح 48 ساعة).", subscribe_retry:"✅ تم حفظ بريدك كاشتراك معلّق، لكن تعذر إرسال بريد التأكيد الآن. حاول الاشتراك مرة أخرى بعد قليل لإعادة إرساله.", subscribe_err:"يرجى إدخال بريد إلكتروني صحيح",
     load_error:"⚠️ تعذر تحميل المنتجات، يرجى تحديث الصفحة",
     modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك", modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح تسوق ذكية من الخبراء", modal_b4:"أول من يعرف بالمنتجات الجديدة", modal_thanks:"شكراً لاشتراكك!", modal_soon:"سيصلك أول عرض خاص في أقرب وقت", modal_name:"الاسم الكامل", modal_email:"البريد الإلكتروني", modal_interests:"اهتماماتك (اختياري)", cnt_suffix:" منتجات", nav_guides:"📚 أدلة الشراء", close_menu:"إغلاق القائمة", disclosure_bar:"يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل", consent:"أوافق على استقبال عروض ترويجية (إلغاء الاشتراك في أي وقت)", email_placeholder:"بريدك الإلكتروني...", footer_blog:"المدونة", footer_privacy:"سياسة الخصوصية", footer_terms:"الشروط والأحكام", footer_disclosure:"إفصاح الأفلييت", footer_telegram:"بوت تيليجرام", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة", affiliate_site:"موقع أفلييت · neo-pulse-hub.it.com", chat_prompt1:"سماعات بصور موثقة", chat_prompt2:"قارن ساعتين للرياضة", chat_prompt3:"هدية تقنية لصديق", page_title:"NEO PULSE HUB | مستقبل التقنية بين يديك", meta_desc:"NEO PULSE HUB دليل عالمي للمنتجات التقنية الذكية: ساعات وسماعات ومنزل ذكي وأجهزة AI مع مقارنات واضحة وروابط بائعين.", open_menu:"فتح القائمة", chat_aria:"مساعد NEO PULSE", chat_close:"إغلاق المساعد", chat_prompts_aria:"اقتراحات سريعة", chat_input_aria:"رسالة إلى مساعد NEO PULSE", chat_btn_aria:"فتح مساعد AI", qr_aria:"رموز QR للمنصات والحسابات", social_facebook:"فيسبوك", social_instagram:"إنستغرام", social_youtube:"يوتيوب", blog_ar_link:"📝 مقالات عربية", blog_en_link:"📝 المدونة الإنجليزية", modal_name_ph:"أدخل اسمك", modal_interests_ph:"مثال: ساعات ذكية، سماعات", modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن", qr_title:"📱 امسح QR وافتح منصاتنا وحساباتنا مباشرة", qr_sub:"أو اضغط على أي بطاقة لفتح الرابط مباشرة · Weaver NEO MindWeave", social_desc:"🌙 تفسير الأحلام | 🛒 عروض تقنية | 🤖 أدوات AI | 📚 قصص أطفال عربية مجانية — Barcelona", eco_title:"🌐 منصاتنا الأربع — كل شيء في مكان واحد", eco_dream:"تفسير الأحلام", eco_neo:"عروض تقنية", eco_ai:"تعلّم الذكاء الاصطناعي", eco_kids:"قصص الأطفال"
   },
@@ -958,13 +958,13 @@ const T = {
     f4t:"Seller-dependent shipping", f4d:"Shipping time and tracking are set by the seller and delivery country.",
     f5t:"Exclusive Educational Content", f5d:"Specialized blog with Arabic and English articles about the latest tech products.",
     f6t:"Catalog reviewed periodically", f6d:"We review the catalog periodically; availability and price are shown by the seller.",
-    newsletter_title:"Join NEO PULSE Community", newsletter_sub:"🎁 Free guide: choose tech without regret + deal alerts. Optional, no account needed. Subscription starts pending: newsletter sending is not active yet; once active you will get a confirmation link (mindweave.store/confirm) before any newsletter.", newsletter_btn:"Subscribe ⚡",
+    newsletter_title:"Join NEO PULSE Community", newsletter_sub:"🎁 Free guide: choose tech without regret + deal alerts. Optional, no account needed. Subscription starts pending: you will get a confirmation link by email before any newsletter, and no newsletter is sent until you confirm.", newsletter_btn:"Subscribe ⚡",
     footer_desc:"Your trusted guide for the best smart tech products. We pick the best from Amazon.", footer_email_label:"Unified email:",
     footer_store:"Categories", footer_about:"About Us", footer_contact:"Contact Us", footer_support:"Legal", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved",
     chat_greeting:"👋 Hello! Need help choosing a product?", chat_btn:"🤖 Chat with AI Assistant",
     buy_amazon:"🛒 Amazon", buy_ali:"🔥 AliExpress",
     affiliate_note:"⚠️ Some links are affiliate links — we earn a small commission at no extra cost to you",
-    subscribe_ok:"Your email is saved as a pending subscription ✅ Newsletter sending is not active yet, so no confirmation email will arrive now; once active we will send a confirmation link (https://mindweave.store/confirm) before any newsletter, and no newsletter is sent until you confirm.", subscribe_err:"Please enter a valid email address",
+    subscribe_ok:"✅ Your email is saved. Check your inbox and click the confirmation link to activate your subscription (valid 48 hours).", subscribe_retry:"✅ Your email is saved as pending, but the confirmation email could not be sent now. Please subscribe again shortly to resend it.", subscribe_err:"Please enter a valid email address",
     load_error:"⚠️ Failed to load products, please refresh",
     modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best offers and new products directly in your inbox", modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Smart shopping tips from experts", modal_b4:"Be first to know about new products", modal_thanks:"Thanks for subscribing!", modal_soon:"Your first special offer will arrive soon", modal_name:"Full name", modal_email:"Email address", modal_interests:"Your interests (optional)", cnt_suffix:" products", nav_guides:"📚 Buying Guides", close_menu:"Close menu", disclosure_bar:"This site contains affiliate links — click for full disclosure", consent:"I agree to receive promotional offers (unsubscribe anytime)", email_placeholder:"Your email address...", footer_blog:"Blog", footer_privacy:"Privacy Policy", footer_terms:"Terms & Conditions", footer_disclosure:"Affiliate Disclosure", footer_telegram:"Telegram Bot", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved", affiliate_site:"Affiliate Site · neo-pulse-hub.it.com", chat_prompt1:"Verified-photo earbuds", chat_prompt2:"Compare two sports watches", chat_prompt3:"Tech gift for a friend", page_title:"NEO PULSE HUB | The Future of Tech in Your Hands", meta_desc:"NEO PULSE HUB is a global guide to smart tech: watches, earbuds, smart home and AI devices with clear comparisons and seller links.", open_menu:"Open menu", chat_aria:"NEO PULSE assistant", chat_close:"Close assistant", chat_prompts_aria:"Quick suggestions", chat_input_aria:"Message the NEO PULSE assistant", chat_btn_aria:"Open AI assistant", qr_aria:"QR codes for platforms and accounts", social_facebook:"Facebook", social_instagram:"Instagram", social_youtube:"YouTube", blog_ar_link:"📝 Arabic articles", blog_en_link:"📝 English blog", modal_name_ph:"Enter your name", modal_interests_ph:"Example: smart watches, earbuds", modal_agree:"I agree to receive email messages", modal_submit:"Subscribe now", qr_title:"📱 Scan a QR code to open our platforms and accounts", qr_sub:"Or tap any card to open the link directly · Weaver NEO MindWeave", social_desc:"🌙 Dream interpretation | 🛒 Tech deals | 🤖 AI tools | 📚 Free Arabic kids stories — Barcelona", eco_title:"🌐 Our four platforms — everything in one place", eco_dream:"Dream interpretation", eco_neo:"Tech deals", eco_ai:"Learn AI", eco_kids:"Kids stories"
   }
@@ -1134,10 +1134,11 @@ async function subscribeEmail() {
     const response = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, source: 'legacy-home-newsletter', marketingConsent: true }),
+      body: JSON.stringify({ email, source: 'legacy-home-newsletter', marketingConsent: true, lang }),
     });
     if (!response.ok) throw new Error('subscription failed');
-    showToast(T[lang].subscribe_ok, '✅');
+    const data = await response.json().catch(() => ({}));
+    showToast(data.confirmationSent ? T[lang].subscribe_ok : T[lang].subscribe_retry, '✅');
     document.getElementById('emailInput').value = '';
   } catch (_) {
     showToast(T[lang].subscribe_err, '❌');
@@ -1412,11 +1413,17 @@ const observer = new IntersectionObserver(entries => {
                         name: name,
                         email: email,
                         interests: interests,
+                        source: 'home-modal',
+                        marketingConsent: document.getElementById('agreeTerms')?.checked === true,
+                        lang: (typeof lang !== 'undefined' ? lang : 'ar'),
                         timestamp: new Date().toISOString()
                     })
                 });
 
                 if (response.ok) {
+                    const data = await response.json().catch(() => ({}));
+                    const small = successMessage?.querySelector('small');
+                    if (small) small.textContent = data.confirmationSent ? ((typeof lang !== 'undefined' && lang === 'en') ? 'Check your inbox and click the confirmation link to activate your subscription (valid 48 hours).' : 'تحقق من بريدك واضغط رابط التأكيد لتفعيل الاشتراك (صالح 48 ساعة).') : ((typeof lang !== 'undefined' && lang === 'en') ? 'Your email is saved as pending, but the confirmation email could not be sent now. Please subscribe again shortly to resend it.' : 'تم حفظ بريدك كاشتراك معلّق، لكن تعذر إرسال بريد التأكيد الآن. حاول الاشتراك مرة أخرى بعد قليل لإعادة إرساله.');
                     // Show success message
                     if (emailForm) emailForm.style.display = 'none';
                     if (successMessage) successMessage.classList.add('active');
