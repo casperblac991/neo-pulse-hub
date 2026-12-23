@@ -13,4 +13,6 @@ assert.match(api.withAmazonTag('https://www.amazon.com/s?k=a b&utm_source=neo'),
 assert.match(api.withAmazonTag('https://www.amazon.com/s?k=x&utm_source=neo'), /utm_source=neo/);
 assert.equal(api.withAmazonTag('https://evil.example/'), null);
 assert.equal(api.escapeHtml('"><script>'), '&quot;&gt;&lt;script&gt;');
-console.log('affiliate-links: 11 assertions passed');
+assert.equal(api.networkFor('https://amazon.com/s?k=x'), null);
+assert.equal(api.networkFor('https://www.aliexpress.com/wholesale'), null);
+console.log('affiliate-links: 13 assertions passed');

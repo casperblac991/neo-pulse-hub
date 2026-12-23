@@ -2,8 +2,8 @@
 (function (root) {
   'use strict';
   var HOSTS = {
-    amazon: ['amazon.com', 'www.amazon.com'],
-    aliexpress: ['aliexpress.com', 'www.aliexpress.com', 's.click.aliexpress.com']
+    amazon: ['www.amazon.com'],
+    aliexpress: ['s.click.aliexpress.com']
   };
   function networkFor(url) {
     try {
