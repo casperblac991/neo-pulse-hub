@@ -147,10 +147,10 @@ var blogRoot = fs.existsSync(path.join(projectRoot, "blog")) ? path.join(project
 function strictSellerUrl(value) {
   try {
     const url = new URL(String(value ?? ""));
-    if (url.protocol !== "https:") return null;
+    if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
     const host = url.hostname.toLowerCase();
     if (host !== "www.amazon.com" && host !== "s.click.aliexpress.com") return null;
-    if (host === "www.amazon.com" && !url.searchParams.get("tag")) {
+    if (host === "www.amazon.com") {
       url.searchParams.set("tag", "neopulsehub09-20");
     }
     return url.toString();
