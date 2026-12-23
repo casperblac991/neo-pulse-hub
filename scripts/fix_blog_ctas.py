@@ -63,7 +63,15 @@ DEAD_CTA_RE = re.compile(
 )
 
 
+# Only ASIN verified in products.json for this keyword; all other
+# keywords stay honest Amazon search links (never invent an ASIN).
+VERIFIED_DIRECT_ASIN = {"Apple Watch Series 9": "B0CHKV4YVM"}
+
+
 def amazon_link(keyword: str) -> str:
+    asin = VERIFIED_DIRECT_ASIN.get(keyword)
+    if asin:
+        return f"https://www.amazon.com/dp/{asin}?tag={AMAZON_TAG}&linkCode=ogi&th=1&psc=1"
     return f"https://www.amazon.com/s?k={quote(keyword)}&tag={AMAZON_TAG}&ref=nosim"
 
 
@@ -91,10 +99,11 @@ def rewrite_file(path: Path, lang_is_en: bool):
         seen[nph] = count + 1
         if count % 2 == 0:
             url = amazon_link(keyword)
-            label = "\U0001F6D2 Buy now on Amazon" if lang_is_en else "\U0001F6D2 \u0627\u0634\u062A\u0631\u0650 \u0627\u0644\u0622\u0646 \u0645\u0646 \u0623\u0645\u0627\u0632\u0648\u0646"
+            direct = keyword in VERIFIED_DIRECT_ASIN
+            label = ("\U0001F6D2 Check price on Amazon" if direct else "\U0001F6D2 Search on Amazon - check price") if lang_is_en else ("\U0001F6D2 \u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u0633\u0639\u0631 \u0641\u064A \u0623\u0645\u0627\u0632\u0648\u0646" if direct else "\U0001F6D2 \u0627\u0628\u062D\u062B \u0641\u064A \u0623\u0645\u0627\u0632\u0648\u0646 \u0648\u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u0633\u0639\u0631")
         else:
             url = aliexpress_link(keyword)
-            label = "\U0001F6D2 Buy on AliExpress" if lang_is_en else "\U0001F6D2 \u0627\u0634\u062A\u0631\u0650 \u0627\u0644\u0622\u0646 \u0645\u0646 AliExpress"
+            label = "\U0001F6D2 Search on AliExpress - check price" if lang_is_en else "\U0001F6D2 \u0627\u0628\u062D\u062B \u0641\u064A AliExpress \u0648\u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u0633\u0639\u0631"
         attrs = re.sub(r'\s*rel="[^"]*"', "", (pre + post))
         return (
             f'<a{attrs} href="{url}" target="_blank" '
