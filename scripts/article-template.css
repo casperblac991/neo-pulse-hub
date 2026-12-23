@@ -20,3 +20,13 @@ html,body{overflow-x:hidden}img,video,table{max-width:100%}
  .pros-cons-grid,.pros-cons,.article-nav{grid-template-columns:1fr!important}
  .article-meta{flex-wrap:wrap}
 }
+
+/* 2026-12-23 touch breakpoint: phones reporting ~901-1024px CSS width must
+   still get a single column (pointer:coarse / hover:none, up to 1200px). */
+@media (max-width:1200px) and (pointer:coarse),(max-width:1200px) and (hover:none){
+ .pros-cons-grid,.pros-cons,.pros-cons-container,.article-nav,.grid{grid-template-columns:1fr!important}
+ .nav-links{display:flex!important;flex-wrap:wrap;gap:.6rem}
+ nav{flex-wrap:wrap;gap:.5rem}
+ .article-meta,.neo-article-meta .neo-meta-row{flex-wrap:wrap}
+ img,video,table{max-width:100%}
+}

@@ -509,6 +509,9 @@ category: "{category}"
             font-weight: bold;
         }}
         
+        @media (max-width:1200px) and (pointer:coarse),(max-width:1200px) and (hover:none) {{
+            .pros-cons { grid-template-columns: 1fr; }
+        }}
         @media (max-width: 768px) {{
             .article-title {{ font-size: 1.8rem; }}
             .pros-cons {{ grid-template-columns: 1fr; }}

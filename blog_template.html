@@ -413,6 +413,11 @@
         }
         
         /* Responsive */
+        @media (max-width: 1200px) and (pointer: coarse), (max-width: 1200px) and (hover: none) {
+            .pros-cons-container { grid-template-columns: 1fr; }
+            .nav-links { flex-wrap: wrap; gap: 15px; }
+            .article-content { padding: 20px; }
+        }
         @media (max-width: 768px) {
             .article-title {
                 font-size: 1.8em;
