@@ -1,6 +1,6 @@
 /**
  * NEO PULSE HUB — Affiliate Link Tracker
- * Records affiliate clicks & estimated revenue attribution in localStorage.
+ * Records affiliate clicks in localStorage ONLY after measurement consent.
  * Zero external services, zero PII, works offline. ~1KB.
  * Usage (on any page): <script src="scripts/affiliate-tracker.js" defer></script>
  */
@@ -15,6 +15,15 @@
     } catch (e) {}
     return 'other';
   }
+
+  function hasConsent() {
+    try { return localStorage.getItem('neo_measurement_consent') === 'granted'
+      || localStorage.getItem('analytics_consent_' + location.hostname) === 'granted'; }
+    catch (e) { return false; }
+  }
+  // Privacy-safe prior handling: a log written before this gate (or after
+  // consent was refused/withdrawn) is deleted, never kept or sent.
+  if (!hasConsent()) { try { localStorage.removeItem(STORAGE_KEY); } catch (e) {} }
 
   function readLog() {
     try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"clicks":[],"daily":{}}'); }
@@ -33,7 +42,6 @@
     var network = detectNetwork(href);
     if (network === 'other') return;
 
-    var log = readLog();
     var today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
     var page = location.pathname.split('/').pop() || 'index';
 
@@ -58,6 +66,8 @@
     if (window.__nphAffLast && window.__nphAffLast.key === dedupeKey && now - window.__nphAffLast.ts < 1000) return;
     window.__nphAffLast = { key: dedupeKey, ts: now };
     if (typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, placement: placement, product_id: String(productId).slice(0, 80), category: category, link_type: linkType, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
+    if (!hasConsent()) return; // no local click log without consent
+    var log = readLog();
     log.clicks.push({
       network: network,
       placement: placement,
@@ -95,6 +105,7 @@
 
   // Expose a tiny admin helper: window.NPH_AFFILIATE_STATS()
   window.NPH_AFFILIATE_STATS = function () {
+    if (!hasConsent()) { try { localStorage.removeItem(STORAGE_KEY); } catch (e) {} return { totalClicks: 0, clicksByNetwork: {}, clicksByDay: {}, lastClicks: [] }; }
     var log = readLog();
     return {
       totalClicks: log.clicks.length,

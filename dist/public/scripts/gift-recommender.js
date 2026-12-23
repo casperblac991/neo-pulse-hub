@@ -1,6 +1,13 @@
 /* NEO PULSE HUB — personalized gift recommendations with transparent AI/API fallback. */
 (() => {
   const $ = (id) => document.getElementById(id);
+  const sellerLink = (url, network) => {
+    if (window.NeoAffiliateLinks?.sellerUrl) return window.NeoAffiliateLinks.sellerUrl(url, network) || '';
+    try { const u = new URL(String(url || '')); const host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
+      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
+      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+      return u.toString(); } catch (e) { return ''; }
+  };
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
   // الواجهة ثابتة على نطاق مستقل؛ تستدعي API المنشور على Render صراحةً.
   const apiEndpoint = window.NEO_PULSE_API_URL || 'https://neo-pulse-hub.onrender.com/api/ai/recommend';
@@ -59,7 +66,7 @@
     const label = mode === 'ai' ? 'توصية مخصصة بالذكاء الاصطناعي' : 'اقتراح ذكي من الكتالوج';
     const note = `<div class="recommendation-note"><strong>${label}</strong> · ${escapeHTML(reason || `اختيرت الخيارات بعد مواءمة الاهتمامات مع ${budgetLabels[budget] || 'الميزانية المحددة'}.`)}<br><small>ملف الهدية: ${escapeHTML(recipient)} · ${escapeHTML(budgetLabels[budget] || '')}</small></div>`;
     grid.innerHTML = note + products.filter(hasExactPhoto).map((product) => {
-      const link = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : `product-detail.html?id=${encodeURIComponent(product.id || '')}`;
+      const link = sellerLink(product.affiliate_amazon, 'amazon') || `product-detail.html?id=${encodeURIComponent(product.id || '')}`;
       const visual = window.NeoPulseVisuals?.get(product, document.documentElement.lang || 'ar') || { src: image(product), alt: name(product), label: '' };
       return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">تحقق من السعر عند البائع</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">اشترِ من أمازون</a></article>`;
     }).join('');
