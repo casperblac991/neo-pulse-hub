@@ -90,9 +90,12 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     # Direct product links only. Search links (Amazon /s or AliExpress
     # wholesale/SearchText) are never rendered as product links.
     asin = text(product.get("asin")).upper()
-    direct = bool(re.fullmatch(r"[A-Z0-9]{10}", asin)) and product.get("affiliate_verified") is True
+    creator_link = product["affiliate_amazon"].startswith("https://link.amazon/") and product.get("affiliate_verified") is True
+    direct = (bool(re.fullmatch(r"[A-Z0-9]{10}", asin)) or creator_link) and product.get("affiliate_verified") is True
     exact = product.get("image_exact") is True and bool(product.get("image_source")) and "placehold.co" not in image
-    if direct:
+    if direct and creator_link:
+        product["asin"] = asin  # exact Creator Connections link preserved; never append tag
+    elif direct:
         product["asin"] = asin
         product["affiliate_amazon"] = f"https://www.amazon.com/dp/{asin}?tag=neopulsehub09-20"
     else:

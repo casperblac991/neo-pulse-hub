@@ -22,6 +22,8 @@ match(api.sellerUrl('https://s.click.aliexpress.com/e/_x?utm_medium=m', 'aliexpr
 
 /* ---- shared validator: disallowed domain / scheme / network ---- */
 eq(api.networkFor('https://amazon.com.evil.example/s?k=x'), null);
+eq(api.networkFor('https://link.amazon/B0fv3rBbM'), 'amazon');
+eq(api.sellerUrl('https://link.amazon/B0fv3rBbM', 'amazon'), 'https://link.amazon/B0fv3rBbM');
 eq(api.networkFor('https://www.amazon.com.evil.example/s?k=x'), null);
 eq(api.networkFor('https://www.amazon.com@evil.example/s?k=x'), null);
 eq(api.networkFor('https://evil.example/?u=amazon.com'), null);
@@ -264,8 +266,8 @@ noMatch(api.withAmazonTag('https://www.amazon.com/dp/B0?tag=other-20'), /other-2
     eq(p.image_exact, true, p.id + ' visible exact photo');
     ok(p.image_source && !String(p.image).includes('placehold.co'), p.id + ' visible exact source');
     eq(p.affiliate_verified, true, p.id + ' visible verified affiliate');
-    match(String(p.affiliate_amazon), /^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=neopulsehub09-20$/, p.id + ' visible direct Amazon link');
-    eq(p.asin, String(p.affiliate_amazon).match(/\/dp\/([A-Z0-9]{10})/)[1], p.id + ' ASIN matches link');
+    match(String(p.affiliate_amazon), /^(?:https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=neopulsehub09-20|https:\/\/link\.amazon\/[A-Za-z0-9]+)$/, p.id + ' visible direct Amazon link');
+    if (String(p.affiliate_amazon).includes('/dp/')) eq(p.asin, String(p.affiliate_amazon).match(/\/dp\/([A-Z0-9]{10})/)[1], p.id + ' ASIN matches link');
     eq(p.affiliate_aliexpress, '', p.id + ' no AliExpress search link');
   }
   for (const p of catalog.filter((x) => x.featured)) eq(p.catalog_visible, true, p.id + ' featured must be visible');

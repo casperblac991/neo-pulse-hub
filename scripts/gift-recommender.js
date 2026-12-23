@@ -3,9 +3,9 @@
   const $ = (id) => document.getElementById(id);
   const sellerLink = (url, network) => {
     if (window.NeoAffiliateLinks?.sellerUrl) return window.NeoAffiliateLinks.sellerUrl(url, network) || '';
-    try { const u = new URL(String(url || '')); const host = network === 'amazon' ? 'www.amazon.com' : 's.click.aliexpress.com';
-      if (u.protocol !== 'https:' || u.hostname.toLowerCase() !== host) return '';
-      if (network === 'amazon' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
+    try { const u = new URL(String(url || '')); const hosts = network === 'amazon' ? ['www.amazon.com','link.amazon'] : ['s.click.aliexpress.com'];
+      if (u.protocol !== 'https:' || !hosts.includes(u.hostname.toLowerCase())) return '';
+      if (network === 'amazon' && u.hostname.toLowerCase() === 'www.amazon.com' && !u.searchParams.get('tag')) u.searchParams.set('tag', 'neopulsehub09-20');
       return u.toString(); } catch (e) { return ''; }
   };
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
@@ -28,7 +28,7 @@
   };
   const clearStatus = () => { const status = $('giftStatus'); status.className = 'form-status'; status.textContent = ''; };
   const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || '' });
-  const hasExactPhoto = (p) => p?.catalog_visible === true && p?.affiliate_verified === true && p?.image_exact === true && Boolean(p?.image_source) && String(p?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') && /^(?:https:\/\/|images\/products\/)/.test(String(p?.image || ''));
+  const hasExactPhoto = (p) => p?.catalog_visible === true && p?.affiliate_verified === true && p?.image_exact === true && Boolean(p?.image_source) && (String(p?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p?.affiliate_amazon || '').startsWith('https://link.amazon/')) && /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(p?.image || ''));
   const name = (p) => p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي';
   const description = (p) => p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج';
   const image = (p) => p.image || 'images/product-fallback.svg';
