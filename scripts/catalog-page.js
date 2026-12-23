@@ -1,17 +1,15 @@
-/* NEO PULSE HUB — catalog: ONLY products with a verified exact real photo
-   (image_exact=true + image_source) are shown. Unverified products stay in
-   products.json (data/URLs preserved) but are hidden from the grid until an
-   exact licensed/manufacturer photo is sourced. No static prices, ratings,
+/* NEO PULSE HUB — catalog: ONLY products with a verified exact real photo AND a verified direct
+   Amazon product link are shown. Everything else stays hidden in products.json. No static prices, ratings,
    review counts or add-to-cart: affiliate guide only, price at the seller. */
 (() => {
-  const VERSION = '2026.12.21.catalog-exact-only';
+  const VERSION = '2026.12.23.direct-verified';
   const CFG = window.NEO_CONFIG || {};
   let allProducts = [];
   let visibleProducts = [];
   let currentCategory = 'all';
   let searchTerm = '';
   let sortMode = 'featured';
-  const PAGE_SIZE = 24; /* perf 2026-12-21: never render all 115 visible cards at once */
+  const PAGE_SIZE = 24; /* perf 2026-12-21: never render all visible cards at once */
   let shownCount = PAGE_SIZE;
   let lastFiltered = [];
     let currentLang = (() => { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') return q; return localStorage.getItem('nph_lang') || 'ar'; })(); /* neo-products-inline-fix-20261221-inline1 */
@@ -19,19 +17,19 @@
   const $ = (id) => document.getElementById(id);
   const text = (id, value) => { const el = $(id); if (el) el.textContent = value; };
   const copy = () => currentLang === 'en' ? {
-    loadingTitle: 'Loading the catalog', loadingBody: 'We are bringing the verified-photo products into the guide.',
+    loadingTitle: 'Loading the catalog', loadingBody: 'We are bringing the verified direct-link products into the guide.',
     errorTitle: 'The catalog could not be loaded', errorBody: 'Please check your connection and try again. Your filters are ready once the catalog returns.', retry: 'Try again',
-    empty: 'No verified-photo products match yet. Try another term or category.', visible: 'verified-photo products', visibleOne: 'verified-photo product',
+    empty: 'No verified direct-link products match yet. Try another term or category.', visible: 'verified direct-link products', visibleOne: 'verified direct-link product',
     checkPrice: 'Check price at seller', buyAmazon: 'Check price at seller', details: 'Read guide', compare: '⚖️ Compare',
     exactPhoto: '✓ Exact product photo — verified', featured: 'Featured', showMore: 'Show more products', showingOf: (a,b)=>`Showing ${a} of ${b}`,
-    notice: (shown, hidden) => `Showing ${shown} ${shown === 1 ? 'product' : 'products'} with verified exact photos only. ${hidden} more catalog ${hidden === 1 ? 'item stays' : 'items stay'} hidden until an exact photo is verified — no placeholder images, no unverified prices or ratings. Links are affiliate links; we may earn a commission at no extra cost to you. Check price, availability and shipping at the seller.`
+    notice: (shown, hidden) => `Showing ${shown} ${shown === 1 ? 'product' : 'products'} with verified exact photos and direct Amazon product links only. ${hidden} more catalog ${hidden === 1 ? 'item stays' : 'items stay'} hidden until both are verified — no search links, placeholder images, unverified prices or ratings. Links are affiliate links; we may earn a commission at no extra cost to you. Check price, availability and shipping at the seller.`
   } : {
     loadingTitle: 'جارٍ تحميل الكتالوج', loadingBody: 'نحضّر المنتجات ذات الصور الموثقة لعرضها في الدليل.',
     errorTitle: 'تعذر تحميل الكتالوج', errorBody: 'تحقق من اتصالك ثم حاول مجدداً. ستصبح الفلاتر جاهزة فور عودة الكتالوج.', retry: 'إعادة المحاولة',
-    empty: 'لا توجد منتجات بصور موثقة مطابقة حالياً. جرّب كلمة أو فئة أخرى.', visible: 'منتجاً بصور موثقة',
+    empty: 'لا توجد منتجات موثقة برابط مباشر مطابقة حالياً. جرّب كلمة أو فئة أخرى.', visible: 'منتجاً بصورة موثقة ورابط مباشر',
     checkPrice: 'تحقق من السعر عند البائع', buyAmazon: 'تحقق من السعر عند البائع', details: 'اقرأ الدليل', compare: '⚖️ قارن',
     exactPhoto: '✓ صورة المنتج نفسه — موثقة', featured: 'مميز', showMore: 'عرض المزيد من المنتجات', showingOf: (a,b)=>`عرض ${a} من ${b}`,
-    notice: (shown, hidden) => `نعرض ${shown} ${shown === 1 ? 'منتج' : shown === 2 ? 'منتجين' : 'منتجاً'} بصور دقيقة موثقة فقط. ${hidden} ${hidden === 1 ? 'منتج آخر' : hidden === 2 ? 'منتجان آخران' : 'منتجاً آخر'} في الكتالوج ${hidden === 2 ? 'مخفيان' : 'مخفي'} حتى تتوفر له صورة دقيقة موثقة — بلا صور عامة وبلا أسعار أو تقييمات غير موثقة. الروابط أفلييت؛ قد نحصل على عمولة بدون تكلفة إضافية عليك. تحقق من السعر والتوفر والشحن عند البائع.`
+    notice: (shown, hidden) => `نعرض ${shown} ${shown === 1 ? 'منتج' : shown === 2 ? 'منتجين' : 'منتجاً'} بصورة دقيقة موثقة ورابط Amazon مباشر فقط. ${hidden} ${hidden === 1 ? 'منتج آخر' : hidden === 2 ? 'منتجان آخران' : 'منتجاً آخر'} في الكتالوج ${hidden === 2 ? 'مخفيان' : 'مخفي'} حتى يتوفر له الاثنان — بلا روابط بحث وبلا صور عامة وبلا أسعار أو تقييمات غير موثقة. الروابط أفلييت؛ قد نحصل على عمولة بدون تكلفة إضافية عليك. تحقق من السعر والتوفر والشحن عند البائع.`
   };
 
   const sellerLink = (url, network) => {
@@ -46,8 +44,7 @@
     if (value && typeof value === 'object' && !Array.isArray(value)) return value[lang] || value.ar || value.en || '';
     return value || '';
   };
-  const hasExactPhoto = (product) => product?.image_exact === true && Boolean(product?.image_source)
-    && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
+  const hasExactPhoto = (product) => product?.catalog_visible === true && product?.affiliate_verified === true && product?.image_exact === true && Boolean(product?.image_source) && String(product?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
   const normalize = (product) => ({
     ...product,
     id: product.id || '',
@@ -143,8 +140,8 @@
       const badge = product.featured ? lang.featured : '';
       const specs = Object.entries(localize(product.specifications) || localize(product.specs) || {}).slice(0, 3).map(([key, value]) => `<span>${escapeHTML(key)}: ${escapeHTML(localize(value))}</span>`).join('');
       const amazon = sellerLink(product.affiliate_amazon, 'amazon');
-      const aliexpress = sellerLink(product.affiliate_aliexpress, 'aliexpress');
-      return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${!append && idx < 2 ? 'eager' : 'lazy'}" ${!append && idx < 2 ? 'fetchpriority="high"' : ''} width="640" height="480" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="${/\/s\?/.test(amazon) ? 'search' : 'direct'}">${escapeHTML(/\/s\?/.test(amazon) ? (currentLang==='en'?'Search on Amazon':'ابحث في Amazon') : lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="${/wholesale|SearchText/.test(aliexpress) ? 'search' : 'direct'}">${/wholesale|SearchText/.test(aliexpress) ? (currentLang==='en'?'Search on AliExpress':'ابحث في AliExpress') : (currentLang==='en'?'Check price at seller (AliExpress)':'تحقق من السعر عند البائع (AliExpress)')}</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
+      const aliexpress = /\/item\//.test(String(product.affiliate_aliexpress || '')) ? sellerLink(product.affiliate_aliexpress, 'aliexpress') : '';
+      return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${!append && idx < 2 ? 'eager' : 'lazy'}" ${!append && idx < 2 ? 'fetchpriority="high"' : ''} width="640" height="480" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${escapeHTML(lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${currentLang==='en'?'Check price at seller (AliExpress)':'تحقق من السعر عند البائع (AliExpress)'}</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
     }).join('');
     if (append && grid.querySelector('.product-card')) {
       grid.querySelector('.catalog-more')?.remove();
@@ -179,8 +176,8 @@
     $('langAr')?.classList.toggle('active', lang === 'ar'); $('langEn')?.classList.toggle('active', lang === 'en');
     document.querySelectorAll('[data-ar][data-en]').forEach((el) => { el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ar'); });
     document.querySelectorAll('[data-ar-ph][data-en-ph]').forEach((el) => { el.placeholder = lang === 'en' ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph'); });
-    text('pageTitle', lang === 'en' ? 'Verified-Photo Tech Guide' : 'دليل تقنية بصور موثقة');
-    text('pageSub', lang === 'en' ? 'Only products with a verified exact photo are shown. Affiliate links to Amazon and AliExpress; check price, availability and shipping at the seller.' : 'نعرض فقط المنتجات ذات الصورة الدقيقة الموثقة. روابط أفلييت إلى أمازون وAliExpress؛ تحقق من السعر والتوفر والشحن عند البائع.');
+    text('pageTitle', lang === 'en' ? 'Verified Direct-Link Tech Guide' : 'دليل تقنية بروابط مباشرة موثقة');
+    text('pageSub', lang === 'en' ? 'Only products with a verified exact photo and direct Amazon product link are shown. Affiliate links; check price, availability and shipping at the seller.' : 'نعرض فقط المنتجات ذات الصورة الدقيقة الموثقة ورابط Amazon المباشر. روابط أفلييت؛ تحقق من السعر والتوفر والشحن عند البائع.');
     text('heroKicker', lang === 'en' ? 'Global Affiliate Guide' : 'دليل أفلييت عالمي');
     window.NeoStore?.renderCompareBar(); window.NeoConsent?.refresh(); /* auth-client.js not loaded on catalog (static Login link) */
     renderProducts();

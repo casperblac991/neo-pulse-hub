@@ -28,7 +28,7 @@
   };
   const clearStatus = () => { const status = $('giftStatus'); status.className = 'form-status'; status.textContent = ''; };
   const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || '' });
-  const hasExactPhoto = (p) => p?.image_exact === true && Boolean(p?.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(p?.image || ''));
+  const hasExactPhoto = (p) => p?.catalog_visible === true && p?.affiliate_verified === true && p?.image_exact === true && Boolean(p?.image_source) && String(p?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') && /^(?:https:\/\/|images\/products\/)/.test(String(p?.image || ''));
   const name = (p) => p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي';
   const description = (p) => p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج';
   const image = (p) => p.image || 'images/product-fallback.svg';
@@ -48,7 +48,7 @@
   }
 
   async function fetchCatalog() {
-    const response = await fetch('./products.json?gift=20260825', { cache: 'no-store', headers: { Accept: 'application/json' } });
+    const response = await fetch('./products.json?gift=20261223-direct', { cache: 'no-store', headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error('catalog unavailable');
     const data = await response.json();
     if (!Array.isArray(data) || !data.length) throw new Error('empty catalog');
@@ -68,7 +68,7 @@
     grid.innerHTML = note + products.filter(hasExactPhoto).map((product) => {
       const link = sellerLink(product.affiliate_amazon, 'amazon') || `product-detail.html?id=${encodeURIComponent(product.id || '')}`;
       const visual = window.NeoPulseVisuals?.get(product, document.documentElement.lang || 'ar') || { src: image(product), alt: name(product), label: '' };
-      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">تحقق من السعر عند البائع</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">اشترِ من أمازون</a></article>`;
+      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">تحقق من السعر عند البائع</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">تحقق من السعر عند البائع</a></article>`;
     }).join('');
     results.style.display = 'block'; results.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }

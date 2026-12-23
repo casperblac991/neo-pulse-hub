@@ -87,7 +87,25 @@ def clean_product(raw: dict[str, Any]) -> dict[str, Any] | None:
     else:
         product["specifications"] = {"ar": {}, "en": {}}
     product["affiliate_amazon"] = text(product.get("affiliate_amazon"))
-    product["affiliate_aliexpress"] = text(product.get("affiliate_aliexpress"))
+    # Direct product links only. Search links (Amazon /s or AliExpress
+    # wholesale/SearchText) are never rendered as product links.
+    asin = text(product.get("asin")).upper()
+    direct = bool(re.fullmatch(r"[A-Z0-9]{10}", asin)) and product.get("affiliate_verified") is True
+    exact = product.get("image_exact") is True and bool(product.get("image_source")) and "placehold.co" not in image
+    if direct:
+        product["asin"] = asin
+        product["affiliate_amazon"] = f"https://www.amazon.com/dp/{asin}?tag=neopulsehub09-20"
+    else:
+        product["asin"] = ""
+        product["affiliate_verified"] = False
+    product["catalog_visible"] = bool(direct and exact)
+    product["link_type"] = "direct" if product["catalog_visible"] else "hidden-unverified"
+    if not product["catalog_visible"]:
+        product["affiliate_amazon"] = ""
+    if not product["catalog_visible"]:
+        product["featured"] = False
+    ali = text(product.get("affiliate_aliexpress"))
+    product["affiliate_aliexpress"] = ali if "/item/" in ali else ""
     product["updated_at"] = text(product.get("updated_at") or product.get("updatedAt"))
     return product
 
@@ -324,9 +342,7 @@ def main() -> int:
     if not args.check and not args.write:
         parser.error("choose --check or --write")
 
-    # Deploy-time affiliate compliance: fill AliExpress links FIRST so the
-    # catalog is fully monetized before normalization and HTML injection.
-    run_helper_script("fill_aliexpress_links.py")
+    # No AliExpress search-link filler: only direct product links may render.
 
     # Deploy-time compliance: inject affiliate disclosure + tracker into all pages.
     run_helper_script("inject_affiliate_assets.py")

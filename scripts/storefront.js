@@ -146,7 +146,7 @@
       row('', function (p) {
         var amazonUrl = sellerLink(p.affiliate_amazon, 'amazon');
         var buy = amazonUrl
-          ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(amazonUrl) ? 'search' : 'direct') + '">' + (/\/s\?/.test(amazonUrl) ? (l === 'en' ? 'Search on Amazon' : 'ابحث في Amazon') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
+          ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="direct">' + (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع') + '</a>' : '';
         return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +
@@ -183,10 +183,11 @@
     }
     var budgetMatch = q.match(/(\d+(?:[.,]\d+)?)/);
     var budget = budgetMatch ? parseFloat(budgetMatch[1].replace(',', '.')) : null;
-    // Only verified exact-photo products are recommended; prices are not
+    // Only verified exact-photo direct-link products are recommended; prices are not
     // verified here, so a budget cannot be used to filter honestly.
     list = list.filter(function (p) {
-      return p && p.image_exact === true && Boolean(p.image_source) &&
+      return p && p.catalog_visible === true && p.affiliate_verified === true && p.image_exact === true && Boolean(p.image_source) &&
+        String(p.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') &&
         /^(?:https:\/\/|images\/products\/)/.test(String(p.image || ''));
     });
     var category = null;
@@ -201,8 +202,8 @@
     });
     var top = pool.slice(0, wantsCompare ? 2 : 3);
     if (!top.length) {
-      return l === 'en' ? 'No verified-photo products match yet. Try another category.'
-                        : 'لا توجد منتجات بصور موثقة مطابقة حالياً. جرّب فئة أخرى.';
+      return l === 'en' ? 'No verified direct-link products match yet. Try another category.'
+                        : 'لا توجد منتجات موثقة برابط مباشر مطابقة حالياً. جرّب فئة أخرى.';
     }
     var lines = top.map(function (p, i) {
       return (i + 1) + '. ' + nameOf(p, l) + ' — ' +

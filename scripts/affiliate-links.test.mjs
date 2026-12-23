@@ -255,4 +255,27 @@ noMatch(api.withAmazonTag('https://www.amazon.com/dp/B0?tag=other-20'), /other-2
   match(shell, /\/scripts\/consent\.js/, 'client shell loads consent.js');
 }
 
+/* ---- catalog: visible = exact photo + verified direct Amazon link only ---- */
+{
+  const catalog = JSON.parse(read('products.json'));
+  const visible = catalog.filter((p) => p.catalog_visible === true);
+  ok(visible.length > 0, 'catalog has visible products');
+  for (const p of visible) {
+    eq(p.image_exact, true, p.id + ' visible exact photo');
+    ok(p.image_source && !String(p.image).includes('placehold.co'), p.id + ' visible exact source');
+    eq(p.affiliate_verified, true, p.id + ' visible verified affiliate');
+    match(String(p.affiliate_amazon), /^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=neopulsehub09-20$/, p.id + ' visible direct Amazon link');
+    eq(p.asin, String(p.affiliate_amazon).match(/\/dp\/([A-Z0-9]{10})/)[1], p.id + ' ASIN matches link');
+    eq(p.affiliate_aliexpress, '', p.id + ' no AliExpress search link');
+  }
+  for (const p of catalog.filter((x) => x.featured)) eq(p.catalog_visible, true, p.id + ' featured must be visible');
+  for (const gen of ['scripts/catalog-page.js','scripts/deals-page.js','scripts/gift-recommender.js','scripts/storefront.js','index.html','product-detail.html','black-friday.html']) {
+    match(read(gen), /catalog_visible/, gen + ' filters hidden catalog products');
+  }
+  for (const page of ['products.html','buying-checklist.html','travel-kit.html','gift-finder.html','index.html']) {
+    noMatch(read(page), /amazon\.com\/s\?/, page + ' has no Amazon search links');
+    noMatch(read(page), /SearchText=/, page + ' has no AliExpress search links');
+  }
+}
+
 console.log(`affiliate-links: ${assertions} assertions passed (validator, ${generators.length} generators, python, consent no-choice/refused/granted)`);
