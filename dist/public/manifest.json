@@ -1,7 +1,7 @@
 {
-  "name": "NEO PULSE HUB — متجر الأجهزة الذكية",
+  "name": "NEO PULSE HUB — دليل مقارنة الأجهزة الذكية",
   "short_name": "NEO PULSE HUB",
-  "description": "متجر الأجهزة الذكية والتقنية المتطورة — ساعات ذكية، نظارات AR، أجهزة صحة",
+  "description": "دليل مقارنة أفلييت للأجهزة الذكية والتقنية — ساعات ذكية، نظارات AR، أجهزة صحة. لا نبيع ولا نشحن؛ الشراء عند البائع.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#020510",
@@ -9,7 +9,9 @@
   "orientation": "portrait-primary",
   "lang": "ar",
   "dir": "rtl",
-  "categories": ["shopping", "technology"],
+  "categories": [
+    "technology"
+  ],
   "icons": [
     {
       "src": "/favicon.svg",
@@ -36,13 +38,13 @@
       "name": "المنتجات",
       "short_name": "Products",
       "url": "/products.html",
-      "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
-    },
-    {
-      "name": "تتبع الطلب",
-      "short_name": "Track",
-      "url": "/track.html",
-      "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
     }
   ]
 }
