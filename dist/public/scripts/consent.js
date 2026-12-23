@@ -24,8 +24,28 @@
     en: { link: 'Privacy & measurement settings', title: 'Privacy & measurement settings', body: 'Google Analytics and ads are off by default and load only with your explicit consent. Cloudflare Web Analytics counts aggregate visits cookielessly, with no individual tracking. Refusing never blocks content.', accept: 'Accept measurement', refuse: 'Refuse measurement', close: 'Close', statusOn: 'Measurement is on with your consent.', statusOff: 'Measurement is off.' }
   };
   let loaded = false;
+  function stopMeasurement() {
+    // Withdrawal takes effect immediately on this page: GA opt-out flag,
+    // Consent Mode denied update, and clearing measurement storage.
+    // Already-loaded gtag.js cannot be unloaded, but ga-disable stops
+    // every further hit/event from this page.
+    window['ga-disable-' + GA_ID] = true;
+    window.__analyticsLoaded = false;
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    }
+    try { sessionStorage.removeItem('wnw_utm'); } catch (e) {}
+    try { localStorage.removeItem('nph_affiliate_log_v1'); localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {}
+    if (window.__wnwUtmMemory) window.__wnwUtmMemory = {};
+  }
   function loadMeasurement() {
-    if (loaded) return; loaded = true;
+    if (choice() !== 'granted') return;
+    window['ga-disable-' + GA_ID] = false;
+    if (loaded) {
+      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+      return;
+    }
+    loaded = true; window.__analyticsLoaded = true;
     const ga = document.createElement('script');
     ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     document.head.appendChild(ga);
@@ -75,7 +95,7 @@
     dlg.style.display = 'block';
     dlg.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
       const v = btn.getAttribute('data-neo-consent');
-      if (v === 'granted' || v === 'denied') { try { localStorage.setItem(KEY, v); } catch (e) {} if (v === 'granted') loadMeasurement(); }
+      if (v === 'granted' || v === 'denied') { try { localStorage.setItem(KEY, v); } catch (e) {} if (v === 'granted') { if (window.wnwPersistUtm) window.wnwPersistUtm(); loadMeasurement(); } else stopMeasurement(); }
       dlg.style.display = 'none';
     }));
   }
@@ -97,7 +117,7 @@
     icon.rel = 'icon'; icon.type = 'image/svg+xml'; icon.href = '/favicon.svg';
     document.head.appendChild(icon);
   }
-  window.NeoConsent = { openSettings, choice, refresh };
+  window.NeoConsent = { openSettings, choice, refresh, stopMeasurement };
   /* No MutationObserver: language switches call NeoConsent.refresh() / reload link text. */
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addLink); else addLink();
 })();
@@ -121,7 +141,16 @@
     ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function (k) {
       var v = q.get(k); if (v) utm[k] = String(v).slice(0, 100); /* preserve UTM case */
     });
-    if (Object.keys(utm).length) sessionStorage.setItem('wnw_utm', JSON.stringify(utm));
+    // UTM values stay in memory only until measurement consent is
+    // granted; nothing is written to sessionStorage before consent.
+    window.__wnwUtmMemory = utm;
+    window.wnwPersistUtm = function () {
+      try {
+        if (localStorage.getItem('neo_measurement_consent') !== 'granted') return;
+        if (window.__wnwUtmMemory && Object.keys(window.__wnwUtmMemory).length) sessionStorage.setItem('wnw_utm', JSON.stringify(window.__wnwUtmMemory));
+      } catch (e) {}
+    };
+    window.wnwPersistUtm();
   } catch (e) {}
   window.wnwInternalTraffic = function () {
     try { return localStorage.getItem('wnw_internal_traffic') === '1' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }
@@ -140,7 +169,7 @@
     if (typeof window.gtag !== 'function') return false;
     var consent = null;
     try { consent = localStorage.getItem('analytics_consent_' + location.hostname) || localStorage.getItem('neo_measurement_consent') || localStorage.getItem('fable_ga_consent'); } catch (e) {}
-    if (consent !== 'granted' && !window.__analyticsLoaded) return false;
+    if (consent !== 'granted') return false; // withdrawal stops lead events immediately
     lastLeadAt = now;
     var utm = {};
     try { utm = JSON.parse(sessionStorage.getItem('wnw_utm') || '{}'); } catch (e) {}
@@ -152,7 +181,8 @@
       transport_type: 'beacon'
     });
     if (window.wnwInternalTraffic()) params.traffic_type = 'internal';
-    window.gtag('event', 'generate_lead', params);
+    // One lead event only: firing generate_lead + qualify_lead for the
+    // same signup double-counted every gift/newsletter lead.
     window.gtag('event', 'qualify_lead', params);
     return true;
   };
