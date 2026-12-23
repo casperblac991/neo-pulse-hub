@@ -15,17 +15,17 @@
   document.documentElement.setAttribute('lang', l);
   document.documentElement.setAttribute('dir', l === 'en' ? 'ltr' : 'rtl');
   document.addEventListener('DOMContentLoaded', function () {
-    document.title = l === 'en' ? 'NEO PULSE HUB | The Future of Tech in Your Hands' : 'NEO PULSE HUB | مستقبل التقنية بين يديك';
+    document.title = l === 'en' ? 'NEO PULSE HUB | Choose the right tech and compare before you buy' : 'NEO PULSE HUB | اختار التقنية المناسبة ليك وقارن قبل الشراء';
   });
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEO PULSE HUB | مستقبل التقنية بين يديك</title>
+<title>NEO PULSE HUB | اختار التقنية المناسبة ليك وقارن قبل الشراء</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-	<meta name="description" id="metaDescription" content="NEO PULSE HUB سوق عالمي للمنتجات التقنية الذكية: ساعات، سماعات، منزل ذكي وأجهزة AI مع توصيات واضحة وروابط شراء موثوقة.">
-	<meta name="keywords" content="smart technology marketplace, AI products, smartwatches, earbuds, smart home, متجر تقنية, منتجات ذكاء اصطناعي">
+	<meta name="description" id="metaDescription" content="NEO PULSE HUB دليل مقارنة للتقنية الذكية: اختار التقنية المناسبة ليك وقارن قبل الشراء. لا نبيع ولا نشحن؛ السعر النهائي والتوصيل عند البائع.">
+	<meta name="keywords" content="tech comparison guide, AI products, smartwatches, earbuds, smart home, دليل مقارنة تقنية, منتجات ذكاء اصطناعي">
 	<meta property="og:title" content="NEO PULSE HUB">
-	<meta property="og:description" content="Global smart technology marketplace with Arabic and English support.">
+	<meta property="og:description" content="Arabic and English tech comparison guide. We do not sell or ship; final price and delivery are with the seller.">
 	<meta property="og:locale" content="ar_AR">
 	<meta property="og:locale:alternate" content="en_US">
 	<meta name="twitter:card" content="summary_large_image">
@@ -395,7 +395,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
   "@type": "WebSite",
   "name": "NEO PULSE HUB",
   "url": "https://neo-pulse-hub.it.com/",
-  "description": "متجر التقنية الذكي - أفضل ساعات ذكية، سماعات، منتجات تقنية بأسعار منافسة",
+  "description": "دليل مقارنة للتقنية الذكية: ساعات وسماعات ومنتجات تقنية — قارن قبل الشراء، والسعر النهائي عند البائع",
   "potentialAction": {
     "@type": "SearchAction",
     "target": "https://neo-pulse-hub.it.com/products.html?search={search_term_string}",
@@ -410,7 +410,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:3rem
   "name": "NEO PULSE HUB",
   "url": "https://neo-pulse-hub.it.com",
   "logo": "https://neo-pulse-hub.it.com/images/NPH-001.jpg",
-  "description": "متجر التقنية الذكي متخصص في الساعات الذكية والسماعات والمنتجات التقنية",
+  "description": "دليل مقارنة متخصص في الساعات الذكية والسماعات والمنتجات التقنية؛ لا نبيع ولا نشحن",
   "sameAs": [
     "https://twitter.com/neopulsehub",
     "https://instagram.com/neopulsehub"
@@ -589,13 +589,19 @@ nav{min-height:64px;box-sizing:border-box}
 <section class="hero">
   <div class="hero-orb hero-orb-1"></div><div class="hero-orb hero-orb-2"></div>
   <div class="hero-content">
-    <div class="hero-badge"><span class="dot"></span><span data-i18n="hero_badge">🤖 منتجات الذكاء الاصطناعي — متاحة الآن</span></div>
+    <div class="hero-badge"><span class="dot"></span><span data-i18n="hero_badge">🧭 دليل مقارنة تقني — عربي وإنجليزي</span></div>
     <h1 class="hero-title">NEO PULSE HUB</h1>
-    <div class="hero-sub-title" data-i18n="hero_subtitle">مستقبل التقنية بين يديك</div>
-    <p class="hero-desc" data-i18n="hero_desc">متجرك المتخصص لأحدث منتجات الذكاء الاصطناعي والتقنية الذكية. من الساعات الذكية إلى الملحقات الذكية - كل ما تحتاجه في مكان واحد.</p>
+    <div class="hero-sub-title" data-i18n="hero_subtitle">اختار التقنية المناسبة ليك وقارن قبل الشراء</div>
+    <p class="hero-desc" data-i18n="hero_desc">دليل مقارنة يساعدك تختار: نقارن المنتجات ونوضح لمن تناسب، ولا نبيع ولا نشحن. السعر النهائي والتوصيل والضمان عند البائع.</p>
     <div class="hero-btns">
-      <a href="/products" class="btn btn-primary">🛍️ <span data-i18n="shop_now">تسوق الآن</span></a>
-      <a href="#products" class="btn btn-outline">⚡ <span data-i18n="see_featured">المنتجات المميزة</span></a>
+      <a href="/products" class="btn btn-primary" data-hero-cta="compare_best_products" onclick="trackHeroCta()">⚖️ <span data-i18n="shop_now">قارن أفضل المنتجات</span></a>
+      <a href="#categories" class="btn btn-outline">🧭 <span data-i18n="see_featured">شوف الفئات</span></a>
+    </div>
+    <div class="hero-cats" aria-label="Categories" style="display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.1rem">
+      <button type="button" class="btn btn-outline" style="padding:.55rem 1.1rem" onclick="filterProducts('smartwatch')">⌚ <span data-i18n="cat_smartwatch">ساعات ذكية</span></button>
+      <button type="button" class="btn btn-outline" style="padding:.55rem 1.1rem" onclick="filterProducts('earbuds')">🎧 <span data-i18n="cat_earbuds">سماعات ذكية</span></button>
+      <button type="button" class="btn btn-outline" style="padding:.55rem 1.1rem" onclick="filterProducts('smart-home')">🏠 <span data-i18n="cat_smarthome">المنزل الذكي</span></button>
+      <button type="button" class="btn btn-outline" style="padding:.55rem 1.1rem" onclick="filterProducts('health')">❤️ <span data-i18n="cat_health">الصحة الذكية</span></button>
     </div>
     <div class="growth-status" aria-live="polite">
       <div class="growth-status-main"><span class="growth-status-dot"></span><div><div class="growth-status-title" data-i18n="growth_title">محرك النمو العالمي يعمل</div><div class="growth-status-sub" id="growthCycleAt">تتم المزامنة كل 6 ساعات</div></div></div>
@@ -611,12 +617,12 @@ nav{min-height:64px;box-sizing:border-box}
   </div>
 </section>
 
-<section class="section" style="padding-top:2rem">
+<section class="section" id="categories" style="padding-top:2rem">
   <div class="section-inner">
     <div class="section-header reveal">
       <div class="section-tag" data-i18n="categories_tag">الفئات</div>
-      <h2 class="section-title" data-i18n="categories_title">تسوق حسب الفئة</h2>
-      <p class="section-sub" data-i18n="categories_sub">اختر من أحدث فئات التقنية الذكية</p>
+      <h2 class="section-title" data-i18n="categories_title">قارن حسب الفئة</h2>
+      <p class="section-sub" data-i18n="categories_sub">ابدأ بفئة واحدة وقارن الخيارات الموثقة قبل ما تروح للبائع</p>
     </div>
     <div class="categories-grid reveal" id="categoriesGrid">
       <button type="button" class="cat-card" onclick="filterProducts(\'smartwatch\')"><div class="cat-icon">⌚</div><div class="cat-name" data-i18n="cat_smartwatch">ساعات ذكية</div><div class="cat-count" data-cat-count="smartwatch" data-count="10">10 منتجات</div></button>
@@ -648,7 +654,7 @@ nav{min-height:64px;box-sizing:border-box}
       <h2 class="section-title" data-i18n="lead_title">ساعات ذكية: أيّها تناسبك؟</h2>
       <p class="section-sub" data-i18n="lead_sub">الساعات الذكية هي أكبر فئة بصور دقيقة موثقة في كتالوجنا (11 منتجاً). خمسة اختيارات عملية — الفرق الحقيقي هو هاتفك وهدفك، لا السعر وحده.</p>
     </div>
-    <p class="lead-disclosure" data-i18n="lead_disclosure">⚠️ إفصاح: الروابط التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر والتوفر والشحن والضمان عند البائع. «ابحث عند البائع» يعني رابط بحث، لا صفحة منتج مباشرة.</p>
+    <p class="lead-disclosure" data-i18n="lead_disclosure">⚠️ إفصاح: الروابط التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر والتوفر والشحن والضمان عند البائع. «ابحث في Amazon» يعني رابط بحث، لا صفحة منتج مباشرة.</p>
     <div class="lead-grid">
       <article class="lead-card">
         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Watch%20Series%209%20%28cropped%29.jpg?width=800" alt="Apple Watch Series 9" loading="lazy" width="800" height="600">
@@ -679,7 +685,7 @@ nav{min-height:64px;box-sizing:border-box}
         <p class="lead-who" data-i18n="lead3_who">لمن يريد بديل Wear OS</p>
         <p class="lead-diff" data-i18n="lead3_diff">خيار أندرويد خارج Samsung؛ قارن توافق هاتفك والتطبيقات التي تحتاجها قبل الحسم.</p>
         <div class="lead-actions">
-          <a href="https://www.amazon.com/s?k=TicWatch+Pro+5&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0012" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث عند البائع (أمازون)</span></a>
+          <a href="https://www.amazon.com/s?k=TicWatch+Pro+5&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0012" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث في Amazon</span></a>
           <a href="/product-detail?id=NPH-EXP-0012" class="buy-btn lead-guide" data-i18n="lead_guide">اقرأ الدليل</a>
         </div>
       </article>
@@ -690,7 +696,7 @@ nav{min-height:64px;box-sizing:border-box}
         <p class="lead-who" data-i18n="lead4_who">للرياضة والهواء الطلق</p>
         <p class="lead-diff" data-i18n="lead4_diff">موجّهة للتمرين والأنشطة الخارجية أكثر من الإشعارات اليومية؛ إن كان هدفك مكالمات وتطبيقات فقط فهي أكثر مما تحتاج.</p>
         <div class="lead-actions">
-          <a href="https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0007" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث عند البائع (أمازون)</span></a>
+          <a href="https://www.amazon.com/s?k=Garmin+Fenix+7X+Pro&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0007" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث في Amazon</span></a>
           <a href="/product-detail?id=NPH-EXP-0007" class="buy-btn lead-guide" data-i18n="lead_guide">اقرأ الدليل</a>
         </div>
       </article>
@@ -701,7 +707,7 @@ nav{min-height:64px;box-sizing:border-box}
         <p class="lead-who" data-i18n="lead5_who">لمن يركّز على الصحة والنوم</p>
         <p class="lead-diff" data-i18n="lead5_diff">أقرب لتتبع الصحة اليومي منها لساعة تطبيقات كاملة؛ قارن ما تحتاجه فعلاً: صحة أم تطبيقات هاتف؟</p>
         <div class="lead-actions">
-          <a href="https://www.amazon.com/s?k=Fitbit+Sense+2&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0008" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث عند البائع (أمازون)</span></a>
+          <a href="https://www.amazon.com/s?k=Fitbit+Sense+2&amp;tag=neopulsehub09-20&amp;ref=nosim" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-lead-smartwatch" data-product-id="NPH-EXP-0008" data-category="smartwatch" data-link-type="search"><span data-i18n="search_amazon_btn">ابحث في Amazon</span></a>
           <a href="/product-detail?id=NPH-EXP-0008" class="buy-btn lead-guide" data-i18n="lead_guide">اقرأ الدليل</a>
         </div>
       </article>
@@ -715,10 +721,10 @@ nav{min-height:64px;box-sizing:border-box}
     <div class="section-header reveal">
       <div class="section-tag" data-i18n="products_tag">المنتجات</div>
       <h2 class="section-title" data-i18n="products_title" id="productsTitle">المنتجات المميزة</h2>
-      <p class="section-sub" data-i18n="products_sub">قارن عند البائع: السعر والضمان والشحن حسب المتجر وبلدك</p>
+      <p class="section-sub" data-i18n="products_sub">قارن قبل الشراء: السعر والضمان والتوصيل عند البائع وحسب بلدك</p>
     </div>
+    <p class="affiliate-note" style="margin:0 auto 1.5rem;max-width:820px" data-i18n="affiliate_note">⚠️ إفصاح أفلييت: أزرار البائع التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر النهائي والتوصيل عند البائع.</p>
     <div class="products-grid" id="productsGrid"></div>
-    <p class="affiliate-note" style="margin-top:1.5rem" data-i18n="affiliate_note">⚠️ بعض الروابط روابط أفلييت — نحصل على عمولة صغيرة بدون تكلفة إضافية عليك</p>
     <div style="text-align:center;margin-top:2rem" class="reveal">
       <a href="/products" class="btn btn-outline"><span data-i18n="view_all">عرض المنتجات الموثقة ←</span></a>
     </div>
@@ -730,7 +736,7 @@ nav{min-height:64px;box-sizing:border-box}
     <div class="section-header reveal">
       <div class="section-tag" data-i18n="features_tag">لماذا نحن</div>
       <h2 class="section-title" data-i18n="features_title">مميزات NEO PULSE HUB</h2>
-      <p class="section-sub" data-i18n="features_sub">تجربة تسوق مستقبلية مدعومة بالذكاء الاصطناعي</p>
+      <p class="section-sub" data-i18n="features_sub">دليل مقارنة يساعدك تختار بثقة قبل الشراء من البائع</p>
     </div>
     <div class="features-grid">
       <div class="feature-card reveal"><div class="feature-icon">🛡️</div><div class="feature-title" data-i18n="f1t">روابط بائعين رسميين</div><div class="feature-desc" data-i18n="f1d">الضمان والإرجاع حسب البائع وبلدك — تحقق في صفحة المنتج قبل الشراء.</div></div>
@@ -915,16 +921,16 @@ function syncCountLabels(exact) {
 
 const T = {
   ar: {
-    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا", nav_gift:"🎁 هدايا AI", nav_deals:"⚡ عروض الساعة", nav_battle:"⚔️ معركة المنتجات", nav_explore:"🧭 استكشف", nav_index:"☰ الفهرس", buy_amazon_btn:"تحقق من السعر عند البائع", search_amazon_btn:"ابحث عند البائع (أمازون)", lead_tag:"الفئة الأقوى عندنا", lead_title:"ساعات ذكية: أيّها تناسبك؟", lead_sub:"الساعات الذكية هي أكبر فئة بصور دقيقة موثقة في كتالوجنا (11 منتجاً). خمسة اختيارات عملية — الفرق الحقيقي هو هاتفك وهدفك، لا السعر وحده.", lead_disclosure:"⚠️ إفصاح: الروابط التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر والتوفر والشحن والضمان عند البائع. «ابحث عند البائع» يعني رابط بحث، لا صفحة منتج مباشرة.", lead_exact:"✓ صورة المنتج نفسه — موثقة", lead_guide:"اقرأ الدليل", lead_all:"كل الساعات الذكية الموثقة ←", lead1_who:"لمن هاتفه iPhone", lead1_diff:"الاختيار الطبيعي داخل منظومة Apple؛ بلا iPhone تفقد أغلب المزايا، فلا تقارنها بساعات أندرويد على السعر فقط.", lead2_who:"لمن هاتفه Samsung / أندرويد", lead2_diff:"الأقرب لمنظومة Galaxy؛ إن كان هاتفك iPhone فهي ليست بديلاً مكافئاً لـApple Watch.", lead3_who:"لمن يريد بديل Wear OS", lead3_diff:"خيار أندرويد خارج Samsung؛ قارن توافق هاتفك والتطبيقات التي تحتاجها قبل الحسم.", lead4_who:"للرياضة والهواء الطلق", lead4_diff:"موجّهة للتمرين والأنشطة الخارجية أكثر من الإشعارات اليومية؛ إن كان هدفك مكالمات وتطبيقات فقط فهي أكثر مما تحتاج.", lead5_who:"لمن يركّز على الصحة والنوم", lead5_diff:"أقرب لتتبع الصحة اليومي منها لساعة تطبيقات كاملة؛ قارن ما تحتاجه فعلاً: صحة أم تطبيقات هاتف؟", compare_btn:"⚖️ قارن", chat_title:"🤖 مساعد NEO PULSE", chat_placeholder:"اسأل عن منتج أو اطلب مقارنة…", chat_send:"إرسال", chat_hello:"🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.",
-    hero_badge:"⚡ تحديث عالمي كل 6 ساعات — متاح الآن", hero_subtitle:"مستقبل التقنية بين يديك",
-    hero_desc:"دليلك لأحدث منتجات الذكاء الاصطناعي والتقنية الذكية. قارن المواصفات، وتحقق من السعر النهائي عند البائع قبل الشراء.",
-    shop_now:"تسوق الآن", see_featured:"المنتجات المميزة", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتجاً بصور موثقة", growth_source:"مصدر البيانات",
+    nav_home:"الرئيسية", nav_products:"المنتجات", nav_blog_ar:"📝 المدونة", nav_about:"من نحن", nav_contact:"اتصل بنا", nav_gift:"🎁 هدايا AI", nav_deals:"⚡ عروض الساعة", nav_battle:"⚔️ معركة المنتجات", nav_explore:"🧭 استكشف", nav_index:"☰ الفهرس", buy_amazon_btn:"تحقق من السعر عند البائع", search_amazon_btn:"ابحث في Amazon", lead_tag:"الفئة الأقوى عندنا", lead_title:"ساعات ذكية: أيّها تناسبك؟", lead_sub:"الساعات الذكية هي أكبر فئة بصور دقيقة موثقة في كتالوجنا (11 منتجاً). خمسة اختيارات عملية — الفرق الحقيقي هو هاتفك وهدفك، لا السعر وحده.", lead_disclosure:"⚠️ إفصاح: الروابط التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر والتوفر والشحن والضمان عند البائع. «ابحث في Amazon» يعني رابط بحث، لا صفحة منتج مباشرة.", lead_exact:"✓ صورة المنتج نفسه — موثقة", lead_guide:"اقرأ الدليل", lead_all:"كل الساعات الذكية الموثقة ←", lead1_who:"لمن هاتفه iPhone", lead1_diff:"الاختيار الطبيعي داخل منظومة Apple؛ بلا iPhone تفقد أغلب المزايا، فلا تقارنها بساعات أندرويد على السعر فقط.", lead2_who:"لمن هاتفه Samsung / أندرويد", lead2_diff:"الأقرب لمنظومة Galaxy؛ إن كان هاتفك iPhone فهي ليست بديلاً مكافئاً لـApple Watch.", lead3_who:"لمن يريد بديل Wear OS", lead3_diff:"خيار أندرويد خارج Samsung؛ قارن توافق هاتفك والتطبيقات التي تحتاجها قبل الحسم.", lead4_who:"للرياضة والهواء الطلق", lead4_diff:"موجّهة للتمرين والأنشطة الخارجية أكثر من الإشعارات اليومية؛ إن كان هدفك مكالمات وتطبيقات فقط فهي أكثر مما تحتاج.", lead5_who:"لمن يركّز على الصحة والنوم", lead5_diff:"أقرب لتتبع الصحة اليومي منها لساعة تطبيقات كاملة؛ قارن ما تحتاجه فعلاً: صحة أم تطبيقات هاتف؟", compare_btn:"⚖️ قارن", chat_title:"🤖 مساعد NEO PULSE", chat_placeholder:"اسأل عن منتج أو اطلب مقارنة…", chat_send:"إرسال", chat_hello:"🤖 مرحباً! اسألني عن منتج من كتالوجنا أو اطلب مقارنة.",
+    hero_badge:"🧭 دليل مقارنة تقني — عربي وإنجليزي", hero_subtitle:"اختار التقنية المناسبة ليك وقارن قبل الشراء",
+    hero_desc:"دليل مقارنة يساعدك تختار: نقارن المنتجات ونوضح لمن تناسب، ولا نبيع ولا نشحن. السعر النهائي والتوصيل والضمان عند البائع.",
+    shop_now:"قارن أفضل المنتجات", see_featured:"شوف الفئات", growth_title:"محرك النمو العالمي يعمل", growth_products:"منتجاً بصور موثقة", growth_source:"مصدر البيانات",
     stat_products:"منتجاً بصور موثقة", stat_customers:"فئات منتجات", stat_satisfaction:"لغتان: عربي وإنجليزي", stat_featured:"منتجات مميزة",
-    categories_tag:"الفئات", categories_title:"تسوق حسب الفئة", categories_sub:"اختر من أحدث فئات التقنية الذكية",
+    categories_tag:"الفئات", categories_title:"قارن حسب الفئة", categories_sub:"ابدأ بفئة واحدة وقارن الخيارات الموثقة قبل ما تروح للبائع",
     cat_smartwatch:"ساعات ذكية", cat_glasses:"نظارات ذكية", cat_health:"الصحة الذكية", cat_smarthome:"المنزل الذكي", cat_earbuds:"سماعات ذكية", cat_productivity:"الإنتاجية",
-    products_tag:"المنتجات", products_title:"المنتجات المميزة", products_sub:"قارن عند البائع: السعر والضمان والشحن حسب المتجر وبلدك",
+    products_tag:"المنتجات", products_title:"المنتجات المميزة", products_sub:"قارن قبل الشراء: السعر والضمان والتوصيل عند البائع وحسب بلدك",
     view_all:"عرض المنتجات الموثقة ←",
-    features_tag:"لماذا نحن", features_title:"مميزات NEO PULSE HUB", features_sub:"تجربة تسوق مستقبلية مدعومة بالذكاء الاصطناعي",
+    features_tag:"لماذا نحن", features_title:"مميزات NEO PULSE HUB", features_sub:"دليل مقارنة يساعدك تختار بثقة قبل الشراء من البائع",
     f1t:"روابط بائعين رسميين", f1d:"الضمان والإرجاع حسب البائع وبلدك — تحقق في صفحة المنتج قبل الشراء.",
     f2t:"قارن قبل الشراء", f2d:"نجمع المنتجات للمقارنة؛ السعر النهائي دائماً في صفحة البائع.",
     f3t:"مقارنات AI ذكية", f3d:"مراجعات وتحليلات مدعومة بالذكاء الاصطناعي تساعدك على الاختيار.",
@@ -936,22 +942,22 @@ const T = {
     footer_store:"الفئات", footer_about:"من نحن", footer_contact:"اتصل بنا", footer_support:"قانوني", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة",
     chat_greeting:"👋 مرحباً! هل تحتاج مساعدة في اختيار منتج؟", chat_btn:"🤖 تحدث مع مساعد AI",
     buy_amazon:"🛒 أمازون", buy_ali:"🔥 AliExpress",
-    affiliate_note:"⚠️ بعض الروابط روابط أفلييت — نحصل على عمولة صغيرة بدون تكلفة إضافية عليك",
+    affiliate_note:"⚠️ إفصاح أفلييت: أزرار البائع التالية روابط أفلييت — قد نحصل على عمولة بدون تكلفة إضافية عليك. لا نبيع ولا نشحن؛ السعر النهائي والتوصيل عند البائع.",
     subscribe_ok:"✅ تم حفظ بريدك. تحقق من بريدك واضغط رابط التأكيد لتفعيل الاشتراك (صالح 48 ساعة).", subscribe_retry:"✅ تم حفظ بريدك كاشتراك معلّق، لكن تعذر إرسال بريد التأكيد الآن. حاول الاشتراك مرة أخرى بعد قليل لإعادة إرساله.", subscribe_err:"يرجى إدخال بريد إلكتروني صحيح",
     load_error:"⚠️ تعذر تحميل المنتجات، يرجى تحديث الصفحة",
-    modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك", modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح تسوق ذكية من الخبراء", modal_b4:"أول من يعرف بالمنتجات الجديدة", modal_thanks:"شكراً لاشتراكك!", modal_soon:"سيصلك أول عرض خاص في أقرب وقت", modal_name:"الاسم الكامل", modal_email:"البريد الإلكتروني", modal_interests:"اهتماماتك (اختياري)", cnt_suffix:" منتجات", nav_guides:"📚 أدلة الشراء", close_menu:"إغلاق القائمة", disclosure_bar:"يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل", consent:"أوافق على استقبال عروض ترويجية (إلغاء الاشتراك في أي وقت)", email_placeholder:"بريدك الإلكتروني...", footer_blog:"المدونة", footer_privacy:"سياسة الخصوصية", footer_terms:"الشروط والأحكام", footer_disclosure:"إفصاح الأفلييت", footer_telegram:"بوت تيليجرام", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة", affiliate_site:"موقع أفلييت · neo-pulse-hub.it.com", chat_prompt1:"سماعات بصور موثقة", chat_prompt2:"قارن ساعتين للرياضة", chat_prompt3:"هدية تقنية لصديق", page_title:"NEO PULSE HUB | مستقبل التقنية بين يديك", meta_desc:"NEO PULSE HUB دليل عالمي للمنتجات التقنية الذكية: ساعات وسماعات ومنزل ذكي وأجهزة AI مع مقارنات واضحة وروابط بائعين.", open_menu:"فتح القائمة", chat_aria:"مساعد NEO PULSE", chat_close:"إغلاق المساعد", chat_prompts_aria:"اقتراحات سريعة", chat_input_aria:"رسالة إلى مساعد NEO PULSE", chat_btn_aria:"فتح مساعد AI", qr_aria:"رموز QR للمنصات والحسابات", social_facebook:"فيسبوك", social_instagram:"إنستغرام", social_youtube:"يوتيوب", blog_ar_link:"📝 مقالات عربية", blog_en_link:"📝 المدونة الإنجليزية", modal_name_ph:"أدخل اسمك", modal_interests_ph:"مثال: ساعات ذكية، سماعات", modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن", qr_title:"📱 امسح QR وافتح منصاتنا وحساباتنا مباشرة", qr_sub:"أو اضغط على أي بطاقة لفتح الرابط مباشرة · Weaver NEO MindWeave", social_desc:"🌙 تفسير الأحلام | 🛒 عروض تقنية | 🤖 أدوات AI | 📚 قصص أطفال عربية مجانية — Barcelona", eco_title:"🌐 منصاتنا الأربع — كل شيء في مكان واحد", eco_dream:"تفسير الأحلام", eco_neo:"عروض تقنية", eco_ai:"تعلّم الذكاء الاصطناعي", eco_kids:"قصص الأطفال"
+    modal_title:"🎁 اشترك في نشرتنا", modal_sub:"احصل على أفضل العروض والمنتجات الجديدة مباشرة في بريدك", modal_b1:"عروض حصرية وخصومات خاصة", modal_b2:"تقارير منتجات يومية احترافية", modal_b3:"نصائح اختيار ومقارنة قبل الشراء", modal_b4:"أول من يعرف بالمنتجات الجديدة", modal_thanks:"شكراً لاشتراكك!", modal_soon:"سيصلك أول عرض خاص في أقرب وقت", modal_name:"الاسم الكامل", modal_email:"البريد الإلكتروني", modal_interests:"اهتماماتك (اختياري)", cnt_suffix:" منتجات", nav_guides:"📚 أدلة الشراء", close_menu:"إغلاق القائمة", disclosure_bar:"يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل", consent:"أوافق على استقبال عروض ترويجية (إلغاء الاشتراك في أي وقت)", email_placeholder:"بريدك الإلكتروني...", footer_blog:"المدونة", footer_privacy:"سياسة الخصوصية", footer_terms:"الشروط والأحكام", footer_disclosure:"إفصاح الأفلييت", footer_telegram:"بوت تيليجرام", footer_copy:"© 2026 NEO PULSE HUB — جميع الحقوق محفوظة", affiliate_site:"موقع أفلييت · neo-pulse-hub.it.com", chat_prompt1:"سماعات بصور موثقة", chat_prompt2:"قارن ساعتين للرياضة", chat_prompt3:"هدية تقنية لصديق", page_title:"NEO PULSE HUB | اختار التقنية المناسبة ليك وقارن قبل الشراء", meta_desc:"NEO PULSE HUB دليل مقارنة للتقنية الذكية: اختار التقنية المناسبة ليك وقارن قبل الشراء. لا نبيع ولا نشحن؛ السعر النهائي والتوصيل عند البائع.", open_menu:"فتح القائمة", chat_aria:"مساعد NEO PULSE", chat_close:"إغلاق المساعد", chat_prompts_aria:"اقتراحات سريعة", chat_input_aria:"رسالة إلى مساعد NEO PULSE", chat_btn_aria:"فتح مساعد AI", qr_aria:"رموز QR للمنصات والحسابات", social_facebook:"فيسبوك", social_instagram:"إنستغرام", social_youtube:"يوتيوب", blog_ar_link:"📝 مقالات عربية", blog_en_link:"📝 المدونة الإنجليزية", modal_name_ph:"أدخل اسمك", modal_interests_ph:"مثال: ساعات ذكية، سماعات", modal_agree:"أوافق على استقبال رسائل بريدية", modal_submit:"اشترك الآن", qr_title:"📱 امسح QR وافتح منصاتنا وحساباتنا مباشرة", qr_sub:"أو اضغط على أي بطاقة لفتح الرابط مباشرة · Weaver NEO MindWeave", social_desc:"🌙 تفسير الأحلام | 🛒 عروض تقنية | 🤖 أدوات AI | 📚 قصص أطفال عربية مجانية — Barcelona", eco_title:"🌐 منصاتنا الأربع — كل شيء في مكان واحد", eco_dream:"تفسير الأحلام", eco_neo:"عروض تقنية", eco_ai:"تعلّم الذكاء الاصطناعي", eco_kids:"قصص الأطفال"
   },
   en: {
-    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact", nav_gift:"🎁 AI Gifts", nav_deals:"⚡ Hourly Deals", nav_battle:"⚔️ Product Battle", nav_explore:"🧭 Explore", nav_index:"☰ Index", buy_amazon_btn:"Check price at seller", search_amazon_btn:"Search at seller (Amazon)", lead_tag:"Our strongest category", lead_title:"Smartwatches: which one fits you?", lead_sub:"Smartwatches are the largest verified exact-photo category in our catalog (11 products). Five practical picks — the real difference is your phone and your goal, not price alone.", lead_disclosure:"⚠️ Disclosure: the links below are affiliate links — we may earn a commission at no extra cost to you. We do not sell or ship; price, availability, shipping and warranty are the seller's. “Search at seller” means a search link, not a direct product page.", lead_exact:"✓ Exact product photo — verified", lead_guide:"Read guide", lead_all:"All verified smartwatches →", lead1_who:"If your phone is an iPhone", lead1_diff:"The natural pick inside the Apple ecosystem; without an iPhone you lose most features, so do not compare it with Android watches on price alone.", lead2_who:"If your phone is Samsung / Android", lead2_diff:"Closest to the Galaxy ecosystem; if your phone is an iPhone it is not an equivalent substitute for Apple Watch.", lead3_who:"If you want a Wear OS alternative", lead3_diff:"An Android option outside Samsung; compare your phone compatibility and the apps you need before deciding.", lead4_who:"For sport and the outdoors", lead4_diff:"Built around training and outdoor activity more than daily notifications; if you only want calls and apps, it is more than you need.", lead5_who:"If health and sleep come first", lead5_diff:"Closer to daily health tracking than a full app watch; compare what you really need: health or phone apps?", compare_btn:"⚖️ Compare", chat_title:"🤖 NEO PULSE Assistant", chat_placeholder:"Ask about a product or request a comparison…", chat_send:"Send", chat_hello:"🤖 Hello! Ask me about a catalog product or request a comparison.",
-    hero_badge:"⚡ Global refresh every 6 hours — Live", hero_subtitle:"The Future of Tech in Your Hands",
-    hero_desc:"Your guide to the latest AI products and smart technology. Compare specs, and check the final price with the seller before buying.",
-    shop_now:"Shop Now", see_featured:"Featured Products", growth_title:"Global growth engine is live", growth_products:"verified-photo products", growth_source:"data source",
+    nav_home:"Home", nav_products:"Products", nav_blog_ar:"📝 Blog", nav_about:"About", nav_contact:"Contact", nav_gift:"🎁 AI Gifts", nav_deals:"⚡ Hourly Deals", nav_battle:"⚔️ Product Battle", nav_explore:"🧭 Explore", nav_index:"☰ Index", buy_amazon_btn:"Check price at seller", search_amazon_btn:"Search on Amazon", lead_tag:"Our strongest category", lead_title:"Smartwatches: which one fits you?", lead_sub:"Smartwatches are the largest verified exact-photo category in our catalog (11 products). Five practical picks — the real difference is your phone and your goal, not price alone.", lead_disclosure:"⚠️ Disclosure: the links below are affiliate links — we may earn a commission at no extra cost to you. We do not sell or ship; price, availability, shipping and warranty are the seller's. “Search on Amazon” means a search link, not a direct product page.", lead_exact:"✓ Exact product photo — verified", lead_guide:"Read guide", lead_all:"All verified smartwatches →", lead1_who:"If your phone is an iPhone", lead1_diff:"The natural pick inside the Apple ecosystem; without an iPhone you lose most features, so do not compare it with Android watches on price alone.", lead2_who:"If your phone is Samsung / Android", lead2_diff:"Closest to the Galaxy ecosystem; if your phone is an iPhone it is not an equivalent substitute for Apple Watch.", lead3_who:"If you want a Wear OS alternative", lead3_diff:"An Android option outside Samsung; compare your phone compatibility and the apps you need before deciding.", lead4_who:"For sport and the outdoors", lead4_diff:"Built around training and outdoor activity more than daily notifications; if you only want calls and apps, it is more than you need.", lead5_who:"If health and sleep come first", lead5_diff:"Closer to daily health tracking than a full app watch; compare what you really need: health or phone apps?", compare_btn:"⚖️ Compare", chat_title:"🤖 NEO PULSE Assistant", chat_placeholder:"Ask about a product or request a comparison…", chat_send:"Send", chat_hello:"🤖 Hello! Ask me about a catalog product or request a comparison.",
+    hero_badge:"🧭 Tech comparison guide — Arabic & English", hero_subtitle:"Choose the right tech for you and compare before you buy",
+    hero_desc:"A comparison guide that helps you choose: we compare products and say who each one fits. We do not sell or ship — final price, delivery and warranty are with the seller.",
+    shop_now:"Compare best products", see_featured:"Browse categories", growth_title:"Global growth engine is live", growth_products:"verified-photo products", growth_source:"data source",
     stat_products:"Verified-Photo Products", stat_customers:"Product Categories", stat_satisfaction:"Languages: Arabic & English", stat_featured:"Featured Products",
-    categories_tag:"Categories", categories_title:"Shop by Category", categories_sub:"Choose from the latest smart tech categories",
+    categories_tag:"Categories", categories_title:"Compare by category", categories_sub:"Start with one category and compare verified options before going to the seller",
     cat_smartwatch:"Smart Watches", cat_glasses:"Smart Glasses", cat_health:"Smart Health", cat_smarthome:"Smart Home", cat_earbuds:"Smart Earbuds", cat_productivity:"Productivity",
-    products_tag:"Products", products_title:"Featured Products", products_sub:"Compare at the seller: price, warranty and shipping depend on the store and your country",
+    products_tag:"Products", products_title:"Featured Products", products_sub:"Compare before buying: price, warranty and delivery are with the seller and depend on your country",
     view_all:"View Verified Products →",
-    features_tag:"Why Us", features_title:"NEO PULSE HUB Features", features_sub:"Futuristic shopping experience powered by AI",
+    features_tag:"Why Us", features_title:"NEO PULSE HUB Features", features_sub:"A comparison guide that helps you choose with confidence before buying from the seller",
     f1t:"Seller links", f1d:"Warranty and returns depend on the seller and your country — check the product page before buying.",
     f2t:"Compare before buying", f2d:"We gather products for comparison; the final price is always on the seller page.",
     f3t:"Smart AI Comparisons", f3d:"AI-powered reviews and analysis to help you choose the best for your needs.",
@@ -963,10 +969,10 @@ const T = {
     footer_store:"Categories", footer_about:"About Us", footer_contact:"Contact Us", footer_support:"Legal", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved",
     chat_greeting:"👋 Hello! Need help choosing a product?", chat_btn:"🤖 Chat with AI Assistant",
     buy_amazon:"🛒 Amazon", buy_ali:"🔥 AliExpress",
-    affiliate_note:"⚠️ Some links are affiliate links — we earn a small commission at no extra cost to you",
+    affiliate_note:"⚠️ Affiliate disclosure: the seller buttons below are affiliate links — we may earn a commission at no extra cost to you. We do not sell or ship; final price and delivery are with the seller.",
     subscribe_ok:"✅ Your email is saved. Check your inbox and click the confirmation link to activate your subscription (valid 48 hours).", subscribe_retry:"✅ Your email is saved as pending, but the confirmation email could not be sent now. Please subscribe again shortly to resend it.", subscribe_err:"Please enter a valid email address",
     load_error:"⚠️ Failed to load products, please refresh",
-    modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best offers and new products directly in your inbox", modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Smart shopping tips from experts", modal_b4:"Be first to know about new products", modal_thanks:"Thanks for subscribing!", modal_soon:"Your first special offer will arrive soon", modal_name:"Full name", modal_email:"Email address", modal_interests:"Your interests (optional)", cnt_suffix:" products", nav_guides:"📚 Buying Guides", close_menu:"Close menu", disclosure_bar:"This site contains affiliate links — click for full disclosure", consent:"I agree to receive promotional offers (unsubscribe anytime)", email_placeholder:"Your email address...", footer_blog:"Blog", footer_privacy:"Privacy Policy", footer_terms:"Terms & Conditions", footer_disclosure:"Affiliate Disclosure", footer_telegram:"Telegram Bot", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved", affiliate_site:"Affiliate Site · neo-pulse-hub.it.com", chat_prompt1:"Verified-photo earbuds", chat_prompt2:"Compare two sports watches", chat_prompt3:"Tech gift for a friend", page_title:"NEO PULSE HUB | The Future of Tech in Your Hands", meta_desc:"NEO PULSE HUB is a global guide to smart tech: watches, earbuds, smart home and AI devices with clear comparisons and seller links.", open_menu:"Open menu", chat_aria:"NEO PULSE assistant", chat_close:"Close assistant", chat_prompts_aria:"Quick suggestions", chat_input_aria:"Message the NEO PULSE assistant", chat_btn_aria:"Open AI assistant", qr_aria:"QR codes for platforms and accounts", social_facebook:"Facebook", social_instagram:"Instagram", social_youtube:"YouTube", blog_ar_link:"📝 Arabic articles", blog_en_link:"📝 English blog", modal_name_ph:"Enter your name", modal_interests_ph:"Example: smart watches, earbuds", modal_agree:"I agree to receive email messages", modal_submit:"Subscribe now", qr_title:"📱 Scan a QR code to open our platforms and accounts", qr_sub:"Or tap any card to open the link directly · Weaver NEO MindWeave", social_desc:"🌙 Dream interpretation | 🛒 Tech deals | 🤖 AI tools | 📚 Free Arabic kids stories — Barcelona", eco_title:"🌐 Our four platforms — everything in one place", eco_dream:"Dream interpretation", eco_neo:"Tech deals", eco_ai:"Learn AI", eco_kids:"Kids stories"
+    modal_title:"🎁 Subscribe to our newsletter", modal_sub:"Get the best offers and new products directly in your inbox", modal_b1:"Exclusive offers and special discounts", modal_b2:"Professional daily product reports", modal_b3:"Choosing and comparing tips before you buy", modal_b4:"Be first to know about new products", modal_thanks:"Thanks for subscribing!", modal_soon:"Your first special offer will arrive soon", modal_name:"Full name", modal_email:"Email address", modal_interests:"Your interests (optional)", cnt_suffix:" products", nav_guides:"📚 Buying Guides", close_menu:"Close menu", disclosure_bar:"This site contains affiliate links — click for full disclosure", consent:"I agree to receive promotional offers (unsubscribe anytime)", email_placeholder:"Your email address...", footer_blog:"Blog", footer_privacy:"Privacy Policy", footer_terms:"Terms & Conditions", footer_disclosure:"Affiliate Disclosure", footer_telegram:"Telegram Bot", footer_copy:"© 2026 NEO PULSE HUB — All Rights Reserved", affiliate_site:"Affiliate Site · neo-pulse-hub.it.com", chat_prompt1:"Verified-photo earbuds", chat_prompt2:"Compare two sports watches", chat_prompt3:"Tech gift for a friend", page_title:"NEO PULSE HUB | Choose the right tech and compare before you buy", meta_desc:"NEO PULSE HUB is a tech comparison guide: choose the right tech for you and compare before you buy. We do not sell or ship; final price and delivery are with the seller.", open_menu:"Open menu", chat_aria:"NEO PULSE assistant", chat_close:"Close assistant", chat_prompts_aria:"Quick suggestions", chat_input_aria:"Message the NEO PULSE assistant", chat_btn_aria:"Open AI assistant", qr_aria:"QR codes for platforms and accounts", social_facebook:"Facebook", social_instagram:"Instagram", social_youtube:"YouTube", blog_ar_link:"📝 Arabic articles", blog_en_link:"📝 English blog", modal_name_ph:"Enter your name", modal_interests_ph:"Example: smart watches, earbuds", modal_agree:"I agree to receive email messages", modal_submit:"Subscribe now", qr_title:"📱 Scan a QR code to open our platforms and accounts", qr_sub:"Or tap any card to open the link directly · Weaver NEO MindWeave", social_desc:"🌙 Dream interpretation | 🛒 Tech deals | 🤖 AI tools | 📚 Free Arabic kids stories — Barcelona", eco_title:"🌐 Our four platforms — everything in one place", eco_dream:"Dream interpretation", eco_neo:"Tech deals", eco_ai:"Learn AI", eco_kids:"Kids stories"
   }
 };
 
@@ -1163,6 +1169,14 @@ function neoMeasurementGranted() {
   catch (e) { return false; }
 }
 if (!neoMeasurementGranted()) { try { localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {} }
+// Hero CTA event — measurement consent only. Without explicit 'granted'
+// consent (or before GA has loaded after consent) nothing is queued,
+// stored or sent: the click simply navigates.
+function trackHeroCta() {
+  if (!neoMeasurementGranted()) return;
+  if (typeof window.gtag !== 'function') return;
+  window.gtag('event', 'hero_cta_click', { cta: 'compare_best_products', placement: 'home_hero', language: lang, page_path: location.pathname, transport_type: 'beacon' });
+}
 function trackAffiliateClick(productId, source) {
   if (!neoMeasurementGranted()) {
     try { localStorage.removeItem('nph_affiliate_clicks'); } catch (e) {}
@@ -1345,7 +1359,7 @@ const observer = new IntersectionObserver(entries => {
                 <ul>
                     <li data-i18n="modal_b1">عروض حصرية وخصومات خاصة</li>
                     <li data-i18n="modal_b2">تقارير منتجات يومية احترافية</li>
-                    <li data-i18n="modal_b3">نصائح تسوق ذكية من الخبراء</li>
+                    <li data-i18n="modal_b3">نصائح اختيار ومقارنة قبل الشراء</li>
                     <li data-i18n="modal_b4">أول من يعرف بالمنتجات الجديدة</li>
                 </ul>
             </div>

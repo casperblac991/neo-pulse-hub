@@ -146,7 +146,7 @@
       row('', function (p) {
         var amazonUrl = sellerLink(p.affiliate_amazon, 'amazon');
         var buy = amazonUrl
-          ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(amazonUrl) ? 'search' : 'direct') + '">' + (/\/s\?/.test(amazonUrl) ? (l === 'en' ? 'Search at seller (Amazon)' : 'ابحث عند البائع (أمازون)') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
+          ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(amazonUrl) ? 'search' : 'direct') + '">' + (/\/s\?/.test(amazonUrl) ? (l === 'en' ? 'Search on Amazon' : 'ابحث في Amazon') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
         return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +

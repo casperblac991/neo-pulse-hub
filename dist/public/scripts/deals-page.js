@@ -24,7 +24,7 @@
         const name = (p.name && (p.name.ar || p.name.en)) || p.name_ar || '';
         const desc = (p.description && (p.description.ar || p.description.en)) || p.category_ar || '';
         const link = sellerLink(p.affiliate_amazon, 'amazon') || `product-detail.html?id=${encodeURIComponent(p.id || '')}`;
-        return `<article class="deal-card"><img src="${escapeHTML(p.image)}" alt="${escapeHTML(name)}" loading="lazy"><small class="deal-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name)}</h3><p>${escapeHTML(desc)}</p><div><span class="price-new">تحقق من السعر عند البائع</span></div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-buy-deal" data-placement="deals" data-product-id="${escapeHTML(p.id || '')}" data-category="${escapeHTML(p.category || '')}" data-link-type="${/\/s\?/.test(link) ? 'search' : 'direct'}">${/\/s\?/.test(link) ? 'ابحث عند البائع (أمازون)' : 'تحقق من السعر عند البائع'}</a></article>`;
+        return `<article class="deal-card"><img src="${escapeHTML(p.image)}" alt="${escapeHTML(name)}" loading="lazy"><small class="deal-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name)}</h3><p>${escapeHTML(desc)}</p><div><span class="price-new">تحقق من السعر عند البائع</span></div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-buy-deal" data-placement="deals" data-product-id="${escapeHTML(p.id || '')}" data-category="${escapeHTML(p.category || '')}" data-link-type="${/\/s\?/.test(link) ? 'search' : 'direct'}">${/\/s\?/.test(link) ? 'ابحث في Amazon' : 'تحقق من السعر عند البائع'}</a></article>`;
       }).join('');
     })
     .catch(() => {
