@@ -188,9 +188,9 @@ category: "{category}"
 
 ---
 
-## أين تشتري؟ 🛒
+## أين تجده؟ 🛒
 
-👈 [اشتري من أمازون - تحقق من السعر عند البائع]({affiliate}) - رابط تسويق مدعوم
+👈 [تحقق من السعر في أمازون]({affiliate}) - رابط تسويق مدعوم
 
 ---
 
@@ -225,7 +225,7 @@ category: "{category}"
             back_text = "← العودة للمدونة"
             back_link = "/blog"
             current_price_label = "السعر"
-            buy_now_text = "🛒 اشتري من أمازون - تحقق من السعر عند البائع"
+            buy_now_text = "🛒 تحقق من السعر في أمازون" if "/dp/" in affiliate else "🛒 ابحث في أمازون - تحقق من السعر عند البائع"
             review_title = "📝 مراجعة شاملة"
             review_desc = f"{name_ar} هو أحد أبرز المنتجات في فئته. في هذه المراجعة الشاملة، سنستعرض جميع جوانب هذا المنتج لمساعدتك في اتخاذ قرار الشراء الذكي."
             features_title = "⭐ المميزات"
@@ -258,7 +258,7 @@ category: "{category}"
             back_text = "← Back to Blog"
             back_link = "/blog/en/"
             current_price_label = "Price"
-            buy_now_text = "🛒 Buy on Amazon - check price at seller"
+            buy_now_text = "🛒 Check price on Amazon" if "/dp/" in affiliate else "🛒 Search on Amazon - check price at seller"
             review_title = "📝 Comprehensive Review"
             review_desc = f"{name_en} is one of the leading products in its category. In this comprehensive review, we will explore all aspects of this product to help you make a smart buying decision."
             features_title = "⭐ Key Features"
