@@ -126,9 +126,11 @@ footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;font-
 <footer>
   <p>NEO PULSE HUB © 2026 — <a href="https://neo-pulse-hub.it.com">الرئيسية</a> · <a href="https://neo-pulse-hub.it.com/products.html">المنتجات</a> · <a href="https://neo-pulse-hub.it.com/how-we-test.html">كيف نقيّم</a></p>
 </footer>
+<script src="scripts/affiliate-links.js?v=20261223-validator2"></script>
 <script>
 (function () {
   "use strict";
+  var AL = window.NeoAffiliateLinks || { sellerUrl: function () { return null; }, escapeHtml: function (v) { return String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); } };
 
   /* ===== Countdown: sale window Nov 20 00:00 → Nov 30 23:59 (UTC) ===== */
   var SALE_START = Date.UTC(2026, 10, 20, 0, 0, 0);
@@ -202,8 +204,8 @@ footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;font-
       var img = (p.gallery && p.gallery[0]) || p.image || "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB";
       var name = (p.name && (p.name.ar || p.name.en)) || "منتج تقني";
       var stars = "★★★★★".slice(0, Math.round(p.rating || 0)) + "☆☆☆☆☆".slice(Math.round(p.rating || 0));
-      var amazon = p.affiliate_amazon || ("https://www.amazon.com/s?k=" + encodeURIComponent(name) + "&tag=neopulsehub09-20");
-      var ali = p.affiliate_aliexpress || "";
+      var amazon = AL.sellerUrl(p.affiliate_amazon, 'amazon') || AL.sellerUrl("https://www.amazon.com/s?k=" + encodeURIComponent(name) + "&tag=neopulsehub09-20", 'amazon') || '';
+      var ali = AL.sellerUrl(p.affiliate_aliexpress, 'aliexpress') || AL.sellerUrl('https://s.click.aliexpress.com/e/_DDeGdzQ?aff_fcid=ma1023802882fefae&aff_platform=portals-tool&src=portals&url=' + encodeURIComponent('https://www.aliexpress.com/wholesale?SearchText=' + encodeURIComponent(name)), 'aliexpress') || '';
       var price = fmtPrice(p.price || 0);
 
       var compareBlock = cmp ? (
@@ -218,22 +220,22 @@ footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;font-
       );
 
       var saveBadge = cmp && cmp.savings_percent > 0
-        ? '<div class="save-badge">وفّر ' + cmp.savings_percent + "%</div>"
+        ? '<div class="save-badge">وفّر ' + AL.escapeHtml(cmp.savings_percent) + "%</div>"
         : "";
 
       var aliBtn = ali
-        ? '<a class="buy-btn ali" href="' + ali + '" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> AliExpress</a>'
-        : '<a class="buy-btn ali" href="https://www.aliexpress.com/wholesale?SearchText=' + encodeURIComponent(name) + '" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> AliExpress</a>';
+        ? '<a class="buy-btn ali" href="' + AL.escapeHtml(ali) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="search"><span class="btn-icon">🛒</span> AliExpress</a>'
+        : '';
 
       return (
         '<article class="deal-card">' +
-          '<div class="deal-img"><img loading="lazy" src="' + img + '" alt="' + name + '">' + saveBadge + '</div>' +
+          '<div class="deal-img"><img loading="lazy" src="' + AL.escapeHtml(img) + '" alt="' + AL.escapeHtml(name) + '">' + saveBadge + '</div>' +
           '<div class="deal-body">' +
-            '<h3 class="deal-name">' + name + '</h3>' +
-            '<div class="deal-rating"><span class="stars">' + stars + '</span><span>' + (p.rating || 0) + " (" + (p.reviews || 0) + ' مراجعة)</span></div>' +
+            '<h3 class="deal-name">' + AL.escapeHtml(name) + '</h3>' +
+            '<div class="deal-rating"><span class="stars">' + stars + '</span><span>' + AL.escapeHtml(p.rating || 0) + " (" + AL.escapeHtml(p.reviews || 0) + ' مراجعة)</span></div>' +
             compareBlock +
             '<div class="buy-btns">' +
-              '<a class="buy-btn amazon" href="' + amazon + '" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> أمازون</a>' +
+              (amazon ? '<a class="buy-btn amazon" href="' + AL.escapeHtml(amazon) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="' + (/\/s\?/.test(amazon) ? 'search' : 'direct') + '"><span class="btn-icon">⚡</span> أمازون</a>' : '') +
               aliBtn +
             "</div>" +
           "</div>" +

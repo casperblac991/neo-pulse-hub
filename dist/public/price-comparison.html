@@ -76,9 +76,11 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
 <footer>
   <p>NEO PULSE HUB © 2026 — <a href="">الرئيسية</a> · <a href="/products">المنتجات</a> · <a href="/how-we-test">كيف نقيّم</a></p>
 </footer>
+<script src="scripts/affiliate-links.js?v=20261223-validator2"></script>
 <script>
 (function () {
   "use strict";
+  var AL = window.NeoAffiliateLinks || { sellerUrl: function () { return null; }, escapeHtml: function (v) { return String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); } };
   fetch("price-comparison.json").then(function (r) { return r.ok ? r.json() : { products: [] }; }).then(function (data) {
     render((data && data.products) || []);
   }).catch(function () {
@@ -100,7 +102,7 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
     var fbar = document.getElementById("filters");
     fbar.innerHTML = cats.map(function (c, i) {
       var label = c === "all" ? "الكل" : (c === "smartwatch" ? "ساعات" : c === "earbuds" ? "سماعات" : c === "smart-home" ? "منزل ذكي" : c);
-      return '<button class="filter-btn' + (i === 0 ? " active" : "") + '" data-cat="' + c + '">' + label + "</button>";
+      return '<button class="filter-btn' + (i === 0 ? " active" : "") + '" data-cat="' + AL.escapeHtml(c) + '">' + AL.escapeHtml(label) + "</button>";
     }).join("");
     fbar.addEventListener("click", function (e) {
       var btn = e.target.closest(".filter-btn");
@@ -115,16 +117,18 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
       document.getElementById("compareGrid").innerHTML = list.map(function (it) {
         var name = it.name && (it.name.ar || it.name.en) || "منتج";
         var a = it.stores.amazon, s = it.stores.aliexpress;
+        var amazonUrl = AL.sellerUrl(a && a.url, 'amazon') || '';
+        var aliUrl = AL.sellerUrl(s && s.url, 'aliexpress') || '';
         return '<article class="card">' +
-          '<span class="save-tag">وفّر ' + it.savings_percent + "%</span>" +
-          '<h3 class="card-name">' + name + "</h3>" +
+          '<span class="save-tag">وفّر ' + AL.escapeHtml(it.savings_percent) + "%</span>" +
+          '<h3 class="card-name">' + AL.escapeHtml(name) + "</h3>" +
           '<div class="row">' +
             '<div class="store' + (it.cheaper_store === "amazon" ? " best" : "") + '"><div class="store-name">أمازون</div><div class="store-price">' + fmt(a.price) + "</div></div>" +
             '<div class="store' + (it.cheaper_store === "aliexpress" ? " best" : "") + '"><div class="store-name">AliExpress</div><div class="store-price">' + fmt(s.price) + "</div></div>" +
           "</div>" +
           '<div class="actions">' +
-            '<a class="btn amazon" href="/%27%20%2B%20a.url%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener">⚡ أمازون</a>' +
-            '<a class="btn ali" href="/%27%20%2B%20s.url%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener">🛒 AliExpress</a>' +
+            (amazonUrl ? '<a class="btn amazon" href="' + AL.escapeHtml(amazonUrl) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="price-comparison" data-product-id="' + AL.escapeHtml(it.id || '') + '" data-link-type="' + (/\/s\?/.test(amazonUrl) ? 'search' : 'direct') + '">⚡ أمازون</a>' : '') +
+            (aliUrl ? '<a class="btn ali" href="' + AL.escapeHtml(aliUrl) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="price-comparison" data-product-id="' + AL.escapeHtml(it.id || '') + '" data-link-type="search">🛒 AliExpress</a>' : '') +
           "</div>" +
         "</article>";
       }).join("");

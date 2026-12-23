@@ -1268,12 +1268,12 @@ function displayProducts() {
   const titleEl = document.getElementById('productsTitle');
   if (titleEl) titleEl.textContent = currentFilter === 'featured' ? T[lang].products_title : ((PRODUCTS.find(p=>p.category===currentFilter)||{})[lang==='en'?'category_en':'category_ar'] || currentFilter);
   if (!filtered.length) { grid.innerHTML = '<p style="text-align:center;padding:40px;color:#94a3b8;">' + (lang==='en' ? 'Verified product photos for this category are being prepared.' : 'صور منتجات موثقة لهذه الفئة قيد التجهيز.') + '</p>'; return; }
-  const esc = window.NeoStore ? window.NeoStore.esc : (v => String(v ?? ''));
+  const esc = window.NeoAffiliateLinks?.escapeHtml || window.NeoStore?.esc || (v => String(v ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])));
   grid.innerHTML = filtered.map(product => {
     const visual = window.NeoPulseVisuals?.get(product, lang) || { src: 'images/product-fallback.svg', alt: '' };
     const pname = (lang === 'en' ? (product.name?.en || product.name?.ar) : (product.name?.ar || product.name?.en)) || product.name || '';
     const catNames={smartwatch:['ساعات ذكية','Smart Watches'],earbuds:['سماعات لاسلكية','Wireless Earbuds'],headphones:['سماعات رأس','Headphones'],'smart-home':['المنزل الذكي','Smart Home'],health:['الصحة الذكية','Smart Health'],productivity:['الإنتاجية','Productivity'],gaming:['ألعاب وترفيه','Gaming & Entertainment'],cameras:['كاميرات','Cameras'],'smart-glasses':['نظارات ذكية','Smart Glasses'],accessories:['إكسسوارات','Accessories'],kitchen:['مطبخ ذكي','Smart Kitchen'],sports:['رياضة ولياقة','Sports & Fitness'],car:['إلكترونيات السيارات','Car Electronics'],kids:['أطفال وتقنية','Kids Tech']}; const pcat = catNames[product.category]?.[lang==='en'?1:0] || (lang === 'en' ? (product.category_en || product.category || '') : (product.category_ar || product.category || ''));
-    const amazon = /^https:\/\//.test(product.affiliate_amazon || '') ? product.affiliate_amazon : '';
+    const amazon = window.NeoAffiliateLinks?.sellerUrl(product.affiliate_amazon, 'amazon') || '';
     return `
     <div class="product-card">
       <div class="product-img">
