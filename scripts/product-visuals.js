@@ -20,7 +20,7 @@
   const escape = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
   const localizedName = (product, lang) => typeof product?.name === 'object' ? (product.name[lang] || product.name.ar || product.name.en || '') : (product?.name_ar || product?.name || '');
   const isVerifiedLocal = (product) => /^images\/products\/[\w.-]+\.(?:png|jpe?g|webp)$/i.test(String(product?.image || ''));
-  const isVerifiedExact = (product) => product?.image_exact === true && Boolean(product?.image_source) && /^(?:https:\/\/|images\/products\/)/.test(String(product?.image || ''));
+  const isVerifiedExact = (product) => product?.image_exact === true && Boolean(product?.image_source) && /^(?:https:\/\/|images\/products\/[\w.-]+\.(?:png|jpe?g|webp)$|data:image\/(?:jpeg|png|webp);base64,)/i.test(String(product?.image || ''));
   const category = (product, lang = 'ar') => categories[product?.category] || { icon: '✦', ar: product?.category_ar || 'تقنية مختارة', en: product?.category_en || 'Curated tech' };
 
   function categoryVisual(product, lang = 'ar') {

@@ -169,15 +169,15 @@ def build_faq_block(product: dict[str, Any] | None, lang: str) -> str:
 
     if ar:
         qa = [
-            (f"كم سعر {display}؟", "السعر يتغير حسب المتجر والبلد والموسم — استخدم أزرار الشراء أعلى المقال لمقارنة السعر الحي بين أمازون وAliExpress قبل الشراء."),
+            (f"كم سعر {display}؟", "السعر يتغير حسب المتجر والبلد والموسم. استخدم رابط البائع في هذا المقال للتحقق من السعر الحالي والتوفر والشحن قبل الطلب؛ NEO لا يبيع ولا يشحن."),
             (f"هل {display} يستحق الشراء؟", "قارن المزايا والعيوب المذكورة في المقال مع احتياجك وميزانيتك، وتحقق من السعر النهائي شامل الشحن قبل الطلب."),
-            ("أين أشتريه بأفضل سعر؟", "نوصي بمقارنة السعر بين أمازون وAliExpress عبر الأزرار أعلى المقال — كلاهما آمن، واختر الأرخص لحظة الشراء."),
+            ("أين أشتريه بأفضل سعر؟", "استخدم رابط البائع في هذا المقال وقارن التكلفة الإجمالية شاملة الشحن والإرجاع قبل الطلب. NEO لا يبيع ولا يشحن."),
         ]
     else:
         qa = [
-            (f"How much does {display} cost?", "Prices vary by store, country and season — use the buy buttons above to compare live Amazon and AliExpress prices before ordering."),
-            (f"Is the {display} worth buying?", "Compare the pros and cons in this guide with your needs and budget, and check the final price including shipping before ordering."),
-            ("Where is the best place to buy it?", "We recommend comparing Amazon and AliExpress prices via the buttons above — both are safe; pick the cheaper one at checkout."),
+            (f"How much does {display} cost?", "Prices vary by store, country and season. Use the seller link in this article to check the current price, availability and shipping before ordering; NEO does not sell or ship."),
+            (f"Is {display} worth buying?", "Compare the pros and cons in this guide with your needs and budget, and check the final price including shipping before ordering."),
+            ("Where is the best place to buy it?", "Use the seller link in this article and compare the total cost, including shipping and returns, before ordering. NEO does not sell or ship."),
         ]
 
     faq_json = {
