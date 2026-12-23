@@ -138,7 +138,7 @@
       }).join('') +
       row('', function (p) {
         var buy = /^https:\/\//.test(p.affiliate_amazon || '')
-          ? ' · <a href="' + esc(p.affiliate_amazon) + '" target="_blank" rel="sponsored nofollow noopener">Amazon</a>' : '';
+          ? ' · <a href="' + esc(p.affiliate_amazon) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="' + (/\/s\?/.test(p.affiliate_amazon) ? 'search' : 'direct') + '">' + (/\/s\?/.test(p.affiliate_amazon) ? (l === 'en' ? 'Search at seller (Amazon)' : 'ابحث عند البائع (أمازون)') : (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع')) + '</a>' : '';
         return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +

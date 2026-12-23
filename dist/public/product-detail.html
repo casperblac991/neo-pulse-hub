@@ -133,6 +133,8 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 <link rel="canonical" href="https://neo-pulse-hub.it.com/product-detail">
 </head>
 <body>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+
 <div class="bg-grid"></div>
 
 <nav>
@@ -210,7 +212,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
       <div class="fc">
         <h4 id="fc3_title">الدعم</h4>
         <a href="https://t.me/NeoPulseBot" target="_blank">@NeoPulseBot</a>
-        <a href="mailto:Saidchaik@gmail.com">Saidchaik@gmail.com</a>
+        <a href="/cdn-cgi/l/email-protection#2e7d4f474a4d464f47456e49434f4742004d4143"><span class="__cf_email__" data-cfemail="bae9dbd3ded9d2dbd3d1faddd7dbd3d694d9d5d7">[email&#160;protected]</span></a>
         <a href="faq.html" id="fc3_faq">الأسئلة الشائعة</a>
       </div>
     </div>
@@ -218,7 +220,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
   </div>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 var T = {
   ar: {
     title_suffix: 'تفاصيل المنتج',
@@ -247,8 +249,8 @@ var T = {
     fc3_title: 'الدعم',
     fc3_faq: 'الأسئلة الشائعة',
     footer_copy: 'جميع الحقوق محفوظة 2026',
-    buy_amazon: 'اشترِ من أمازون', search_amazon: 'ابحث عنه في أمازون', search_aliexpress: 'ابحث عنه في AliExpress',
-    buy_aliexpress: 'اشترِ من AliExpress'
+    buy_amazon: 'تحقق من السعر عند البائع', search_amazon: 'ابحث عند البائع (أمازون)', search_aliexpress: 'ابحث عند البائع (AliExpress)',
+    buy_aliexpress: 'تحقق من السعر عند البائع (AliExpress)'
   },
   en: {
     title_suffix: 'Product Details',
@@ -277,8 +279,8 @@ var T = {
     fc3_title: 'Support',
     fc3_faq: 'FAQ',
     footer_copy: 'All Rights Reserved 2026',
-    buy_amazon: 'Buy on Amazon', search_amazon: 'Search on Amazon', search_aliexpress: 'Search on AliExpress',
-    buy_aliexpress: 'Buy from AliExpress'
+    buy_amazon: 'Check price at seller', search_amazon: 'Search at seller (Amazon)', search_aliexpress: 'Search at seller (AliExpress)',
+    buy_aliexpress: 'Check price at seller (AliExpress)'
   }
 };
 
@@ -431,8 +433,8 @@ function renderProduct() {
     + '<span class="stock-dot"></span>' + stockHtml
     + '</div>'
     + '<div class="action-row">'
-    + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon">\u{1F6D2} '  + (/\/s\?/.test(product.affiliate_amazon) ? t.search_amazon : t.buy_amazon) + '</a>' : '')
-    + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress">\u{1F6D2} '  + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? t.search_aliexpress : t.buy_aliexpress) + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_amazon || '') ? '<a href="' + product.affiliate_amazon + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon" data-placement="product-detail" data-product-id="' + product.id + '" data-category="' + (product.category || '') + '" data-link-type="' + (/\/s\?/.test(product.affiliate_amazon) ? 'search' : 'direct') + '">\u{1F6D2} '  + (/\/s\?/.test(product.affiliate_amazon) ? t.search_amazon : t.buy_amazon) + '</a>' : '')
+    + (/^https:\/\//.test(product.affiliate_aliexpress || '') ? '<a href="' + product.affiliate_aliexpress + '" target="_blank" rel="sponsored nofollow noopener" class="btn btn-aliexpress" data-placement="product-detail" data-product-id="' + product.id + '" data-category="' + (product.category || '') + '" data-link-type="' + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? 'search' : 'direct') + '">\u{1F6D2} '  + (/wholesale|SearchText/.test(product.affiliate_aliexpress) ? t.search_aliexpress : t.buy_aliexpress) + '</a>' : '')
     + '<button class="btn btn-outline" data-compare-id="' + product.id + '" aria-pressed="false" onclick="window.NeoStore && window.NeoStore.toggleCompare(\'' + product.id + '\')">' + (lang === 'en' ? '⚖️ Compare' : '⚖️ قارن') + '</button>'
     + '</div>'
     + featHtml
@@ -578,7 +580,7 @@ function init() {
 window.onload = function() { init(); };
 </script>
 <noscript><p style="padding:1rem;text-align:center">هذه الصفحة تحتاج JavaScript لعرض المنتج. NEO PULSE HUB دليل بروابط أفلييت؛ السعر والتوفر والشحن والإرجاع عند البائع. <a href="products.html">تصفح المنتجات</a> · <a href="affiliate-disclosure.html">إفصاح الأفلييت</a></p></noscript>
-<script defer src="scripts/consent.js"></script>
-<script src="scripts/affiliate-tracker.js" defer></script>
+<script defer src="scripts/consent.js?v=20261223-audit1"></script>
+<script src="scripts/affiliate-tracker.js?v=20261223-audit1" defer></script>
 </body>
 </html>
