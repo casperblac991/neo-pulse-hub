@@ -103,8 +103,6 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
 <link rel="canonical" href="https://neo-pulse-hub.it.com/faq">
 </head>
 <body>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
-
 <div class="bg-grid"></div>
 
 <nav>
@@ -171,7 +169,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q4">كيف أتتبع شحنتي؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a4">بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يتتبع الشحنات.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a4">بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يمتابعة المحتوى.</div></div>
     </div>
   </div>
 
@@ -255,7 +253,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q15">كيف أتواصل مع الدعم؟</span><span class="faq-arrow">›</span></div>
-      <div class="faq-a"><div class="faq-a-inner" id="a15">لأسئلة محتوى الموقع: تيليجرام @NeoPulseBot أو البريد <!--email_off--><a href="mailto:hello@mindweave.store" dir="ltr">hello@mindweave.store</a><!--/email_off-->. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" id="a15">لأسئلة محتوى الموقع: البريد <!--email_off--><a href="mailto:hello@mindweave.store" dir="ltr">hello@mindweave.store</a><!--/email_off-->. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.</div></div>
     </div>
     <div class="faq-item" onclick="toggleFAQ(this)">
       <div class="faq-q"><span id="q16">هل توجد نقاط أو ولاء؟</span><span class="faq-arrow">›</span></div>
@@ -268,7 +266,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
     <div class="cta-title" id="cta_title">لم تجد إجابتك؟</div>
     <p class="cta-sub" id="cta_sub">اسألنا عن محتوى الموقع؛ أما طلبك وشحنتك فعند البائع.</p>
     <div class="cta-btns">
-      <a href="https://t.me/NeoPulseBot" target="_blank" class="btn btn-primary" id="cta_btn1">✈️ تيليجرام</a>
+      <a href="mailto:hello@mindweave.store" class="btn btn-primary" id="cta_btn1">📧 البريد</a>
       <a href="/contact" class="btn btn-outline" id="cta_btn2">📞 اتصل بنا</a>
     </div>
   </div>
@@ -292,7 +290,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:2.5r
       </div>
       <div class="footer-col">
         <h4 id="fc3_title">الدعم</h4>
-        <a href="https://t.me/NeoPulseBot" target="_blank">@NeoPulseBot</a>
+        
         <!--email_off--><a href="mailto:hello@mindweave.store" dir="ltr">hello@mindweave.store</a><!--/email_off-->
         <a href="/faq" id="fc3_faq">الأسئلة الشائعة</a>
       </div>
@@ -311,7 +309,7 @@ const T = {
     "nav_products": "المنتجات",
     "nav_about": "من نحن",
     "nav_contact": "اتصل بنا",
-    "nav_cart": "🛒 السلة",
+    "nav_cart": "🛍️ المنتجات",
     "m_home": "🏠 الرئيسية",
     "m_products": "🛍️ المنتجات",
     "m_about": "ℹ️ من نحن",
@@ -369,7 +367,7 @@ const T = {
     "q16": "هل توجد نقاط أو ولاء؟",
     "cta_title": "لم تجد إجابتك؟",
     "cta_sub": "اسألنا عن محتوى الموقع؛ أما طلبك وشحنتك فعند البائع.",
-    "cta_btn1": "✈️ تيليجرام",
+    "cta_btn1": "📧 البريد",
     "cta_btn2": "📞 اتصل بنا"
   },
   "en": {
@@ -378,7 +376,7 @@ const T = {
     "nav_products": "Products",
     "nav_about": "About",
     "nav_contact": "Contact",
-    "nav_cart": "🛒 Cart",
+    "nav_cart": "🛍️ Products",
     "m_home": "🏠 Home",
     "m_products": "🛍️ Products",
     "m_about": "ℹ️ About",
@@ -436,7 +434,7 @@ const T = {
     "q16": "Are there points or loyalty?",
     "cta_title": "Did not find your answer?",
     "cta_sub": "Ask us about site content; your order and shipment are with the seller.",
-    "cta_btn1": "✈️ Telegram",
+    "cta_btn1": "📧 Email",
     "cta_btn2": "📞 Contact us"
   }
 };
@@ -447,7 +445,7 @@ const ANSWERS = {
     "a1": "NEO لا يشحن. مدة الشحن يعرضها البائع (Amazon أو AliExpress) لعنوانك قبل الدفع، وتختلف حسب البلد والبائع وخيار الشحن.",
     "a2": "لا يوجد شحن من NEO أصلاً. هل الشحن مجاني أو مدفوع يحدده البائع ويظهر في إجمالي طلبك عنده قبل الدفع.",
     "a3": "الدول المتاحة هي ما يدعمه البائع لمنتجك وعنوانك؛ تحقق منها في صفحة المنتج عند البائع قبل الشراء.",
-    "a4": "بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يتتبع الشحنات.",
+    "a4": "بعد الشحن يرسل البائع رقم التتبع إلى حسابك وبريدك عنده. NEO لا يملك بيانات طلبك ولا يمتابعة المحتوى.",
     "a5": "الدفع يتم عند البائع فقط، وطرقه هي ما يعرضه في صفحة إتمام الشراء لبلدك. NEO لا يقبل أي دفع ولا يستلم بيانات بطاقتك.",
     "a6": "أمان الدفع مسؤولية البائع ومزود الدفع عنده؛ ادفع فقط داخل موقع البائع الرسمي ولا ترسل بيانات بطاقتك لأي شخص.",
     "a7": "التقسيط إن توفر يكون عرضاً من البائع أو بنكك عند إتمام الشراء عنده؛ NEO لا يقدم تقسيطاً.",
@@ -458,7 +456,7 @@ const ANSWERS = {
     "a12": "الضمان من المصنّع أو البائع وبمدته وتغطيته لبلدك كما يعلنانها. تحقق قبل الشراء خاصة للمنتجات المستوردة.",
     "a13": "تعديل الطلب يكون من حسابك عند البائع وضمن مهلته قبل الشحن؛ NEO لا يستطيع تعديل طلبات البائعين.",
     "a14": "الإلغاء من حسابك عند البائع وبشروطه قبل الشحن عادة؛ بعد الشحن اتبع إجراءات الإرجاع عنده.",
-    "a15": "لأسئلة محتوى الموقع: تيليجرام @NeoPulseBot أو البريد <a href=\"mailto:hello@mindweave.store\" dir=\"ltr\">hello@mindweave.store</a>. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.",
+    "a15": "لأسئلة محتوى الموقع: البريد <a href=\"mailto:hello@mindweave.store\" dir=\"ltr\">hello@mindweave.store</a>. لأسئلة الطلب والشحن والإرجاع: البائع مباشرة.",
     "a16": "لا يوجد برنامج نقاط عند NEO. أي نقاط أو عروض ولاء تكون من البائع أو بنكك بشروطهما."
   },
   "en": {
@@ -476,7 +474,7 @@ const ANSWERS = {
     "a12": "Warranty comes from the maker or seller, with the period and coverage for your country as they state. Check before buying, especially imports.",
     "a13": "Order changes happen in your seller account within their deadline before shipping; NEO cannot change seller orders.",
     "a14": "Cancellation is in your seller account under their terms, usually before shipping; after shipping, follow their return process.",
-    "a15": "For site content: Telegram @NeoPulseBot or <a href=\"mailto:hello@mindweave.store\" dir=\"ltr\">hello@mindweave.store</a>. For orders, shipping and returns: the seller directly.",
+    "a15": "For site content: <a href=\"mailto:hello@mindweave.store\" dir=\"ltr\">hello@mindweave.store</a>. For orders, shipping and returns: the seller directly.",
     "a16": "NEO has no points programme. Any points or loyalty offers come from the seller or your bank under their terms."
   }
 };
