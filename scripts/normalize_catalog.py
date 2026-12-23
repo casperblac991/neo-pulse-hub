@@ -295,7 +295,7 @@ def commit_generated_changes_in_ci() -> bool:
     if git("config", "user.name").returncode != 0:
         git("config", "user.name", "GitHub Action")
 
-    git("add", "-A")
+    git("add", "-A", "--", ".", ":(exclude)node_modules", ":(exclude)dist")
     staged = git("diff", "--staged", "--quiet")
     if staged.returncode == 0:
         return False
@@ -344,6 +344,17 @@ def main() -> int:
     args = parser.parse_args()
     if not args.check and not args.write:
         parser.error("choose --check or --write")
+
+    # --check is a pure read: it must never write files. All deploy-time
+    # helper scripts below rewrite pages/catalog, so they run only in
+    # --write mode (catalog-sync). Previously --check ran them too, and
+    # deploy.yml then auto-committed those writes via `git add -A`.
+    if args.check:
+        products, stats = load_normalized()
+        output = json.dumps(products, ensure_ascii=False, indent=2) + "\n"
+        changed = CATALOG_PATH.read_text(encoding="utf-8") != output
+        print(json.dumps({**stats, "output": len(products), "changed": changed}, ensure_ascii=False))
+        return 1 if changed else 0
 
     # No AliExpress search-link filler: only direct product links may render.
 

@@ -280,4 +280,24 @@ noMatch(api.withAmazonTag('https://www.amazon.com/dp/B0?tag=other-20'), /other-2
   }
 }
 
+
+/* ---- claims 2026-12-24: --check purity, consent withdrawal, UTM, lead ---- */
+{
+  const norm = read('scripts/normalize_catalog.py');
+  const checkBlock = norm.slice(norm.indexOf('if args.check:'), norm.indexOf('run_helper_script("inject_affiliate_assets.py")'));
+  ok(checkBlock.includes('return 1 if changed else 0'), 'normalize --check returns before helpers');
+  noMatch(checkBlock, /run_helper_script|run_flag_script|write_text|subprocess/, 'normalize --check writes nothing / runs no helper');
+  match(norm, /git\("add", "-A", "--", "\.", ":\(exclude\)node_modules", ":\(exclude\)dist"\)/, 'CI auto-commit excludes node_modules/dist');
+  const consent = read('scripts/consent.js');
+  match(consent, /ga-disable-/, 'withdrawal sets GA opt-out immediately');
+  match(consent, /'consent', 'update'.*analytics_storage: 'denied'/s, 'withdrawal sends Consent Mode denied');
+  match(consent, /else stopMeasurement\(\)/, 'refuse button stops measurement');
+  noMatch(consent, /consent !== 'granted' && !window\.__analyticsLoaded/, 'lead event has no loaded-flag bypass after withdrawal');
+  match(consent, /__wnwUtmMemory = utm/, 'UTM held in memory before consent');
+  noMatch(consent, /if \(Object\.keys\(utm\)\.length\) sessionStorage\.setItem/, 'UTM not written to sessionStorage before consent');
+  match(consent, /wnwPersistUtm[\s\S]*neo_measurement_consent'\) !== 'granted'\) return/, 'UTM persisted only after grant');
+  eq((consent.match(/gtag\('event', 'generate_lead'/g) || []).length, 0, 'no duplicate generate_lead');
+  eq((consent.match(/gtag\('event', 'qualify_lead'/g) || []).length, 1, 'exactly one qualify_lead');
+}
+
 console.log(`affiliate-links: ${assertions} assertions passed (validator, ${generators.length} generators, python, consent no-choice/refused/granted)`);
