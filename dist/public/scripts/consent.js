@@ -119,7 +119,7 @@
     if (q.get('ga_internal') === '0') localStorage.removeItem('wnw_internal_traffic');
     var utm = {};
     ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function (k) {
-      var v = q.get(k); if (v) utm[k] = String(v).toLowerCase().slice(0, 100);
+      var v = q.get(k); if (v) utm[k] = String(v).slice(0, 100); /* preserve UTM case */
     });
     if (Object.keys(utm).length) sessionStorage.setItem('wnw_utm', JSON.stringify(utm));
   } catch (e) {}
