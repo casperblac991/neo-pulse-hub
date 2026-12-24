@@ -1320,4 +1320,22 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
