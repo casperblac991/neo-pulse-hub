@@ -10,6 +10,8 @@
 import json
 import random
 import os
+import subprocess
+import sys
 from datetime import datetime, timedelta
 try:
     from zoneinfo import ZoneInfo
@@ -510,7 +512,7 @@ category: "{category}"
         }}
         
         @media (max-width:1200px) and (pointer:coarse),(max-width:1200px) and (hover:none) {{
-            .pros-cons { grid-template-columns: 1fr; }
+            .pros-cons {{ grid-template-columns: 1fr; }}
         }}
         @media (max-width: 768px) {{
             .article-title {{ font-size: 1.8rem; }}
@@ -696,7 +698,14 @@ category: "{category}"
             
             # مزامنة الفهارس
             print("\n🔄 مزامنة فهارس المدونة...")
-            os.system("python3 backend/sync_blog_indices.py")
+            _sync = Path(__file__).resolve().parent / "sync_blog_indices.py"
+            _root = _sync.parent.parent
+            if _sync.exists():
+                _r = subprocess.run([sys.executable, str(_sync)], cwd=_root)
+                if _r.returncode != 0:
+                    print(f"⚠️ sync_blog_indices failed (exit {_r.returncode})")
+            else:
+                print(f"⚠️ sync_blog_indices missing: {_sync}")
             
             # عرض إحصائيات
             print(f"\n📊 إحصائيات المدونة:")
