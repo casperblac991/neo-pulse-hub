@@ -70,12 +70,13 @@
     if (typeof document === 'undefined' || document.getElementById('nphCompareBar')) return;
     var style = document.createElement('style');
     style.textContent =
-      '#nphCompareBar{position:fixed;bottom:64px;inset-inline:12px;z-index:650;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.96);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
+      '#nphCompareBar{position:fixed;bottom:calc(84px + env(safe-area-inset-bottom,0px));inset-inline:12px;z-index:650;max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.96);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
       '#nphCompareBar button{background:linear-gradient(135deg,#3b82f6,#7c3aed);color:#fff;border:0;border-radius:10px;padding:.45rem 1rem;font-weight:700;cursor:pointer}' +
       '#nphCompareBar .nph-clear{background:transparent;border:1px solid rgba(226,232,240,.35)}' +
-      '#nphCompareModal{position:fixed;inset:0;z-index:700;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(2,5,16,.8)}' +
-      '#nphCompareModal.open{display:flex}.nph-cmp-box{background:#0f1423;border:1px solid rgba(96,165,250,.35);border-radius:18px;max-width:920px;width:100%;max-height:88vh;overflow:auto;padding:1.2rem;color:#e2e8f0}' +
-      '.nph-cmp-box table{width:100%;border-collapse:collapse;font-size:.88rem}.nph-cmp-box th,.nph-cmp-box td{border:1px solid rgba(99,179,237,.18);padding:.55rem;text-align:start;vertical-align:top}' +
+      '#nphCompareModal{position:fixed;inset:0;z-index:700;display:none;align-items:center;justify-content:center;padding:.5rem;background:rgba(2,5,16,.8)}' +
+      '#nphCompareModal.open{display:flex}.nph-cmp-box{background:#0f1423;border:1px solid rgba(96,165,250,.35);border-radius:18px;max-width:920px;width:100%;max-height:calc(100dvh - 1rem);overflow:auto;padding:1rem;color:#e2e8f0;box-sizing:border-box}' +
+      '.nph-cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.nph-cmp-box table{width:100%;min-width:520px;border-collapse:collapse;font-size:.88rem}.nph-cmp-box th,.nph-cmp-box td{border:1px solid rgba(99,179,237,.18);padding:.55rem;text-align:start;vertical-align:top;unicode-bidi:plaintext;overflow-wrap:anywhere}' +
+      '@media(max-width:640px){#nphCompareBar{font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
       '.nph-cmp-box a{color:#22d3ee}.nph-cmp-close{float:inline-end;background:rgba(255,255,255,.08);color:#fff;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer}';
     document.head.appendChild(style);
     var bar = document.createElement('div');
@@ -98,7 +99,7 @@
     var names = compareProducts().map(function (p) { return esc(nameOf(p, l)); }).join(' · ');
     bar.style.display = 'flex';
     bar.innerHTML = '<span>⚖️ ' + (l === 'en' ? 'Compare' : 'المقارنة') + ' (' + ids.length + '/' +
-      (cfg().compareMax || 3) + ')' + (names ? ': ' + names : '') + '</span>' +
+      (cfg().compareMax || 3) + ')' + (names ? '<span class="nph-cmp-names" dir="auto">: ' + names + '</span>' : '') + '</span>' +
       '<button type="button" id="nphCompareOpen">' + (l === 'en' ? 'Compare now' : 'قارن الآن') + '</button>' +
       '<button type="button" class="nph-clear" id="nphCompareClear">' + (l === 'en' ? 'Clear' : 'مسح') + '</button>';
     document.getElementById('nphCompareOpen').addEventListener('click', openCompare);
@@ -127,15 +128,15 @@
       Object.keys(specRows(p, l)).forEach(function (k) { if (specKeys.indexOf(k) < 0) specKeys.push(k); });
     });
     var row = function (label, fn) {
-      return '<tr><th>' + esc(label) + '</th>' + items.map(function (p) {
-        return '<td>' + fn(p) + '</td>';
+      return '<tr><th dir="auto">' + esc(label) + '</th>' + items.map(function (p) {
+        return '<td dir="auto">' + fn(p) + '</td>';
       }).join('') + '</tr>';
     };
     box.innerHTML =
       '<button class="nph-cmp-close" aria-label="Close" onclick="document.getElementById(\'nphCompareModal\').classList.remove(\'open\')">✕</button>' +
       '<h3 style="margin-bottom:.8rem">⚖️ ' + (l === 'en' ? 'Product comparison' : 'مقارنة المنتجات') + '</h3>' +
-      '<table><tr><th></th>' + items.map(function (p) {
-        return '<th>' + esc(nameOf(p, l)) + '</th>';
+      '<div class="nph-cmp-scroll"><table><tr><th></th>' + items.map(function (p) {
+        return '<th dir="auto">' + esc(nameOf(p, l)) + '</th>';
       }).join('') + '</tr>' +
       row(l === 'en' ? 'Category' : 'الفئة', function (p) {
         return esc(l === 'en' ? (p.category_en || p.category || '') : (p.category_ar || p.category || ''));
@@ -150,7 +151,7 @@
         return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +
-      '</table><p style="margin-top:.7rem;font-size:.75rem;opacity:.75">' +
+      '</table></div><p style="margin-top:.7rem;font-size:.75rem;opacity:.75">' +
       (l === 'en' ? 'Affiliate links: check price, availability and shipping at the seller.'
                   : 'روابط أفلييت: تحقق من السعر والتوفر والشحن عند البائع.') + '</p>';
     modal.classList.add('open');

@@ -2,7 +2,7 @@
    Amazon product link are shown. Everything else stays hidden in products.json. No static prices, ratings,
    review counts or add-to-cart: affiliate guide only, price at the seller. */
 (() => {
-  const VERSION = '2026.12.23.direct-verified';
+  const VERSION = '2026.12.24.phoneqa1';
   const CFG = window.NEO_CONFIG || {};
   let allProducts = [];
   let visibleProducts = [];
@@ -54,6 +54,36 @@
     image: product.image || '',
   });
   const supportedData = (payload) => Array.isArray(payload) ? payload : (Array.isArray(payload?.data) ? payload.data : []);
+  /* Phone QA 2026-12-24: multiword search must match every word in any order
+     (the old whole-phrase includes() failed e.g. "wireless earbuds" /
+     "سماعات لاسلكية" when words were not adjacent). Normalise Arabic
+     diacritics/tatweel and common letter variants on both sides. */
+  const normalizeSearch = (value) => String(value ?? '').toLowerCase()
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u064b-\u065f\u0670\u0640]/g, '')
+    .replace(/[إأآا]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const searchTokens = (value) => normalizeSearch(value).split(' ').filter(Boolean);
+  const productHaystack = (product) => {
+    const specs = [product.specifications, product.specs].flatMap((s) => {
+      if (!s || typeof s !== 'object') return [];
+      return Object.values(s).flatMap((v) => (v && typeof v === 'object') ? [...Object.keys(v), ...Object.values(v).map((x) => localize(x, 'ar') + ' ' + localize(x, 'en'))] : [String(v)]);
+    });
+    return normalizeSearch([localize(product.name, 'ar'), localize(product.name, 'en'), product.category, product.category_ar, product.category_en, ...specs].join(' '));
+  };
+  /* A card whose exact photo fails to load is removed; drop it from the
+     visible set too so printed counts always match rendered cards. */
+  window.__neoCatalogImageError = (img) => {
+    const card = img?.closest?.('.product-card'); const id = card?.getAttribute('data-product-id');
+    card?.remove();
+    if (id && visibleProducts.some((p) => String(p.id) === id)) {
+      visibleProducts = visibleProducts.filter((p) => String(p.id) !== id);
+      text('totalMetric', visibleProducts.length.toLocaleString());
+      text('categoryMetric', new Set(visibleProducts.map((p) => p.category).filter(Boolean)).size.toLocaleString());
+      text('featuredMetric', visibleProducts.filter((p) => p.featured).length.toLocaleString());
+      renderProducts();
+    }
+  };
 
   function showStatus(state, detail = '') {
     const grid = $('productsGrid');
@@ -117,14 +147,19 @@
     if (!grid) return;
     if (!visibleProducts.length) { const lang0 = copy(); const n0 = parseInt(($('visibleCount')?.textContent||'').replace(/[^0-9]/g,''),10)||0; text('visibleCount', `${n0} ${n0===1&&lang0.visibleOne?lang0.visibleOne:lang0.visible}`); text('toolbarCount', `${n0} ${currentLang === 'en' ? 'of' : 'من'} ${n0}`); return; }
     const lang = copy();
+    const tokens = searchTokens(searchTerm);
     let filtered = visibleProducts.filter((product) => {
-      const terms = `${localize(product.name)} ${localize(product.name, 'ar')} ${localize(product.name, 'en')} ${product.category || ''} ${product.category_ar || ''} ${product.category_en || ''}`.toLowerCase();
-      return (currentCategory === 'all' || product.category === currentCategory) && (!searchTerm || terms.includes(searchTerm.toLowerCase()));
+      if (currentCategory !== 'all' && product.category !== currentCategory) return false;
+      if (!tokens.length) return true;
+      const haystack = productHaystack(product);
+      return tokens.every((token) => haystack.includes(token));
     });
     if (sortMode === 'name') filtered.sort((a, b) => localize(a.name).localeCompare(localize(b.name), currentLang));
     else filtered.sort((a, b) => ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) || localize(a.name).localeCompare(localize(b.name), currentLang));
     text('visibleCount', `${filtered.length} ${filtered.length === 1 && lang.visibleOne ? lang.visibleOne : lang.visible}`);
-    text('toolbarCount', `${filtered.length} ${currentLang === 'en' ? 'of' : 'من'} ${visibleProducts.length}`);
+    /* Toolbar shows cards actually rendered now (first page) of the filtered
+       total, so it never disagrees with what is on screen. */
+    text('toolbarCount', lang.showingOf(Math.min(shownCount, filtered.length), filtered.length));
     grid.setAttribute('aria-busy', 'false');
     if (!filtered.length) {
       grid.innerHTML = `<section class="catalog-status"><div class="catalog-status-inner"><div class="catalog-status-icon">⌕</div><h3>${lang.empty}</h3><p>${currentLang === 'en' ? 'Clear one of the active filters to see more products.' : 'أزل أحد عوامل التصفية الحالية لعرض خيارات أكثر.'}</p></div></section>`;
@@ -138,10 +173,10 @@
       const name = escapeHTML(localize(product.name));
       const category = escapeHTML(currentLang === 'en' ? product.category_en : product.category_ar);
       const badge = product.featured ? lang.featured : '';
-      const specs = Object.entries(localize(product.specifications) || localize(product.specs) || {}).slice(0, 3).map(([key, value]) => `<span>${escapeHTML(key)}: ${escapeHTML(localize(value))}</span>`).join('');
+      const specs = Object.entries(localize(product.specifications) || localize(product.specs) || {}).slice(0, 3).map(([key, value]) => `<span dir="auto">${escapeHTML(key)}: ${escapeHTML(localize(value))}</span>`).join('');
       const amazon = sellerLink(product.affiliate_amazon, 'amazon');
       const aliexpress = /\/item\//.test(String(product.affiliate_aliexpress || '')) ? sellerLink(product.affiliate_aliexpress, 'aliexpress') : '';
-      return `<article class="product-card"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${!append && idx < 2 ? 'eager' : 'lazy'}" ${!append && idx < 2 ? 'fetchpriority="high"' : ''} width="640" height="480" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product-card')?.remove()"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category">${category}</div><h3 class="product-name">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${escapeHTML(lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${currentLang==='en'?'Check price at seller (AliExpress)':'تحقق من السعر عند البائع (AliExpress)'}</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
+      return `<article class="product-card" data-product-id="${escapeHTML(product.id)}"><div class="product-image"><img src="${escapeHTML(window.NeoPulseVisuals?.resolveImageUrl(product.image) || product.image)}" alt="${name}" loading="${!append && idx < 2 ? 'eager' : 'lazy'}" ${!append && idx < 2 ? 'fetchpriority="high"' : ''} width="640" height="480" decoding="async" referrerpolicy="no-referrer" onerror="window.__neoCatalogImageError&&window.__neoCatalogImageError(this)"><span class="visual-status">${escapeHTML(lang.exactPhoto)}</span>${badge ? `<span class="badge">${escapeHTML(badge)}</span>` : ''}</div><div class="product-info"><div class="product-category" dir="auto">${category}</div><h3 class="product-name" dir="auto">${name}</h3><div class="check-price">${escapeHTML(lang.checkPrice)}</div>${specs ? `<div class="spec-preview">${specs}</div>` : ''}<div class="card-actions card-actions-primary">${amazon ? `<a href="${escapeHTML(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${escapeHTML(lang.buyAmazon)}</a>` : ''}${aliexpress ? `<a href="${escapeHTML(aliexpress)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-alt" data-placement="products-catalog" data-product-id="${escapeHTML(product.id)}" data-category="${escapeHTML(product.category || '')}" data-link-type="direct">${currentLang==='en'?'Check price at seller (AliExpress)':'تحقق من السعر عند البائع (AliExpress)'}</a>` : ''}</div><div class="card-actions"><a href="product-detail.html?id=${encodeURIComponent(product.id)}" class="details-btn">${escapeHTML(lang.details)}</a><button type="button" class="details-btn" data-compare-id="${escapeHTML(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${escapeHTML(product.id)}')">${escapeHTML(lang.compare)}</button></div></div></article>`;
     }).join('');
     if (append && grid.querySelector('.product-card')) {
       grid.querySelector('.catalog-more')?.remove();
