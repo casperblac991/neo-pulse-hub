@@ -149,7 +149,8 @@ function strictSellerUrl(value) {
     const url = new URL(String(value ?? ""));
     if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
     const host = url.hostname.toLowerCase();
-    if (host !== "www.amazon.com" && host !== "s.click.aliexpress.com") return null;
+    if (host !== "www.amazon.com" && host !== "link.amazon" && host !== "s.click.aliexpress.com") return null;
+    if (host === "link.amazon") return String(value).trim();
     if (host === "www.amazon.com") {
       url.searchParams.set("tag", "neopulsehub09-20");
     }
@@ -1296,6 +1297,10 @@ function serveStatic(app) {
     }
     if ((req.method === "GET" || req.method === "HEAD") && !path4.extname(req.path)) {
       const clean = req.path.replace(/\/+$/, "") || "/index";
+      if (clean === "/dashboard" || clean === "/copilot") {
+        const appShell = path4.resolve(distPath, "app.html");
+        if (fs3.existsSync(appShell)) return res.sendFile(appShell);
+      }
       const filePath = path4.resolve(distPath, "." + decodeURIComponent(clean) + ".html");
       if (filePath.startsWith(path4.resolve(distPath) + path4.sep) && fs3.existsSync(filePath)) {
         return res.sendFile(filePath);
@@ -1399,6 +1404,46 @@ function getPublicAffiliateStatus() {
   }));
 }
 var affiliateDisclosure = "\u0642\u062F \u064A\u062D\u0635\u0644 Neo Pulse Hub \u0639\u0644\u0649 \u0639\u0645\u0648\u0644\u0629 \u0639\u0646\u062F \u0625\u062A\u0645\u0627\u0645 \u0639\u0645\u0644\u064A\u0629 \u0634\u0631\u0627\u0621 \u0645\u0624\u0647\u0644\u0629 \u0639\u0628\u0631 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637. \u0627\u0644\u0633\u0639\u0631 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0636\u0645\u0627\u0646 \u064A\u062D\u062F\u062F\u0647\u0627 \u0627\u0644\u0645\u062A\u062C\u0631 \u0627\u0644\u0634\u0631\u064A\u0643 \u0645\u0628\u0627\u0634\u0631\u0629\u064B.";
+
+// server/chat-contract.ts
+var LANGUAGES = ["ar", "en", "es", "fr"];
+function cleanTurns(value) {
+  if (!Array.isArray(value)) return [];
+  return value.map((entry) => ({
+    role: entry?.role === "assistant" ? "assistant" : "user",
+    content: String(entry?.content ?? "").trim().slice(0, 1e3)
+  })).filter((entry) => entry.content);
+}
+function parseChatRequest(body) {
+  let message = typeof body?.message === "string" ? body.message.trim() : typeof body?.prompt === "string" ? body.prompt.trim() : "";
+  let history = cleanTurns(body?.history).slice(-6);
+  if (!message && Array.isArray(body?.messages)) {
+    const turns = cleanTurns(body.messages);
+    const lastUserIndex = turns.map((t2) => t2.role).lastIndexOf("user");
+    if (lastUserIndex >= 0) {
+      message = turns[lastUserIndex].content;
+      if (!history.length) history = turns.slice(0, lastUserIndex).slice(-6);
+    }
+  }
+  message = message.slice(0, 1400);
+  if (!message) return null;
+  const language = LANGUAGES.includes(body?.language) ? body.language : /[\u0600-\u06FF]/.test(message) ? "ar" : "en";
+  return { message, language, history };
+}
+function chatAnswerResponse(answer, extra = {}) {
+  return { success: true, answer, reply: answer, content: answer, ...extra };
+}
+function parseSubscribeRequest(body) {
+  const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return { error: "invalid_email", status: 400 };
+  }
+  if (body?.marketingConsent !== true && body?.consent !== true) {
+    return { error: "consent_required", status: 400 };
+  }
+  const source = "neo-" + String(body?.source || "website").replace(/[^a-z0-9_-]/gi, "_").slice(0, 60);
+  return { email, source, lang: body?.lang === "en" || body?.language === "en" ? "en" : "ar" };
+}
 
 // server/_core/index.ts
 var cpagripSessions = /* @__PURE__ */ new Map();
@@ -1622,13 +1667,12 @@ async function startServer() {
     }
   });
   app.post("/api/chat", async (req, res) => {
-    const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
-    if (!message || message.length > 1400) {
-      res.status(400).json({ success: false, error: "message must be between 1 and 1400 characters" });
+    const parsed = parseChatRequest(req.body);
+    if (!parsed) {
+      res.status(400).json({ success: false, error: "INVALID_MESSAGE", message: "message must be between 1 and 1400 characters" });
       return;
     }
-    const language = ["ar", "en", "es", "fr"].includes(req.body?.language) ? req.body.language : /[\u0600-\u06FF]/.test(message) ? "ar" : "en";
-    const history = Array.isArray(req.body?.history) ? req.body.history.slice(-6).map((e) => ({ role: e?.role === "assistant" ? "assistant" : "user", content: String(e?.content || "").slice(0, 1e3) })).filter((e) => e.content) : [];
+    const { message, language, history } = parsed;
     try {
       const upstream = await fetch("https://mindweave.store/api/assistant", {
         method: "POST",
@@ -1637,20 +1681,55 @@ async function startServer() {
         body: JSON.stringify({ site: "neo", language, message, history })
       });
       const data = await upstream.json().catch(() => ({}));
-      if (!upstream.ok || !data.answer) throw new Error("assistant upstream failed");
-      res.status(200).json({ success: true, answer: data.answer });
+      const answer = data.answer || data.reply || data.content;
+      if (!upstream.ok || !answer) throw new Error("assistant upstream failed");
+      res.status(200).json(chatAnswerResponse(String(answer)));
     } catch (error) {
       console.error("[chat]", error);
-      res.status(200).json({ success: true, answer: language === "ar" ? "\u0623\u0642\u062F\u0631 \u0623\u0633\u0627\u0639\u062F\u0643 \u062A\u062E\u062A\u0627\u0631 \u0645\u0646\u062A\u062C\u0627\u064B \u062A\u0642\u0646\u064A\u0627\u064B: \u0642\u0644 \u0644\u064A \u0646\u0648\u0639 \u0627\u0644\u0645\u0646\u062A\u062C \u0648\u0645\u064A\u0632\u0627\u0646\u064A\u062A\u0643 \u0648\u0627\u0633\u062A\u0639\u0645\u0627\u0644\u0643\u060C \u0648\u0633\u0623\u0631\u0634\u062D \u0644\u0643 \u0627\u0644\u0641\u0626\u0629 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629. \u0627\u0644\u0634\u0631\u0627\u0621 \u0648\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064A \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u0631\u062C\u0627\u0639 \u0639\u0646\u062F \u0623\u0645\u0627\u0632\u0648\u0646 \u0623\u0648 AliExpress. \u0627\u0644\u0623\u062F\u0644\u0629 \u0641\u064A /blog.html \u0648\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u062E\u0635\u0645 \u0641\u064A /price-drop-checker.html. \u0634\u0646\u0648 \u0627\u0644\u0645\u0646\u062A\u062C \u0627\u0644\u0644\u064A \u0643\u062A\u0642\u0644\u0628 \u0639\u0644\u064A\u0647\u061F" : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?" });
+      res.status(200).json(chatAnswerResponse(
+        language === "ar" ? "\u0623\u0642\u062F\u0631 \u0623\u0633\u0627\u0639\u062F\u0643 \u062A\u062E\u062A\u0627\u0631 \u0645\u0646\u062A\u062C\u0627\u064B \u062A\u0642\u0646\u064A\u0627\u064B: \u0642\u0644 \u0644\u064A \u0646\u0648\u0639 \u0627\u0644\u0645\u0646\u062A\u062C \u0648\u0645\u064A\u0632\u0627\u0646\u064A\u062A\u0643 \u0648\u0627\u0633\u062A\u0639\u0645\u0627\u0644\u0643\u060C \u0648\u0633\u0623\u0631\u0634\u062D \u0644\u0643 \u0627\u0644\u0641\u0626\u0629 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629. \u0627\u0644\u0634\u0631\u0627\u0621 \u0648\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064A \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u0631\u062C\u0627\u0639 \u0639\u0646\u062F \u0623\u0645\u0627\u0632\u0648\u0646 \u0623\u0648 AliExpress. \u0627\u0644\u0623\u062F\u0644\u0629 \u0641\u064A /blog.html \u0648\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u062E\u0635\u0645 \u0641\u064A /price-drop-checker.html. \u0634\u0646\u0648 \u0627\u0644\u0645\u0646\u062A\u062C \u0627\u0644\u0644\u064A \u0643\u062A\u0642\u0644\u0628 \u0639\u0644\u064A\u0647\u061F" : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?",
+        { fallback: true }
+      ));
     }
   });
-  app.post("/api/subscribe", (req, res) => {
-    const email = typeof req.body?.email === "string" ? req.body.email.trim() : "";
-    if (!/^\S+@\S+\.\S+$/.test(email)) {
-      res.status(400).json({ success: false, error: "A valid email is required" });
+  app.post("/api/subscribe", async (req, res) => {
+    const parsed = parseSubscribeRequest(req.body);
+    if ("error" in parsed) {
+      res.status(parsed.status).json({ success: false, ok: false, error: parsed.error });
       return;
     }
-    res.status(200).json({ success: true, message: "Subscription request received" });
+    const supabaseUrl = (process.env.SUPABASE_URL || "").replace(/\/$/, "");
+    const supabaseKey = process.env.SUPABASE_ANON_KEY || "";
+    if (!supabaseUrl || !supabaseKey) {
+      res.status(503).json({ success: false, ok: false, error: "storage_not_configured", message: "Newsletter storage is not configured on this server." });
+      return;
+    }
+    try {
+      const stored = await fetch(supabaseUrl + "/rest/v1/rpc/subscribe_to_newsletter", {
+        method: "POST",
+        headers: { apikey: supabaseKey, Authorization: "Bearer " + supabaseKey, "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(15e3),
+        body: JSON.stringify({ p_email: parsed.email, p_source: parsed.source, p_consent: true })
+      });
+      if (!stored.ok) throw new Error("newsletter storage failed: " + stored.status);
+      let confirmationSent = false;
+      try {
+        const confirm = await fetch(supabaseUrl + "/functions/v1/request-confirmation", {
+          method: "POST",
+          headers: { apikey: supabaseKey, Authorization: "Bearer " + supabaseKey, "Content-Type": "application/json" },
+          signal: AbortSignal.timeout(15e3),
+          body: JSON.stringify({ email: parsed.email, lang: parsed.lang })
+        });
+        const confirmBody = await confirm.json().catch(() => ({}));
+        confirmationSent = confirmBody.sent === true;
+      } catch {
+        confirmationSent = false;
+      }
+      res.status(200).json({ success: true, ok: true, confirmationSent });
+    } catch (error) {
+      console.error("[subscribe]", error);
+      res.status(502).json({ success: false, ok: false, error: "storage_failed", message: "Could not store the subscription. Please try again." });
+    }
   });
   app.post("/api/track-click", (_req, res) => {
     res.status(204).end();
