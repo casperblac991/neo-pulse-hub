@@ -310,6 +310,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/ar/meta-rayban-smart-glasses-review</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1243,6 +1249,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/%D9%86%D8%B8%D8%A7%D8%B1%D8%A7%D8%AA-ray-ban-meta-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-review"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/ray-ban-meta-smart-glasses-gen-2-review"/>
@@ -1319,23 +1331,5 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://neo-pulse-hub.it.com/blog/ar/mesh-wifi-buying-checklist"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/mesh-wifi-buying-checklist"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>
