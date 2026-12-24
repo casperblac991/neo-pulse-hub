@@ -22,9 +22,11 @@
 /blog/en/index.html /blog/en/ 301
 /blog/en/sony-wh-1000xm5-vs-bose-qc-ultra.html /blog/en/ 301
 /blog/en/sony-wh-1000xm5-vs-bose-qc-ultra /blog/en/ 301
-# React app shell: only these two app routes fall back to app.html.
+# React app shell (app.html): only these two app routes fall back to it.
+# Destination is /app, not /app.html: Cloudflare clean-URL handling would
+# 308-redirect /app.html to /app and lose the /dashboard|/copilot route.
 # No catch-all: unknown paths keep the real 404.html (no soft-404).
-/dashboard /app.html 200
-/dashboard/ /app.html 200
-/copilot /app.html 200
-/copilot/ /app.html 200
+/dashboard /app 200
+/dashboard/ /app 200
+/copilot /app 200
+/copilot/ /app 200
