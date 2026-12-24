@@ -32,10 +32,10 @@ h1{font-family:'Orbitron',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-wei
 .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem}
 .filter-btn{font-family:'Cairo',sans-serif;font-size:.85rem;font-weight:700;padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--border2);background:transparent;color:var(--muted);cursor:pointer;transition:all var(--ease)}
 .filter-btn.active{background:linear-gradient(135deg,var(--blue),var(--cyan2));color:#fff;border-color:transparent}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.2rem}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.3rem;transition:transform var(--ease),border-color var(--ease)}
 .card:hover{transform:translateY(-3px);border-color:var(--border2)}
-.card-name{font-size:1rem;font-weight:800;margin-bottom:.8rem;line-height:1.4}
+.card-name{font-size:1rem;font-weight:800;margin-bottom:.8rem;line-height:1.4;unicode-bidi:plaintext;overflow-wrap:anywhere}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1rem}
 .store{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.8rem;text-align:center}
 .store-name{font-size:.7rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.3rem}
@@ -51,7 +51,7 @@ h1{font-family:'Orbitron',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-wei
 .btn.ali:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .save-tag{display:inline-block;background:rgba(16,185,129,.12);color:var(--green);font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem}
 footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;font-size:.8rem;color:var(--muted)}
-@media(max-width:640px){.row{grid-template-columns:1fr}.actions{grid-template-columns:1fr}}
+@media(max-width:640px){.container{padding:0 .7rem}.card{padding:1rem}.row{gap:.5rem}.actions{gap:.5rem}.btn{font-size:.8rem;padding:.65rem .3rem}.store{padding:.65rem .4rem}}
 </style>
 <link rel="canonical" href="https://neo-pulse-hub.it.com/price-comparison">
 </head>
@@ -123,7 +123,7 @@ footer{border-top:1px solid var(--border);padding:2rem 1.2rem;text-align:center;
         var aliUrl = AL.sellerUrl(s && s.url, 'aliexpress') || '';
         return '<article class="card">' +
           '<span class="save-tag">وفّر ' + AL.escapeHtml(it.savings_percent) + "%</span>" +
-          '<h3 class="card-name">' + AL.escapeHtml(name) + "</h3>" +
+          '<h3 class="card-name" dir="auto">' + AL.escapeHtml(name) + "</h3>" +
           '<div class="row">' +
             '<div class="store' + (it.cheaper_store === "amazon" ? " best" : "") + '"><div class="store-name">أمازون</div><div class="store-price">' + fmt(a.price) + "</div></div>" +
             '<div class="store' + (it.cheaper_store === "aliexpress" ? " best" : "") + '"><div class="store-name">AliExpress</div><div class="store-price">' + fmt(s.price) + "</div></div>" +

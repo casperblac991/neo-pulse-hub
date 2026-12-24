@@ -30,3 +30,7 @@ html,body{overflow-x:hidden}img,video,table{max-width:100%}
  .article-meta,.neo-article-meta .neo-meta-row{flex-wrap:wrap}
  img,video,table{max-width:100%}
 }
+
+/* Phone QA 2026-12-24: bidi-safe titles/names, tables scroll instead of squeezing */
+h1,h2,h3,.neo-article-related a{unicode-bidi:plaintext;overflow-wrap:anywhere}
+@media(max-width:767px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{unicode-bidi:plaintext}}

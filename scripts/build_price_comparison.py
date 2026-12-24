@@ -37,7 +37,7 @@ def number(value: Any) -> float | None:
         return None
 
 
-SELLER_HOSTS = {"amazon": "www.amazon.com", "aliexpress": "s.click.aliexpress.com"}
+SELLER_HOSTS = {"amazon": {"www.amazon.com", "link.amazon"}, "aliexpress": {"s.click.aliexpress.com"}}
 
 
 def seller_url(value: Any, network: str) -> str | None:
@@ -52,9 +52,10 @@ def seller_url(value: Any, network: str) -> str | None:
         return None
     if (parsed.scheme != "https" or parsed.username or parsed.password
             or (port is not None and port != 443)
-            or (parsed.hostname or "").lower() != SELLER_HOSTS[network]):
+            or (parsed.hostname or "").lower() not in SELLER_HOSTS[network]):
         return None
-    if network == "amazon":
+    if network == "amazon" and (parsed.hostname or "").lower() == "www.amazon.com":
+        # link.amazon exact short links are returned unchanged above.
         query = dict(parse_qsl(parsed.query, keep_blank_values=True))
         query["tag"] = "neopulsehub09-20"  # force our tag, preserve UTM
         parsed = parsed._replace(query=urlencode(query))
