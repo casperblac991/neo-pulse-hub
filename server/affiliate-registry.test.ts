@@ -70,6 +70,17 @@ describe("affiliate registry", () => {
       expect(forced).toContain("utm_source=Neo");
     });
 
+    it("preserves exact https link.amazon links unchanged", () => {
+      approve();
+      expect(buildAffiliateLink("amazon-associates", "https://link.amazon/B0fv3rBbM"))
+        .toBe("https://link.amazon/B0fv3rBbM");
+      expect(buildAffiliateLink("amazon-associates", "http://link.amazon/B0fv3rBbM")).toBeNull();
+      expect(buildAffiliateLink("amazon-associates", "https://link.amazon.evil.example/x")).toBeNull();
+      expect(buildAffiliateLink("amazon-associates", "https://user@link.amazon/x")).toBeNull();
+      expect(buildAffiliateLink("amazon-associates", "https://link.amazon:8443/x")).toBeNull();
+      expect(buildAffiliateLink("aliexpress", "https://link.amazon/B0fv3rBbM")).toBeNull();
+    });
+
     it("neutralises HTML injection in destinations/credentials", () => {
       approve();
       const out = buildAffiliateLink("amazon-associates", 'https://www.amazon.com/s?k="><script>alert(1)</script>');

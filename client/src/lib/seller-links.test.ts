@@ -36,6 +36,20 @@ describe("React sellerUrl", () => {
     expect(forced).toContain("utm_source=Neo");
   });
 
+  it("preserves exact https link.amazon links unchanged", () => {
+    expect(sellerUrl("https://link.amazon/B0fv3rBbM")).toBe(
+      "https://link.amazon/B0fv3rBbM",
+    );
+    expect(sellerUrl("https://link.amazon/B0fv3rBbM?utm_source=Neo", "amazon")).toBe(
+      "https://link.amazon/B0fv3rBbM?utm_source=Neo",
+    );
+    expect(sellerUrl("https://link.amazon/B0fv3rBbM", "aliexpress")).toBeNull();
+    expect(sellerUrl("http://link.amazon/B0fv3rBbM")).toBeNull();
+    expect(sellerUrl("https://link.amazon.evil.example/B0fv3rBbM")).toBeNull();
+    expect(sellerUrl("https://user@link.amazon/B0fv3rBbM")).toBeNull();
+    expect(sellerUrl("https://link.amazon:8443/B0fv3rBbM")).toBeNull();
+  });
+
   it("neutralises HTML injection in the URL", () => {
     const out = sellerUrl('https://www.amazon.com/s?k="><script>alert(1)</script>');
     expect(out).not.toContain('"><script>');

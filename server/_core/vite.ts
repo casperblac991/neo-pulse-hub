@@ -124,6 +124,12 @@ export function serveStatic(app: Express) {
     }
     if ((req.method === "GET" || req.method === "HEAD") && !path.extname(req.path)) {
       const clean = req.path.replace(/\/+$/, "") || "/index";
+      // React app shell only for its two app routes; every other unknown
+      // path falls through to the real 404 below (no soft-404).
+      if (clean === "/dashboard" || clean === "/copilot") {
+        const appShell = path.resolve(distPath, "app.html");
+        if (fs.existsSync(appShell)) return res.sendFile(appShell);
+      }
       const filePath = path.resolve(distPath, "." + decodeURIComponent(clean) + ".html");
       if (filePath.startsWith(path.resolve(distPath) + path.sep) && fs.existsSync(filePath)) {
         return res.sendFile(filePath);

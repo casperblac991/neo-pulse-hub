@@ -13,6 +13,20 @@ function corsHeaders(req){
   return CORS.has(o)?{'Access-Control-Allow-Origin':o,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'}:{};
 }
 function json(req,obj,status=200){return new Response(JSON.stringify(obj),{status,headers:{'Content-Type':'application/json; charset=utf-8',...corsHeaders(req)}});}
+// Canonical contract: request {message,language?,history?} -> {answer}.
+// Compat: {prompt} or {messages:[{role,content}]} in, reply/content aliases out.
+function answerJson(req,answer,extra={}){return json(req,{success:true,answer,reply:answer,content:answer,...extra});}
+function parseChat(body){
+  let message=String(body.message||body.prompt||'').trim();
+  const clean=v=>Array.isArray(v)?v.map(e=>({role:e?.role==='assistant'?'assistant':'user',content:String(e?.content||'').trim().slice(0,1000)})).filter(e=>e.content):[];
+  let history=clean(body.history).slice(-6);
+  if(!message&&Array.isArray(body.messages)){
+    const turns=clean(body.messages);
+    const i=turns.map(t=>t.role).lastIndexOf('user');
+    if(i>=0){message=turns[i].content;if(!history.length)history=turns.slice(0,i).slice(-6);}
+  }
+  return {message:message.slice(0,1400),history};
+}
 function providers(env){
   // Free-first chain; OpenAI last. Only providers whose secret is set are tried.
   const list=[];
@@ -27,14 +41,14 @@ export async function onRequestOptions({request}){return new Response(null,{stat
 export async function onRequestPost({request,env}){
   const t0=Date.now();
   let body={}; try{body=await request.json();}catch{}
-  const message=String(body.message||body.prompt||'').trim().slice(0,1400);
-  if(!message) return json(request,{error:'INVALID_MESSAGE',message:'اكتب سؤالك أولاً.'},400);
+  const {message,history:parsedHistory}=parseChat(body);
+  if(!message) return json(request,{success:false,error:'INVALID_MESSAGE',message:'اكتب سؤالك أولاً.'},400);
   const site=['weaver','fable','neo','mindweave'].includes(body.site)?body.site:'neo';
   const language=['ar','en','es','fr'].includes(body.language)?body.language:'ar';
   if(site==='fable' && /اسمي|عمري|عنواني|مدرستي|رقم هاتفي|كلمة السر|my name is|my address|my school|my phone|my password|قتل|سلاح|انتحار|kill|weapon|suicide|porn/i.test(message)){
-    return json(request,{answer:language==='ar'?'لا تشارك معلوماتك الشخصية. اسألني عن الدرس وسأساعدك خطوة بخطوة.':'Do not share personal information. Ask me about the lesson and I will help step by step.',fallback:true,safety:true});
+    return answerJson(request,language==='ar'?'لا تشارك معلوماتك الشخصية. اسألني عن الدرس وسأساعدك خطوة بخطوة.':'Do not share personal information. Ask me about the lesson and I will help step by step.',{fallback:true,safety:true});
   }
-  const history=Array.isArray(body.history)?body.history.slice(-6).map(e=>({role:e?.role==='assistant'?'assistant':'user',content:String(e?.content||'').slice(0,1000)})).filter(e=>e.content):[];
+  const history=parsedHistory;
   let catalogNames=[]; let grounded=false;
   if(site==='neo'){
     try{
@@ -49,8 +63,8 @@ export async function onRequestPost({request,env}){
       if(!r.ok) continue;
       const data=await r.json();
       const answer=data?.choices?.[0]?.message?.content?.trim();
-      if(answer) return json(request,{answer,model:p.model,grounded,latencyMs:Date.now()-t0});
+      if(answer) return answerJson(request,answer,{model:p.model,grounded,latencyMs:Date.now()-t0});
     }catch{/* try next provider */}
   }
-  return json(request,{answer:language==='ar'?'المساعد غير متاح مؤقتاً. تصفح الصفحات المتاحة وحاول لاحقاً.':'The assistant is temporarily unavailable. Please browse the available pages and try later.',fallback:true,latencyMs:Date.now()-t0});
+  return answerJson(request,language==='ar'?'المساعد غير متاح مؤقتاً. تصفح الصفحات المتاحة وحاول لاحقاً.':'The assistant is temporarily unavailable. Please browse the available pages and try later.',{fallback:true,latencyMs:Date.now()-t0});
 }

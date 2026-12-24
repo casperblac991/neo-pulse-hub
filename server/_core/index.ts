@@ -14,6 +14,7 @@ import { serveStatic, setupVite } from "./vite";
 import { affiliateDisclosure, getPublicAffiliateStatus, listAffiliatePrograms } from "../affiliate-registry";
 import { runCopilot } from "../ai-orchestrator";
 import { getAllProducts, getAllBlogPosts } from "../db";
+import { chatAnswerResponse, parseChatRequest, parseSubscribeRequest } from "../chat-contract";
 
 type CpagripEvent = { sequence: number; timestamp: string; createdAt: number; offerId: string; payout: number };
 type CpagripSession = { createdAt: number; nextSequence: number; events: CpagripEvent[] };
@@ -252,19 +253,14 @@ async function startServer() {
     }
   });
   app.post("/api/chat", async (req, res) => {
-    const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
-    if (!message || message.length > 1400) {
-      res.status(400).json({ success: false, error: "message must be between 1 and 1400 characters" });
+    // Canonical contract {message} -> {answer}; {prompt}/{messages[]} and
+    // reply/content aliases are compatibility only (see chat-contract.ts).
+    const parsed = parseChatRequest(req.body);
+    if (!parsed) {
+      res.status(400).json({ success: false, error: "INVALID_MESSAGE", message: "message must be between 1 and 1400 characters" });
       return;
     }
-    const language = ["ar", "en", "es", "fr"].includes(req.body?.language)
-      ? req.body.language
-      : (/[\u0600-\u06FF]/.test(message) ? "ar" : "en");
-    const history = Array.isArray(req.body?.history)
-      ? req.body.history.slice(-6)
-          .map((e: any) => ({ role: e?.role === "assistant" ? "assistant" : "user", content: String(e?.content || "").slice(0, 1000) }))
-          .filter((e: any) => e.content)
-      : [];
+    const { message, language, history } = parsed;
     try {
       const upstream = await fetch("https://mindweave.store/api/assistant", {
         method: "POST",
@@ -273,22 +269,56 @@ async function startServer() {
         body: JSON.stringify({ site: "neo", language, message, history }),
       });
       const data: any = await upstream.json().catch(() => ({}));
-      if (!upstream.ok || !data.answer) throw new Error("assistant upstream failed");
-      res.status(200).json({ success: true, answer: data.answer });
+      const answer = data.answer || data.reply || data.content;
+      if (!upstream.ok || !answer) throw new Error("assistant upstream failed");
+      res.status(200).json(chatAnswerResponse(String(answer)));
     } catch (error) {
       console.error("[chat]", error);
-      res.status(200).json({ success: true, answer: language === "ar"
+      res.status(200).json(chatAnswerResponse(language === "ar"
         ? "أقدر أساعدك تختار منتجاً تقنياً: قل لي نوع المنتج وميزانيتك واستعمالك، وسأرشح لك الفئة المناسبة. الشراء والسعر النهائي والشحن والإرجاع عند أمازون أو AliExpress. الأدلة في /blog.html وحاسبة الخصم في /price-drop-checker.html. شنو المنتج اللي كتقلب عليه؟"
-        : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?" });
+        : "I can help you choose tech: tell me the product type, budget and main use, and I will suggest the right category. Checkout, final price, shipping and returns happen on Amazon or AliExpress. Guides: /blog.html, price checker: /price-drop-checker.html. What are you looking for?",
+        { fallback: true }));
     }
   });
-  app.post("/api/subscribe", (req, res) => {
-    const email = typeof req.body?.email === "string" ? req.body.email.trim() : "";
-    if (!/^\S+@\S+\.\S+$/.test(email)) {
-      res.status(400).json({ success: false, error: "A valid email is required" });
+  app.post("/api/subscribe", async (req, res) => {
+    // Explicit consent first, then real storage. Never claim success for an
+    // address that was not stored: unconfigured/failing storage is an
+    // explicit error the form can show while keeping the entered email.
+    const parsed = parseSubscribeRequest(req.body);
+    if ("error" in parsed) {
+      res.status(parsed.status).json({ success: false, ok: false, error: parsed.error });
       return;
     }
-    res.status(200).json({ success: true, message: "Subscription request received" });
+    const supabaseUrl = (process.env.SUPABASE_URL || "").replace(/\/$/, "");
+    const supabaseKey = process.env.SUPABASE_ANON_KEY || "";
+    if (!supabaseUrl || !supabaseKey) {
+      res.status(503).json({ success: false, ok: false, error: "storage_not_configured", message: "Newsletter storage is not configured on this server." });
+      return;
+    }
+    try {
+      const stored = await fetch(supabaseUrl + "/rest/v1/rpc/subscribe_to_newsletter", {
+        method: "POST",
+        headers: { apikey: supabaseKey, Authorization: "Bearer " + supabaseKey, "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ p_email: parsed.email, p_source: parsed.source, p_consent: true }),
+      });
+      if (!stored.ok) throw new Error("newsletter storage failed: " + stored.status);
+      let confirmationSent = false;
+      try {
+        const confirm = await fetch(supabaseUrl + "/functions/v1/request-confirmation", {
+          method: "POST",
+          headers: { apikey: supabaseKey, Authorization: "Bearer " + supabaseKey, "Content-Type": "application/json" },
+          signal: AbortSignal.timeout(15000),
+          body: JSON.stringify({ email: parsed.email, lang: parsed.lang }),
+        });
+        const confirmBody: any = await confirm.json().catch(() => ({}));
+        confirmationSent = confirmBody.sent === true;
+      } catch { confirmationSent = false; }
+      res.status(200).json({ success: true, ok: true, confirmationSent });
+    } catch (error) {
+      console.error("[subscribe]", error);
+      res.status(502).json({ success: false, ok: false, error: "storage_failed", message: "Could not store the subscription. Please try again." });
+    }
   });
   app.post("/api/track-click", (_req, res) => {
     res.status(204).end();

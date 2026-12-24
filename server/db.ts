@@ -20,7 +20,9 @@ function strictSellerUrl(value: unknown): string | null {
     const url = new URL(String(value ?? ""));
     if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
     const host = url.hostname.toLowerCase();
-    if (host !== "www.amazon.com" && host !== "s.click.aliexpress.com") return null;
+    if (host !== "www.amazon.com" && host !== "link.amazon" && host !== "s.click.aliexpress.com") return null;
+    // Exact Creator Connections link: preserve unchanged, never add a tag.
+    if (host === "link.amazon") return String(value).trim();
     if (host === "www.amazon.com") {
       url.searchParams.set("tag", "neopulsehub09-20"); // force our tag, preserve UTM
     }

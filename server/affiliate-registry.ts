@@ -149,12 +149,19 @@ export function buildAffiliateLink(network: string, destination: string): string
   }
   if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
 
-  const credential = process.env[environmentKeys[program.id]];
-  if (!credential) return null;
-
   // Strict seller destinations: exact hosts only, never an arbitrary
   // https URL dressed up with an affiliate credential.
   const host = url.hostname.toLowerCase();
+
+  // Exact Amazon Creator Connections link (https://link.amazon/...):
+  // already an issued affiliate link, so preserve it unchanged and never
+  // rewrite it with our tag. Still gated on the network being approved.
+  if (network === "amazon-associates" && host === "link.amazon") {
+    return destination.trim();
+  }
+
+  const credential = process.env[environmentKeys[program.id]];
+  if (!credential) return null;
 
   // ── Amazon Associates ──────────────────────────────────
   if (network === "amazon-associates") {

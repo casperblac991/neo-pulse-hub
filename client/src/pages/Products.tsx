@@ -36,18 +36,16 @@ function useAISearch(query: string, products: any[]) {
     timerRef.current = setTimeout(async () => {
       setAiLoading(true);
       try {
+        // Canonical AI contract: send { message }, read { answer }
+        // (reply/content kept only as compatibility fallbacks).
+        const message = `أجب بـ JSON فقط: {"ids": ["id1","id2",...]}\nمن القائمة التالية، اختر أفضل 6 تناسب طلب المستخدم: "${query}"\nالمنتجات (IDs):\n${products.slice(0, 30).map(p => `${p.id}: ${p.title} (${p.category})`).join("\n")}`.slice(0, 1400);
         const res = await fetch("/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            messages: [{
-              role: "user",
-              content: `من القائمة التالية من المنتجات، اختر أفضل 6 تناسب طلب المستخدم: "${query}"\n\nالمنتجات (IDs):\n${products.slice(0, 60).map(p => `${p.id}: ${p.title} (${p.category})`).join("\n")}\n\nأجب بـ JSON فقط: {"ids": ["id1","id2",...]}`
-            }],
-          }),
+          body: JSON.stringify({ message, language: "ar" }),
         });
         const data = await res.json();
-        const text = data.content || data.reply || "";
+        const text = data.answer || data.reply || data.content || "";
         const match = text.match(/\{[\s\S]*\}/);
         if (match) {
           const parsed = JSON.parse(match[0]);
