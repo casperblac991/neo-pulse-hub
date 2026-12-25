@@ -31,7 +31,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/Apple-Watch-Midnight-Aluminum-Sport/dp/B0CHX13ZGM/ref=sr_1_1?tag=georiot-us-default-20&ascsubtag=trd-us-1159167257295979406-20&geniuslink=true"
+    "asin_evidence": "https://www.amazon.com/Apple-Watch-Midnight-Aluminum-Sport/dp/B0CHX13ZGM/ref=sr_1_1?tag=georiot-us-default-20&ascsubtag=trd-us-1159167257295979406-20&geniuslink=true",
+    "slug": "apple-watch-series-9",
+    "canonical_path": "/product/apple-watch-series-9"
   },
   {
     "id": "AI-1777896006-328",
@@ -65,7 +67,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B2J4W5TT/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B0B2J4W5TT/ref=tsm_1_fb_lk",
+    "slug": "samsung-galaxy-watch-5",
+    "canonical_path": "/product/samsung-galaxy-watch-5"
   },
   {
     "id": "AI-1777896009-367",
@@ -129,7 +133,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B094C4VDJZ/ref=cm_sw_r_cso_cp_apin_dp_NA6GGTXEEXZRW35P018H"
+    "asin_evidence": "https://www.amazon.com/dp/B094C4VDJZ/ref=cm_sw_r_cso_cp_apin_dp_NA6GGTXEEXZRW35P018H",
+    "slug": "sony-wf-1000xm4",
+    "canonical_path": "/product/sony-wf-1000xm4"
   },
   {
     "id": "NPH-ACER-OHR815-2026",
@@ -172,7 +178,9 @@
     "catalog_visible": true,
     "link_type": "direct",
     "asin_evidence": "https://link.amazon/B08N2uamP",
-    "campaign": "Amazon Creator Connections 2026-12-07 to 2027-01-06"
+    "campaign": "Amazon Creator Connections 2026-12-07 to 2027-01-06",
+    "slug": "acer-ohr815-cat-ear-led-headphones-pink-purple",
+    "canonical_path": "/acer-ohr815"
   },
   {
     "id": "NPH-ACER-OHW355-2026",
@@ -271,7 +279,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/gp/product/B0CSTGJVKF?ascsubtag=no_refer&tag=dealmoon-20&th=1"
+    "asin_evidence": "https://www.amazon.com/gp/product/B0CSTGJVKF?ascsubtag=no_refer&tag=dealmoon-20&th=1",
+    "slug": "apple-watch-ultra-2",
+    "canonical_path": "/product/apple-watch-ultra-2"
   },
   {
     "id": "NPH-EXP-0006",
@@ -327,7 +337,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0D1YQKDML"
+    "asin_evidence": "https://www.amazon.com/dp/B0D1YQKDML",
+    "slug": "samsung-galaxy-watch-7",
+    "canonical_path": "/product/samsung-galaxy-watch-7"
   },
   {
     "id": "NPH-EXP-0007",
@@ -373,7 +385,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0BYFC6GBQ/ref=cm_sw_r_as_gl_api_gl_i_41NSPCN2YWNRCBPFDQ4X"
+    "asin_evidence": "https://www.amazon.com/dp/B0BYFC6GBQ/ref=cm_sw_r_as_gl_api_gl_i_41NSPCN2YWNRCBPFDQ4X",
+    "slug": "garmin-fenix-7x-pro",
+    "canonical_path": "/product/garmin-fenix-7x-pro"
   },
   {
     "id": "NPH-EXP-0008",
@@ -422,7 +436,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/Fitbit-Advanced-Smartwatch-Graphite-Included/dp/B0B4N2T7GL"
+    "asin_evidence": "https://www.amazon.com/Fitbit-Advanced-Smartwatch-Graphite-Included/dp/B0B4N2T7GL",
+    "slug": "fitbit-sense-2",
+    "canonical_path": "/product/fitbit-sense-2"
   },
   {
     "id": "NPH-EXP-0009",
@@ -523,7 +539,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://watchhouse.london/best-looking-mens-smart-watches/"
+    "asin_evidence": "https://watchhouse.london/best-looking-mens-smart-watches/",
+    "slug": "fossil-gen-6-smartwatch",
+    "canonical_path": "/product/fossil-gen-6-smartwatch"
   },
   {
     "id": "NPH-EXP-0011",
@@ -634,7 +652,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0F946LV63"
+    "asin_evidence": "https://www.amazon.com/dp/B0F946LV63",
+    "slug": "ticwatch-pro-5",
+    "canonical_path": "/product/ticwatch-pro-5"
   },
   {
     "id": "NPH-EXP-0013",
@@ -690,7 +710,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C792QRW6/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B0C792QRW6/ref=tsm_1_fb_lk",
+    "slug": "samsung-galaxy-watch-6",
+    "canonical_path": "/product/samsung-galaxy-watch-6"
   },
   {
     "id": "NPH-EXP-0014",
@@ -746,7 +768,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CHX94TKQ/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B0CHX94TKQ/ref=tsm_1_fb_lk",
+    "slug": "apple-watch-se-2",
+    "canonical_path": "/product/apple-watch-se-2"
   },
   {
     "id": "NPH-EXP-0015",
@@ -802,7 +826,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CHWRXH8B"
+    "asin_evidence": "https://www.amazon.com/dp/B0CHWRXH8B",
+    "slug": "apple-airpods-pro-2",
+    "canonical_path": "/product/apple-airpods-pro-2"
   },
   {
     "id": "NPH-EXP-0016",
@@ -858,7 +884,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B2SFVRC2"
+    "asin_evidence": "https://www.amazon.com/dp/B0B2SFVRC2",
+    "slug": "samsung-galaxy-buds2-pro",
+    "canonical_path": "/product/samsung-galaxy-buds2-pro"
   },
   {
     "id": "NPH-EXP-0017",
@@ -904,7 +932,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C33XXS56/ref=cm_sw_r_cso_cp_apin_dp_K4D5FNEQB8TPXMNVTGNS_1"
+    "asin_evidence": "https://www.amazon.com/dp/B0C33XXS56/ref=cm_sw_r_cso_cp_apin_dp_K4D5FNEQB8TPXMNVTGNS_1",
+    "slug": "sony-wf-1000xm5",
+    "canonical_path": "/product/sony-wf-1000xm5"
   },
   {
     "id": "NPH-EXP-0018",
@@ -960,7 +990,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CD2F4B1G"
+    "asin_evidence": "https://www.amazon.com/dp/B0CD2F4B1G",
+    "slug": "bose-quietcomfort-ultra-earbuds",
+    "canonical_path": "/product/bose-quietcomfort-ultra-earbuds"
   },
   {
     "id": "NPH-EXP-0019",
@@ -1006,7 +1038,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://camelcamelcamel.com/product/B08HR78C46?cpf=new"
+    "asin_evidence": "https://camelcamelcamel.com/product/B08HR78C46?cpf=new",
+    "slug": "jabra-elite-85t",
+    "canonical_path": "/product/jabra-elite-85t"
   },
   {
     "id": "NPH-EXP-0020",
@@ -1062,7 +1096,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B1LPNDGF/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B0B1LPNDGF/ref=tsm_1_fb_lk",
+    "slug": "anker-soundcore-space-a40",
+    "canonical_path": "/product/anker-soundcore-space-a40"
   },
   {
     "id": "NPH-EXP-0021",
@@ -1175,7 +1211,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C8PR4W22/ref=cm_sw_r_cp_ud_dp_GG80YSY5T0Y4AZZHQG22_1"
+    "asin_evidence": "https://www.amazon.com/dp/B0C8PR4W22/ref=cm_sw_r_cp_ud_dp_GG80YSY5T0Y4AZZHQG22_1",
+    "slug": "beats-studio-pro",
+    "canonical_path": "/product/beats-studio-pro"
   },
   {
     "id": "NPH-EXP-0023",
@@ -1231,7 +1269,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B1NGPY94/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B0B1NGPY94/ref=tsm_1_fb_lk",
+    "slug": "google-pixel-buds-pro",
+    "canonical_path": "/product/google-pixel-buds-pro"
   },
   {
     "id": "NPH-EXP-0024",
@@ -1287,7 +1327,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://camelcamelcamel.com/product/B0BQ92FDB8?tp=all"
+    "asin_evidence": "https://camelcamelcamel.com/product/B0BQ92FDB8?tp=all",
+    "slug": "oneplus-buds-pro-2",
+    "canonical_path": "/product/oneplus-buds-pro-2"
   },
   {
     "id": "NPH-EXP-0025",
@@ -1336,7 +1378,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09XS7JWHH/ref=cm_sw_r_as_gl_api_gl_i_16KGRAC97FJ38ZGR5G9Y"
+    "asin_evidence": "https://www.amazon.com/dp/B09XS7JWHH/ref=cm_sw_r_as_gl_api_gl_i_16KGRAC97FJ38ZGR5G9Y",
+    "slug": "sony-wh-1000xm5",
+    "canonical_path": "/product/sony-wh-1000xm5"
   },
   {
     "id": "NPH-EXP-0026",
@@ -1382,7 +1426,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CCZ1L489/ref=cm_sw_r_as_gl_api_gl_i_dl_94D4ANMYDJJWKTQRF9FR"
+    "asin_evidence": "https://www.amazon.com/dp/B0CCZ1L489/ref=cm_sw_r_as_gl_api_gl_i_dl_94D4ANMYDJJWKTQRF9FR",
+    "slug": "bose-quietcomfort-ultra-headphones",
+    "canonical_path": "/product/bose-quietcomfort-ultra-headphones"
   },
   {
     "id": "NPH-EXP-0027",
@@ -1438,7 +1484,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B08PZHYWJS"
+    "asin_evidence": "https://www.amazon.com/dp/B08PZHYWJS",
+    "slug": "apple-airpods-max",
+    "canonical_path": "/product/apple-airpods-max"
   },
   {
     "id": "NPH-EXP-0028",
@@ -1494,7 +1542,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B6GHW1SX/ref=sr_1_3_sspa"
+    "asin_evidence": "https://www.amazon.com/dp/B0B6GHW1SX/ref=sr_1_3_sspa",
+    "slug": "sennheiser-momentum-4",
+    "canonical_path": "/product/sennheiser-momentum-4"
   },
   {
     "id": "NPH-EXP-0029",
@@ -1540,7 +1590,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B00HVLUR86/ref=pfb_NUL_1_2_1433457493383Nn"
+    "asin_evidence": "https://www.amazon.com/dp/B00HVLUR86/ref=pfb_NUL_1_2_1433457493383Nn",
+    "slug": "audio-technica-ath-m50x",
+    "canonical_path": "/product/audio-technica-ath-m50x"
   },
   {
     "id": "NPH-EXP-0030",
@@ -1596,7 +1648,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C4JBTM5B/ref=as_li_ss_tl"
+    "asin_evidence": "https://www.amazon.com/dp/B0C4JBTM5B/ref=as_li_ss_tl",
+    "slug": "jbl-tour-one-m2",
+    "canonical_path": "/product/jbl-tour-one-m2"
   },
   {
     "id": "NPH-EXP-0031",
@@ -1645,7 +1699,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/Beats-Studio3-Wireless-Over%E2%80%91Ear-Headphones/dp/B085296FLT"
+    "asin_evidence": "https://www.amazon.com/Beats-Studio3-Wireless-Over%E2%80%91Ear-Headphones/dp/B085296FLT",
+    "slug": "beats-studio3-wireless",
+    "canonical_path": "/product/beats-studio3-wireless"
   },
   {
     "id": "NPH-EXP-0032",
@@ -1701,7 +1757,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09ZLS8LB3"
+    "asin_evidence": "https://www.amazon.com/dp/B09ZLS8LB3",
+    "slug": "steelseries-arctis-nova-pro",
+    "canonical_path": "/product/steelseries-arctis-nova-pro"
   },
   {
     "id": "NPH-EXP-0033",
@@ -1757,7 +1815,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C3BV19Q3/ref=cm_sw_r_cso_fm_apin_dp_XNQGGH6E39CYHPR4S2KE"
+    "asin_evidence": "https://www.amazon.com/dp/B0C3BV19Q3/ref=cm_sw_r_cso_fm_apin_dp_XNQGGH6E39CYHPR4S2KE",
+    "slug": "hyperx-cloud-iii",
+    "canonical_path": "/product/hyperx-cloud-iii"
   },
   {
     "id": "NPH-EXP-0034",
@@ -1813,7 +1873,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://camelcamelcamel.com/product/B086PKMZ1Q?tp=1y&cpf=amazon"
+    "asin_evidence": "https://camelcamelcamel.com/product/B086PKMZ1Q?tp=1y&cpf=amazon",
+    "slug": "razer-blackshark-v2",
+    "canonical_path": "/product/razer-blackshark-v2"
   },
   {
     "id": "NPH-EXP-0035",
@@ -1862,7 +1924,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09B8V1LZ3/ref=cm_sw_r_cp_ud_dp_AFB0NW756VPJ2R8PEP1K"
+    "asin_evidence": "https://www.amazon.com/dp/B09B8V1LZ3/ref=cm_sw_r_cp_ud_dp_AFB0NW756VPJ2R8PEP1K",
+    "slug": "amazon-echo-dot-5th-gen",
+    "canonical_path": "/product/amazon-echo-dot-5th-gen"
   },
   {
     "id": "NPH-EXP-0036",
@@ -1911,7 +1975,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CLBN88HN"
+    "asin_evidence": "https://www.amazon.com/dp/B0CLBN88HN",
+    "slug": "google-nest-hub-2nd-gen",
+    "canonical_path": "/product/google-nest-hub-2nd-gen"
   },
   {
     "id": "NPH-EXP-0037",
@@ -2110,7 +2176,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B096YFWVVS/ref=cm_sw_r_as_gl_api_gl_i_P71WAAWK10E340ARE8R3"
+    "asin_evidence": "https://www.amazon.com/dp/B096YFWVVS/ref=cm_sw_r_as_gl_api_gl_i_P71WAAWK10E340ARE8R3",
+    "slug": "philips-hue-white-and-color-ambiance-starter-kit-2-a19-bulbs-bridge-562918",
+    "canonical_path": "/product/philips-hue-white-and-color-ambiance-starter-kit-2-a19-bulbs-bridge-562918"
   },
   {
     "id": "NPH-EXP-0041",
@@ -2159,7 +2227,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09XXS48P8/ref=cm_sw_r_cso_cp_apin_dp_FYG3CGWE7BZP7SZ5BWHY"
+    "asin_evidence": "https://www.amazon.com/dp/B09XXS48P8/ref=cm_sw_r_cso_cp_apin_dp_FYG3CGWE7BZP7SZ5BWHY",
+    "slug": "ecobee-smart-thermostat-premium",
+    "canonical_path": "/product/ecobee-smart-thermostat-premium"
   },
   {
     "id": "NPH-EXP-0042",
@@ -2215,7 +2285,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0765LFNM7/ref=cm_sw_r_cso_cp_apin_dp_R2JMDF4XR2P02SKS6H1E"
+    "asin_evidence": "https://www.amazon.com/dp/B0765LFNM7/ref=cm_sw_r_cso_cp_apin_dp_R2JMDF4XR2P02SKS6H1E",
+    "slug": "august-smart-lock-pro",
+    "canonical_path": "/product/august-smart-lock-pro"
   },
   {
     "id": "NPH-EXP-0043",
@@ -2319,7 +2391,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0DXMW74JZ/ref=cm_sw_r_cso_fm_apin_dp_RREXEDWSNRSE4MW56917"
+    "asin_evidence": "https://www.amazon.com/dp/B0DXMW74JZ/ref=cm_sw_r_cso_fm_apin_dp_RREXEDWSNRSE4MW56917",
+    "slug": "samsung-55-inch-class-crystal-uhd-u8000f-4k-smart-tv-un55u8000ffxza",
+    "canonical_path": "/product/samsung-55-inch-class-crystal-uhd-u8000f-4k-smart-tv-un55u8000ffxza"
   },
   {
     "id": "NPH-EXP-0045",
@@ -2365,7 +2439,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B01MRL790Q/ref=as_li_ss_tl"
+    "asin_evidence": "https://www.amazon.com/dp/B01MRL790Q/ref=as_li_ss_tl",
+    "slug": "omron-evolv-blood-pressure-monitor",
+    "canonical_path": "/product/omron-evolv-blood-pressure-monitor"
   },
   {
     "id": "NPH-EXP-0046",
@@ -2574,7 +2650,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B088CK6XJ4"
+    "asin_evidence": "https://www.amazon.com/dp/B088CK6XJ4",
+    "slug": "oral-b-io-series-9",
+    "canonical_path": "/product/oral-b-io-series-9"
   },
   {
     "id": "NPH-EXP-0050",
@@ -2680,7 +2758,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.frowse.co/au/product/renpho-shiatsu-neck-and-shoulder-massager-with-heat/"
+    "asin_evidence": "https://www.frowse.co/au/product/renpho-shiatsu-neck-and-shoulder-massager-with-heat/",
+    "slug": "renpho-u-neck-2-neck-and-shoulder-massager-with-heat",
+    "canonical_path": "/product/renpho-u-neck-2-neck-and-shoulder-massager-with-heat"
   },
   {
     "id": "NPH-EXP-0052",
@@ -2784,7 +2864,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C3JNJPZ7/ref=cm_sw_r_cso_cp_apin_dp_ZV5W74AGGTHAD3GD3XRK"
+    "asin_evidence": "https://www.amazon.com/dp/B0C3JNJPZ7/ref=cm_sw_r_cso_cp_apin_dp_ZV5W74AGGTHAD3GD3XRK",
+    "slug": "withings-body-smart-scale-black",
+    "canonical_path": "/product/withings-body-smart-scale-black"
   },
   {
     "id": "NPH-EXP-0054",
@@ -2833,7 +2915,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/Zacurate-Fingertip-Oximeter-Saturation-Batteries/dp/B07PQ8WTC4"
+    "asin_evidence": "https://www.amazon.com/Zacurate-Fingertip-Oximeter-Saturation-Batteries/dp/B07PQ8WTC4",
+    "slug": "zacurate-pro-series-500dl-fingertip-pulse-oximeter-black",
+    "canonical_path": "/product/zacurate-pro-series-500dl-fingertip-pulse-oximeter-black"
   },
   {
     "id": "NPH-EXP-0055",
@@ -3315,7 +3399,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0D3J71RM7/ref=cm_sw_r_cso_fm_mwn_ct_MT6TDPEY1QNP9643TB34_1"
+    "asin_evidence": "https://www.amazon.com/dp/B0D3J71RM7/ref=cm_sw_r_cso_fm_mwn_ct_MT6TDPEY1QNP9643TB34_1",
+    "slug": "apple-pencil-pro",
+    "canonical_path": "/product/apple-pencil-pro"
   },
   {
     "id": "NPH-EXP-0064",
@@ -3371,7 +3457,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09HM94VDS/ref=cm_sw_r_as_gl_api_gl_i_GAKKWKRF9H29VDSMXVHC"
+    "asin_evidence": "https://www.amazon.com/dp/B09HM94VDS/ref=cm_sw_r_as_gl_api_gl_i_GAKKWKRF9H29VDSMXVHC",
+    "slug": "logitech-mx-master-3s",
+    "canonical_path": "/product/logitech-mx-master-3s"
   },
   {
     "id": "NPH-EXP-0065",
@@ -3482,7 +3570,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B08H75RTZ8/ref=cm_sw_r_cso_fm_apin_dp_22NJHP92RMGW1H2F3SJ6"
+    "asin_evidence": "https://www.amazon.com/dp/B08H75RTZ8/ref=cm_sw_r_cso_fm_apin_dp_22NJHP92RMGW1H2F3SJ6",
+    "slug": "xbox-series-x",
+    "canonical_path": "/product/xbox-series-x"
   },
   {
     "id": "NPH-EXP-0067",
@@ -3538,7 +3628,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B098RKWHHZ/ref=tsm_1_fb_lk"
+    "asin_evidence": "https://www.amazon.com/dp/B098RKWHHZ/ref=tsm_1_fb_lk",
+    "slug": "nintendo-switch-oled",
+    "canonical_path": "/product/nintendo-switch-oled"
   },
   {
     "id": "NPH-EXP-0068",
@@ -3754,7 +3846,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0FJYNVR3R/ref=as_li_ss_tl"
+    "asin_evidence": "https://www.amazon.com/dp/B0FJYNVR3R/ref=as_li_ss_tl",
+    "slug": "samsung-40-inch-odyssey-g7-g75f-wuhd-curved-gaming-monitor",
+    "canonical_path": "/product/samsung-40-inch-odyssey-g7-g75f-wuhd-curved-gaming-monitor"
   },
   {
     "id": "NPH-EXP-0072",
@@ -3865,7 +3959,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09NBWL8J5/ref=sr_1_8"
+    "asin_evidence": "https://www.amazon.com/dp/B09NBWL8J5/ref=sr_1_8",
+    "slug": "logitech-g-pro-x-superlight-2",
+    "canonical_path": "/product/logitech-g-pro-x-superlight-2"
   },
   {
     "id": "NPH-EXP-0074",
@@ -3976,7 +4072,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09JZT6YK5/ref=cm_sw_r_as_gl_api_gl_i_dl_535DNKZGQBH4WA5S0JF0"
+    "asin_evidence": "https://www.amazon.com/dp/B09JZT6YK5/ref=cm_sw_r_as_gl_api_gl_i_dl_535DNKZGQBH4WA5S0JF0",
+    "slug": "sony-alpha-a7-iv",
+    "canonical_path": "/product/sony-alpha-a7-iv"
   },
   {
     "id": "NPH-EXP-0076",
@@ -4032,7 +4130,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0BL7ZVY78/ref=aip_sf_list_spv_ons_m_asin"
+    "asin_evidence": "https://www.amazon.com/dp/B0BL7ZVY78/ref=aip_sf_list_spv_ons_m_asin",
+    "slug": "canon-eos-r6-mark-ii",
+    "canonical_path": "/product/canon-eos-r6-mark-ii"
   },
   {
     "id": "NPH-EXP-0077",
@@ -4143,7 +4243,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C4Q71JBY/ref=cm_sw_r_cso_fm_mwn_dp_M6C6AP1SRRNPRD3HK7J4"
+    "asin_evidence": "https://www.amazon.com/dp/B0C4Q71JBY/ref=cm_sw_r_cso_fm_mwn_dp_M6C6AP1SRRNPRD3HK7J4",
+    "slug": "nikon-z8",
+    "canonical_path": "/product/nikon-z8"
   },
   {
     "id": "NPH-EXP-0079",
@@ -4189,7 +4291,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CDDY8F9L/ref=Oct_d_otopr_d_7161074011_0"
+    "asin_evidence": "https://www.amazon.com/dp/B0CDDY8F9L/ref=Oct_d_otopr_d_7161074011_0",
+    "slug": "gopro-hero12-black",
+    "canonical_path": "/product/gopro-hero12-black"
   },
   {
     "id": "NPH-EXP-0080",
@@ -4245,7 +4349,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0CG19QXWD/ref=aipsfphoto_asin"
+    "asin_evidence": "https://www.amazon.com/dp/B0CG19QXWD/ref=aipsfphoto_asin",
+    "slug": "dji-osmo-pocket-3",
+    "canonical_path": "/product/dji-osmo-pocket-3"
   },
   {
     "id": "NPH-EXP-0081",
@@ -4294,7 +4400,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0DBQBMQH2/ref=cm_sw_r_fa_ud_dp_5107Y3J2ZGHNZ44QJNE9"
+    "asin_evidence": "https://www.amazon.com/dp/B0DBQBMQH2/ref=cm_sw_r_fa_ud_dp_5107Y3J2ZGHNZ44QJNE9",
+    "slug": "insta360-x4",
+    "canonical_path": "/product/insta360-x4"
   },
   {
     "id": "NPH-EXP-0082",
@@ -4350,7 +4458,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09NBWWP79/ref=cm_sw_r_cso_fm_mwn_dp_YN7KG4VA7EHS6KY2YA3B"
+    "asin_evidence": "https://www.amazon.com/dp/B09NBWWP79/ref=cm_sw_r_cso_fm_mwn_dp_YN7KG4VA7EHS6KY2YA3B",
+    "slug": "logitech-brio-4k-webcam",
+    "canonical_path": "/product/logitech-brio-4k-webcam"
   },
   {
     "id": "NPH-EXP-0083",
@@ -4399,7 +4509,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0B6GLQJMV?tag=renupanghate-20&linkCode=osi&th=1&psc=1&keywords=ring%20doorbell%20battery"
+    "asin_evidence": "https://www.amazon.com/dp/B0B6GLQJMV?tag=renupanghate-20&linkCode=osi&th=1&psc=1&keywords=ring%20doorbell%20battery",
+    "slug": "ring-indoor-cam-2nd-generation",
+    "canonical_path": "/product/ring-indoor-cam-2nd-generation"
   },
   {
     "id": "NPH-EXP-0084",
@@ -4445,7 +4557,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0875FRJPT/ref=s9_acss_bw_cg_SHnav2_2c1_w"
+    "asin_evidence": "https://www.amazon.com/dp/B0875FRJPT/ref=s9_acss_bw_cg_SHnav2_2c1_w",
+    "slug": "arlo-essential-spotlight",
+    "canonical_path": "/product/arlo-essential-spotlight"
   },
   {
     "id": "NPH-EXP-0085",
@@ -4655,7 +4769,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://joincheckmate.com/products/amazon.com/anker-portable-charger-20000-m-ah-usbc-power-bank-with-20-w-power-delivery-525-power-bank-power-core-essential-20-k-pd-for-i-phone-1414-pro-samsung-i-pad-pro-and-more/01g4s5cnbzp85hwwxqgrky3cr7/97ef84e6fd63ede2ca9fbe4a434bad3e"
+    "asin_evidence": "https://joincheckmate.com/products/amazon.com/anker-portable-charger-20000-m-ah-usbc-power-bank-with-20-w-power-delivery-525-power-bank-power-core-essential-20-k-pd-for-i-phone-1414-pro-samsung-i-pad-pro-and-more/01g4s5cnbzp85hwwxqgrky3cr7/97ef84e6fd63ede2ca9fbe4a434bad3e",
+    "slug": "anker-525-power-bank-powercore-20k-a1287",
+    "canonical_path": "/product/anker-525-power-bank-powercore-20k-a1287"
   },
   {
     "id": "NPH-EXP-0089",
@@ -4759,7 +4875,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0D7FVQ1ZB/ref=cm_sw_r_cso_fm_apin_dp_FCRT7WG01Q5SW9EX3075_1"
+    "asin_evidence": "https://www.amazon.com/dp/B0D7FVQ1ZB/ref=cm_sw_r_cso_fm_apin_dp_FCRT7WG01Q5SW9EX3075_1",
+    "slug": "apple-earpods-lightning",
+    "canonical_path": "/product/apple-earpods-lightning"
   },
   {
     "id": "NPH-EXP-0091",
@@ -4808,7 +4926,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09LCJPZ1P"
+    "asin_evidence": "https://www.amazon.com/dp/B09LCJPZ1P",
+    "slug": "anker-333-usb-c-to-usb-c-cable-6ft-nylon-2-pack-a8757",
+    "canonical_path": "/product/anker-333-usb-c-to-usb-c-cable-6ft-nylon-2-pack-a8757"
   },
   {
     "id": "NPH-EXP-0092",
@@ -5062,7 +5182,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B00CH9QWOU/ref=cm_sw_r_as_gl_api_gl_i_dl_AHK4AQ5Y401K2AFARGBH"
+    "asin_evidence": "https://www.amazon.com/dp/B00CH9QWOU/ref=cm_sw_r_as_gl_api_gl_i_dl_AHK4AQ5Y401K2AFARGBH",
+    "slug": "breville-the-barista-express-bes870",
+    "canonical_path": "/product/breville-the-barista-express-bes870"
   },
   {
     "id": "NPH-EXP-0097",
@@ -5111,7 +5233,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0BP9BVJTY/ref=cm_sw_r_cso_cp_apan_dp_RA50JGMWVY7KAYJ1ZEVF?badgeInsights=insights"
+    "asin_evidence": "https://www.amazon.com/dp/B0BP9BVJTY/ref=cm_sw_r_cso_cp_apan_dp_RA50JGMWVY7KAYJ1ZEVF?badgeInsights=insights",
+    "slug": "george-foreman-beyond-grill-7-in-1-electric-indoor-grill-mcafd800d",
+    "canonical_path": "/product/george-foreman-beyond-grill-7-in-1-electric-indoor-grill-mcafd800d"
   },
   {
     "id": "NPH-EXP-0098",
@@ -5160,7 +5284,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C33CHG99/ref=cm_sw_r_as_gl_api_gl_i_dl_X4YPSFS64SRTXB3JGD4H"
+    "asin_evidence": "https://www.amazon.com/dp/B0C33CHG99/ref=cm_sw_r_as_gl_api_gl_i_dl_X4YPSFS64SRTXB3JGD4H",
+    "slug": "cosori-turboblaze-6-0-quart-air-fryer-caf-dc601-kus",
+    "canonical_path": "/product/cosori-turboblaze-6-0-quart-air-fryer-caf-dc601-kus"
   },
   {
     "id": "NPH-EXP-0099",
@@ -5367,7 +5493,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0817LMPDX/ref=cm_sw_r_as_gl_api_gl_i_SRBEANM2XX8JHJAJWMFD"
+    "asin_evidence": "https://www.amazon.com/dp/B0817LMPDX/ref=cm_sw_r_as_gl_api_gl_i_SRBEANM2XX8JHJAJWMFD",
+    "slug": "renpho-calibra-1-smart-nutrition-scale-white",
+    "canonical_path": "/product/renpho-calibra-1-smart-nutrition-scale-white"
   },
   {
     "id": "NPH-EXP-0103",
@@ -5416,7 +5544,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.desertcart.com.sa/products/466066619-twelve-south-hoverbar-duo-ipad-stand-adjustable-tablet-stand-black"
+    "asin_evidence": "https://www.desertcart.com.sa/products/466066619-twelve-south-hoverbar-duo-ipad-stand-adjustable-tablet-stand-black",
+    "slug": "twelve-south-hoverbar-duo-ipad-stand-black",
+    "canonical_path": "/product/twelve-south-hoverbar-duo-ipad-stand-black"
   },
   {
     "id": "NPH-EXP-0104",
@@ -5520,7 +5650,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0FRNG2N5H/ref=sr_1_4"
+    "asin_evidence": "https://www.amazon.com/dp/B0FRNG2N5H/ref=sr_1_4",
+    "slug": "bowflex-results-series-552-selecttech-dumbbells",
+    "canonical_path": "/product/bowflex-results-series-552-selecttech-dumbbells"
   },
   {
     "id": "NPH-EXP-0106",
@@ -5576,7 +5708,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B09W737GFR/ref=as_li_ss_tl"
+    "asin_evidence": "https://www.amazon.com/dp/B09W737GFR/ref=as_li_ss_tl",
+    "slug": "hyperice-hypervolt-go-2",
+    "canonical_path": "/product/hyperice-hypervolt-go-2"
   },
   {
     "id": "NPH-EXP-0107",
@@ -5632,7 +5766,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0C65CMKTK/ref=cm_sw_r_cso_cp_apin_dp_H9WHCK6TW1Y4K7FV590J"
+    "asin_evidence": "https://www.amazon.com/dp/B0C65CMKTK/ref=cm_sw_r_cso_cp_apin_dp_H9WHCK6TW1Y4K7FV590J",
+    "slug": "ninebot-max-g2",
+    "canonical_path": "/product/ninebot-max-g2"
   },
   {
     "id": "NPH-EXP-0108",
@@ -5729,7 +5865,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0BS1XZY7T/ref=sr_1_9"
+    "asin_evidence": "https://www.amazon.com/dp/B0BS1XZY7T/ref=sr_1_9",
+    "slug": "garmin-forerunner-965",
+    "canonical_path": "/product/garmin-forerunner-965"
   },
   {
     "id": "NPH-EXP-0110",
@@ -5778,7 +5916,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B08N696C5V/ref=cm_sw_r_cso_cp_mwn_dp_BDBP5KG99K03138DANMN"
+    "asin_evidence": "https://www.amazon.com/dp/B08N696C5V/ref=cm_sw_r_cso_cp_mwn_dp_BDBP5KG99K03138DANMN",
+    "slug": "renpho-smart-jump-rope-1",
+    "canonical_path": "/product/renpho-smart-jump-rope-1"
   },
   {
     "id": "NPH-EXP-0111",
@@ -5834,7 +5974,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.desertcart.com.sa/products/321335747-gaiam-yoga-mat-premium-6mm-print-extra-thick-non-slip"
+    "asin_evidence": "https://www.desertcart.com.sa/products/321335747-gaiam-yoga-mat-premium-6mm-print-extra-thick-non-slip",
+    "slug": "gaiam-premium-celestial-blue-yoga-mat-6mm",
+    "canonical_path": "/product/gaiam-premium-celestial-blue-yoga-mat-6mm"
   },
   {
     "id": "NPH-EXP-0112",
@@ -5931,7 +6073,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B093LRQHP9/ref=cm_sw_r_as_gl_apa_gl_i_9GH9AW36W8TFHJFDMV9J"
+    "asin_evidence": "https://www.amazon.com/dp/B093LRQHP9/ref=cm_sw_r_as_gl_apa_gl_i_9GH9AW36W8TFHJFDMV9J",
+    "slug": "under-armour-ua-undeniable-5-0-medium-duffle-bag",
+    "canonical_path": "/product/under-armour-ua-undeniable-5-0-medium-duffle-bag"
   },
   {
     "id": "NPH-EXP-0114",
@@ -5980,7 +6124,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.desertcart.co.za/products/603158381-speedo-womens-swim-goggle-biofuse-2-0"
+    "asin_evidence": "https://www.desertcart.co.za/products/603158381-speedo-womens-swim-goggle-biofuse-2-0",
+    "slug": "speedo-biofuse-2-0-women-s-swim-goggles-8-00377616736",
+    "canonical_path": "/product/speedo-biofuse-2-0-women-s-swim-goggles-8-00377616736"
   },
   {
     "id": "NPH-EXP-0115",
@@ -6036,7 +6182,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0BHVGTX44/ref=cm_sw_r_cso_cp_apin_dp_TEQ4B4H9ZHT9Y31VVSRA"
+    "asin_evidence": "https://www.amazon.com/dp/B0BHVGTX44/ref=cm_sw_r_cso_cp_apin_dp_TEQ4B4H9ZHT9Y31VVSRA",
+    "slug": "esr-halolock-wireless-car-charger-with-cryoboost",
+    "canonical_path": "/product/esr-halolock-wireless-car-charger-with-cryoboost"
   },
   {
     "id": "NPH-EXP-0116",
@@ -6082,7 +6230,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B07MMZNLHG/ref=as_li_ss_tl"
+    "asin_evidence": "https://www.amazon.com/dp/B07MMZNLHG/ref=as_li_ss_tl",
+    "slug": "garmin-drive-52",
+    "canonical_path": "/product/garmin-drive-52"
   },
   {
     "id": "NPH-EXP-0117",
@@ -6138,7 +6288,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B00X528FNE/ref=sr_1_1_sspa"
+    "asin_evidence": "https://www.amazon.com/dp/B00X528FNE/ref=sr_1_1_sspa",
+    "slug": "rexing-v1-4k-dash-cam",
+    "canonical_path": "/product/rexing-v1-4k-dash-cam"
   },
   {
     "id": "NPH-EXP-0118",
@@ -6243,7 +6395,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.ca/dp/B07P67S44R/ref=cm_sw_r_ud_ct_EMDN1165DATEDBBJ1RJJ"
+    "asin_evidence": "https://www.amazon.ca/dp/B07P67S44R/ref=cm_sw_r_ud_ct_EMDN1165DATEDBBJ1RJJ",
+    "slug": "jbl-stage3-627f-6-1-2-inch-2-way-coaxial-car-speaker",
+    "canonical_path": "/product/jbl-stage3-627f-6-1-2-inch-2-way-coaxial-car-speaker"
   },
   {
     "id": "NPH-EXP-0120",
@@ -6292,7 +6446,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.desertcart.ph/products/366366697-philips-gopure-gp5212-automotive-air-purifier-compact-car-air-cleaner"
+    "asin_evidence": "https://www.desertcart.ph/products/366366697-philips-gopure-gp5212-automotive-air-purifier-compact-car-air-cleaner",
+    "slug": "philips-gopure-gp5212-automotive-air-purifier",
+    "canonical_path": "/product/philips-gopure-gp5212-automotive-air-purifier"
   },
   {
     "id": "NPH-EXP-0121",
@@ -6399,7 +6555,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B07JFRFJG6/ref=cm_sw_r_cso_cp_apan_dp_FJSFQ73DQP5E5YVDFMES_1?badgeInsights=insights"
+    "asin_evidence": "https://www.amazon.com/dp/B07JFRFJG6/ref=cm_sw_r_cso_cp_apan_dp_FJSFQ73DQP5E5YVDFMES_1?badgeInsights=insights",
+    "slug": "obdlink-mx-bluetooth-obd2-scanner",
+    "canonical_path": "/product/obdlink-mx-bluetooth-obd2-scanner"
   },
   {
     "id": "NPH-EXP-0123",
@@ -6557,7 +6715,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B08JX22N4G/ref=cm_sw_r_cso_cp_apin_dp_RBYEDSCABJT3ZT5X62JD"
+    "asin_evidence": "https://www.amazon.com/dp/B08JX22N4G/ref=cm_sw_r_cso_cp_apin_dp_RBYEDSCABJT3ZT5X62JD",
+    "slug": "garmin-v-vofit-jr-3",
+    "canonical_path": "/product/garmin-v-vofit-jr-3"
   },
   {
     "id": "NPH-EXP-0126",
@@ -6668,7 +6828,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://sellout.woot.com/offers/anki-cozmo-a-fun-educational-toy-robot-1?ref=w_cnt_odet_pic_1"
+    "asin_evidence": "https://sellout.woot.com/offers/anki-cozmo-a-fun-educational-toy-robot-1?ref=w_cnt_odet_pic_1",
+    "slug": "anki-cozmo-robot",
+    "canonical_path": "/product/anki-cozmo-robot"
   },
   {
     "id": "NPH-EXP-0128",
@@ -6717,7 +6879,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.kohls.com/product/prd-5988967/amazon-echo-dot-5th-gen-kids-smart-speaker-with-parental-controls.jsp?skuid=45955900"
+    "asin_evidence": "https://www.kohls.com/product/prd-5988967/amazon-echo-dot-5th-gen-kids-smart-speaker-with-parental-controls.jsp?skuid=45955900",
+    "slug": "amazon-echo-dot-kids-5th-generation-2022",
+    "canonical_path": "/product/amazon-echo-dot-kids-5th-generation-2022"
   },
   {
     "id": "NPH-EXP-0129",
@@ -6824,7 +6988,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B002LZ7YAG/ref=pfb_NUL_1_2_1457750824163h7"
+    "asin_evidence": "https://www.amazon.com/dp/B002LZ7YAG/ref=pfb_NUL_1_2_1457750824163h7",
+    "slug": "razor-power-core-e100",
+    "canonical_path": "/product/razor-power-core-e100"
   },
   {
     "id": "NPH-EXP-0131",
@@ -6928,7 +7094,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.u-buy.co.nz/product/Q57SE81CS-jbl-junior-320bt-wireless-on-ear-kids-headphones-safe-sound"
+    "asin_evidence": "https://www.u-buy.co.nz/product/Q57SE81CS-jbl-junior-320bt-wireless-on-ear-kids-headphones-safe-sound",
+    "slug": "jbl-junior-320bt-wireless-kids-headphones-blue",
+    "canonical_path": "/product/jbl-junior-320bt-wireless-kids-headphones-blue"
   },
   {
     "id": "NPH-EXP-0133",
@@ -6977,7 +7145,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B07PLG93NS/ref=cm_sw_r_as_gl_api_gl_i_KNEG75J32GY2AY9JD1T2"
+    "asin_evidence": "https://www.amazon.com/dp/B07PLG93NS/ref=cm_sw_r_as_gl_api_gl_i_KNEG75J32GY2AY9JD1T2",
+    "slug": "leapfrog-leappad-academy-learning-tablet-80-602210",
+    "canonical_path": "/product/leapfrog-leappad-academy-learning-tablet-80-602210"
   },
   {
     "id": "NPH-EXP-0134",
@@ -7026,7 +7196,9 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.amazon.com/dp/B0FDSC6XL6/ref=cm_sw_r_cso_cp_apin_dp_WXJJX351D99RMJZK1F2R"
+    "asin_evidence": "https://www.amazon.com/dp/B0FDSC6XL6/ref=cm_sw_r_cso_cp_apin_dp_WXJJX351D99RMJZK1F2R",
+    "slug": "owlet-dream-sight-smart-2k-hd-video-baby-monitor",
+    "canonical_path": "/product/owlet-dream-sight-smart-2k-hd-video-baby-monitor"
   },
   {
     "id": "NPH-MUSICOZY-2026",
@@ -7072,7 +7244,9 @@
     "link_type": "direct",
     "asin_evidence": "Creator Connections associate link https://link.amazon/B0fv3rBbM",
     "price_note_ar": "السعر غير متاح حالياً عند البائع — تحقق قبل الشراء",
-    "price_note_en": "Price currently unavailable at the seller — check before buying"
+    "price_note_en": "Price currently unavailable at the seller — check before buying",
+    "slug": "musicozy-sleep-mask-with-bluetooth-headphones",
+    "canonical_path": "/musicozy-sleep-mask"
   },
   {
     "id": "NPH-Q20I-2026",
@@ -7114,6 +7288,8 @@
     "affiliate_verified": true,
     "catalog_visible": true,
     "link_type": "direct",
-    "asin_evidence": "https://www.soundcore.com/products/q20i-a3004z31"
+    "asin_evidence": "https://www.soundcore.com/products/q20i-a3004z31",
+    "slug": "soundcore-q20i-black-a3004",
+    "canonical_path": "/soundcore-q20i"
   }
 ]

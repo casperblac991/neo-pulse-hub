@@ -148,8 +148,9 @@ def iter_pages() -> list[Path]:
     for p in sorted(ROOT.glob("*.html")):
         if p.name not in skip and not p.name.startswith("google"):
             pages.append(p)
-    for d in (ROOT / "blog" / "ar", ROOT / "blog" / "en"):
-        pages.extend(sorted(d.glob("*.html")))
+    for d in (ROOT / "blog" / "ar", ROOT / "blog" / "en", ROOT / "product"):
+        if d.is_dir():
+            pages.extend(sorted(d.glob("*.html")))
     return pages
 
 

@@ -30,3 +30,11 @@
 /dashboard/ /app 200
 /copilot /app 200
 /copilot/ /app 200
+
+# Indexing 2026-12-25: product hub + legacy shells
+/product /products 301
+/product/ /products 301
+/review /blog 301
+/review.html /blog 301
+/products_rebuilt /products 301
+/products_rebuilt.html /products 301

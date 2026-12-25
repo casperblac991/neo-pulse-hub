@@ -148,7 +148,7 @@
         var amazonUrl = sellerLink(p.affiliate_amazon, 'amazon');
         var buy = amazonUrl
           ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="direct">' + (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع') + '</a>' : '';
-        return '<a href="product-detail.html?id=' + encodeURIComponent(p.id) + '">' +
+        return '<a href="' + esc(p.canonical_path || ('/product-detail?id=' + encodeURIComponent(p.id))) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +
       '</table></div><p style="margin-top:.7rem;font-size:.75rem;opacity:.75">' +
@@ -209,7 +209,7 @@
     var lines = top.map(function (p, i) {
       return (i + 1) + '. ' + nameOf(p, l) + ' — ' +
         (l === 'en' ? 'check price at seller' : 'تحقق من السعر عند البائع') +
-        '\n   product-detail.html?id=' + p.id;
+        '\n   ' + (p.canonical_path || ('/product-detail?id=' + p.id));
     });
     var head = wantsCompare
       ? (l === 'en' ? 'Here is a quick comparison of the top two:' : 'إليك مقارنة سريعة بين أفضل خيارين:')

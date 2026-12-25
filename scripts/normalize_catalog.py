@@ -397,6 +397,10 @@ def main() -> int:
         CATALOG_PATH.write_text(output, encoding="utf-8")
         print(f"wrote {CATALOG_PATH}")
     if args.write:
+        # Canonical product pages from the just-written catalog, so new
+        # visible products get an indexable /product/<slug> page (and the
+        # sitemap below captures it) without manual steps.
+        run_flag_script("generate_product_pages.py")
         # Sitemap LAST: captures every change made above (new pages, injected
         # blocks, updated articles) so it never goes stale.
         run_sitemap_generator()
