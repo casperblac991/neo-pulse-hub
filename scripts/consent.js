@@ -1,4 +1,4 @@
-/* NEO PULSE HUB — privacy consent (2026-12-21, CF split 2026-12-23)
+/* NEO PULSE HUB — privacy consent (2026-12-21, CF apex site token 2026-12-25)
    No cookie popup. Cloudflare Web Analytics is cookieless (no cookies,
    no fingerprinting, aggregate counts only) and loads by default so
    visit counts are not consent-skewed. Google Analytics and AdSense
@@ -8,7 +8,7 @@
 (() => {
   const GA_ID = 'G-JSJYQX8V65';
   const ADSENSE_CLIENT = 'ca-pub-5154456531537651';
-  const CF_BEACON_TOKEN = 'd969794039a64dc9ad1487624f0f6b61'; // public site token, public site token, cookieless beacon
+  const CF_BEACON_TOKEN = 'bb7f4881b22f4087980a75f4bb86de1f'; // public site token, public site token, cookieless beacon
   const KEY = 'neo_measurement_consent';
   const lang = () => {
     const q = new URLSearchParams(location.search).get('lang');
