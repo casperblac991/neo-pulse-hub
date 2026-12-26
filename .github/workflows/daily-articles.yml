@@ -37,7 +37,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add blog/ articles_data.json
-          git diff --staged --quiet || git commit -m "📝 مقالة يومية جديدة - $(date +'%Y-%m-%d') [skip ci]"
+          git diff --staged --quiet || git commit -m "📝 مقالة يومية جديدة - $(date +'%Y-%m-%d')"
           git pull --rebase origin main || true
           git push
       - name: Ping search engines
