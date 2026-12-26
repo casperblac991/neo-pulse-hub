@@ -16,6 +16,7 @@ import json
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -133,6 +134,18 @@ def build_sitemap() -> str:
     pairs = pair_map()
     dirty = dirty_paths()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    existing_lastmod: dict[str, str] = {}
+    if SITEMAP_PATH.exists():
+        try:
+            old_root = ET.parse(SITEMAP_PATH).getroot()
+            ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+            for url_node in old_root.findall(f"{ns}url"):
+                loc_node = url_node.find(f"{ns}loc")
+                date_node = url_node.find(f"{ns}lastmod")
+                if loc_node is not None and loc_node.text and date_node is not None and date_node.text:
+                    existing_lastmod[loc_node.text] = date_node.text
+        except (ET.ParseError, OSError):
+            pass
     for path in iter_pages():
         rel = path.relative_to(ROOT).as_posix()
         loc = canonical_loc(rel)
@@ -141,7 +154,9 @@ def build_sitemap() -> str:
         seen.add(loc)
         # A page edited in this working tree changed today, even though
         # its last commit is older.
-        lastmod = today if rel in dirty else (git_lastmod(path) or file_lastmod(path))
+        lastmod = today if rel in dirty else (
+            existing_lastmod.get(loc) or git_lastmod(path) or file_lastmod(path)
+        )
         changefreq = CHANGEFREQ.get(path.name, "weekly")
         priority = PRIORITY.get(rel, "0.7")
         alternates = ""
