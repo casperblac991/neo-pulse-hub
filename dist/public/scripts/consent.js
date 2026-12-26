@@ -41,14 +41,21 @@
   function loadMeasurement() {
     if (choice() !== 'granted') return;
     window['ga-disable-' + GA_ID] = false;
-    if (loaded) {
+    // Global guard, not just the closure flag: if consent.js executes
+    // twice (duplicate include, versioned + unversioned URL, re-inject),
+    // a second closure would otherwise send a second gtag('config')
+    // and GA would record a double page_view for one page load.
+    if (loaded || window.__neoGaConfigured === GA_ID) {
+      loaded = true; window.__analyticsLoaded = true;
       if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
       return;
     }
-    loaded = true; window.__analyticsLoaded = true;
-    const ga = document.createElement('script');
-    ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(ga);
+    loaded = true; window.__analyticsLoaded = true; window.__neoGaConfigured = GA_ID;
+    if (!document.querySelector('script[src*="googletagmanager.com/gtag/js?id=' + GA_ID + '"]')) {
+      const ga = document.createElement('script');
+      ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(ga);
+    }
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date()); window.gtag('config', GA_ID, window.wnwGaConfig ? window.wnwGaConfig({}) : {});
