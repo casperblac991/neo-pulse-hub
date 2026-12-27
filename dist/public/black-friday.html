@@ -151,7 +151,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
   <p class="affiliate-note">إفصاح: بعض الروابط روابط تسويق بالعمولة، نحصل على عمولة صغيرة عند الشراء منها دون أي تكلفة إضافية عليك — وهذا لا يؤثر على ترتيبنا أو تقييمنا.</p>
 </div>
 <footer>
-  <p>NEO PULSE HUB © 2026 — <a href="https://neo-pulse-hub.it.com">الرئيسية</a> · <a href="https://neo-pulse-hub.it.com/products.html">المنتجات</a> · <a href="https://neo-pulse-hub.it.com/how-we-test.html">كيف نقيّم</a></p>
+  <p>NEO PULSE HUB © 2026 — <a href="/">الرئيسية</a> · <a href="/products">المنتجات</a> · <a href="/how-we-test">كيف نقيّم</a></p>
 </footer>
 <script src="scripts/affiliate-links.js?v=20261223-validator2"></script>
 <script>
@@ -200,7 +200,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
     });
   }).catch(function () {
     document.getElementById("dealsGrid").innerHTML =
-      '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">تعذر تحميل العروض — <a href="products.html" style="color:var(--gold);font-weight:700">تصفح كل المنتجات</a></div>';
+      '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">تعذر تحميل العروض — <a href="/products" style="color:var(--gold);font-weight:700">تصفح كل المنتجات</a></div>';
   });
 
   function fmtPrice(v) {
@@ -222,7 +222,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
     var deals = ranked.slice(0, 12);
     var grid = document.getElementById("dealsGrid");
     if (!deals.length) {
-      grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">لا توجد عروض حالياً — <a href="products.html" style="color:var(--gold);font-weight:700">تصفح المنتجات</a></div>';
+      grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem">لا توجد عروض حالياً — <a href="/products" style="color:var(--gold);font-weight:700">تصفح المنتجات</a></div>';
       return;
     }
 
@@ -251,7 +251,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
         : "";
 
       var aliBtn = ali
-        ? '<a class="buy-btn ali" href="' + AL.escapeHtml(ali) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="direct"><span class="btn-icon">🛒</span> AliExpress</a>'
+        ? '<a class="buy-btn ali" href="/%27%20%2B%20AL.escapeHtml%28ali%29%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="direct"><span class="btn-icon">🛒</span> AliExpress</a>'
         : '';
 
       return (
@@ -262,7 +262,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
             '<div class="deal-rating"><span class="stars">' + stars + '</span><span>' + AL.escapeHtml(p.rating || 0) + " (" + AL.escapeHtml(p.reviews || 0) + ' مراجعة)</span></div>' +
             compareBlock +
             '<div class="buy-btns">' +
-              (amazon ? '<a class="buy-btn amazon" href="' + AL.escapeHtml(amazon) + '" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="' + (/\/s\?/.test(amazon) ? 'search' : 'direct') + '"><span class="btn-icon">⚡</span> أمازون</a>' : '') +
+              (amazon ? '<a class="buy-btn amazon" href="/%27%20%2B%20AL.escapeHtml%28amazon%29%20%2B%20%27" target="_blank" rel="nofollow sponsored noopener" data-placement="black-friday" data-product-id="' + AL.escapeHtml(p.id || '') + '" data-link-type="' + (/\/s\?/.test(amazon) ? 'search' : 'direct') + '"><span class="btn-icon">⚡</span> أمازون</a>' : '') +
               aliBtn +
             "</div>" +
           "</div>" +

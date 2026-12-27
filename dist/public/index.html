@@ -1413,7 +1413,7 @@ function displayProducts() {
         <div class="buy-btns">
           ${amazon ? `<a href="${esc(amazon)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-amazon" data-placement="home-products" data-product-id="${esc(product.id)}" data-category="${esc(product.category || '')}" data-link-type="direct" onclick="trackAffiliateClick('${esc(product.asin || product.id)}', 'amazon')"><span>${esc(T[lang].buy_amazon_btn)}</span></a>` : ''}
           <button type="button" class="buy-btn buy-ali" data-compare-id="${esc(product.id)}" aria-pressed="false" onclick="window.NeoStore.toggleCompare('${esc(product.id)}')">${esc(T[lang].compare_btn)}</button>
-          <a class="buy-btn" style="background:linear-gradient(135deg,#0ea5e9,#2563eb)" href="${product.canonical_path || ('/product-detail?id=' + encodeURIComponent(product.id))}">${lang === 'en' ? 'Read guide' : 'اقرأ الدليل'}</a>
+          <a class="buy-btn" style="background:linear-gradient(135deg,#0ea5e9,#2563eb)" href="${product.canonical_path || '/products'}">${lang === 'en' ? 'Read guide' : 'اقرأ الدليل'}</a>
         </div>
 
       </div>
