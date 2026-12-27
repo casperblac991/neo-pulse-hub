@@ -48,6 +48,10 @@ PAIRS: list[tuple[str, str]] = [
     ("blog/ar/review-earbuds.html", "blog/en/review-earbuds.html"),
     ("blog/ar/review-glasses.html", "blog/en/review-glasses.html"),
     ("blog/ar/robot-vacuum-buying-guide.html", "blog/en/robot-vacuum-buying-guide.html"),
+    ("blog/ar/65w-vs-100w-gan-charger.html", "blog/en/65w-vs-100w-gan-charger.html"),
+    ("blog/ar/best-earbuds-for-phone-calls-noisy-workplace.html", "blog/en/best-earbuds-for-phone-calls-noisy-workplace.html"),
+    ("blog/ar/best-earbuds-for-small-ears-under-50.html", "blog/en/best-earbuds-for-small-ears-under-50.html"),
+    ("blog/ar/best-smartwatch-for-iphone-under-100-no-subscription.html", "blog/en/best-smartwatch-for-iphone-under-100-no-subscription.html"),
     # Same-product template review pairs (Arabic slug <-> English slug).
     ("blog/ar/جهاز-air-doctor-review.html", "blog/en/Air-Doctor-Pro-Air-Purifier-review.html"),
     ("blog/ar/جراب-AirPods-برو-review.html", "blog/en/AirPods-Pro-Case-review.html"),
