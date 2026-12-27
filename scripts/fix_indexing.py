@@ -141,10 +141,11 @@ def canonical_href(href: str, base_path: str) -> str | None:
 
 def iter_pages() -> list[Path]:
     pages = []
-    skip = {"404.html", "blog_template.html", "checkout.html", "clicks-analytics.html",
+    # checkout/thanks/track/black-friday/blog_index_* stay in scope so their
+    # internal links keep canonical extensionless form (2026-12-27 audit).
+    skip = {"404.html", "blog_template.html", "clicks-analytics.html",
             "email-collector.html", "affiliate-products.html", "products_rebuilt.html",
-            "store.html", "thanks.html", "track.html", "blog_index_ar.html",
-            "blog_index_en.html", "product-detail.html", "review.html", "black-friday.html"}
+            "store.html", "product-detail.html", "review.html"}
     for p in sorted(ROOT.glob("*.html")):
         if p.name not in skip and not p.name.startswith("google"):
             pages.append(p)
@@ -171,6 +172,16 @@ def fix_page(path: Path) -> tuple[str, int]:
         return f"{m.group(1)}{m.group(2)}{new}{m.group(2)}"
 
     text = ANCHOR_RE.sub(repl, text)
+
+    # Duplicate blog-index variants and thin utility shells must stay
+    # noindex,follow: their static files shadow the _redirects 301s, so
+    # without this they return 200 duplicates (alternate-canonical in GSC).
+    if rel in {"blog_index_ar.html", "blog_index_en.html", "blog/ar/index.html",
+               "checkout.html", "thanks.html"} and 'name="robots"' not in text:
+        text = re.sub(r"(<meta charset[^>]*>)",
+                      r'\1\n<meta name="robots" content="noindex,follow">',
+                      text, count=1, flags=re.I)
+        count += 1
 
     strip = None
     if rel == "blog.html":
