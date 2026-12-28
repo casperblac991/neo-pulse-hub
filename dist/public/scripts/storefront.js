@@ -70,13 +70,13 @@
     if (typeof document === 'undefined' || document.getElementById('nphCompareBar')) return;
     var style = document.createElement('style');
     style.textContent =
-      '#nphCompareBar{position:fixed;bottom:calc(84px + env(safe-area-inset-bottom,0px));inset-inline:12px;z-index:650;max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.96);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
+      '#nphCompareBar{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;inset-inline-end:92px;z-index:640;max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.96);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
       '#nphCompareBar button{background:linear-gradient(135deg,#3b82f6,#7c3aed);color:#fff;border:0;border-radius:10px;padding:.45rem 1rem;font-weight:700;cursor:pointer}' +
       '#nphCompareBar .nph-clear{background:transparent;border:1px solid rgba(226,232,240,.35)}' +
       '#nphCompareModal{position:fixed;inset:0;z-index:700;display:none;align-items:center;justify-content:center;padding:.5rem;background:rgba(2,5,16,.8)}' +
       '#nphCompareModal.open{display:flex}.nph-cmp-box{background:#0f1423;border:1px solid rgba(96,165,250,.35);border-radius:18px;max-width:920px;width:100%;max-height:calc(100dvh - 1rem);overflow:auto;padding:1rem;color:#e2e8f0;box-sizing:border-box}' +
       '.nph-cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.nph-cmp-box table{width:100%;min-width:520px;border-collapse:collapse;font-size:.88rem}.nph-cmp-box th,.nph-cmp-box td{border:1px solid rgba(99,179,237,.18);padding:.55rem;text-align:start;vertical-align:top;unicode-bidi:plaintext;overflow-wrap:anywhere}' +
-      '@media(max-width:640px){#nphCompareBar{font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
+      '@media(max-width:640px){#nphCompareBar{inset-inline-end:12px;bottom:calc(150px + env(safe-area-inset-bottom,0px));font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
       '.nph-cmp-box a{color:#22d3ee}.nph-cmp-close{float:inline-end;background:rgba(255,255,255,.08);color:#fff;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer}';
     document.head.appendChild(style);
     var bar = document.createElement('div');
@@ -96,6 +96,7 @@
     var ids = getCompare();
     var l = lang();
     if (!ids.length) { bar.style.display = 'none'; bar.innerHTML = ''; return; }
+    if (!catalog.length) { bar.style.display='none'; return; }
     var names = compareProducts().map(function (p) { return esc(nameOf(p, l)); }).join(' · ');
     bar.style.display = 'flex';
     bar.innerHTML = '<span>⚖️ ' + (l === 'en' ? 'Compare' : 'المقارنة') + ' (' + ids.length + '/' +
@@ -139,11 +140,13 @@
         return '<th dir="auto">' + esc(nameOf(p, l)) + '</th>';
       }).join('') + '</tr>' +
       row(l === 'en' ? 'Exact photo' : 'الصورة الدقيقة', function (p) { return p.image_exact ? (l === 'en' ? '✓ Verified exact product photo' : '✓ صورة المنتج نفسه موثقة') : '—'; }) +
+      row(l === 'en' ? 'Photo' : 'الصورة', function (p) { return p.image ? '<img src="'+esc(p.image)+'" alt="'+esc(nameOf(p,l))+'" style="width:96px;height:96px;object-fit:contain;background:#fff;border-radius:10px">' : '—'; }) +
+      row(l === 'en' ? 'Featured pick' : 'اختيار مميز', function (p) { return p.featured ? (l==='en'?'Yes':'نعم') : (l==='en'?'No':'لا'); }) +
       row(l === 'en' ? 'Best for / summary' : 'لمن يناسب / ملخص', function (p) { var d=(p.description&&(p.description[l]||p.description.en||p.description.ar))||p.description_en||p.description_ar||''; return esc(String(d).slice(0,180)||'—'); }) +
       row(l === 'en' ? 'Category' : 'الفئة', function (p) {
         return esc(l === 'en' ? (p.category_en || p.category || '') : (p.category_ar || p.category || ''));
       }) +
-      specKeys.slice(0, 6).map(function (k) {
+      specKeys.slice(0, 10).map(function (k) {
         return row(k, function (p) { return esc(specRows(p, l)[k] || '—'); });
       }).join('') +
       row('', function (p) {
