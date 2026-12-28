@@ -73,14 +73,18 @@
     if (typeof document === 'undefined' || document.getElementById('nphCompareBar')) return;
     var style = document.createElement('style');
     style.textContent =
-      '#nphCompareBar{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;inset-inline-end:92px;z-index:490;max-width:min(680px,calc(100vw - 116px));max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.97);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
-      'body.nph-compare-open{padding-bottom:190px}html{scroll-padding-bottom:190px}' +
+      /* Compact tray on the opposite side from the assistant button
+         (inline-start vs the widget's inline-end), capped so the two
+         never meet; body padding is measured in renderCompareBar so
+         page-end content can always scroll clear of the tray. */
+      '#nphCompareBar{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;z-index:490;width:max-content;max-width:min(440px,calc(100vw - 96px));max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.97);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5);box-sizing:border-box}' +
+      '#nphCompareBar .nph-cmp-names{max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}' +
       '#nphCompareBar button{background:linear-gradient(135deg,#3b82f6,#7c3aed);color:#fff;border:0;border-radius:10px;padding:.45rem 1rem;font-weight:700;cursor:pointer}' +
       '#nphCompareBar .nph-clear{background:transparent;border:1px solid rgba(226,232,240,.35)}' +
       '#nphCompareModal{position:fixed;inset:0;z-index:700;display:none;align-items:center;justify-content:center;padding:.5rem;background:rgba(2,5,16,.8)}' +
       '#nphCompareModal.open{display:flex}.nph-cmp-box{background:#0f1423;border:1px solid rgba(96,165,250,.35);border-radius:18px;max-width:920px;width:100%;max-height:calc(100dvh - 1rem);overflow:auto;padding:1rem;color:#e2e8f0;box-sizing:border-box}' +
       '.nph-cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.nph-cmp-box table{width:100%;min-width:520px;border-collapse:collapse;font-size:.88rem}.nph-cmp-box th,.nph-cmp-box td{border:1px solid rgba(99,179,237,.18);padding:.55rem;text-align:start;vertical-align:top;unicode-bidi:plaintext;overflow-wrap:anywhere}' +
-      '@media(max-width:900px),(pointer:coarse) and (max-width:1200px){#nphCompareBar{left:12px;right:84px;inset-inline-start:auto;inset-inline-end:auto;max-width:calc(100vw - 96px);bottom:calc(84px + env(safe-area-inset-bottom,0px));font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
+      '@media(max-width:900px),(pointer:coarse) and (max-width:1200px){#nphCompareBar{left:12px;right:auto;inset-inline-start:auto;inset-inline-end:auto;max-width:calc(100vw - 96px);bottom:calc(16px + env(safe-area-inset-bottom,0px));font-size:.8rem;padding:.5rem .6rem;gap:.45rem;flex-wrap:nowrap;white-space:nowrap}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
       '.nph-cmp-box a{color:#22d3ee}.nph-cmp-close{float:inline-end;background:rgba(255,255,255,.08);color:#fff;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer}';
     document.head.appendChild(style);
     var bar = document.createElement('div');
@@ -91,11 +95,20 @@
     modal.id = 'nphCompareModal';
     modal.innerHTML = '<div class="nph-cmp-box" role="dialog" aria-modal="true"></div>';
     modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
-    document.addEventListener('click', function () { setTimeout(function () {
+    /* Never sit over the open assistant: hide while its bubble is open,
+       however it was opened (click, keyboard, programmatic). */
+    var syncTray = function () {
       var bubble = document.querySelector('.chat-bubble');
       var open = document.body.classList.contains('chat-open') || (bubble && (bubble.classList.contains('show') || bubble.style.display === 'flex' || bubble.style.display === 'block'));
       bar.style.visibility = open ? 'hidden' : '';
-    }, 60); });
+    };
+    document.addEventListener('click', function () { setTimeout(syncTray, 60); });
+    try {
+      var mo = new MutationObserver(syncTray);
+      mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+      var bubbleEl = document.querySelector('.chat-bubble');
+      if (bubbleEl) mo.observe(bubbleEl, { attributes: true, attributeFilter: ['class', 'style'] });
+    } catch (e) {}
     document.body.appendChild(modal);
   }
   function renderCompareBar() {
@@ -104,12 +117,12 @@
     var bar = document.getElementById('nphCompareBar');
     var ids = getCompare();
     var l = lang();
-    if (!ids.length || !catalog.length) { bar.style.display = 'none'; if (!ids.length) bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); return; }
+    if (!ids.length || !catalog.length) { bar.style.display = 'none'; if (!ids.length) bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); document.body.style.paddingBottom = ''; document.documentElement.style.scrollPaddingBottom = ''; return; }
     /* No stale pre-filled compare: prune saved ids that are not in the
        loaded catalog, and hide the bar if nothing valid remains. */
     var valid = ids.filter(function (id) { return catalog.some(function (p) { return p.id === id; }); });
     if (valid.length !== ids.length) { writeJSON(COMPARE_KEY(), valid); ids = valid; }
-    if (!ids.length) { bar.style.display = 'none'; bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); return; }
+    if (!ids.length) { bar.style.display = 'none'; bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); document.body.style.paddingBottom = ''; document.documentElement.style.scrollPaddingBottom = ''; return; }
     document.body.classList.add('nph-compare-open');
     var names = compareProducts().map(function (p) { return esc(nameOf(p, l)); }).join(' · ');
     bar.style.display = 'flex';
@@ -119,6 +132,13 @@
       '<button type="button" class="nph-clear" id="nphCompareClear">' + (l === 'en' ? 'Clear' : 'مسح') + '</button>';
     document.getElementById('nphCompareOpen').addEventListener('click', openCompare);
     document.getElementById('nphCompareClear').addEventListener('click', clearCompare);
+    /* Reserve exactly the tray's measured height so the last content and
+       its buttons can scroll fully clear of it at any width. */
+    requestAnimationFrame(function () {
+      var h = bar.offsetHeight + 32;
+      document.body.style.paddingBottom = h + 'px';
+      document.documentElement.style.scrollPaddingBottom = h + 'px';
+    });
     document.querySelectorAll('[data-compare-id]').forEach(function (btn) {
       var active = ids.indexOf(btn.getAttribute('data-compare-id')) >= 0;
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
