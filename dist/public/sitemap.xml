@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/product/apple-watch-ultra-2</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -605,7 +605,7 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/product/samsung-galaxy-watch-5</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -641,13 +641,13 @@
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/product/sony-wf-1000xm5</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://neo-pulse-hub.it.com/product/sony-wh-1000xm5</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1929,6 +1929,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neo-pulse-hub.it.com/blog/en/xiaomi-smart-band-8-pro-review"/>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/ar/sleep-mask-headphones-buying-checklist</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neo-pulse-hub.it.com/blog/en/sleep-mask-headphones-buying-checklist</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
