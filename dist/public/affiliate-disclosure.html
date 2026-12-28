@@ -27,7 +27,17 @@ footer{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid var(--border);f
 <link rel="canonical" href="https://neo-pulse-hub.it.com/affiliate-disclosure">
 </head>
 <body>
-<div class="wrap">
+<header style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;max-width:820px;margin:0 auto 1.5rem">
+  <a href="/" id="discHome" style="font-weight:800;text-decoration:none">NEO PULSE HUB</a>
+  <nav aria-label="Primary" style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap">
+    <a href="/guides" id="discGuides">أدلة الشراء</a>
+    <span role="group" aria-label="Language / اللغة">
+      <button type="button" id="langAr" aria-pressed="true" style="background:transparent;border:1px solid rgba(34,211,238,.5);color:#e2e8f0;border-radius:999px;padding:.3rem .8rem;cursor:pointer;font-weight:700">عربي</button>
+      <button type="button" id="langEn" aria-pressed="false" style="background:transparent;border:1px solid rgba(34,211,238,.5);color:#e2e8f0;border-radius:999px;padding:.3rem .8rem;cursor:pointer;font-weight:700">EN</button>
+    </span>
+  </nav>
+</header>
+<div class="wrap" id="contentAr" lang="ar" dir="rtl">
   <h1>إفصاح شراكة الأفيليت (Affiliate Disclosure)</h1>
 
   <div class="box notice">
@@ -60,6 +70,46 @@ footer{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid var(--border);f
 
   <footer>NEO PULSE HUB — آخر تحديث: 20 ديسمبر 2026 · <a href="/">الرئيسية</a> · <a href="/privacy">الخصوصية</a> · <a href="/terms">الشروط</a></footer>
 </div>
+<div class="wrap" id="contentEn" lang="en" dir="ltr" hidden>
+  <h1>Affiliate Disclosure</h1>
+  <div class="box notice"><p><b>Required notice:</b> this site takes part in affiliate programmes. We may earn a small commission when you buy through some links — <b>at no extra cost to you</b>.</p></div>
+  <div class="box"><h2>Partner programmes we work with</h2><ul>
+    <li><b>Amazon Services LLC Associates Program</b> <span class="badge on">Active</span> — we participate in the Amazon affiliate programme, an advertising programme designed to provide a means for sites to earn commissions by linking to Amazon.com and affiliated sites.</li>
+    <li><b>AliExpress Portals</b> <span class="badge on">Active</span> — AliExpress links carry our partner ID, and commission is calculated under the AliExpress Portals programme terms and tracking period.</li>
+  </ul></div>
+  <div class="box"><h2>How we protect your trust</h2><ul>
+    <li>We show pros and cons together; an affiliate link does not mean a product suits everyone — always compare before buying.</li>
+    <li>Prices and purchase terms are set by the stores and can change without notice — the final price is the one on the store page.</li>
+    <li>We usually mark affiliate links with <code>rel="nofollow sponsored"</code> where the page template allows, following search-engine standards.</li>
+    <li>We place a disclosure near buy links on main and product pages; this page is the full disclosure.</li>
+  </ul></div>
+  <div class="box"><h2>FAQ</h2>
+    <p><b>Do I pay more if I buy through your links?</b> No, the price is exactly the same. The commission comes from the store.</p>
+    <p><b>Are your reviews affected?</b> We show cons as we show pros. Our reviews are editorial/desk-based on specs and published sources unless we explicitly state hands-on testing, so check specs and price at the seller before buying.</p>
+  </div>
+  <footer>NEO PULSE HUB — last updated 20 December 2026 · <a href="/?lang=en">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang');
+  var l=(q==='en'||q==='ar')?q:(localStorage.getItem('nph_lang')||'ar');
+  function apply(lang){
+    try{localStorage.setItem('nph_lang',lang)}catch(e){}
+    document.documentElement.lang=lang; document.documentElement.dir=lang==='en'?'ltr':'rtl';
+    document.getElementById('contentAr').hidden=lang!=='ar';
+    document.getElementById('contentEn').hidden=lang!=='en';
+    document.getElementById('langAr').setAttribute('aria-pressed',String(lang==='ar'));
+    document.getElementById('langEn').setAttribute('aria-pressed',String(lang==='en'));
+    document.title=lang==='en'?'Affiliate Disclosure | NEO PULSE HUB':'إفصاح شراكة الأفيليت | NEO PULSE HUB';
+    document.getElementById('discHome').href='/?lang='+lang;
+    var g=document.getElementById('discGuides'); g.textContent=lang==='en'?'Buying guides':'أدلة الشراء'; g.href='/guides?lang='+lang;
+    var u=new URL(location.href); u.searchParams.set('lang',lang); history.replaceState(null,'',u.pathname+u.search+u.hash);
+  }
+  document.getElementById('langAr').addEventListener('click',function(){apply('ar')});
+  document.getElementById('langEn').addEventListener('click',function(){apply('en')});
+  apply(l);
+})();
+</script>
 <script defer src="scripts/consent.js"></script>
 </body>
 </html>

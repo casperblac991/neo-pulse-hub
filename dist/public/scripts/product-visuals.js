@@ -67,7 +67,14 @@
     return [a0, b0, c0, d0].map((n) => [0, 8, 16, 24].map((sh) => ((n >>> sh) & 0xff).toString(16).padStart(2, '0')).join('')).join('');
   }
   function resolveImageUrl(url) {
-    const m = String(url || '').match(/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)/);
+    const raw = String(url || '');
+    /* Same exact photo, smaller documented rendition: Wikimedia only serves
+       standard thumb widths (800px 400s; 500px works), and a 3.9MB Shopify
+       packshot renders as a blank thumbnail — cap display width at 800. */
+    const thumb = raw.match(/^(https:\/\/thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[^?#]+\/)\d+px-([^?#]+)(?:\?.*)?$/);
+    if (thumb) return thumb[1] + '500px-' + thumb[2];
+    if (/^https:\/\/cdn\.shopify\.com\//.test(raw) && !/[?&]width=/.test(raw)) return raw + (raw.includes('?') ? '&' : '?') + 'width=800';
+    const m = raw.match(/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)/);
     if (!m) return url;
     let file; try { file = decodeURIComponent(m[1]); } catch (_) { return url; }
     file = file.replace(/ /g, '_');
