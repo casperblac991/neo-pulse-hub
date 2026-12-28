@@ -207,10 +207,10 @@ nav[aria-label]{position:static!important}
 <body>
 <div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" data-ar="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل" data-en="This site contains affiliate links — click for the full disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 
-<nav aria-label="أدوات مجانية" style="display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:.7rem 1rem;background:rgba(2,5,16,.95)">
-<a href="/buying-checklist" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem">✅ قائمة فحص الشراء</a>
-<a href="/travel-kit" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem">🧳 حقيبة السفر التقنية</a>
-<a href="/price-drop-checker" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem">📉 فحص انخفاض السعر</a>
+<nav id="nphFreeTools" aria-label="أدوات مجانية" style="display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:.7rem 1rem;background:rgba(2,5,16,.95)">
+<a href="/buying-checklist" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem"><span data-ar="✅ قائمة فحص الشراء" data-en="✅ Buying checklist">✅ قائمة فحص الشراء</span></a>
+<a href="/travel-kit" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem"><span data-ar="🧳 حقيبة السفر التقنية" data-en="🧳 Tech travel kit">🧳 حقيبة السفر التقنية</span></a>
+<a href="/price-drop-checker" style="color:#22d3ee;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-size:.85rem"><span data-ar="📉 فحص انخفاض السعر" data-en="📉 Price-drop checker">📉 فحص انخفاض السعر</span></a>
 </nav>
 
     <nav>
@@ -298,12 +298,12 @@ nav[aria-label]{position:static!important}
 
 <script>
 /* Compare (storefront.js) loads only on first Compare click — not on page load. */
-window.NeoStore={_q:[],_catalog:null,setCatalog:function(c){this._catalog=c},renderCompareBar:function(){},toggleCompare:function(id){var self=this;if(self._real){self._real.toggleCompare(id);return}var s=document.createElement('script');s.src='scripts/storefront.js?v=20261224-phoneqa1';s.onload=function(){self._real=window.NeoStore;if(self._catalog)self._real.setCatalog(self._catalog);self._real.toggleCompare(id)};document.head.appendChild(s)}};
+window.NeoStore={_q:[],_catalog:null,setCatalog:function(c){this._catalog=c},renderCompareBar:function(){},toggleCompare:function(id){var self=this;if(self._real){self._real.toggleCompare(id);return}var s=document.createElement('script');s.src='scripts/storefront.js?v=20261228-finalqa1';s.onload=function(){self._real=window.NeoStore;if(self._catalog)self._real.setCatalog(self._catalog);self._real.toggleCompare(id)};document.head.appendChild(s)}};
 </script>
     <!-- Catalog logic: scripts/catalog-page.js (single source of truth) -->
     <script defer src="scripts/product-visuals.js?v=20261223-audit1"></script>
     <script defer src="scripts/affiliate-links.js?v=20261223-consent1"></script>
-    <script defer src="scripts/catalog-page.js?v=20261224-phoneqa1"></script>
+    <script defer src="scripts/catalog-page.js?v=20261228-finalqa1"></script>
 <script src="scripts/affiliate-tracker.js?v=20261223-consent1" defer></script>
 <noscript><p style="padding:1rem;text-align:center">هذه الصفحة تحتاج JavaScript لعرض الكتالوج. NEO PULSE HUB دليل بروابط أفلييت؛ السعر والتوفر والشحن والإرجاع عند البائع. <a href="/guides">الأدلة</a> · <a href="/affiliate-disclosure">إفصاح الأفلييت</a></p></noscript>
 <script>

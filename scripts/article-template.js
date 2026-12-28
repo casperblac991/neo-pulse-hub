@@ -7,7 +7,7 @@
   if (document.getElementById('neo-article-meta')) return;
   const path = location.pathname;
   if (/\/(index|blog|blog_index_ar|blog_index_en)\.html$/.test(path) || path.endsWith('/blog/')) return;
-  const isEn = /\/blog\/en\//.test(path) || (document.documentElement.lang || '').startsWith('en'); if(isEn){document.documentElement.lang='en';document.documentElement.dir='ltr';if(document.body){document.body.dir='ltr';document.body.style.textAlign='left';}}
+  const isEn = /\/blog\/en\//.test(path) || (document.documentElement.lang || '').startsWith('en'); try { localStorage.setItem('nph_lang', isEn ? 'en' : 'ar'); } catch (e) {} if(isEn){document.documentElement.lang='en';document.documentElement.dir='ltr';if(document.body){document.body.dir='ltr';document.body.style.textAlign='left';}}
   const T = isEn ? {
     author: 'By: NEO PULSE HUB editorial team', published: 'Published:', updated: 'Updated:',
     noDate: 'Publication date not recorded', noTime: 'time not recorded',
@@ -82,7 +82,7 @@
       if (!h.id) h.id = 'neo-section-' + (i + 1);
       const li = document.createElement('li');
       const a = document.createElement('a');
-      a.href = '#' + h.id; a.textContent = h.textContent.trim();
+      a.href = '#' + h.id; a.textContent = h.textContent.trim().replace(/^\d+\s*[.)]\s*/, ''); /* the <ol> already numbers it */
       li.appendChild(a); list.appendChild(li);
     });
     meta.insertAdjacentElement('afterend', toc);
@@ -103,7 +103,7 @@
   });
   const related = document.createElement('section');
   related.className = 'neo-article-related'; related.setAttribute('dir', isEn ? 'ltr' : 'rtl');
-  related.innerHTML = '<strong></strong><br>' + '<a href="'+(isEn?'/blog/en/':'/blog/ar/')+'"></a> · <a href="/products'+(isEn?'?lang=en':'')+'"></a> · <a href="/affiliate-disclosure"></a>';
+  related.innerHTML = '<strong></strong><br>' + '<a href="'+(isEn?'/blog/en/':'/blog/ar/')+'"></a> · <a href="/products'+(isEn?'?lang=en':'')+'"></a> · <a href="/affiliate-disclosure' + (isEn ? '?lang=en' : '') + '"></a>';
   related.querySelector('strong').textContent = T.related;
   const links = related.querySelectorAll('a');
   links[0].textContent = T.blog; links[1].textContent = T.products; links[2].textContent = T.disclosureLink;

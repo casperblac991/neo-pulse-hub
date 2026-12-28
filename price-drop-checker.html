@@ -115,7 +115,7 @@ html,body{overflow-x:clip;max-width:100%}img{max-width:100%;height:auto}
 <link rel="canonical" href="https://neo-pulse-hub.it.com/price-drop-checker">
 </head>
 <body>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">This site contains affiliate links — click for full disclosure</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" data-ar="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل" data-en="This site contains affiliate links — click for full disclosure" style="color:#60a5fa;text-decoration:underline;">This site contains affiliate links — click for full disclosure</a></div>
 
 <main class="wrap">
 <header class="top">
@@ -288,7 +288,7 @@ function setLang(next){
  langBtn.textContent=(lang==='ar'?'English':'العربية');
  document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute(lang==='ar'?'data-ar':'data-en')});
  document.querySelectorAll('[data-ph-en]').forEach(function(el){el.setAttribute('placeholder',el.getAttribute(lang==='ar'?'data-ph-ar':'data-ph-en'))});
- document.querySelectorAll('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',el.getAttribute(lang==='ar'?'data-aria-ar':'data-aria-en'))});
+ document.querySelectorAll('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',el.getAttribute(lang==='ar'?'data-aria-ar':'data-aria-en'))});try{localStorage.setItem('nph_lang',lang);}catch(e){}document.querySelectorAll('a[href^="/"]').forEach(function(a){var p=a.getAttribute('href').split(/[?#]/)[0];if(p.indexOf('/blog/')===0)return;try{var u=new URL(a.getAttribute('href'),location.origin);u.searchParams.set('lang',lang);a.href=u.pathname+u.search+u.hash;}catch(e){}});
  var state=[];checksEl.querySelectorAll('input').forEach(function(b){state.push(b.checked)});
  renderChecks();
  checksEl.querySelectorAll('input').forEach(function(b,i){b.checked=!!state[i]});
@@ -297,7 +297,7 @@ function setLang(next){
 ['usual','sale','ship','target'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
 langBtn.addEventListener('click',function(){setLang(lang==='en'?'ar':'en')});
 renderChecks();calc();
-if((navigator.language||'').toLowerCase().indexOf('ar')===0){setLang('ar')}
+var _q=new URLSearchParams(location.search).get('lang');if(_q==='en'||_q==='ar'){setLang(_q)}else if((navigator.language||'').toLowerCase().indexOf('ar')===0){setLang('ar')}
 })();
 </script>
 <script defer src="scripts/consent.js"></script>

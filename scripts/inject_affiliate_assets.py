@@ -24,19 +24,25 @@ def tracker_snippet_for(depth: int) -> str:
     return f'<script src="{prefix}scripts/affiliate-tracker.js" defer></script>'
 
 
+DISCLOSURE_AR = "يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل"
+DISCLOSURE_EN = "This site contains affiliate links — click for full disclosure"
+
+
 def disclosure_snippet(lang: str) -> str:
-    base = (
+    # Bilingual pages (lang="ar" with an EN mode) translate via data-ar/data-en;
+    # static EN pages link straight to the English disclosure.
+    href = "/affiliate-disclosure?lang=en" if lang == "en" else "/affiliate-disclosure"
+    text = DISCLOSURE_EN if lang == "en" else DISCLOSURE_AR
+    return (
         '<div id="nph-affiliate-disclosure" style="position:static;'
         'z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);'
         'border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;'
         'font-size:.72rem;line-height:1.5;">'
-        '<a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">'
-        "{text}</a>"
+        f'<a href="{href}" data-ar="{DISCLOSURE_AR}" data-en="{DISCLOSURE_EN}" '
+        'style="color:#60a5fa;text-decoration:underline;">'
+        f"{text}</a>"
         "</div>"
     )
-    if lang == "en":
-        return base.format(text="This site contains affiliate links — click for full disclosure")
-    return base.format(text="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل")
 
 
 SKIP_FILES = {

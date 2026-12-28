@@ -86,7 +86,7 @@ img.hero{width:auto!important;max-width:min(100%,420px)!important;height:auto!im
 <style id="neo-live-qa-20261228">@media(max-width:768px),(pointer:coarse) and (max-width:1200px){.progress{position:static!important}}[id]{scroll-margin-top:90px}</style><link rel="canonical" href="https://neo-pulse-hub.it.com/buying-checklist">
 </head>
 <body>
-<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
+<div id="nph-affiliate-disclosure" style="position:static;z-index:auto;background:rgba(2,5,16,.95);backdrop-filter:blur(10px);border-top:1px solid rgba(99,179,237,.25);padding:.55rem 1rem;text-align:center;font-size:.72rem;line-height:1.5;"><a href="/affiliate-disclosure" data-ar="يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل" data-en="This site contains affiliate links — click for full disclosure" style="color:#60a5fa;text-decoration:underline;">يحتوي هذا الموقع على روابط تسويق بالعمولة (أفيليت) — انقر هنا للإفصاح الكامل</a></div>
 
 <main class="wrap">
 <header class="top">
@@ -210,7 +210,7 @@ var PRODUCTS=[
  {name:"Amazon Echo Dot (5th Gen)",cat_ar:"منزل ذكي",cat_en:"Smart home",img:"https://assets.aboutamazon.com/dims4/default/515ffa3/2147483647/strip/true/crop/500x499+0+0/resize/500x499!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Faf%2F0c%2F1c20ff3530a7b1eb8570b66a1e9e%2Fecho-dot-5th-gen-black.jpg",credit:"Photo: Amazon (manufacturer)",url:"https://www.amazon.com/dp/B09B8V1LZ3?tag=neopulsehub09-20",q_ar:"فحص القائمة: هل لغة المساعد الصوتي مدعومة في بلدك وحسابك؟",q_en:"Checklist check: is the voice assistant language supported in your country and account?"},
  {name:"Anker 525 Power Bank (PowerCore 20K) A1287",cat_ar:"إكسسوارات / طاقة",cat_en:"Accessories / Power",img:"https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1287011_RC03_V2.jpg?v=1637219096",credit:"Photo: Anker (manufacturer)",url:"https://www.amazon.com/dp/B08LG2X98F?tag=neopulsehub09-20",q_ar:"فحص القائمة: هل منافذه وقدرته تناسب أجهزتك، وهل مسموح به في الطائرة؟",q_en:"Checklist check: do its ports and capacity suit your devices, and is it allowed on your flight?"}
 ];
-var lang=(new URLSearchParams(location.search).get('lang')==='en'||localStorage.getItem('nph-lang')==='en')?'en':'ar';
+var _q=new URLSearchParams(location.search).get('lang');var lang=(_q==='en'||_q==='ar')?_q:(localStorage.getItem('nph-lang')||localStorage.getItem('nph_lang')||'ar');if(_q==='en'||_q==='ar'){try{localStorage.setItem('nph-lang',lang);localStorage.setItem('nph_lang',lang);}catch(e){}}
 function renderProducts(){
   document.getElementById('products').innerHTML=PRODUCTS.map(function(p){
     var seller = AL.sellerUrl(p.url, 'amazon') || '';
@@ -244,7 +244,7 @@ function applyLang(){
   document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
   document.getElementById('langBtn').textContent=(lang==='ar'?'EN':'عربي');
   document.querySelectorAll('[data-lang]').forEach(function(el){el.hidden=(el.getAttribute('data-lang')!==lang)});
-  document.querySelectorAll('[data-ar]').forEach(function(el){el.textContent=el.getAttribute(lang==='ar'?'data-ar':'data-en')});
+  document.querySelectorAll('[data-ar]').forEach(function(el){el.textContent=el.getAttribute(lang==='ar'?'data-ar':'data-en')});document.querySelectorAll('a[href^="/"]').forEach(function(a){var p=a.getAttribute('href').split(/[?#]/)[0];if(p.indexOf('/blog/')===0)return;try{var u=new URL(a.getAttribute('href'),location.origin);u.searchParams.set('lang',lang);a.href=u.pathname+u.search+u.hash;}catch(e){}});
   renderProducts();updateProgress();
 }
 document.getElementById('langBtn').addEventListener('click',function(){

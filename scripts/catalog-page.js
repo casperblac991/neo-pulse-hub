@@ -211,6 +211,15 @@
     $('langAr')?.classList.toggle('active', lang === 'ar'); $('langEn')?.classList.toggle('active', lang === 'en');
     document.querySelectorAll('[data-ar][data-en]').forEach((el) => { el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ar'); });
     document.querySelectorAll('[data-ar-ph][data-en-ph]').forEach((el) => { el.placeholder = lang === 'en' ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph'); });
+    const ft = document.getElementById('nphFreeTools'); if (ft) ft.setAttribute('aria-label', lang === 'en' ? 'Free tools' : 'أدوات مجانية');
+    /* Preserve active language on every internal link (product guides,
+       disclosure, free tools) so EN mode never lands on an Arabic page.
+       External seller links (Amazon / link.amazon) are untouched. */
+    document.querySelectorAll('a[href^="/"]').forEach((a) => {
+      const p = a.getAttribute('href').split(/[?#]/)[0];
+      if (p.startsWith('/blog/')) return;
+      try { const u = new URL(a.getAttribute('href'), location.origin); u.searchParams.set('lang', lang); a.href = u.pathname + u.search + u.hash; } catch (e) {}
+    });
     text('pageTitle', lang === 'en' ? 'Verified Direct-Link Tech Guide' : 'دليل تقنية بروابط مباشرة موثقة');
     text('pageSub', lang === 'en' ? 'Only products with a verified exact photo and direct Amazon product link are shown. Affiliate links; check price, availability and shipping at the seller.' : 'نعرض فقط المنتجات ذات الصورة الدقيقة الموثقة ورابط Amazon المباشر. روابط أفلييت؛ تحقق من السعر والتوفر والشحن عند البائع.');
     text('heroKicker', lang === 'en' ? 'Global Affiliate Guide' : 'دليل أفلييت عالمي');
