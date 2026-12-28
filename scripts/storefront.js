@@ -31,7 +31,7 @@
     if (v && typeof v === 'object' && !Array.isArray(v)) return l === 'en' ? (v.en || '') : (v.ar || v.en || '');
     return v || '';
   }
-  function nameOf(p, l) { return localize(p && p.name, l) || (p && (p.name_ar || p.name_en)) || ''; }
+  function nameOf(p, l) { l = l || lang(); return localize(p && p.name, l) || (p && (l === 'en' ? p.name_en : (p.name_ar || p.name_en))) || ''; }
   function readJSON(key, fallback) {
     try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; }
     catch (e) { return fallback; }
