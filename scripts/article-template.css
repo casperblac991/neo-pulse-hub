@@ -34,3 +34,10 @@ html,body{overflow-x:hidden}img,video,table{max-width:100%}
 /* Phone QA 2026-12-24: bidi-safe titles/names, tables scroll instead of squeezing */
 h1,h2,h3,.neo-article-related a{unicode-bidi:plaintext;overflow-wrap:anywhere}
 @media(max-width:767px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{unicode-bidi:plaintext}}
+
+/* 2026-12-28 EN contents indent: TOC lists follow page direction */
+.neo-article-toc,.toc-section{text-align:start}
+.neo-article-toc ol,.neo-article-toc ul,.toc-section ol,.toc-section ul{padding-inline-start:1.4rem;padding-inline-end:0;margin-inline:0;text-align:start}
+[dir="ltr"] .neo-article-toc,[dir="ltr"] .toc-section{direction:ltr;text-align:left}
+[dir="ltr"] .neo-article-toc ol,[dir="ltr"] .toc-section ol{padding-left:1.4rem;padding-right:0}
+h1,h2,h3{scroll-margin-top:110px}

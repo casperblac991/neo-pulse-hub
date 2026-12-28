@@ -160,7 +160,7 @@
     /* Toolbar shows cards actually rendered now (first page) of the filtered
        total, so it never disagrees with what is on screen. */
     text('toolbarCount', lang.showingOf(Math.min(shownCount, filtered.length), filtered.length));
-    grid.setAttribute('aria-busy', 'false');
+    grid.setAttribute('aria-busy', 'false'); grid.querySelectorAll('.product-card').forEach(c=>{const id=c.getAttribute('data-product-id'); if(!pageItems.some(p=>String(p.id)===id)) c.remove();});
     if (!filtered.length) {
       grid.innerHTML = `<section class="catalog-status"><div class="catalog-status-inner"><div class="catalog-status-icon">⌕</div><h3>${lang.empty}</h3><p>${currentLang === 'en' ? 'Clear one of the active filters to see more products.' : 'أزل أحد عوامل التصفية الحالية لعرض خيارات أكثر.'}</p></div></section>`;
       return;
@@ -204,7 +204,7 @@
   let searchTimer = null;
   window.updateSearch = (value) => { clearTimeout(searchTimer); searchTimer = setTimeout(() => { searchTerm = value.trim(); resetAndRender(); }, 150); };
   window.sortCatalog = (mode) => { sortMode = mode; resetAndRender(); };
-  window.filterCategory = (category, button) => { currentCategory = category; document.querySelectorAll('.category-btn').forEach((item) => item.classList.remove('active')); button?.classList.add('active'); button?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); resetAndRender(); };
+  window.filterCategory = (category, button) => { currentCategory = category; shownCount = PAGE_SIZE; const g=$('productsGrid'); if(g) g.innerHTML=''; document.querySelectorAll('.category-btn').forEach((item) => item.classList.remove('active')); button?.classList.add('active'); button?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); resetAndRender(); };
   window.switchLanguage = (lang) => {
     currentLang = lang; localStorage.setItem('nph_lang', lang);
     document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; document.title = lang === 'en' ? 'Global Products | NEO PULSE HUB' : 'المنتجات العالمية | NEO PULSE HUB'; const pv=document.getElementById('neo-privacy-settings'); if(pv) pv.textContent = lang==='en' ? 'Privacy & measurement settings' : 'إعدادات الخصوصية والقياس';
