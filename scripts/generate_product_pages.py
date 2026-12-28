@@ -100,6 +100,7 @@ def page(p):
 <ul>{rel_html}</ul>
 <p><a href="/products">كل المنتجات الموثقة</a> · <a href="/guides">أدلة الشراء</a> · <a href="/buying-checklist">قائمة فحص الشراء</a> · <a href="/blog">المدونة</a> · <a href="/site-index">فهرس الموقع</a></p>
 </main>
+<!-- neo-en-toggle: bilingual EN toggle injected by 2026-12-28 fix; see product pages -->
 </body>
 </html>
 """

@@ -11,7 +11,7 @@
     try {
       var q = new URLSearchParams(location.search).get('lang');
       if (q === 'en' || q === 'ar') return q;
-      return localStorage.getItem('nph_lang') || cfg().defaultLang || 'ar';
+      var s=localStorage.getItem('nph_lang'); return (s==='en'||s==='ar')?s:(cfg().defaultLang||'ar');
     } catch (e) { return cfg().defaultLang || 'ar'; }
   }
   function sellerLink(url, network) {
@@ -167,7 +167,7 @@
         var amazonUrl = sellerLink(p.affiliate_amazon, 'amazon');
         var buy = amazonUrl
           ? ' · <a href="' + esc(amazonUrl) + '" target="_blank" rel="sponsored nofollow noopener" data-placement="compare" data-product-id="' + esc(p.id || '') + '" data-category="' + esc(p.category || '') + '" data-link-type="direct">' + (l === 'en' ? 'Check price at seller' : 'تحقق من السعر عند البائع') + '</a>' : '';
-        return '<a href="' + esc(p.canonical_path || '/products') + '">' +
+        return '<a href="' + esc((p.canonical_path || '/products') + '?lang=' + lang()) + '">' +
           (l === 'en' ? 'Details' : 'التفاصيل') + '</a>' + buy;
       }) +
       '</table></div><p style="margin-top:.7rem;font-size:.75rem;opacity:.75">' +
