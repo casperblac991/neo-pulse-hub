@@ -29,8 +29,9 @@
   const clearStatus = () => { const status = $('giftStatus'); status.className = 'form-status'; status.textContent = ''; };
   const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || '' });
   const hasExactPhoto = (p) => p?.catalog_visible === true && p?.affiliate_verified === true && p?.image_exact === true && Boolean(p?.image_source) && (String(p?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p?.affiliate_amazon || '').startsWith('https://link.amazon/')) && /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(p?.image || ''));
-  const name = (p) => p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي';
-  const description = (p) => p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج';
+  const lang = (() => { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') return q; try { const stored = localStorage.getItem('nph_lang'); if (stored === 'en' || stored === 'ar') return stored; } catch (e) {} return document.documentElement.lang === 'en' ? 'en' : 'ar'; })();
+  const name = (p) => lang === 'en' ? (p.name?.en || p.name_en || 'Smart product') : (p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي');
+  const description = (p) => lang === 'en' ? (p.description?.en || p.category_en || 'A tech pick from the catalog') : (p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج');
   const image = (p) => p.image || 'images/product-fallback.svg';
   const categoryTerms = (product) => `${product.category || ''} ${product.category_ar || ''} ${product.category_en || ''} ${name(product)} ${description(product)}`.toLowerCase();
 
