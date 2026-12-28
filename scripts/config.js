@@ -5,7 +5,7 @@
   var defaults = {
     productsUrl: './products.json',
     // Empty = fully client-side catalog assistant (no external API call).
-    chatApiUrl: '',
+    chatApiUrl: '/api/chat',
     defaultLang: 'ar',
     defaultCurrency: 'USD',
     currencySymbols: { USD: '$', SAR: 'ر.س', AED: 'د.إ', EUR: '€' },
@@ -13,7 +13,7 @@
     cartKey: 'nph_cart',
     compareKey: 'nph_compare',
     compareMax: 3,
-    featuredLimit: 16
+    featuredLimit: 18
   };
   var existing = (typeof window !== 'undefined' && window.NEO_CONFIG) || {};
   var merged = {};

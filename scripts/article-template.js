@@ -7,7 +7,7 @@
   if (document.getElementById('neo-article-meta')) return;
   const path = location.pathname;
   if (/\/(index|blog|blog_index_ar|blog_index_en)\.html$/.test(path) || path.endsWith('/blog/')) return;
-  const isEn = /\/blog\/en\//.test(path) || (document.documentElement.lang || '').startsWith('en');
+  const isEn = /\/blog\/en\//.test(path) || (document.documentElement.lang || '').startsWith('en'); if(isEn){document.documentElement.lang='en';document.documentElement.dir='ltr';if(document.body){document.body.dir='ltr';document.body.style.textAlign='left';}}
   const T = isEn ? {
     author: 'By: NEO PULSE HUB editorial team', published: 'Published:', updated: 'Updated:',
     noDate: 'Publication date not recorded', noTime: 'time not recorded',
@@ -71,7 +71,7 @@
   meta.querySelector('.neo-disclosure').textContent = T.disclosure;
   h1.insertAdjacentElement('afterend', meta);
 
-  const headings = [...document.querySelectorAll('h2, h3')].filter((h) => h.textContent.trim());
+  const seenH=new Set(); const headings = [...document.querySelectorAll('h2, h3')].filter((h) => {const k=h.textContent.trim().toLowerCase(); if(!k||seenH.has(k))return false; seenH.add(k); return true;});
   if (headings.length >= 2 && !document.querySelector('.toc-section, .neo-article-toc')) {
     const toc = document.createElement('nav');
     toc.className = 'neo-article-toc'; toc.setAttribute('dir', isEn ? 'ltr' : 'rtl');
@@ -103,11 +103,10 @@
   });
   const related = document.createElement('section');
   related.className = 'neo-article-related'; related.setAttribute('dir', isEn ? 'ltr' : 'rtl');
-  related.innerHTML = '<strong></strong><br>' +
-    '<a href="/blog.html"></a> · <a href="/products.html"></a> · <a href="/affiliate-disclosure.html"></a>';
+  related.innerHTML = '<strong></strong><br>' + '<a href="'+(isEn?'/blog/en/':'/blog/ar/')+'"></a> · <a href="/products'+(isEn?'?lang=en':'')+'"></a> · <a href="/affiliate-disclosure"></a>';
   related.querySelector('strong').textContent = T.related;
   const links = related.querySelectorAll('a');
   links[0].textContent = T.blog; links[1].textContent = T.products; links[2].textContent = T.disclosureLink;
   document.body.appendChild(share);
-  document.body.appendChild(related);
+  if(!document.querySelector('.nph-related,.neo-article-related')) document.body.appendChild(related);
 })();
