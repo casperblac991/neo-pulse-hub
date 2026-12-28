@@ -138,6 +138,8 @@
       '<div class="nph-cmp-scroll"><table><tr><th></th>' + items.map(function (p) {
         return '<th dir="auto">' + esc(nameOf(p, l)) + '</th>';
       }).join('') + '</tr>' +
+      row(l === 'en' ? 'Exact photo' : 'الصورة الدقيقة', function (p) { return p.image_exact ? (l === 'en' ? '✓ Verified exact product photo' : '✓ صورة المنتج نفسه موثقة') : '—'; }) +
+      row(l === 'en' ? 'Best for / summary' : 'لمن يناسب / ملخص', function (p) { var d=(p.description&&(p.description[l]||p.description.en||p.description.ar))||p.description_en||p.description_ar||''; return esc(String(d).slice(0,180)||'—'); }) +
       row(l === 'en' ? 'Category' : 'الفئة', function (p) {
         return esc(l === 'en' ? (p.category_en || p.category || '') : (p.category_ar || p.category || ''));
       }) +
