@@ -8,8 +8,11 @@
   var catalog = [];
 
   function lang() {
-    try { return localStorage.getItem('nph_lang') || cfg().defaultLang || 'ar'; }
-    catch (e) { return cfg().defaultLang || 'ar'; }
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      if (q === 'en' || q === 'ar') return q;
+      return localStorage.getItem('nph_lang') || cfg().defaultLang || 'ar';
+    } catch (e) { return cfg().defaultLang || 'ar'; }
   }
   function sellerLink(url, network) {
     if (global.NeoAffiliateLinks && global.NeoAffiliateLinks.sellerUrl) return global.NeoAffiliateLinks.sellerUrl(url, network) || '';
@@ -25,7 +28,7 @@
   }
   function localize(v, l) {
     l = l || lang();
-    if (v && typeof v === 'object' && !Array.isArray(v)) return v[l] || v.ar || v.en || '';
+    if (v && typeof v === 'object' && !Array.isArray(v)) return l === 'en' ? (v.en || '') : (v.ar || v.en || '');
     return v || '';
   }
   function nameOf(p, l) { return localize(p && p.name, l) || (p && (p.name_ar || p.name_en)) || ''; }
@@ -70,13 +73,14 @@
     if (typeof document === 'undefined' || document.getElementById('nphCompareBar')) return;
     var style = document.createElement('style');
     style.textContent =
-      '#nphCompareBar{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;inset-inline-end:92px;z-index:640;max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.96);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
+      '#nphCompareBar{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;inset-inline-end:92px;z-index:490;max-width:min(680px,calc(100vw - 116px));max-height:32dvh;overflow:auto;display:none;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(10,13,26,.97);border:1px solid rgba(96,165,250,.4);border-radius:14px;padding:.6rem .9rem;color:#e2e8f0;font-size:.85rem;box-shadow:0 14px 40px rgba(0,0,0,.5)}' +
+      'body.nph-compare-open{padding-bottom:190px}html{scroll-padding-bottom:190px}' +
       '#nphCompareBar button{background:linear-gradient(135deg,#3b82f6,#7c3aed);color:#fff;border:0;border-radius:10px;padding:.45rem 1rem;font-weight:700;cursor:pointer}' +
       '#nphCompareBar .nph-clear{background:transparent;border:1px solid rgba(226,232,240,.35)}' +
       '#nphCompareModal{position:fixed;inset:0;z-index:700;display:none;align-items:center;justify-content:center;padding:.5rem;background:rgba(2,5,16,.8)}' +
       '#nphCompareModal.open{display:flex}.nph-cmp-box{background:#0f1423;border:1px solid rgba(96,165,250,.35);border-radius:18px;max-width:920px;width:100%;max-height:calc(100dvh - 1rem);overflow:auto;padding:1rem;color:#e2e8f0;box-sizing:border-box}' +
       '.nph-cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.nph-cmp-box table{width:100%;min-width:520px;border-collapse:collapse;font-size:.88rem}.nph-cmp-box th,.nph-cmp-box td{border:1px solid rgba(99,179,237,.18);padding:.55rem;text-align:start;vertical-align:top;unicode-bidi:plaintext;overflow-wrap:anywhere}' +
-      '@media(max-width:640px){#nphCompareBar{inset-inline-end:12px;bottom:calc(150px + env(safe-area-inset-bottom,0px));font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
+      '@media(max-width:900px),(pointer:coarse) and (max-width:1200px){#nphCompareBar{left:12px;right:84px;inset-inline-start:auto;inset-inline-end:auto;max-width:calc(100vw - 96px);bottom:calc(84px + env(safe-area-inset-bottom,0px));font-size:.8rem;padding:.5rem .6rem;gap:.45rem}#nphCompareBar .nph-cmp-names{display:none}.nph-cmp-box{padding:.8rem}.nph-cmp-box table{min-width:480px;font-size:.82rem}}' +
       '.nph-cmp-box a{color:#22d3ee}.nph-cmp-close{float:inline-end;background:rgba(255,255,255,.08);color:#fff;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer}';
     document.head.appendChild(style);
     var bar = document.createElement('div');
@@ -87,6 +91,11 @@
     modal.id = 'nphCompareModal';
     modal.innerHTML = '<div class="nph-cmp-box" role="dialog" aria-modal="true"></div>';
     modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
+    document.addEventListener('click', function () { setTimeout(function () {
+      var bubble = document.querySelector('.chat-bubble');
+      var open = document.body.classList.contains('chat-open') || (bubble && (bubble.classList.contains('show') || bubble.style.display === 'flex' || bubble.style.display === 'block'));
+      bar.style.visibility = open ? 'hidden' : '';
+    }, 60); });
     document.body.appendChild(modal);
   }
   function renderCompareBar() {
@@ -95,8 +104,13 @@
     var bar = document.getElementById('nphCompareBar');
     var ids = getCompare();
     var l = lang();
-    if (!ids.length) { bar.style.display = 'none'; bar.innerHTML = ''; return; }
-    if (!catalog.length) { bar.style.display='none'; return; }
+    if (!ids.length || !catalog.length) { bar.style.display = 'none'; if (!ids.length) bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); return; }
+    /* No stale pre-filled compare: prune saved ids that are not in the
+       loaded catalog, and hide the bar if nothing valid remains. */
+    var valid = ids.filter(function (id) { return catalog.some(function (p) { return p.id === id; }); });
+    if (valid.length !== ids.length) { writeJSON(COMPARE_KEY(), valid); ids = valid; }
+    if (!ids.length) { bar.style.display = 'none'; bar.innerHTML = ''; document.body.classList.remove('nph-compare-open'); return; }
+    document.body.classList.add('nph-compare-open');
     var names = compareProducts().map(function (p) { return esc(nameOf(p, l)); }).join(' · ');
     bar.style.display = 'flex';
     bar.innerHTML = '<span>⚖️ ' + (l === 'en' ? 'Compare' : 'المقارنة') + ' (' + ids.length + '/' +
@@ -140,7 +154,7 @@
         return '<th dir="auto">' + esc(nameOf(p, l)) + '</th>';
       }).join('') + '</tr>' +
       row(l === 'en' ? 'Exact photo' : 'الصورة الدقيقة', function (p) { return p.image_exact ? (l === 'en' ? '✓ Verified exact product photo' : '✓ صورة المنتج نفسه موثقة') : '—'; }) +
-      row(l === 'en' ? 'Photo' : 'الصورة', function (p) { return p.image ? '<img src="'+esc(p.image)+'" alt="'+esc(nameOf(p,l))+'" style="width:96px;height:96px;object-fit:contain;background:#fff;border-radius:10px">' : '—'; }) +
+      row(l === 'en' ? 'Photo' : 'الصورة', function (p) { return p.image ? '<img src="'+esc(global.NeoPulseVisuals && global.NeoPulseVisuals.resolveImageUrl ? global.NeoPulseVisuals.resolveImageUrl(p.image) : p.image)+'" alt="'+esc(nameOf(p,l))+'" style="width:96px;height:96px;object-fit:contain;background:#fff;border-radius:10px">' : '—'; }) +
       row(l === 'en' ? 'Featured pick' : 'اختيار مميز', function (p) { return p.featured ? (l==='en'?'Yes':'نعم') : (l==='en'?'No':'لا'); }) +
       row(l === 'en' ? 'Best for / summary' : 'لمن يناسب / ملخص', function (p) { var d=(p.description&&(p.description[l]||p.description.en||p.description.ar))||p.description_en||p.description_ar||''; return esc(String(d).slice(0,180)||'—'); }) +
       row(l === 'en' ? 'Category' : 'الفئة', function (p) {
