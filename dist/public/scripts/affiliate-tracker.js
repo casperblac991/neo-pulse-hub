@@ -35,6 +35,52 @@
     catch (e) { /* storage full — ignore */ }
   }
 
+
+  function cleanText(v) { return String(v || '').replace(/\s+/g, ' ').trim().slice(0, 100); }
+  function productCard(a) {
+    try { return a.closest ? a.closest('.product-card, article, [data-product-id], li') : null; } catch (e) { return null; }
+  }
+  function productNameFor(a, card) {
+    var name = a.getAttribute('data-product-name') || a.getAttribute('data-name') || '';
+    if (!name && card && card.getAttribute) name = card.getAttribute('data-product-name') || card.getAttribute('data-name') || '';
+    if (!name && card && card.querySelector) {
+      var h = card.querySelector('.product-name, h3, h2, h1');
+      if (h) name = h.textContent || '';
+      if (!name) { var img = card.querySelector('img[alt]'); if (img) name = img.getAttribute('alt') || ''; }
+    }
+    if (!name) name = a.getAttribute('aria-label') || a.getAttribute('title') || '';
+    return cleanText(name);
+  }
+  function productSlugFor(a, card) {
+    var m = String(location.pathname || '').match(/\/product\/([^/?#]+)/);
+    if (m) return decodeURIComponent(m[1]).slice(0, 80);
+    if (card && card.querySelector) {
+      var d = card.querySelector('a[href*="/product/"]');
+      var href = d ? (d.getAttribute('href') || '') : '';
+      m = href.match(/\/product\/([^/?#]+)/);
+      if (m) return decodeURIComponent(m[1]).slice(0, 80);
+    }
+    return '';
+  }
+  // Campaign/UTM params for the click: current URL first, then the
+  // consented session copy consent.js persisted (wnw_utm). No PII.
+  function campaignParams(a, card) {
+    var out = {};
+    try {
+      var saved = JSON.parse(sessionStorage.getItem('wnw_utm') || '{}');
+      if (saved && typeof saved === 'object') out = saved;
+    } catch (e) {}
+    try {
+      var q = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+        var v = q.get(k); if (v) out[k] = String(v).slice(0, 100);
+      });
+    } catch (e) {}
+    var campaign = out.utm_campaign || a.getAttribute('data-campaign') || (card && card.getAttribute ? card.getAttribute('data-campaign') : '') || '';
+    if (campaign) { out.campaign = String(campaign).slice(0, 100); if (!out.utm_campaign) out.utm_campaign = out.campaign; }
+    return out;
+  }
+
   document.addEventListener('click', function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
@@ -58,20 +104,37 @@
     // to GA as affiliate_click params. gtag exists only after the visitor
     // grants measurement consent in consent.js, so this stays consent-gated.
     var placement = a.getAttribute('data-placement') || (a.closest('[data-placement]') || {}).dataset?.placement || page;
-    var productId = a.getAttribute('data-product-id') || a.getAttribute('data-product') || new URLSearchParams(location.search).get('id') || '';
-    var category = a.getAttribute('data-category') || '';
+    var card = productCard(a);
+    var productId = a.getAttribute('data-product-id') || a.getAttribute('data-product') || new URLSearchParams(location.search).get('id') || productSlugFor(a, card) || '';
+    var productName = productNameFor(a, card);
+    var category = a.getAttribute('data-category') || (card && card.getAttribute ? card.getAttribute('data-category') : '') || '';
     var linkType = a.getAttribute('data-link-type') || (/\/s\?|wholesale|SearchText/.test(href) ? 'search' : 'direct');
     var dedupeKey = href + '|' + placement + '|' + productId;
     var now = Date.now();
     if (window.__nphAffLast && window.__nphAffLast.key === dedupeKey && now - window.__nphAffLast.ts < 1000) return;
     window.__nphAffLast = { key: dedupeKey, ts: now };
-    if (hasConsent() && typeof window.gtag === 'function') { window.gtag('event', 'affiliate_click', { network: network, affiliate_network: network, placement: placement, product_id: String(productId).slice(0, 80), category: category, link_type: linkType, page_path: location.pathname, link_url: href.split('?')[0], transport_type: 'beacon' }); }
+    // affiliate_click (GA4 key-event candidate): product_id/product_name,
+    // placement and campaign/UTM params, no PII, sent only after
+    // analytics consent via consent.js wnwGaEvent when present (it
+    // re-checks consent and merges session UTM), else the same
+    // consent gate directly on gtag.
+    if (hasConsent()) {
+      var clickParams = Object.assign({}, campaignParams(a, card), {
+        network: network, affiliate_network: network, placement: placement,
+        product_id: String(productId).slice(0, 80), product_name: productName,
+        category: category, link_type: linkType, link_url: href.split('?')[0]
+      });
+      if (typeof window.wnwGaEvent === 'function') window.wnwGaEvent('affiliate_click', clickParams);
+      else if (typeof window.gtag === 'function') window.gtag('event', 'affiliate_click', Object.assign({ page_path: location.pathname, transport_type: 'beacon' }, clickParams));
+    }
     if (!hasConsent()) return; // no local click log without consent
     var log = readLog();
     log.clicks.push({
       network: network,
       placement: placement,
       product_id: String(productId).slice(0, 80),
+      product_name: productName,
+      campaign: campaignParams(a, card).campaign || '',
       link_type: linkType,
       page: page,
       date: today,

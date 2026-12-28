@@ -125,36 +125,50 @@ const trackerSrc = read('scripts/affiliate-tracker.js');
 match(trackerSrc, /neo_measurement_consent/);
 match(trackerSrc, /if \(!hasConsent\(\)\) return; \/\/ no local click log/);
 
-function runTracker(initialStorage) {
+function runTracker(initialStorage, opts = {}) {
   const store = new Map(Object.entries(initialStorage));
+  const session = new Map(Object.entries(opts.session || {}));
   const writes = [];
   const handlers = [];
   const gtagCalls = [];
+  const gaEventCalls = [];
   const sandbox = {
     console, URL, URLSearchParams, Date, JSON, Math,
-    location: { hostname: 'neo-pulse-hub.it.com', pathname: '/products.html', search: '' },
+    location: { hostname: 'neo-pulse-hub.it.com', pathname: opts.pathname || '/products.html', search: opts.search || '' },
     localStorage: {
       getItem: (k) => (store.has(k) ? store.get(k) : null),
       setItem: (k, v) => { writes.push([k, String(v)]); store.set(k, String(v)); },
       removeItem: (k) => { store.delete(k); },
     },
+    sessionStorage: {
+      getItem: (k) => (session.has(k) ? session.get(k) : null),
+      setItem: (k, v) => { session.set(k, String(v)); },
+      removeItem: (k) => { session.delete(k); },
+    },
     document: { addEventListener: (type, fn) => handlers.push(fn) },
     gtag: (...args) => gtagCalls.push(args),
   };
+  if (opts.withGaEvent) sandbox.wnwGaEvent = (name, params) => { gaEventCalls.push([name, params]); return true; };
   sandbox.window = sandbox;
   sandbox.globalThis = sandbox;
   vm.createContext(sandbox);
   vm.runInContext(linksSrc, sandbox);
   vm.runInContext(trackerSrc, sandbox);
   // Simulate a click on a valid seller link.
-  const attrs = {
+  const attrs = Object.assign({
     href: 'https://www.amazon.com/s?k=smartwatch&utm_source=Neo',
     'data-placement': 'test', 'data-product-id': 'p1', 'data-category': 'smartwatch',
-  };
+  }, opts.attrs || {});
+  const card = opts.cardName ? {
+    getAttribute: () => null,
+    querySelector: (sel) => (sel.includes('product-name')
+      ? { textContent: opts.cardName }
+      : { getAttribute: () => '/product/test-product-slug' }),
+  } : null;
   const anchor = {
     href: attrs.href,
     getAttribute: (n) => attrs[n] ?? null,
-    closest: () => null,
+    closest: (sel) => (sel.includes('product-card') ? card : null),
   };
   let prevented = false;
   const ev = {
@@ -162,7 +176,7 @@ function runTracker(initialStorage) {
     preventDefault: () => { prevented = true; },
   };
   for (const fn of handlers) fn(ev);
-  return { store, writes, gtagCalls, anchor, prevented };
+  return { store, writes, gtagCalls, gaEventCalls, anchor, prevented };
 }
 
 for (const [label, initial] of [
@@ -185,6 +199,118 @@ eq(granted.prevented, false, 'granted: navigation not blocked');
 ok(granted.store.has('nph_affiliate_log_v1'), 'granted: click log written');
 eq(JSON.parse(granted.store.get('nph_affiliate_log_v1')).clicks.length, 1, 'granted: exactly one click logged');
 eq(granted.gtagCalls.length, 1, 'granted: one affiliate_click event');
+
+/* affiliate_click params (2026-12-28): product_id/product_name,
+   placement, campaign/UTM, no PII, via wnwGaEvent when present. */
+{
+  const search = '?utm_source=facebook&utm_medium=social&utm_campaign=neo_q20i_dec28&utm_content=hook_b';
+  const r = runTracker({ neo_measurement_consent: 'granted' }, {
+    search, attrs: { 'data-product-name': 'Soundcore Q20i Headphones' },
+  });
+  eq(r.gtagCalls.length, 1, 'params: one affiliate_click');
+  const [kind, name, params] = r.gtagCalls[0];
+  eq(kind, 'event', 'params: gtag event');
+  eq(name, 'affiliate_click', 'params: event name');
+  eq(params.product_id, 'p1', 'params: product_id');
+  eq(params.product_name, 'Soundcore Q20i Headphones', 'params: product_name');
+  eq(params.placement, 'test', 'params: placement');
+  eq(params.utm_source, 'facebook', 'params: utm_source');
+  eq(params.utm_medium, 'social', 'params: utm_medium');
+  eq(params.utm_campaign, 'neo_q20i_dec28', 'params: utm_campaign');
+  eq(params.campaign, 'neo_q20i_dec28', 'params: campaign mirrors utm_campaign');
+  eq(params.utm_content, 'hook_b', 'params: utm_content');
+  ok(!('email' in params) && !JSON.stringify(params).includes('@'), 'params: no PII');
+
+  // Product name falls back to the card heading; session UTM is used
+  // when the landing URL no longer carries it.
+  const card = runTracker({ neo_measurement_consent: 'granted' }, {
+    cardName: '  Card   Product Name ',
+    session: { wnw_utm: JSON.stringify({ utm_source: 'tiktok', utm_campaign: 'neo_tiktok_dec28' }) },
+  });
+  eq(card.gtagCalls[0][2].product_name, 'Card Product Name', 'params: product_name from card heading');
+  eq(card.gtagCalls[0][2].campaign, 'neo_tiktok_dec28', 'params: campaign from session UTM');
+  eq(card.gtagCalls[0][2].utm_source, 'tiktok', 'params: utm_source from session UTM');
+
+  // With consent.js present the tracker delegates to wnwGaEvent
+  // (which re-checks consent) instead of calling gtag directly.
+  const delegated = runTracker({ neo_measurement_consent: 'granted' }, { search, withGaEvent: true });
+  eq(delegated.gaEventCalls.length, 1, 'wnwGaEvent: tracker delegates once');
+  eq(delegated.gaEventCalls[0][0], 'affiliate_click', 'wnwGaEvent: event name');
+  eq(delegated.gaEventCalls[0][1].campaign, 'neo_q20i_dec28', 'wnwGaEvent: campaign param');
+  eq(delegated.gtagCalls.length, 0, 'wnwGaEvent: no direct gtag bypass');
+
+  // Refused consent: wnwGaEvent path also sends nothing.
+  const refused = runTracker({ neo_measurement_consent: 'denied' }, { search, withGaEvent: true });
+  eq(refused.gaEventCalls.length, 0, 'refused: no wnwGaEvent affiliate_click');
+  eq(refused.gtagCalls.length, 0, 'refused: no gtag affiliate_click');
+}
+
+/* consent.js wnwGaEvent: consent gate, UTM/campaign merge, PII strip. */
+{
+  const consentSrc = read('scripts/consent.js');
+  match(consentSrc, /window\.wnwGaEvent = function/, 'consent defines wnwGaEvent');
+  const runConsent = (initial, sessionInit = {}, search = '') => {
+    const store = new Map(Object.entries(initial));
+    const session = new Map(Object.entries(sessionInit));
+    const gtagCalls = [];
+    const el = () => ({
+      style: {}, dataset: {}, textContent: '', href: '',
+      setAttribute() {}, addEventListener() {}, appendChild() {},
+      querySelector: () => el(), querySelectorAll: () => [],
+    });
+    const sandbox = {
+      console, URL, URLSearchParams, Date, JSON, Math, Object,
+      location: { hostname: 'neo-pulse-hub.it.com', pathname: '/products.html', search },
+      localStorage: {
+        getItem: (k) => (store.has(k) ? store.get(k) : null),
+        setItem: (k, v) => store.set(k, String(v)),
+        removeItem: (k) => store.delete(k),
+      },
+      sessionStorage: {
+        getItem: (k) => (session.has(k) ? session.get(k) : null),
+        setItem: (k, v) => session.set(k, String(v)),
+        removeItem: (k) => session.delete(k),
+      },
+      document: {
+        readyState: 'complete',
+        documentElement: { lang: 'en' },
+        head: el(), body: el(),
+        createElement: () => el(),
+        getElementById: () => null,
+        querySelector: (sel) => (sel.includes('cloudflareinsights') || sel.includes('googletagmanager') ? el() : null),
+        addEventListener() {},
+      },
+      gtag: (...args) => gtagCalls.push(args),
+    };
+    sandbox.window = sandbox; sandbox.globalThis = sandbox;
+    vm.createContext(sandbox);
+    vm.runInContext(consentSrc, sandbox);
+    return { sandbox, gtagCalls };
+  };
+  const denied = runConsent({ neo_measurement_consent: 'denied' });
+  eq(denied.sandbox.wnwGaEvent('affiliate_click', { product_id: 'p1' }), false, 'wnwGaEvent denied: returns false');
+  eq(denied.gtagCalls.length, 0, 'wnwGaEvent denied: no gtag event');
+  const noChoice = runConsent({});
+  eq(noChoice.sandbox.wnwGaEvent('affiliate_click', { product_id: 'p1' }), false, 'wnwGaEvent no-choice: returns false');
+  eq(noChoice.gtagCalls.length, 0, 'wnwGaEvent no-choice: no gtag event');
+  const okRun = runConsent(
+    { neo_measurement_consent: 'granted' },
+    { wnw_utm: JSON.stringify({ utm_source: 'facebook', utm_campaign: 'neo_q20i_dec28' }) },
+  );
+  okRun.gtagCalls.length = 0; // drop config/consent calls from load
+  eq(okRun.sandbox.wnwGaEvent('affiliate_click', {
+    product_id: 'p1', product_name: 'Soundcore Q20i', placement: 'products-catalog',
+    email: 'someone@example.com', phone: '123',
+  }), true, 'wnwGaEvent granted: returns true');
+  eq(okRun.gtagCalls.length, 1, 'wnwGaEvent granted: one event');
+  const params = okRun.gtagCalls[0][2];
+  eq(okRun.gtagCalls[0][1], 'affiliate_click', 'wnwGaEvent granted: event name');
+  eq(params.product_name, 'Soundcore Q20i', 'wnwGaEvent granted: product_name kept');
+  eq(params.placement, 'products-catalog', 'wnwGaEvent granted: placement kept');
+  eq(params.utm_campaign, 'neo_q20i_dec28', 'wnwGaEvent granted: utm_campaign merged');
+  eq(params.campaign, 'neo_q20i_dec28', 'wnwGaEvent granted: campaign set');
+  ok(!('email' in params) && !('phone' in params), 'wnwGaEvent granted: PII stripped');
+}
 
 
 /* ---- credentials / non-standard port rejected; foreign tag forced ---- */

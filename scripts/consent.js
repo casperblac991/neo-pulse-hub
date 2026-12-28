@@ -169,6 +169,41 @@
     try { if (new URLSearchParams(location.search).get('ga_debug') === '1') cfg.debug_mode = true; } catch (e) {}
     return cfg;
   };
+  /* Shared consent-gated GA event helper (2026-12-28). Conversion
+     clicks such as affiliate_click go through here so that no event
+     fires before analytics consent is granted or after it is
+     withdrawn, the session UTM/campaign params are attached, and no
+     PII (email/phone/token/address/user id) is ever sent. There is
+     still no cookie popup: consent is the footer settings control. */
+  window.wnwGaEvent = function (eventName, params) {
+    if (!eventName || typeof window.gtag !== 'function') return false;
+    var consent = null;
+    try { consent = localStorage.getItem('analytics_consent_' + location.hostname) || localStorage.getItem('neo_measurement_consent') || localStorage.getItem('fable_ga_consent'); } catch (e) {}
+    if (consent !== 'granted') return false; // withdrawal stops events immediately
+    var utm = {};
+    try { utm = JSON.parse(sessionStorage.getItem('wnw_utm') || '{}'); } catch (e) {}
+    if (!utm || typeof utm !== 'object') utm = {};
+    var mem = window.__wnwUtmMemory || {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+      if (mem[k]) utm[k] = String(mem[k]).slice(0, 100);
+    });
+    var clean = {};
+    Object.keys(params || {}).forEach(function (k) {
+      if (/email|phone|password|token|address|user_?id/i.test(k)) return; // no PII
+      var v = params[k];
+      if (v === undefined || v === null || v === '') return;
+      clean[k] = typeof v === 'string' ? v.slice(0, 100) : v;
+    });
+    var merged = Object.assign({}, utm, clean, {
+      platform: PLATFORM,
+      page_path: location.pathname,
+      transport_type: 'beacon'
+    });
+    if (merged.utm_campaign && !merged.campaign) merged.campaign = merged.utm_campaign;
+    if (window.wnwInternalTraffic()) merged.traffic_type = 'internal';
+    window.gtag('event', String(eventName).slice(0, 40), merged);
+    return true;
+  };
   var lastLeadAt = 0;
   window.wnwQualifyLead = function (leadType, qualification) {
     var now = Date.now();
