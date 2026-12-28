@@ -48,7 +48,7 @@
   const normalize = (product) => ({
     ...product,
     id: product.id || '',
-    name: typeof product.name === 'object' ? product.name : { ar: product.name_ar || product.name || '', en: product.name_en || product.name || '' },
+    name: typeof product.name === 'object' ? product.name : { ar: product.name_ar || product.name || '', en: product.name_en || '' },
     category_ar: product.category_ar || product.category || '',
     category_en: product.category_en || product.category || '',
     image: product.image || '',
@@ -160,7 +160,7 @@
     /* Toolbar shows cards actually rendered now (first page) of the filtered
        total, so it never disagrees with what is on screen. */
     text('toolbarCount', lang.showingOf(Math.min(shownCount, filtered.length), filtered.length));
-    grid.setAttribute('aria-busy', 'false'); grid.querySelectorAll('.product-card').forEach(c=>{const id=c.getAttribute('data-product-id'); if(!pageItems.some(p=>String(p.id)===id)) c.remove();});
+    grid.setAttribute('aria-busy', 'false');
     if (!filtered.length) {
       grid.innerHTML = `<section class="catalog-status"><div class="catalog-status-inner"><div class="catalog-status-icon">⌕</div><h3>${lang.empty}</h3><p>${currentLang === 'en' ? 'Clear one of the active filters to see more products.' : 'أزل أحد عوامل التصفية الحالية لعرض خيارات أكثر.'}</p></div></section>`;
       return;
@@ -210,6 +210,7 @@
     document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; document.title = lang === 'en' ? 'Global Products | NEO PULSE HUB' : 'المنتجات العالمية | NEO PULSE HUB'; const pv=document.getElementById('neo-privacy-settings'); if(pv) pv.textContent = lang==='en' ? 'Privacy & measurement settings' : 'إعدادات الخصوصية والقياس';
     $('langAr')?.classList.toggle('active', lang === 'ar'); $('langEn')?.classList.toggle('active', lang === 'en');
     document.querySelectorAll('[data-ar][data-en]').forEach((el) => { el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ar'); });
+    document.querySelectorAll('img[data-alt-ar][data-alt-en]').forEach((el) => { el.alt = lang === 'en' ? el.getAttribute('data-alt-en') : el.getAttribute('data-alt-ar'); });
     document.querySelectorAll('[data-ar-ph][data-en-ph]').forEach((el) => { el.placeholder = lang === 'en' ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph'); });
     const ft = document.getElementById('nphFreeTools'); if (ft) ft.setAttribute('aria-label', lang === 'en' ? 'Free tools' : 'أدوات مجانية');
     /* Preserve active language on every internal link (product guides,
