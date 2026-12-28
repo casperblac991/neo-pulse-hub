@@ -15,18 +15,19 @@ export default function Blogs() {
 
   const blogsQuery = trpc.blogs.all.useQuery(undefined, { retry: 2, staleTime: 5 * 60_000 });
   const blogs = blogsQuery.data ?? [];
+  const langOf = (b: { language?: string }) => String(b.language ?? "").toLowerCase();
 
   const filtered = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
     return blogs.filter(b => {
-      const matchLang = lang === "all" || b.language === lang;
+      const matchLang = lang === "all" || langOf(b) === lang;
       const matchQ = !q || b.title.toLowerCase().includes(q) || (b.excerpt ?? "").toLowerCase().includes(q);
       return matchLang && matchQ;
     });
   }, [blogs, searchTerm, lang]);
 
-  const arCount = blogs.filter(b => b.language === "ar").length;
-  const enCount = blogs.filter(b => b.language === "en").length;
+  const arCount = blogs.filter(b => langOf(b) === "ar").length;
+  const enCount = blogs.filter(b => langOf(b) === "en").length;
 
   return (
     <div dir="rtl" className="min-h-screen bg-background">
@@ -132,7 +133,7 @@ export default function Blogs() {
                 <CardContent className="p-5 space-y-3">
                   <div className="flex items-center gap-2">
                     <Badge variant="outline" className="text-xs">
-                      {blog.language === "ar" ? "🇸🇦 عربي" : "🇬🇧 English"}
+                      {langOf(blog) === "ar" ? "🇸🇦 عربي" : "🇬🇧 English"}
                     </Badge>
                     {(blog as any).category && (
                       <Badge className="text-xs bg-primary/15 text-primary border-primary/20">
