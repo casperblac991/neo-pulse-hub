@@ -11,7 +11,8 @@
   const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
   // الواجهة ثابتة على نطاق مستقل؛ تستدعي API المنشور على Render صراحةً.
   const apiEndpoint = window.NEO_PULSE_API_URL || 'https://neo-pulse-hub.onrender.com/api/ai/recommend';
-  const budgetLabels = { any: 'أي ميزانية', 50: 'أقل من 50 دولار', 100: '50 إلى 100 دولار', 200: '100 إلى 200 دولار', 500: '200 إلى 500 دولار', '500+': 'أكثر من 500 دولار' };
+  const budgetLabelsAr = { any: 'أي ميزانية', 50: 'أقل من 50 دولار', 100: '50 إلى 100 دولار', 200: '100 إلى 200 دولار', 500: '200 إلى 500 دولار', '500+': 'أكثر من 500 دولار' };
+  const budgetLabelsEn = { any: 'any budget', 50: 'under $50', 100: '$50 to $100', 200: '$100 to $200', 500: '$200 to $500', '500+': 'over $500' };
   const intentMap = {
     smartwatch: ['ساعة','رياضة','لياقة','صحة','جري','نوم','fitness','watch','sport'],
     earbuds: ['سماعة','موسيقى','صوت','بودكاست','headphone','earbud','audio'],
@@ -30,6 +31,8 @@
   const normalize = (p) => ({ ...p, name: typeof p.name === 'object' ? p.name : { ar: p.name_ar || p.name || '', en: p.name_en || p.name || '' }, image: p.image || '' });
   const hasExactPhoto = (p) => p?.catalog_visible === true && p?.affiliate_verified === true && p?.image_exact === true && Boolean(p?.image_source) && (String(p?.affiliate_amazon || '').startsWith('https://www.amazon.com/dp/') || String(p?.affiliate_amazon || '').startsWith('https://link.amazon/')) && /^(?:https:\/\/|images\/products\/|data:image\/)/.test(String(p?.image || ''));
   const lang = (() => { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') return q; try { const stored = localStorage.getItem('nph_lang'); if (stored === 'en' || stored === 'ar') return stored; } catch (e) {} return document.documentElement.lang === 'en' ? 'en' : 'ar'; })();
+  const budgetLabels = lang === 'en' ? budgetLabelsEn : budgetLabelsAr;
+  const T = lang === 'en' ? {aiLabel:'Personalized AI recommendation',localLabel:'Smart catalog suggestion',defaultReason:(b)=>`Picks matched to the interests and ${budgetLabels[b] || 'the chosen budget'}.`,profile:'Gift profile',visual:'✓ Exact product photo — verified',price:'Check price at the seller',needInput:'Enter who the gift is for and at least two interests so we can personalize the suggestions.',analyzing:'Analyzing preferences…',loading:'We are analyzing the interests and budget and matching them with available products.',query:(r,i,b)=>`Gift for ${r}. Interests: ${i}. Budget: ${budgetLabels[b] || 'not specified'}.`,aiDone:'Personalized recommendations were created from the gift profile.',localDone:'Recommendations were ranked locally by preferences and budget.',fallbackReason:'The AI service is unavailable right now; we matched interests and budget inside the catalog instead.',fallbackDone:'We showed the best available options for your interests and budget.',error:'Could not create recommendations right now. Try again shortly or go to the products page.',button:'Analyze preferences and suggest gifts'} : {aiLabel:'توصية مخصصة بالذكاء الاصطناعي',localLabel:'اقتراح ذكي من الكتالوج',defaultReason:(b)=>`اختيرت الخيارات بعد مواءمة الاهتمامات مع ${budgetLabels[b] || 'الميزانية المحددة'}.`,profile:'ملف الهدية',visual:'✓ صورة المنتج نفسه — موثقة',price:'تحقق من السعر عند البائع',needInput:'أدخل لمن الهدية واهتمامين على الأقل لنتمكن من تخصيص الاقتراحات.',analyzing:'جارٍ تحليل التفضيلات…',loading:'نحلل الاهتمامات والميزانية ونطابقها مع المنتجات المتاحة الآن.',query:(r,i,b)=>`هدية إلى ${r}. الاهتمامات: ${i}. الميزانية: ${budgetLabels[b] || 'غير محددة'}.`,aiDone:'تم إنشاء توصيات مخصصة بناءً على ملف الهدية.',localDone:'تم ترتيب التوصيات محلياً حسب التفضيلات والميزانية.',fallbackReason:'خدمة الذكاء الاصطناعي غير متاحة الآن؛ استخدمنا مطابقة الاهتمامات والميزانية داخل الكتالوج بدلاً منها.',fallbackDone:'عرضنا أفضل الخيارات المتاحة الآن وفق اهتماماتك وميزانيتك.',error:'تعذر إنشاء التوصيات حالياً. أعد المحاولة بعد قليل أو انتقل إلى صفحة المنتجات.',button:'حلّل التفضيلات واقترح هدايا'};
   const name = (p) => lang === 'en' ? (p.name?.en || p.name_en || 'Smart product') : (p.name?.ar || p.name?.en || p.name_ar || p.name_en || 'منتج ذكي');
   const description = (p) => lang === 'en' ? (p.description?.en || p.category_en || 'A tech pick from the catalog') : (p.description?.ar || p.description?.en || p.category_ar || 'خيار تقني من الكتالوج');
   const image = (p) => p.image || 'images/product-fallback.svg';
@@ -64,29 +67,30 @@
   }
   function render(products, reason, mode, recipient, budget) {
     const results = $('giftResults'); const grid = $('resultsGrid');
-    const label = mode === 'ai' ? 'توصية مخصصة بالذكاء الاصطناعي' : 'اقتراح ذكي من الكتالوج';
-    const note = `<div class="recommendation-note"><strong>${label}</strong> · ${escapeHTML(reason || `اختيرت الخيارات بعد مواءمة الاهتمامات مع ${budgetLabels[budget] || 'الميزانية المحددة'}.`)}<br><small>ملف الهدية: ${escapeHTML(recipient)} · ${escapeHTML(budgetLabels[budget] || '')}</small></div>`;
+    const label = mode === 'ai' ? T.aiLabel : T.localLabel;
+    const safeReason = (lang === 'en' && /[\u0600-\u06FF]/.test(reason || '')) ? '' : reason;
+    const note = `<div class="recommendation-note"><strong>${label}</strong> · ${escapeHTML(safeReason || T.defaultReason(budget))}<br><small>${T.profile}: ${escapeHTML(recipient)} · ${escapeHTML(budgetLabels[budget] || '')}</small></div>`;
     grid.innerHTML = note + products.filter(hasExactPhoto).map((product) => {
       const link = sellerLink(product.affiliate_amazon, 'amazon') || `product-detail.html?id=${encodeURIComponent(product.id || '')}`;
-      const visual = window.NeoPulseVisuals?.get(product, document.documentElement.lang || 'ar') || { src: image(product), alt: name(product), label: '' };
-      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">✓ صورة المنتج نفسه — موثقة</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">تحقق من السعر عند البائع</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">تحقق من السعر عند البائع</a></article>`;
+      const visual = window.NeoPulseVisuals?.get(product, lang) || { src: image(product), alt: name(product), label: '' };
+      return `<article class="product-card"><img src="${escapeHTML(visual.src)}" alt="${escapeHTML(visual.alt)}" loading="lazy"><small class="recommendation-visual-note">${T.visual}</small><h3>${escapeHTML(name(product))}</h3><p>${escapeHTML(description(product))}</p><div class="price">${T.price}</div><a href="${escapeHTML(link)}" target="_blank" rel="sponsored nofollow noopener" class="btn-amazon">${T.price}</a></article>`;
     }).join('');
     results.style.display = 'block'; results.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   async function handleRecommendation() {
     const recipient = $('recipient').value.trim(); const interests = $('interests').value.trim(); const budget = $('budget').value;
-    if (recipient.length < 2 || interests.length < 2) { setStatus('error', 'أدخل لمن الهدية واهتمامين على الأقل لنتمكن من تخصيص الاقتراحات.'); return; }
-    const button = $('findGiftsBtn'); button.disabled = true; button.textContent = 'جارٍ تحليل التفضيلات…';
-    setStatus('loading', 'نحلل الاهتمامات والميزانية ونطابقها مع المنتجات المتاحة الآن.');
-    const query = `هدية إلى ${recipient}. الاهتمامات: ${interests}. الميزانية: ${budgetLabels[budget] || 'غير محددة'}.`;
+    if (recipient.length < 2 || interests.length < 2) { setStatus('error', T.needInput); return; }
+    const button = $('findGiftsBtn'); button.disabled = true; button.textContent = T.analyzing;
+    setStatus('loading', T.loading);
+    const query = T.query(recipient, interests, budget);
     try {
-      const ai = await askAI(query, recipient, interests, budget); render(ai.products, ai.reason, ai.mode, recipient, budget); setStatus('success', ai.mode === 'ai' ? 'تم إنشاء توصيات مخصصة بناءً على ملف الهدية.' : 'تم ترتيب التوصيات محلياً حسب التفضيلات والميزانية.');
+      const ai = await askAI(query, recipient, interests, budget); render(ai.products, ai.reason, ai.mode, recipient, budget); setStatus('success', ai.mode === 'ai' ? T.aiDone : T.localDone);
     } catch (aiError) {
       try {
         const products = localRecommendations(await fetchCatalog(), interests, budget); if (!products.length) throw new Error('no candidates');
-        render(products, 'خدمة الذكاء الاصطناعي غير متاحة الآن؛ استخدمنا مطابقة الاهتمامات والميزانية داخل الكتالوج بدلاً منها.', 'fallback', recipient, budget); setStatus('success', 'عرضنا أفضل الخيارات المتاحة الآن وفق اهتماماتك وميزانيتك.');
-      } catch (catalogError) { setStatus('error', 'تعذر إنشاء التوصيات حالياً. أعد المحاولة بعد قليل أو انتقل إلى صفحة المنتجات.'); }
-    } finally { button.disabled = false; button.textContent = 'حلّل التفضيلات واقترح هدايا'; }
+        render(products, T.fallbackReason, 'fallback', recipient, budget); setStatus('success', T.fallbackDone);
+      } catch (catalogError) { setStatus('error', T.error); }
+    } finally { button.disabled = false; button.textContent = T.button; }
   }
   const oldButton = $('findGiftsBtn'); const button = oldButton.cloneNode(true); oldButton.replaceWith(button); button.addEventListener('click', handleRecommendation); clearStatus();
 })();
