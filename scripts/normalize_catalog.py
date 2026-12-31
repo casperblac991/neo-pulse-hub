@@ -401,6 +401,11 @@ def main() -> int:
         # visible products get an indexable /product/<slug> page (and the
         # sitemap below captures it) without manual steps.
         run_flag_script("generate_product_pages.py")
+        # Indexing consolidation (2026-12-31): canonical internal links
+        # (drop ?lang=/v=, www/.html/trailing-slash), duplicate-shell
+        # noindex, _redirects rules, site-index weak-page links. Runs
+        # after product generation so new pages are normalised too.
+        run_flag_script("fix_indexing.py")
         # Sitemap LAST: captures every change made above (new pages, injected
         # blocks, updated articles) so it never goes stale.
         run_sitemap_generator()

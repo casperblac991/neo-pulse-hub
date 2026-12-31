@@ -212,7 +212,10 @@ def is_indexable(rel: str, content: str) -> bool:
     # article slug may legitimately start with "google-".
     if "/" not in rel and name.startswith("google"):
         return False
-    return "noindex" not in content.lower()
+    # Robots meta only: the word "noindex" in body copy is not a directive.
+    return not re.search(
+        r'<meta[^>]*name=["\' ]robots["\' ][^>]*content=["\' ][^"\']*noindex',
+        content, re.IGNORECASE)
 
 
 def _strip_seo_links(content: str) -> str:
@@ -290,6 +293,30 @@ def fix_page(rel: str, content: str, pairs: dict[str, tuple[str, str]]) -> str:
     lang = page_language(rel, content)
     canon = canonical_url(rel)
     indexable = is_indexable(rel, content)
+    if indexable:
+        # html lang/dir must match the page language (6 AR articles shipped
+        # without dir="rtl"); daily generator regressions stop here.
+        direction = "rtl" if lang == "ar" else "ltr"
+        def _html_tag(m: re.Match) -> str:
+            tag = m.group(0)
+            if re.search(r"\blang\s*=", tag, re.I):
+                tag = re.sub(r'\blang\s*=\s*["\'][^"\']*["\']', f'lang="{lang}"', tag, count=1, flags=re.I)
+            else:
+                tag = tag[:-1] + f' lang="{lang}">'
+            if re.search(r"\bdir\s*=", tag, re.I):
+                tag = re.sub(r'\bdir\s*=\s*["\'][^"\']*["\']', f'dir="{direction}"', tag, count=1, flags=re.I)
+            else:
+                tag = tag[:-1] + f' dir="{direction}">'
+            return tag
+        content = re.sub(r"<html\b[^>]*>", _html_tag, content, count=1, flags=re.I)
+    if rel.startswith("product/"):
+        # Canonical-only guard: product pages carry a Product graph, so
+        # never inject the WebPage block; if canonical + og:url already
+        # agree with the final URL, leave the page byte-stable.
+        canon_m = re.search(r'<link[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']*)', content, re.I)
+        og_m = re.search(r'<meta[^>]*property=["\']og:url["\'][^>]*content=["\']([^"\']*)', content, re.I)
+        if canon_m and canon_m.group(1) == canon and (not og_m or og_m.group(1) == canon):
+            return content
     had_canonical = bool(
         re.search(r'\brel\s*=\s*["\']canonical["\']', content, re.IGNORECASE)
     )
@@ -318,7 +345,7 @@ def fix_page(rel: str, content: str, pairs: dict[str, tuple[str, str]]) -> str:
         return content
 
     inserts: list[str] = []
-    if indexable and not has_eligible:
+    if indexable and not has_eligible and not rel.startswith("product/"):
         title_match = re.search(r"<title>(.*?)</title>", content, re.IGNORECASE | re.DOTALL)
         title = html.unescape(re.sub(r"<[^>]+>", "", title_match.group(1))).strip() if title_match else "NEO PULSE HUB"
         webpage = {
@@ -359,6 +386,11 @@ def iter_page_paths(root: Path = ROOT) -> list[Path]:
     for blog_dir in (root / "blog" / "ar", root / "blog" / "en"):
         if blog_dir.is_dir():
             paths.extend(sorted(blog_dir.glob("*.html")))
+    # Product pages: canonical/lang enforcement (canonical-only guard in
+    # fix_page keeps the Product graph untouched).
+    product_dir = root / "product"
+    if product_dir.is_dir():
+        paths.extend(sorted(product_dir.glob("*.html")))
     return paths
 
 

@@ -31,7 +31,9 @@ DISCLOSURE_EN = "This site contains affiliate links — click for full disclosur
 def disclosure_snippet(lang: str) -> str:
     # Bilingual pages (lang="ar" with an EN mode) translate via data-ar/data-en;
     # static EN pages link straight to the English disclosure.
-    href = "/affiliate-disclosure?lang=en" if lang == "en" else "/affiliate-disclosure"
+    # Clean URL always: language lives in localStorage nph_lang, and a
+    # ?lang=en href only creates a duplicate for Google to consolidate.
+    href = "/affiliate-disclosure"
     text = DISCLOSURE_EN if lang == "en" else DISCLOSURE_AR
     return (
         '<div id="nph-affiliate-disclosure" style="position:static;'
@@ -100,7 +102,8 @@ def process_html(path: Path, depth: int) -> bool:
         snippet = snippet.replace(
             'style="position:fixed;bottom:0;left:0;right:0;z-index:999;',
             'style="position:static;z-index:auto;',
-        ).replace('href="/affiliate-disclosure.html"', 'href="/affiliate-disclosure"')
+        ).replace('href="/affiliate-disclosure.html"', 'href="/affiliate-disclosure"')\
+         .replace('href="/affiliate-disclosure?lang=en"', 'href="/affiliate-disclosure"')
         html = html[:match.start()] + html[match.end():]
     else:
         snippet = disclosure_snippet(page_language(html))

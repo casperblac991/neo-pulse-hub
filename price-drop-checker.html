@@ -286,7 +286,7 @@ function setLang(next){
  langBtn.textContent=(lang==='ar'?'English':'العربية');
  document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute(lang==='ar'?'data-ar':'data-en')});
  document.querySelectorAll('[data-ph-en]').forEach(function(el){el.setAttribute('placeholder',el.getAttribute(lang==='ar'?'data-ph-ar':'data-ph-en'))});
- document.querySelectorAll('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',el.getAttribute(lang==='ar'?'data-aria-ar':'data-aria-en'))});try{localStorage.setItem('nph_lang',lang);}catch(e){}document.querySelectorAll('a[href^="/"]').forEach(function(a){var p=a.getAttribute('href').split(/[?#]/)[0];if(p.indexOf('/blog/')===0)return;try{var u=new URL(a.getAttribute('href'),location.origin);u.searchParams.set('lang',lang);a.href=u.pathname+u.search+u.hash;}catch(e){}});
+ document.querySelectorAll('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',el.getAttribute(lang==='ar'?'data-aria-ar':'data-aria-en'))});try{localStorage.setItem('nph_lang',lang);}catch(e){}/* language persists via localStorage nph_lang; internal hrefs stay clean (no ?lang= duplicates) */
  var state=[];checksEl.querySelectorAll('input').forEach(function(b){state.push(b.checked)});
  renderChecks();
  checksEl.querySelectorAll('input').forEach(function(b,i){b.checked=!!state[i]});

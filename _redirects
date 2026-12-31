@@ -38,3 +38,7 @@
 /review.html /blog 301
 /products_rebuilt /products 301
 /products_rebuilt.html /products 301
+/improvements/* /best-smartwatches-guide 301
+/docs/* /site-index 301
+/platform-audit /site-index 301
+/platform-audit/* /site-index 301

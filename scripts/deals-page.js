@@ -30,6 +30,6 @@
       }).join('');
     })
     .catch(() => {
-      grid.innerHTML = '<div class="deals-notice" role="status">' + T.error + '<a href="products.html?lang=' + lang + '">' + T.browse + '</a></div>';
+      grid.innerHTML = '<div class="deals-notice" role="status">' + T.error + '<a href="/products">' + T.browse + '</a></div>';
     });
 })();

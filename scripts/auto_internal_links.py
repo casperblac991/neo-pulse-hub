@@ -19,6 +19,7 @@ Usage:
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -121,7 +122,10 @@ def find_product_for(title: str, catalog: list[dict[str, Any]]) -> dict[str, Any
         if isinstance(name, dict):
             for lang in ("ar", "en"):
                 candidate = str(name.get(lang, "")).strip()
-                if candidate and (candidate.lower() in t or t in candidate.lower()):
+                # Disambiguated names (سماعات رأس/أذن Bose...) must still
+                # match the older article title without رأس/أذن.
+                variants = {candidate, candidate.replace("رأس ", "").replace("أذن ", "")}
+                if any(v and (v.lower() in t or t in v.lower()) for v in variants):
                     return product
         elif name:
             candidate = str(name).strip()
@@ -130,7 +134,8 @@ def find_product_for(title: str, catalog: list[dict[str, Any]]) -> dict[str, Any
     return None
 
 
-def build_related_block(current: dict[str, Any], related: list[dict[str, Any]], lang: str) -> str:
+def build_related_block(current: dict[str, Any], related: list[dict[str, Any]], lang: str,
+                        product: dict[str, Any] | None = None) -> str:
     heading = "🔗 مقالات ذات صلة" if lang == "ar" else "🔗 Related articles"
     def final_href(article: dict[str, Any]) -> str:
         # Cloudflare Pages final URLs are extensionless.
@@ -143,6 +148,19 @@ def build_related_block(current: dict[str, Any], related: list[dict[str, Any]], 
         f'<li><a href="{final_href(a)}">{a["title"]}</a></li>'
         for a in related
     )
+    # Blog -> product internal link (2026-12-31): product pages sat in
+    # Discovered/Crawled-not-indexed with zero blog inlinks. Internal
+    # link only; affiliate hrefs are untouched.
+    if product and product.get("canonical_path"):
+        pname = product.get("name")
+        if isinstance(pname, dict):
+            pname = str(pname.get(lang) or pname.get("ar") or pname.get("en") or "")
+        else:
+            pname = str(pname or "")
+        if pname:
+            label = f"صفحة المنتج: {pname}" if lang == "ar" else f"Product page: {pname}"
+            links += (f'<li><a href="{html.escape(str(product["canonical_path"]), quote=True)}">'
+                      f'{html.escape(label)}</a></li>')
     return (
         f'<aside class="nph-related" {MARKER}="1" '
         f'style="margin:2.5rem 0;padding:1.4rem 1.6rem;background:#0a0d1a;'
@@ -259,7 +277,7 @@ def main() -> int:
 
         related = related_articles(article, articles)
         product = find_product_for(article["title"], catalog)
-        related_html = build_related_block(article, related, article["lang"])
+        related_html = build_related_block(article, related, article["lang"], product)
         faq_html = build_faq_block(product, article["lang"])
         new_content = inject(content, related_html, faq_html)
 

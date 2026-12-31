@@ -43,7 +43,19 @@ def esc(s): return html.escape(str(s), quote=True)
 def page(p):
     ar, en = p["name"]["ar"], p["name"]["en"]
     url = SITE + p["canonical_path"]
-    rel = [q for q in vis if q["category"] == p["category"] and q["id"] != p["id"]][:4]
+    # Related ring (2026-12-31): first-4 gave every page the same targets
+    # (27/85 product pages had <=5 inlinks). Ring neighbours at fixed
+    # strides within the same-category list balance inlinks.
+    _cat = [q for q in vis if q["category"] == p["category"]]
+    _n = len(_cat)
+    _i = next((idx for idx, q in enumerate(_cat) if q["id"] == p["id"]), 0)
+    rel = []
+    for _off in (1, 1 + _n // 3, 1 + 2 * _n // 3, 2, 3, 4, 5, 6):
+        if len(rel) >= min(4, _n - 1):
+            break
+        _q = _cat[(_i + _off) % _n] if _n else None
+        if _q is not None and _q["id"] != p["id"] and _q not in rel:
+            rel.append(_q)
     checks = CHECK.get(p["category"], CHECK["accessories"])
     desc = (p.get("description") or {}).get("ar") or f"{ar} — دليل شراء أفلييت؛ تحقق من السعر والتوفر والشحن والضمان عند البائع قبل الشراء."
     specs = (p.get("specifications") or {}).get("ar") or {}

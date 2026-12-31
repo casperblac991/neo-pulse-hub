@@ -103,7 +103,7 @@
   });
   const related = document.createElement('section');
   related.className = 'neo-article-related'; related.setAttribute('dir', isEn ? 'ltr' : 'rtl');
-  related.innerHTML = '<strong></strong><br>' + '<a href="'+(isEn?'/blog/en/':'/blog/ar/')+'"></a> · <a href="/products'+(isEn?'?lang=en':'')+'"></a> · <a href="/affiliate-disclosure' + (isEn ? '?lang=en' : '') + '"></a>';
+  related.innerHTML = '<strong></strong><br>' + '<a href="'+(isEn?'/blog/en/':'/blog')+'"></a> · <a href="/products"></a> · <a href="/affiliate-disclosure"></a>';
   related.querySelector('strong').textContent = T.related;
   const links = related.querySelectorAll('a');
   links[0].textContent = T.blog; links[1].textContent = T.products; links[2].textContent = T.disclosureLink;
