@@ -354,7 +354,28 @@ def main() -> int:
         output = json.dumps(products, ensure_ascii=False, indent=2) + "\n"
         changed = CATALOG_PATH.read_text(encoding="utf-8") != output
         print(json.dumps({**stats, "output": len(products), "changed": changed}, ensure_ascii=False))
-        return 1 if changed else 0
+        # Fail only on real catalog defects. A formatting/normalization-only
+        # difference is corrected by catalog-sync and must not block Deploy.
+        defects = (
+            stats["invalid"]
+            + stats["duplicate_ids"]
+            + stats["duplicate_names"]
+            + stats["copied_specs_cleared"]
+        )
+        if defects or stats["input"] != len(products):
+            print(
+                "ERROR: catalog has invalid/duplicate/copied-spec entries "
+                "or an input/output count mismatch.",
+                file=sys.stderr,
+            )
+            return 1
+        if changed:
+            print(
+                "WARNING: products.json needs normalization/formatting; "
+                "catalog-sync will rewrite it. Deploy continues.",
+                file=sys.stderr,
+            )
+        return 0
 
     # No AliExpress search-link filler: only direct product links may render.
 
