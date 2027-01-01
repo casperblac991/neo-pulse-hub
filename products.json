@@ -6428,9 +6428,7 @@
     },
     "added_at": "2026-07-03T09:18:55.240201",
     "added_by": "expansion_v1",
-    "gallery": [
-      "https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg"
-    ],
+    "gallery": [],
     "specifications": {
       "ar": {},
       "en": {}
@@ -6439,8 +6437,7 @@
     "price": null,
     "rating": null,
     "reviews": null,
-    "image_exact": true,
-    "image_source": "https://lumileds.com/philips-gopure-gp5212-automotive-air-purifier-removes-up-to-90-of-airborne-pollen-inside-vehicles/",
+    "image_exact": false,
     "image_license": "Manufacturer official product image (Lumileds / Philips)",
     "image_credit": "Lumileds / Philips",
     "affiliate_verified": true,
