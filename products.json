@@ -6411,11 +6411,11 @@
     "original_price": null,
     "discount": null,
     "stock": null,
-    "image": "https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg",
+    "image": "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
     "badge": null,
     "featured": false,
     "in_stock": null,
-    "affiliate_amazon": "https://www.amazon.com/dp/B099HL5SV2?tag=neopulsehub09-20",
+    "affiliate_amazon": "",
     "asin": "B099HL5SV2",
     "affiliate_aliexpress": "",
     "description": {
@@ -6428,7 +6428,10 @@
     },
     "added_at": "2026-07-03T09:18:55.240201",
     "added_by": "expansion_v1",
-    "gallery": [],
+    "gallery": [
+      "https://placehold.co/800x800/0a0d1a/60a5fa?text=NEO+PULSE+HUB",
+      "https://cdn-gdmih.nitrocdn.com/xglDybwwbLfUsyxuTNQqvfUdgBHCveZM/assets/images/optimized/rev-ba0a28c/lumileds.com/wp-content/uploads/2024/04/Philips-GoPure-5212-in-Explorer-1024x576.jpg"
+    ],
     "specifications": {
       "ar": {},
       "en": {}
@@ -6441,8 +6444,8 @@
     "image_license": "Manufacturer official product image (Lumileds / Philips)",
     "image_credit": "Lumileds / Philips",
     "affiliate_verified": true,
-    "catalog_visible": true,
-    "link_type": "direct",
+    "catalog_visible": false,
+    "link_type": "hidden-unverified",
     "asin_evidence": "https://www.desertcart.ph/products/366366697-philips-gopure-gp5212-automotive-air-purifier-compact-car-air-cleaner",
     "slug": "philips-gopure-gp5212-automotive-air-purifier",
     "canonical_path": "/product/philips-gopure-gp5212-automotive-air-purifier"
